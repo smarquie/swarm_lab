@@ -1,0 +1,165 @@
+{
+ "time": "2026-11-27 15:32:49",
+ "files": {
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/__init__.py": "76b31784d7999b922623e315682ff656d933a2653b753ea1b98576f12a42d367",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/benchmark.py": "65a5cca320ffbf3753f61c5031aa6492be92c8305041434e2d13709af9260493",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/fit.py": "bdb402d2a7d64fd4669b701535b2e0bd7979a33efd96f61f5d36ca72a45c32f5",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/model.py": "eedc330031d8fbdbf0e306ead5e562f482de93b4f631fb78dfefd025c44215f4",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/networks.py": "9aa7c25a0b21ca8432f3d3bbd1d8bd5a5ca5b75c6105432baa9d52e55b79ed6e",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/planted.py": "8ffd00b401d28679efc2f36ca486d490d884dfa6cdf8446a2b5e7867757cdf3b",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/problems.py": "5e62d5890ec6ec951c0fc4cb572ce3a52764f2241f7f0e55c029b87db7f25586",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/protocol.py": "046e46dd023eb90829955feec9b1aa9817c4d2d5210c0a7cf695ba20280db6e3",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/runner.py": "19452fa2ec6a51e86aca0a51936652e89656bca20898fc498e68227a719a3655",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/swarm.py": "b8847ad31e2d26ea0474aab7ad6e7ae1dccbeb5ef6f98a1ce50f669594824961",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/validate.py": "d3c8b8aa0958ca9ee00f6141971b4f787a79eb38f5e21287f915e172fe6e7d5c",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/learning.py": "745a27d29c84d0378d39926341107c12fd2f959b784ef7ddf92e59037bb3bd91",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/learning.yaml": "e546843d0ae3e4a2fab6cb63461d2e98025b4875bbeac5f0133fb7e523ba1b9b",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning/20261127-150211-fit/params.json": "3677d7c9386ea6564ac7c7b20f1815eb6c78551b1560117352b6ff64a2e19974",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning/validation/problems.json": "1d205649db902b9da76e34fba2e14bc2573e6e8278dabb300c3d0c4befd590d4",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning/validation/jobs.json": "44d3c92ce95cb7cf7a48f3043524841b54eb713a6e812916936f27751e515106"
+ },
+ "name": "v1",
+ "params": "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning/20261127-150211-fit/params.json",
+ "prompt_version": "ls-1",
+ "sims_per_problem": 200,
+ "bootstrap": 2000,
+ "rule3_interval": 0.95,
+ "cells": [
+  {
+   "name": "core-ring5-full",
+   "group": "core",
+   "network": "ring5",
+   "depth": 2,
+   "arm": "full",
+   "T": 8,
+   "K": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "core-ring5-answers",
+   "group": "core",
+   "network": "ring5",
+   "depth": 2,
+   "arm": "answers",
+   "T": 8,
+   "K": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "core-ring5-evidence",
+   "group": "core",
+   "network": "ring5",
+   "depth": 2,
+   "arm": "evidence",
+   "T": 8,
+   "K": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "core-mixed6-full",
+   "group": "core",
+   "network": "mixed6",
+   "depth": 2,
+   "arm": "full",
+   "T": 8,
+   "K": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "core-mixed6-answers",
+   "group": "core",
+   "network": "mixed6",
+   "depth": 2,
+   "arm": "answers",
+   "T": 8,
+   "K": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "core-mixed6-evidence",
+   "group": "core",
+   "network": "mixed6",
+   "depth": 2,
+   "arm": "evidence",
+   "T": 8,
+   "K": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "depth3-ring5-full",
+   "group": "new",
+   "network": "ring5",
+   "depth": 3,
+   "arm": "full",
+   "T": 8,
+   "K": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "depth3-ring5-evidence",
+   "group": "new",
+   "network": "ring5",
+   "depth": 3,
+   "arm": "evidence",
+   "T": 8,
+   "K": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "star5-full",
+   "group": "new",
+   "network": "star5",
+   "depth": 2,
+   "arm": "full",
+   "T": 8,
+   "K": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "complete4-full",
+   "group": "new",
+   "network": "complete4",
+   "depth": 2,
+   "arm": "full",
+   "T": 8,
+   "K": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "ring10-full",
+   "group": "new",
+   "network": "ring10",
+   "depth": 2,
+   "arm": "full",
+   "T": 12,
+   "K": [
+    4,
+    5
+   ]
+  }
+ ],
+ "rules": {
+  "cell": "log score beats every rival; curve error below best rival with 95% CI < 0; three discovery rates inside predictive intervals at rule3_interval; mean belief in x* within 0.05 at every round",
+  "overall": "5 of 6 core cells, 4 of 5 new-setup cells, no cell clearly worse"
+ }
+}

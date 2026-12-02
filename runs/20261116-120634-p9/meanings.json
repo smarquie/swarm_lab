@@ -1,0 +1,73 @@
+{
+ "1974": {
+  "qid": "1974",
+  "reps": [
+   "1950",
+   "1947",
+   "1952",
+   "1951"
+  ],
+  "members": [
+   [
+    "1950"
+   ],
+   [
+    "1947"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1951"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": true
+  }
+ },
+ "3668": {
+  "qid": "3668",
+  "reps": [
+   "PLAY",
+   "I don't know"
+  ],
+  "members": [
+   [
+    "play"
+   ],
+   [
+    "i don t know",
+    "unknown"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  }
+ },
+ "4132": {
+  "qid": "4132",
+  "reps": [
+   "154",
+   "Not on the 2018 Billboard 200 year-end chart",
+   "Not on the 2018 year-end chart (it did not rank)"
+  ],
+  "members": [
+   [
+    "154"
+   ],
+   [
+    "not on 2018 billboard 200 year-end chart",
+    "not on 2018 us billboard 200 year-end chart"
+   ],
+   [
+    "not on 2018 year-end chart it did not rank"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  }
+ }
+}

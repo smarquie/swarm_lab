@@ -1,0 +1,14 @@
+bf0984b34058115a9b00315ff72c905a  swarm_lab/learning/__init__.py
+4e29cd95b909a1ff64b493b77a9cd090  swarm_lab/learning/benchmark.py
+2519e4200e48ef7d6e9d9fc701f6c486  swarm_lab/learning/fit.py
+999b92db5c9867619e5668c9458739af  swarm_lab/learning/model.py
+1eb31ebdaed9593fe2922a03c81f9703  swarm_lab/learning/networks.py
+33512a901ff3415f2b254ecc1156b965  swarm_lab/learning/planted.py
+a99d3cfc1a03af672cc2bc2c1a9b52be  swarm_lab/learning/problems.py
+1d6cd6bf99e054ef230ac077c850029e  swarm_lab/learning/protocol.py
+d638e5b2494b3013e0d6d9c62ddb7d2e  swarm_lab/learning/runner.py
+540d8218e56b095ffe837f0573537726  swarm_lab/learning/swarm.py
+22bff89157d30960f941610125f5d248  swarm_lab/learning/validate.py
+f0b30836de889680d2863df46a440401  scripts/learning.py
+542a32b8b7d08627cce4ad92beeddb46  scripts/learning_diagnose.py
+4c434a9de949eaf89e74633b425df3d7  learning.yaml

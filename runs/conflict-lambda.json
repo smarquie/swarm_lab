@@ -1,0 +1,6 @@
+{
+ "deepseek|A_neutral": 0.935,
+ "deepseek|B_open": 0.9,
+ "qwen|A_neutral": 0.985,
+ "qwen|B_open": 0.91
+}

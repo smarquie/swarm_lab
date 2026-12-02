@@ -1,0 +1,19 @@
+{
+ "gpt": {
+  "pooled_correct": 1.0,
+  "misled": 0.875,
+  "report_mad": 0.18141369918483996,
+  "report_mad_logit": 0.06791025352769228,
+  "eta_stage0": 30.104472466680647,
+  "modal_answer_is_top_report": 0.7941176470588235,
+  "n": {
+   "pooled": 40,
+   "misled": 40,
+   "report_inputs": 34
+  },
+  "unreadable": 120,
+  "pass_pooled": true,
+  "pass_misled": true,
+  "pass_reports": false
+ }
+}

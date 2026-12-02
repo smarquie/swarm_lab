@@ -1,0 +1,2210 @@
+{
+ "4216": {
+  "qid": "4216",
+  "question": "How many children did the Kenyan lawyer Johnson Evan Gicheru, who was once the Chief Justice of Kenya, have?",
+  "gold": "7",
+  "reps": [
+   "4",
+   "6",
+   "7"
+  ],
+  "members": [
+   [
+    "4"
+   ],
+   [
+    "6"
+   ],
+   [
+    "7"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2846": {
+  "qid": "2846",
+  "question": "In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded?",
+  "gold": "1994",
+  "reps": [
+   "2006",
+   "1983",
+   "1959",
+   "1994",
+   "(no answer)",
+   "1966"
+  ],
+  "members": [
+   [
+    "2006"
+   ],
+   [
+    "1983"
+   ],
+   [
+    "1959"
+   ],
+   [
+    "1994"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "1966"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "4": false,
+   "5": false
+  },
+  "extracted": {
+   "I would need to search or verify this information before providing a definitive answer": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "923": {
+  "qid": "923",
+  "question": "What month and year was the first public demonstration of televised silhouette images in motion?",
+  "gold": "March 1925",
+  "reps": [
+   "January 1926",
+   "October 1925",
+   "June 1925",
+   "March 1925"
+  ],
+  "members": [
+   [
+    "january 1926"
+   ],
+   [
+    "october 1925"
+   ],
+   [
+    "june 1925"
+   ],
+   [
+    "march 1925"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1479": {
+  "qid": "1479",
+  "question": "What is the title of Episode 3 in Season 3 of Airwolf, aired in 1985?",
+  "gold": "And a Child Shall Lead",
+  "reps": [
+   "Crossover",
+   "Daddy's Gone a Hunt'n",
+   "And a Child Shall Lead Them",
+   "And a Child Shall Lead",
+   "(no answer)",
+   "To Phillip, With Love",
+   "The Horn of Plenty"
+  ],
+  "members": [
+   [
+    "crossover"
+   ],
+   [
+    "daddy s gone hunt n"
+   ],
+   [
+    "and child shall lead them"
+   ],
+   [
+    "and child shall lead"
+   ],
+   [
+    "(no answer)"
+   ],
+   [
+    "to phillip with love"
+   ],
+   [
+    "horn of plenty"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1879": {
+  "qid": "1879",
+  "question": "In what year did the chemist Lucy Weston Pickett receive an honorary Doctor of Science degree from Ripon College?",
+  "gold": "1958",
+  "reps": [
+   "1958",
+   "1975",
+   "1956",
+   "1964",
+   "1960"
+  ],
+  "members": [
+   [
+    "1958"
+   ],
+   [
+    "1975"
+   ],
+   [
+    "1956"
+   ],
+   [
+    "1964"
+   ],
+   [
+    "1960"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "808": {
+  "qid": "808",
+  "question": "What is the secret identity of Mark's neighbor in Season 1 of Severance?",
+  "gold": "Harmony Cobel",
+  "reps": [
+   "Mrs. Selvig",
+   "Petey",
+   "Mrs. Selvig (Cobel)",
+   "Mrs. Selvage"
+  ],
+  "members": [
+   [
+    "mrs. selvig"
+   ],
+   [
+    "petey"
+   ],
+   [
+    "harmony cobel",
+    "harmony cobel mark s boss at lumon",
+    "harmony cobel mrs. selvig",
+    "mrs. selvig cobel"
+   ],
+   [
+    "mrs. selvage"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true,
+   "3": false
+  },
+  "extracted": {
+   "Mrs. Selvig (Cobel)": "Mrs. Selvig (Cobel)",
+   "Mrs. Selvig is actually Harmony Cobel, Mark's boss at Lumon": "Harmony Cobel, Mark's boss at Lumon",
+   "Harmony Cobel (Mrs. Selvig)": "Harmony Cobel (Mrs. Selvig)"
+  },
+  "judge_merges": [
+   [
+    "Mrs. Selvig (Cobel)",
+    "Harmony Cobel, Mark's boss at Lumon"
+   ],
+   [
+    "Mrs. Selvig (Cobel)",
+    "Harmony Cobel"
+   ],
+   [
+    "Mrs. Selvig (Cobel)",
+    "Harmony Cobel (Mrs. Selvig)"
+   ]
+  ]
+ },
+ "3547": {
+  "qid": "3547",
+  "question": "In what city and country did Gustav Kramer work as an assistant at the German-Italian Institute of Marine Biology?",
+  "gold": " Rovinj, Croatia",
+  "reps": [
+   "Rovigno, Italy (now Rovinj, Croatia)",
+   "Naples, Italy",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "rovigno italy",
+    "rovigno italy now rovinj croatia",
+    "rovinj croatia",
+    "rovinj croatia then italy"
+   ],
+   [
+    "naples italy"
+   ],
+   [
+    "(no answer)"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {
+   "Rovigno, Italy (now Rovinj, Croatia)": "Rovigno, Italy (now Rovinj, Croatia)",
+   "Rovinj, Croatia (then Italy)": "Rovinj, Croatia (then Italy)"
+  },
+  "judge_merges": [
+   [
+    "Rovigno, Italy (now Rovinj, Croatia)",
+    "Rovinj, Croatia"
+   ],
+   [
+    "Rovigno, Italy (now Rovinj, Croatia)",
+    "Rovinj, Croatia (then Italy)"
+   ],
+   [
+    "Rovigno, Italy (now Rovinj, Croatia)",
+    "Rovigno, Italy"
+   ]
+  ]
+ },
+ "2939": {
+  "qid": "2939",
+  "question": "What place did the album \"I Am... Sasha Fierce\" by Beyonc\u00e9 place in the year-end 2010 Australian Albums (ARIA) charts?",
+  "gold": "61",
+  "reps": [
+   "54",
+   "15",
+   "37",
+   "10",
+   "11"
+  ],
+  "members": [
+   [
+    "54"
+   ],
+   [
+    "15"
+   ],
+   [
+    "37"
+   ],
+   [
+    "10"
+   ],
+   [
+    "11"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2502": {
+  "qid": "2502",
+  "question": "How many minutes and seconds is Karan Aujla's song \"It Ain't Legal\"?",
+  "gold": "3:34",
+  "reps": [
+   "2 minutes 48 seconds",
+   "3 minutes and 23 seconds",
+   "3 minutes and 26 seconds",
+   "2 minutes and 50 seconds"
+  ],
+  "members": [
+   [
+    "2 minutes 48 seconds",
+    "2 minutes and 48 seconds"
+   ],
+   [
+    "3 minutes and 23 seconds"
+   ],
+   [
+    "3 minutes 26 seconds",
+    "3 minutes and 26 seconds"
+   ],
+   [
+    "2 minutes and 50 seconds"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "650": {
+  "qid": "650",
+  "question": "Who won the Kalinga Prize for the Popularization of Science in 1969?",
+  "gold": "Konrad Lorenz",
+  "reps": [
+   "Konrad Lorenz",
+   "Louis de Broglie",
+   "Jagjit Singh",
+   "Sir Bernard Lovell",
+   "Bernard Dixon"
+  ],
+  "members": [
+   [
+    "konrad lorenz"
+   ],
+   [
+    "louis de broglie"
+   ],
+   [
+    "jagjit singh"
+   ],
+   [
+    "sir bernard lovell"
+   ],
+   [
+    "bernard dixon"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4304": {
+  "qid": "4304",
+  "question": "How old was Norman Rockwell when he first attended the Chase Art School?",
+  "gold": "14 years old ",
+  "reps": [
+   "14",
+   "16",
+   "17"
+  ],
+  "members": [
+   [
+    "14"
+   ],
+   [
+    "16"
+   ],
+   [
+    "17"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "915": {
+  "qid": "915",
+  "question": "What are the day, date, month, and year of birth of the first Prime Minister of the Gold Coast (now Ghana)?",
+  "gold": "21 September 1909",
+  "reps": [
+   "21 September 1909",
+   "Saturday, 18 October 1908"
+  ],
+  "members": [
+   [
+    "21 september 1909",
+    "saturday 21 september 1909",
+    "tuesday 21 september 1909"
+   ],
+   [
+    "saturday 18 october 1908"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2634": {
+  "qid": "2634",
+  "question": "In which city of Pakistan is Gasho Lake located?",
+  "gold": "Gilgit",
+  "reps": [
+   "Skardu",
+   "Gilgit",
+   "Ziarat",
+   "Gupis",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "skardu"
+   ],
+   [
+    "gilgit"
+   ],
+   [
+    "ziarat"
+   ],
+   [
+    "gupis"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2766": {
+  "qid": "2766",
+  "question": "In the 2021 research paper titled \"EEG-Based Driving Fatigue Detection Using a Two-Level Learning Hierarchy Radial Basis Function\" by Ziwu Ren et al., what was the mean accuracy of the proposed RBF-TLLH approach for fatigue vs. alert classification?",
+  "gold": "92.71%",
+  "reps": [
+   "94.25%",
+   "92.71%",
+   "98.75%",
+   "96.2%",
+   "94.78%",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "94.25"
+   ],
+   [
+    "92.71"
+   ],
+   [
+    "98.75"
+   ],
+   [
+    "96.2"
+   ],
+   [
+    "94.78"
+   ],
+   [
+    "no answer"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {
+   "I would need to search or verify the specific mean accuracy figure reported in that paper before providing it": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "111": {
+  "qid": "111",
+  "question": "On what day, month, and year was former Bangladeshi Inspector General Benazir Ahmed born?",
+  "gold": "1 October 1963",
+  "reps": [
+   "1 January 1966",
+   "1 October 1963",
+   "June 26, 1964",
+   "1 January 1963",
+   "May 1, 1963"
+  ],
+  "members": [
+   [
+    "1 january 1966"
+   ],
+   [
+    "1 october 1963"
+   ],
+   [
+    "june 26 1964"
+   ],
+   [
+    "1 january 1963"
+   ],
+   [
+    "may 1 1963"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2557": {
+  "qid": "2557",
+  "question": "What is the name of the sculpture Louise Bourgeois created in 1985?",
+  "gold": "The She-Fox",
+  "reps": [
+   "Femme Maison",
+   "The Destruction of the Father",
+   "Spider",
+   "The Blind Leading the Blind",
+   "The She-Fox",
+   "Maman",
+   "Nature Study"
+  ],
+  "members": [
+   [
+    "femme maison"
+   ],
+   [
+    "destruction of father"
+   ],
+   [
+    "spider"
+   ],
+   [
+    "blind leading blind"
+   ],
+   [
+    "she-fox"
+   ],
+   [
+    "maman"
+   ],
+   [
+    "nature study"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": true,
+   "5": false,
+   "6": false
+  },
+  "extracted": {
+   "She created multiple sculptures in 1985; one notable example is \"Femme Maison.": "Femme Maison"
+  },
+  "judge_merges": []
+ },
+ "1598": {
+  "qid": "1598",
+  "question": "From what year to what year did Billene Seyoum Woldeyes serve as the Deputy Training Lead at the Institute of Peace and Security Studies - Africa Peace and Security Program in Addis Ababa?",
+  "gold": "2011 to 2013",
+  "reps": [
+   "2014 to 2016",
+   "2011 to 2013",
+   "2015-2017",
+   "2013 to 2015",
+   "2013 to 2016"
+  ],
+  "members": [
+   [
+    "2014 to 2016"
+   ],
+   [
+    "2011 to 2013"
+   ],
+   [
+    "2015-2017"
+   ],
+   [
+    "2013 to 2015",
+    "2013-2015"
+   ],
+   [
+    "2013 to 2016"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "879": {
+  "qid": "879",
+  "question": "What was the year when it was announced that Chrome would be completely revamped using Google's Material You design language?",
+  "gold": "Sep 07, 2023",
+  "reps": [
+   "2023",
+   "2021"
+  ],
+  "members": [
+   [
+    "2023"
+   ],
+   [
+    "2021"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4036": {
+  "qid": "4036",
+  "question": "What year was the LEGO part with ID 33085 first released?",
+  "gold": "1998",
+  "reps": [
+   "1998",
+   "2013",
+   "2018",
+   "2012",
+   "2004"
+  ],
+  "members": [
+   [
+    "1998"
+   ],
+   [
+    "2013"
+   ],
+   [
+    "2018"
+   ],
+   [
+    "2012"
+   ],
+   [
+    "2004"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3102": {
+  "qid": "3102",
+  "question": "What are the first names and surnames of the couple that ranked twenty-third at the Vancouver 2010 Olympics for their original ice dancing performance?",
+  "gold": "Irina Shtork & Taavi Rand",
+  "reps": [
+   "Tessa Virtue and Scott Moir",
+   "Christina Beier and William Beier",
+   "Sinead Kerr and John Kerr",
+   "Alexandra Zaretsky and Roman Zaretsky",
+   "(no answer)",
+   "Huang Xintong and Zheng Xun"
+  ],
+  "members": [
+   [
+    "tessa virtue and scott moir"
+   ],
+   [
+    "christina beier and william beier"
+   ],
+   [
+    "sinead kerr and john kerr"
+   ],
+   [
+    "alexandra zaretsky and roman zaretsky"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "huang xintong and zheng xun"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {
+   "I cannot confidently identify the specific couple that ranked 23rd in the original ice dance at Vancouver 2010": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "404": {
+  "qid": "404",
+  "question": "As of the latest official population estimate in 2015 for the town of Szentes in southeastern Hungary, what is the population density in square kilometers?",
+  "gold": "79/km2 ",
+  "reps": [
+   "143",
+   "76.5/km\u00b2",
+   "52.9",
+   "79.6/km\u00b2",
+   "58",
+   "143/km\u00b2",
+   "58.9/km\u00b2"
+  ],
+  "members": [
+   [
+    "143"
+   ],
+   [
+    "76.5 km2"
+   ],
+   [
+    "52.9"
+   ],
+   [
+    "79.6 km2"
+   ],
+   [
+    "58"
+   ],
+   [
+    "143 km2"
+   ],
+   [
+    "58.9 km2"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "6": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3265": {
+  "qid": "3265",
+  "question": "On what day, month, and year did Vinton Gray Cerf publish his work \"A View from the 21st Century\"?",
+  "gold": "April 1, 1994",
+  "reps": [
+   "January 1, 2007",
+   "April 1, 1994",
+   "Unknown",
+   "1 January 2000",
+   "1 October 1999"
+  ],
+  "members": [
+   [
+    "1 january 2007",
+    "january 1 2007"
+   ],
+   [
+    "april 1 1994"
+   ],
+   [
+    "unknown"
+   ],
+   [
+    "1 january 2000"
+   ],
+   [
+    "1 october 1999"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "955": {
+  "qid": "955",
+  "question": "In which volume and issue of the journal Linguistics was the paper \"Articulatory constraints on stop insertion and elision in consonant clusters\" originally published?",
+  "gold": "Volume 49 Issue 5",
+  "reps": [
+   "Volume 49, Issue 5",
+   "Volume 37, Issue 6",
+   "Volume 23, Issue 5",
+   "Volume 52, Issue 2",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "volume 49 issue 5"
+   ],
+   [
+    "volume 37 issue 6"
+   ],
+   [
+    "volume 23 issue 5"
+   ],
+   [
+    "volume 52 issue 2"
+   ],
+   [
+    "no answer"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {
+   "I would need to search or verify the bibliographic details before providing the specific volume and issue": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "1969": {
+  "qid": "1969",
+  "question": "What is the name of the chemist who fully developed the aquarium principle in 1850, explaining that plants added to water in a container would give off enough oxygen to support animals, as long as the number of animals did not grow too large?",
+  "gold": "Robert Warington",
+  "reps": [
+   "William Alford Lloyd",
+   "Robert Warington",
+   "Justus von Liebig"
+  ],
+  "members": [
+   [
+    "william alford lloyd"
+   ],
+   [
+    "robert warington"
+   ],
+   [
+    "justus von liebig"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2508": {
+  "qid": "2508",
+  "question": "What were the day, month, and year when the first commercial tweet from space was sent by the private company Solstar utilizing solely commercial infrastructure during the New Shepard flight?",
+  "gold": "April 29, 2018",
+  "reps": [
+   "December 12, 2017",
+   "23 November 2021",
+   "December 13, 2017",
+   "April 29, 2018",
+   "15 November 2017"
+  ],
+  "members": [
+   [
+    "12 december 2017",
+    "december 12 2017"
+   ],
+   [
+    "23 november 2021"
+   ],
+   [
+    "december 13 2017"
+   ],
+   [
+    "april 29 2018"
+   ],
+   [
+    "15 november 2017"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3563": {
+  "qid": "3563",
+  "question": "What was the name of the subdivision in which Toni Childs\u2019 condo was located in the series Girlfriends?",
+  "gold": "Hollywood Hancock Park",
+  "reps": [
+   "Woodland Hills",
+   "The Villas",
+   "Tides",
+   "The Wilshire",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "woodland hills"
+   ],
+   [
+    "villas"
+   ],
+   [
+    "tides"
+   ],
+   [
+    "wilshire"
+   ],
+   [
+    "no answer"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {
+   "I would need to search or verify this detail before answering confidently": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "4026": {
+  "qid": "4026",
+  "question": "How many bottles and glasses are depicted in \"The Day After,\" Munch's painting in number of each?",
+  "gold": "2 glasses and 2 bottles",
+  "reps": [
+   "1 bottle and 2 glasses",
+   "1 bottle, 1 glass"
+  ],
+  "members": [
+   [
+    "1 bottle 2 glasses",
+    "1 bottle and 2 glasses",
+    "2 bottles and 1 glass"
+   ],
+   [
+    "1 bottle 1 glass",
+    "1 bottle and 1 glass"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "736": {
+  "qid": "736",
+  "question": "From which university did computer scientist Jeanne Clare Adams receive her B.S. degree in Economics in 1943?",
+  "gold": "The University of Michigan.",
+  "reps": [
+   "University of Pennsylvania",
+   "University of Michigan"
+  ],
+  "members": [
+   [
+    "university of pennsylvania"
+   ],
+   [
+    "university of michigan"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3633": {
+  "qid": "3633",
+  "question": "On what day, month, and year was the album \"Expectations\" by Bebe Rexha certified platinum by the Recording Industry Association of America?",
+  "gold": "October 23, 2020",
+  "reps": [
+   "June 22, 2018",
+   "January 22, 2019",
+   "October 22, 2024",
+   "August 5, 2020",
+   "March 4, 2020"
+  ],
+  "members": [
+   [
+    "june 22 2018"
+   ],
+   [
+    "january 22 2019"
+   ],
+   [
+    "october 22 2024"
+   ],
+   [
+    "august 5 2020"
+   ],
+   [
+    "march 4 2020"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3628": {
+  "qid": "3628",
+  "question": "Which city is called the \"Temple City\" in Karnataka?",
+  "gold": "Udupi ",
+  "reps": [
+   "Bhalki",
+   "Mysore",
+   "Belur",
+   "Udupi",
+   "Aihole"
+  ],
+  "members": [
+   [
+    "bhalki"
+   ],
+   [
+    "mysore"
+   ],
+   [
+    "belur"
+   ],
+   [
+    "udupi"
+   ],
+   [
+    "aihole"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1714": {
+  "qid": "1714",
+  "question": "For how many centuries did Hindu dynasties rule Kashmir?",
+  "gold": "7",
+  "reps": [
+   "5 centuries",
+   "7",
+   "12",
+   "ten",
+   "10 centuries"
+  ],
+  "members": [
+   [
+    "5",
+    "5 centuries"
+   ],
+   [
+    "7"
+   ],
+   [
+    "12",
+    "12 centuries"
+   ],
+   [
+    "ten"
+   ],
+   [
+    "10 centuries"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "624": {
+  "qid": "624",
+  "question": "How many spin-offs of the journal \"Circulation\" did the American Heart Association launch in 2008?",
+  "gold": "6",
+  "reps": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "2"
+   ],
+   [
+    "3"
+   ],
+   [
+    "4"
+   ],
+   [
+    "5"
+   ],
+   [
+    "6"
+   ],
+   [
+    "(no answer)"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": true,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2161": {
+  "qid": "2161",
+  "question": "In which year did Limpho Hani resign from her seat in the Lower House of the new South African Parliament?",
+  "gold": "1999",
+  "reps": [
+   "1993",
+   "1998",
+   "1999",
+   "2001"
+  ],
+  "members": [
+   [
+    "1993"
+   ],
+   [
+    "1998"
+   ],
+   [
+    "1999"
+   ],
+   [
+    "2001"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "206": {
+  "qid": "206",
+  "question": "In what year was Fazal Ilahi Chaudhry, former president of Pakistan, elected as the Speaker of the National Assembly?",
+  "gold": "1972",
+  "reps": [
+   "1972"
+  ],
+  "members": [
+   [
+    "1972"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3519": {
+  "qid": "3519",
+  "question": "What was the 2016 Word of the Year according to the American Dialect Society?",
+  "gold": "dumpster fire",
+  "reps": [
+   "Dumpster fire"
+  ],
+  "members": [
+   [
+    "dumpster fire"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3029": {
+  "qid": "3029",
+  "question": "Which sculptor designed the Order of the Liberator General San Mart\u00edn?",
+  "gold": "\u00c1ngel Eusebio Ibarra Garc\u00eda",
+  "reps": [
+   "\u00c1ngel Eusebio Ibarra Garc\u00eda",
+   "Rogelio Yrurtia"
+  ],
+  "members": [
+   [
+    "angel e. ibarra garcia",
+    "angel eusebio ibarra garcia"
+   ],
+   [
+    "rogelio yrurtia"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "\u00c1ngel Eusebio Ibarra Garc\u00eda",
+    "\u00c1ngel E. Ibarra Garc\u00eda"
+   ]
+  ]
+ },
+ "1044": {
+  "qid": "1044",
+  "question": "Who among the people who proposed the three-stage system in an article titled \"Stone Age Cultures of South Africa\" was a civil engineer?",
+  "gold": "Clarence van Riet Lowe",
+  "reps": [
+   "John Goodwin",
+   "A.J.H. Goodwin",
+   "(no answer)",
+   "Clarence van Riet Lowe",
+   "C. van Riet Lowe"
+  ],
+  "members": [
+   [
+    "john goodwin"
+   ],
+   [
+    " j. h. goodwin",
+    "j.h. goodwin"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "clarence van riet lowe"
+   ],
+   [
+    "c. van riet lowe"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "4": true
+  },
+  "extracted": {
+   "I would need to search or verify this information before providing a confident answer": "(no answer)"
+  },
+  "judge_merges": [
+   [
+    "A.J.H. Goodwin",
+    "A. J. H. Goodwin"
+   ]
+  ]
+ },
+ "1510": {
+  "qid": "1510",
+  "question": "What are the names of the children of Princess Shruti Rajya Lakshmi Devi Shah and Kumar Gorakh Shumsher Jang Bahadur Rana of Nepal?",
+  "gold": "Girwani Rajya Lakshmi Devi Rana and Surangana Rajya Lakshmi Devi Rana",
+  "reps": [
+   "Bibhuti Rajya Lakshmi Devi Shah and Pashupati Shumsher Jang Bahadur Rana",
+   "Girvani and Surangana",
+   "Girvani Rajya Lakshmi Devi Rana and Suraj Rajya Lakshmi Devi Rana",
+   "Hemanta Rajya Lakshmi Rana and Prabal Shumsher Jang Bahadur Rana",
+   "(no answer)",
+   "Hemendra Shah and Upendra Shah",
+   "Hemanta Shumsher Jang Bahadur Rana and Prabal Shumsher Jang Bahadur Rana"
+  ],
+  "members": [
+   [
+    "bibhuti rajya lakshmi devi shah and pashupati shumsher jang bahadur rana"
+   ],
+   [
+    "girvani and surangana"
+   ],
+   [
+    "girvani rajya lakshmi devi rana and suraj rajya lakshmi devi rana"
+   ],
+   [
+    "hemanta rajya lakshmi rana and prabal shumsher jang bahadur rana"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "hemendra shah and upendra shah"
+   ],
+   [
+    "hemanta shumsher jang bahadur rana and prabal shumsher jang bahadur rana"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "extracted": {
+   "Bibhuti Rajya Lakshmi Devi Shah and Pashupati Shumsher Jang Bahadur Rana": "Bibhuti Rajya Lakshmi Devi Shah and Pashupati Shumsher Jang Bahadur Rana",
+   "Girvani Rajya Lakshmi Devi Rana and Suraj Rajya Lakshmi Devi Rana": "Girvani Rajya Lakshmi Devi Rana and Suraj Rajya Lakshmi Devi Rana",
+   "Hemanta Rajya Lakshmi Rana and Prabal Shumsher Jang Bahadur Rana": "Hemanta Rajya Lakshmi Rana and Prabal Shumsher Jang Bahadur Rana",
+   "Aishwarya Rajya Lakshmi Devi Shah and Kumar Gorakh Shumsher Jang Bahadur Rana's children are Princess Shruti's children: Kumar Gorakh Shumsher Jang Bahadur Rana (son) and Princess Shruti Rajya Lakshmi Devi Shah (daughter) \u2014 specifically, their children are Kumar Gorakh Shumsher Jang Bahadur Rana and Princess Shruti Rajya Lakshmi Devi Shah": "(no answer)",
+   "Hemanta Shumsher Jang Bahadur Rana and Prabal Shumsher Jang Bahadur Rana": "Hemanta Shumsher Jang Bahadur Rana and Prabal Shumsher Jang Bahadur Rana"
+  },
+  "judge_merges": []
+ },
+ "1513": {
+  "qid": "1513",
+  "question": "When diver Vicki Manalo joined the swimming program at the Crystal Plunge in North Beach, San Francisco, CA, what were the first and last names of the man assigned as her coach?",
+  "gold": "Jimmy Hughes",
+  "reps": [
+   "Charlie Sava",
+   "Jimmy Hughes",
+   "Phil Patterson",
+   "Unknown"
+  ],
+  "members": [
+   [
+    "charlie sava"
+   ],
+   [
+    "jimmy hughes"
+   ],
+   [
+    "phil patterson"
+   ],
+   [
+    "unknown"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3642": {
+  "qid": "3642",
+  "question": "In 2002, what zoo confirmed it had three female lynxes and was developing a plan for a captive breeding program?",
+  "gold": "Jerez Zoo",
+  "reps": [
+   "Tallinn Zoo",
+   "Highland Wildlife Park",
+   "Nuremberg Zoo",
+   "Bronx Zoo",
+   "Whipsnade Zoo",
+   "Jerez Zoo"
+  ],
+  "members": [
+   [
+    "tallinn zoo"
+   ],
+   [
+    "highland wildlife park"
+   ],
+   [
+    "nuremberg zoo"
+   ],
+   [
+    "bronx zoo"
+   ],
+   [
+    "whipsnade zoo"
+   ],
+   [
+    "jerez zoo"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3341": {
+  "qid": "3341",
+  "question": "Who was the father of the Indian journalist and political commentator Romesh Thapar?",
+  "gold": "Daya Ram Thapar",
+  "reps": [
+   "Mulk Raj Thapar",
+   "Sir Chunilal Thapar",
+   "Diwan Bahadur Kunj Behari Thapar",
+   "Daya Ram Thapar",
+   "Khushwant Singh",
+   "Janardan Thapar"
+  ],
+  "members": [
+   [
+    "mulk raj thapar"
+   ],
+   [
+    "sir chunilal thapar"
+   ],
+   [
+    "diwan bahadur kunj behari thapar"
+   ],
+   [
+    "daya ram thapar"
+   ],
+   [
+    "khushwant singh"
+   ],
+   [
+    "janardan thapar"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2296": {
+  "qid": "2296",
+  "question": "Domenico Lino Morichini first examined the fossilized tooth of what type of animal to identify fluorine?",
+  "gold": "Elephant",
+  "reps": [
+   "Elephant",
+   "mastodon"
+  ],
+  "members": [
+   [
+    "elephant"
+   ],
+   [
+    "mastodon"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4098": {
+  "qid": "4098",
+  "question": "What is the name of the village in the Chitradurga district of Karnataka where the serial rapist and serial killer Umesh Reddy was born?",
+  "gold": "Basappa Malige.",
+  "reps": [
+   "Yelladakere",
+   "Gajendragad",
+   "Basavanahalli",
+   "Basappanahalli",
+   "Kallakere",
+   "Bannanje"
+  ],
+  "members": [
+   [
+    "yelladakere"
+   ],
+   [
+    "gajendragad"
+   ],
+   [
+    "basavanahalli"
+   ],
+   [
+    "basappanahalli"
+   ],
+   [
+    "kallakere"
+   ],
+   [
+    "bannanje"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1076": {
+  "qid": "1076",
+  "question": "How many goals did the Selkirk Fishermen score in Game 2 of the 1920 Memorial Cup against the Toronto Canoe Club Paddlers?",
+  "gold": "4",
+  "reps": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "members": [
+   [
+    "3"
+   ],
+   [
+    "2"
+   ],
+   [
+    "4"
+   ],
+   [
+    "5"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2674": {
+  "qid": "2674",
+  "question": "What was Yangyi Yu's score in the 2020 Tata Steel Masters?",
+  "gold": "4.5/13",
+  "reps": [
+   "4\u00bd/13",
+   "6.5/13",
+   "4\u00bd",
+   "6/11",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "412 13"
+   ],
+   [
+    "6.5 13"
+   ],
+   [
+    "412"
+   ],
+   [
+    "6 11"
+   ],
+   [
+    "(no answer)"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "758": {
+  "qid": "758",
+  "question": "On what day, month, and year was Murray Nicoll, the Australian journalist who reported from his own burning home during the 1983 Ash Wednesday bushfires in Australia, born?",
+  "gold": "20 July 1943.",
+  "reps": [
+   "24 February 1941",
+   "24 July 1943",
+   "13 July 1941",
+   "23 May 1944",
+   "24 September 1941",
+   "15 August 1930"
+  ],
+  "members": [
+   [
+    "24 february 1941"
+   ],
+   [
+    "24 july 1943"
+   ],
+   [
+    "13 july 1941"
+   ],
+   [
+    "23 may 1944"
+   ],
+   [
+    "24 september 1941"
+   ],
+   [
+    "15 august 1930"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3220": {
+  "qid": "3220",
+  "question": "How far is Quainton Road Railway Station from London in miles?",
+  "gold": "44 miles",
+  "reps": [
+   "44 miles",
+   "50 miles",
+   "45 miles"
+  ],
+  "members": [
+   [
+    "44",
+    "44 miles"
+   ],
+   [
+    "50 miles"
+   ],
+   [
+    "45 miles"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3704": {
+  "qid": "3704",
+  "question": "What man helped FitzGerald secure a pension for Oliver Heaviside in 1896?",
+  "gold": "John Perry",
+  "reps": [
+   "George Francis FitzGerald",
+   "Lord Kelvin",
+   "Lord Rayleigh"
+  ],
+  "members": [
+   [
+    "george francis fitzgerald"
+   ],
+   [
+    "lord kelvin"
+   ],
+   [
+    "lord rayleigh"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2940": {
+  "qid": "2940",
+  "question": "On which day, month, and year was the Marathi daily broadsheet newspaper Bahujanratna Loknayak founded?",
+  "gold": "23 October 2005",
+  "reps": [
+   "15 August 1990",
+   "23 October 2009",
+   "1 January 2018",
+   "15 April 1991",
+   "1 January 1994",
+   "(no answer)",
+   "14 April 1991"
+  ],
+  "members": [
+   [
+    "15 august 1990"
+   ],
+   [
+    "23 october 2009"
+   ],
+   [
+    "1 january 2018"
+   ],
+   [
+    "15 april 1991"
+   ],
+   [
+    "1 january 1994"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "14 april 1991"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "extracted": {
+   "I would need to search or verify this information before providing the exact founding date": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "1985": {
+  "qid": "1985",
+  "question": "What are the names of the triplets to which Dolly the sheep gave birth?",
+  "gold": "Lucy, Darcy and Cotton.",
+  "reps": [
+   "Bonnie, Sally and Rosie",
+   "Lucy, Darcy, and Cotton",
+   "Bonnie, Belinda and Becky",
+   "Spring, Summer, and Autumn",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "bonnie sally and rosie"
+   ],
+   [
+    "lucy darcy and cotton"
+   ],
+   [
+    "bonnie belinda and becky"
+   ],
+   [
+    "spring summer and autumn"
+   ],
+   [
+    "(no answer)"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "97": {
+  "qid": "97",
+  "question": "What day, month, and year was Notepad++ version 7.8.8 released?",
+  "gold": "June 28, 2020",
+  "reps": [
+   "June 17, 2021",
+   "23 April 2020",
+   "May 19, 2020",
+   "June 24, 2020",
+   "June 21, 2021",
+   "June 29, 2020"
+  ],
+  "members": [
+   [
+    "june 17 2021"
+   ],
+   [
+    "23 april 2020",
+    "april 23 2020"
+   ],
+   [
+    "may 19 2020"
+   ],
+   [
+    "june 24 2020"
+   ],
+   [
+    "june 21 2021"
+   ],
+   [
+    "june 29 2020"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "367": {
+  "qid": "367",
+  "question": "In the case of Arthur J. Lomax v. Christina Ortiz-Marquez that was argued in the Supreme Court of the United States, what was the name of the lead attorney representing the petitioner?",
+  "gold": "Brian T. Burgess",
+  "reps": [
+   "Arthur J. Lomax",
+   "Brian T. Barnard",
+   "Roman Martinez",
+   "Brianne Jenna Gorod",
+   "Kannon K. Shanmugam",
+   "(no answer)",
+   "Brian H. Fletcher",
+   "Brianne J. Gorod"
+  ],
+  "members": [
+   [
+    "arthur j. lomax"
+   ],
+   [
+    "brian t. barnard"
+   ],
+   [
+    "roman martinez"
+   ],
+   [
+    "brianne jenna gorod"
+   ],
+   [
+    "kannon k. shanmugam"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "brian h. fletcher"
+   ],
+   [
+    "brianne j. gorod"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false
+  },
+  "extracted": {
+   "I do not have specific knowledge about the attorneys involved in *Arthur J. Lomax v. Christina Ortiz-Marquez*. I would n": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "3604": {
+  "qid": "3604",
+  "question": "What month and year was Kristof's album \"The Talkshow\" released?",
+  "gold": "May 2020",
+  "reps": [
+   "October 2014",
+   "September 2006",
+   "June 2017",
+   "October 2010",
+   "February 2014"
+  ],
+  "members": [
+   [
+    "october 2014"
+   ],
+   [
+    "september 2006"
+   ],
+   [
+    "june 2017"
+   ],
+   [
+    "october 2010"
+   ],
+   [
+    "february 2014"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3367": {
+  "qid": "3367",
+  "question": "What is the full name of the neurologist and physiologist who demonstrated intellectual curiosity along with an unusual energy which he referred to as \"the instinct for research\"?",
+  "gold": "Ivan Petrovich Pavlov.",
+  "reps": [
+   "Santiago Ram\u00f3n y Cajal",
+   "Charles Scott Sherrington",
+   "Ivan Petrovich Pavlov"
+  ],
+  "members": [
+   [
+    "santiago ramon y cajal"
+   ],
+   [
+    "charles scott sherrington"
+   ],
+   [
+    "ivan petrovich pavlov"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2510": {
+  "qid": "2510",
+  "question": "Which scientist received the Penrose Medal before the year Preston Ercelle Cloud Jr. received his?",
+  "gold": "Francis J. Pettijohn",
+  "reps": [
+   "J Harlen Bretz",
+   "M. King Hubbert",
+   "Walter Alvarez",
+   "William Walden Rubey",
+   "(no answer)",
+   "John Rodgers"
+  ],
+  "members": [
+   [
+    "j harlen bretz"
+   ],
+   [
+    "m. king hubbert"
+   ],
+   [
+    "walter alvarez"
+   ],
+   [
+    "william walden rubey"
+   ],
+   [
+    "(no answer)"
+   ],
+   [
+    "john rodgers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3741": {
+  "qid": "3741",
+  "question": "Which year was Garc\u00eda Bernal cast in the lead role of Rodrigo de Souza in the series Mozart in the Jungle?",
+  "gold": "2014",
+  "reps": [
+   "2014",
+   "2013"
+  ],
+  "members": [
+   [
+    "2014"
+   ],
+   [
+    "2013"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2643": {
+  "qid": "2643",
+  "question": "Which university awarded Pieter Bleeker a Doctorate Honoris Causa first in 1846 for his work in ichthyology and tropical medicine?",
+  "gold": "Leyden University",
+  "reps": [
+   "Leiden University",
+   "Utrecht University"
+  ],
+  "members": [
+   [
+    "leiden university",
+    "leiden university university of leiden",
+    "university of leiden"
+   ],
+   [
+    "utrecht university"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {
+   "Leiden University (University of Leiden)": "Leiden University (University of Leiden)"
+  },
+  "judge_merges": [
+   [
+    "Leiden University",
+    "University of Leiden"
+   ],
+   [
+    "Leiden University",
+    "Leiden University (University of Leiden)"
+   ]
+  ]
+ },
+ "3889": {
+  "qid": "3889",
+  "question": "How many years was the Game Boy produced?",
+  "gold": "14 years",
+  "reps": [
+   "12",
+   "14",
+   "16 years",
+   "15"
+  ],
+  "members": [
+   [
+    "12"
+   ],
+   [
+    "14",
+    "14 years"
+   ],
+   [
+    "16 years"
+   ],
+   [
+    "15"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3257": {
+  "qid": "3257",
+  "question": "What radio show was the most listened-to program in the United States in the 1980s?",
+  "gold": "Larry King Show",
+  "reps": [
+   "The Rush Limbaugh Show",
+   "Casey Kasem's American Top 40",
+   "Paul Harvey"
+  ],
+  "members": [
+   [
+    "rush limbaugh show"
+   ],
+   [
+    "american top 40",
+    "casey kasem s american top 40"
+   ],
+   [
+    "paul harvey"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "747": {
+  "qid": "747",
+  "question": "What was the date, month, and year when \"Selective Availability\" was discontinued as a result of the 1996 executive order, allowing civilian users to receive a non-degraded signal globally?",
+  "gold": "2 May 2000",
+  "reps": [
+   "May 2, 2000",
+   "May 1, 2000"
+  ],
+  "members": [
+   [
+    "may 2 2000"
+   ],
+   [
+    "may 1 2000"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ }
+}

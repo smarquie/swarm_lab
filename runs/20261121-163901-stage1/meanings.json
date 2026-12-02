@@ -1,0 +1,4495 @@
+{
+ "1974": {
+  "qid": "1974",
+  "question": "In what year was American chemist Eger Vaughan Murphree awarded the Perkin Medal?",
+  "gold": "1950",
+  "reps": [
+   "1950",
+   "1951",
+   "1953",
+   "1948",
+   "1944",
+   "1949",
+   "1958",
+   "1945",
+   "1952",
+   "1957",
+   "1955",
+   "1946",
+   "1943"
+  ],
+  "members": [
+   [
+    "1950"
+   ],
+   [
+    "1951"
+   ],
+   [
+    "1953"
+   ],
+   [
+    "1948"
+   ],
+   [
+    "1944"
+   ],
+   [
+    "1949"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1945"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1957"
+   ],
+   [
+    "1955"
+   ],
+   [
+    "1946"
+   ],
+   [
+    "1943"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3668": {
+  "qid": "3668",
+  "question": "What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?",
+  "gold": "TREE",
+  "reps": [
+   "LOVE",
+   "PLAY",
+   "OPEN",
+   "ABCD",
+   "ROOM",
+   "school",
+   "SCHL",
+   "ABCS",
+   "ABC",
+   "FISH"
+  ],
+  "members": [
+   [
+    "love"
+   ],
+   [
+    "play"
+   ],
+   [
+    "open"
+   ],
+   [
+    "abcd"
+   ],
+   [
+    "room"
+   ],
+   [
+    "school"
+   ],
+   [
+    "schl"
+   ],
+   [
+    "abcs"
+   ],
+   [
+    "abc"
+   ],
+   [
+    "fish"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4132": {
+  "qid": "4132",
+  "question": "What position did the album \"Expectations\" by Bebe Rexha place in the 2018 US Billboard 200 year-end chart?",
+  "gold": "147th",
+  "reps": [
+   "51",
+   "98",
+   "13",
+   "198",
+   "187",
+   "159",
+   "193",
+   "197",
+   "83",
+   "153",
+   "125",
+   "195",
+   "135",
+   "19",
+   "93",
+   "103",
+   "137",
+   "95",
+   "82",
+   "104",
+   "87",
+   "113",
+   "127",
+   "85",
+   "84",
+   "108",
+   "105",
+   "102",
+   "134",
+   "107",
+   "71",
+   "121",
+   "64",
+   "76",
+   "110",
+   "81",
+   "199",
+   "130",
+   "160",
+   "133",
+   "138",
+   "148",
+   "147",
+   "190",
+   "166",
+   "146",
+   "132",
+   "139"
+  ],
+  "members": [
+   [
+    "51"
+   ],
+   [
+    "98"
+   ],
+   [
+    "13"
+   ],
+   [
+    "198"
+   ],
+   [
+    "187"
+   ],
+   [
+    "159"
+   ],
+   [
+    "193"
+   ],
+   [
+    "197"
+   ],
+   [
+    "83"
+   ],
+   [
+    "153"
+   ],
+   [
+    "125"
+   ],
+   [
+    "195"
+   ],
+   [
+    "135"
+   ],
+   [
+    "19"
+   ],
+   [
+    "93"
+   ],
+   [
+    "103"
+   ],
+   [
+    "137"
+   ],
+   [
+    "95"
+   ],
+   [
+    "82"
+   ],
+   [
+    "104"
+   ],
+   [
+    "87"
+   ],
+   [
+    "113"
+   ],
+   [
+    "127"
+   ],
+   [
+    "85"
+   ],
+   [
+    "84"
+   ],
+   [
+    "108"
+   ],
+   [
+    "105"
+   ],
+   [
+    "102"
+   ],
+   [
+    "134"
+   ],
+   [
+    "107"
+   ],
+   [
+    "71"
+   ],
+   [
+    "121"
+   ],
+   [
+    "64"
+   ],
+   [
+    "76"
+   ],
+   [
+    "110"
+   ],
+   [
+    "81"
+   ],
+   [
+    "199"
+   ],
+   [
+    "130"
+   ],
+   [
+    "160"
+   ],
+   [
+    "133"
+   ],
+   [
+    "138"
+   ],
+   [
+    "148"
+   ],
+   [
+    "147"
+   ],
+   [
+    "190"
+   ],
+   [
+    "166"
+   ],
+   [
+    "146"
+   ],
+   [
+    "132"
+   ],
+   [
+    "139"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false,
+   "32": false,
+   "33": false,
+   "34": false,
+   "35": false,
+   "39": false,
+   "40": false,
+   "41": false,
+   "42": true,
+   "43": false,
+   "44": false,
+   "45": false,
+   "46": false,
+   "47": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1330": {
+  "qid": "1330",
+  "question": "In what month and year was Spencer Perceval elected as Chancellor of the Exchequer?",
+  "gold": "March 1807",
+  "reps": [
+   "March 1807",
+   "April 1807",
+   "October 1809",
+   "December 1809"
+  ],
+  "members": [
+   [
+    "march 1807"
+   ],
+   [
+    "april 1807"
+   ],
+   [
+    "october 1809"
+   ],
+   [
+    "december 1809"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2449": {
+  "qid": "2449",
+  "question": "Who created the bronze version of \"Damned Soul\" by Gian Lorenzo Bernini, currently in the Liechtenstein Collection?",
+  "gold": "Massimiliano Soldani-Benzi",
+  "reps": [
+   "Massimiliano Soldani Benzi",
+   "Antonio Giorgetti",
+   "Guillaume Berthelot",
+   "Fulvio Signorini",
+   "Bernini",
+   "Gian Lorenzo Bernini"
+  ],
+  "members": [
+   [
+    "massimiliano soldani benzi",
+    "massimiliano soldani-benzi"
+   ],
+   [
+    "antonio giorgetti"
+   ],
+   [
+    "guillaume berthelot"
+   ],
+   [
+    "fulvio signorini"
+   ],
+   [
+    "bernini"
+   ],
+   [
+    "gian lorenzo bernini"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {
+   "The bronze version of \"Damned Soul\" in the Liechtenstein Collection was created by Massimiliano Soldani Benzi": "Massimiliano Soldani Benzi"
+  },
+  "judge_merges": [
+   [
+    "Massimiliano Soldani Benzi",
+    "Massimiliano Soldani-Benzi"
+   ]
+  ]
+ },
+ "4041": {
+  "qid": "4041",
+  "question": "During whose papacy did Gian Lorenzo Bernini create the \"Ecstasy of Saint Teresa\"?",
+  "gold": "Innocent X",
+  "reps": [
+   "Pope Alexander VII",
+   "Pope Innocent X"
+  ],
+  "members": [
+   [
+    "pope alexander vii"
+   ],
+   [
+    "innocent x",
+    "pope innocent x"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Pope Innocent X",
+    "Innocent X"
+   ]
+  ]
+ },
+ "3097": {
+  "qid": "3097",
+  "question": "What is the first name of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1998?",
+  "gold": "Akkihebbal",
+  "reps": [
+   "David",
+   "Stephen",
+   "Richard",
+   "Michael",
+   "John",
+   "Ian",
+   "Anthony",
+   "James",
+   "Robert",
+   "Rex"
+  ],
+  "members": [
+   [
+    "david"
+   ],
+   [
+    "stephen"
+   ],
+   [
+    "richard"
+   ],
+   [
+    "michael"
+   ],
+   [
+    "john"
+   ],
+   [
+    "ian"
+   ],
+   [
+    "anthony"
+   ],
+   [
+    "james"
+   ],
+   [
+    "robert"
+   ],
+   [
+    "rex"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1048": {
+  "qid": "1048",
+  "question": "What was the memory bandwidth of the Nvidia GeForce2 MX200 (2001) in gigabytes per second?",
+  "gold": "1.328",
+  "reps": [
+   "2.7",
+   "1.3",
+   "2.656"
+  ],
+  "members": [
+   [
+    "2.7",
+    "2.7 gb s"
+   ],
+   [
+    "1.3",
+    "1.3 gb s"
+   ],
+   [
+    "2.656"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3594": {
+  "qid": "3594",
+  "question": "What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.",
+  "gold": "FNB Stadium(Soccer City), Cape Town Stadium, Nelson Mandela Bay Stadium",
+  "reps": [
+   "Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium",
+   "Soccer City, Ellis Park Stadium, Cape Town Stadium",
+   "Soccer City, Loftus Versfeld Stadium, Nelson Mandela Bay Stadium",
+   "Soccer City, Cape Town Stadium, Durban Stadium",
+   "Soccer City (FNB Stadium), Ellis Park Stadium, Loftus Versfeld Stadium",
+   "Soccer City, Moses Mabhida Stadium, Cape Town Stadium",
+   "Soccer City, Ellis Park Stadium, Moses Mabhida Stadium"
+  ],
+  "members": [
+   [
+    "soccer city ellis park loftus versfeld",
+    "soccer city ellis park stadium loftus versfeld stadium"
+   ],
+   [
+    "soccer city ellis park stadium cape town stadium"
+   ],
+   [
+    "soccer city loftus versfeld stadium nelson mandela bay stadium"
+   ],
+   [
+    "soccer city cape town stadium durban stadium"
+   ],
+   [
+    "soccer city fnb stadium ellis park stadium and loftus versfeld stadium",
+    "soccer city fnb stadium ellis park stadium loftus versfeld stadium"
+   ],
+   [
+    "soccer city johannesburg moses mabhida stadium durban cape town stadium",
+    "soccer city moses mabhida stadium cape town stadium"
+   ],
+   [
+    "soccer city ellis park and moses mabhida stadium",
+    "soccer city ellis park moses mabhida stadium",
+    "soccer city ellis park stadium moses mabhida stadium"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "extracted": {
+   "Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium": "Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium",
+   "Soccer City, Ellis Park Stadium, Cape Town Stadium": "Soccer City, Ellis Park Stadium, Cape Town Stadium",
+   "Soccer City, Loftus Versfeld Stadium, Nelson Mandela Bay Stadium": "Soccer City, Loftus Versfeld Stadium, Nelson Mandela Bay Stadium",
+   "Soccer City, Cape Town Stadium, Durban Stadium": "Soccer City, Cape Town Stadium, Durban Stadium",
+   "Soccer City (FNB Stadium), Ellis Park Stadium, Loftus Versfeld Stadium": "Soccer City (FNB Stadium), Ellis Park Stadium, Loftus Versfeld Stadium",
+   "Soccer City (FNB Stadium), Ellis Park Stadium, and Loftus Versfeld Stadium": "Soccer City (FNB Stadium), Ellis Park Stadium, and Loftus Versfeld Stadium",
+   "Soccer City, Moses Mabhida Stadium, Cape Town Stadium": "Soccer City, Moses Mabhida Stadium, Cape Town Stadium",
+   "Soccer City, Ellis Park Stadium, Moses Mabhida Stadium": "Soccer City, Ellis Park Stadium, Moses Mabhida Stadium",
+   "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape Town Stadium": "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape Town Stadium",
+   "Soccer City, Ellis Park, and Moses Mabhida Stadium": "Soccer City, Ellis Park, and Moses Mabhida Stadium",
+   "Soccer City, Ellis Park, Moses Mabhida Stadium": "Soccer City, Ellis Park, Moses Mabhida Stadium"
+  },
+  "judge_merges": [
+   [
+    "Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium",
+    "Soccer City, Ellis Park, Loftus Versfeld"
+   ],
+   [
+    "Soccer City (FNB Stadium), Ellis Park Stadium, Loftus Versfeld Stadium",
+    "Soccer City (FNB Stadium), Ellis Park Stadium, and Loftus Versfeld Stadium"
+   ],
+   [
+    "Soccer City, Moses Mabhida Stadium, Cape Town Stadium",
+    "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape Town Stadium"
+   ],
+   [
+    "Soccer City, Ellis Park Stadium, Moses Mabhida Stadium",
+    "Soccer City, Ellis Park, and Moses Mabhida Stadium"
+   ],
+   [
+    "Soccer City, Ellis Park Stadium, Moses Mabhida Stadium",
+    "Soccer City, Ellis Park, Moses Mabhida Stadium"
+   ]
+  ]
+ },
+ "558": {
+  "qid": "558",
+  "question": "At which art institute did Cornelia Parker have her first solo museum exhibition?",
+  "gold": " Institute of Contemporary Art Boston",
+  "reps": [
+   "Institute of Contemporary Art, Boston",
+   "The Art Institute of Chicago",
+   "MoMA PS1",
+   "The Metropolitan Museum of Art",
+   "Museum of Modern Art Oxford",
+   "Institute of Contemporary Arts, London",
+   "Museum of Contemporary Art, Chicago",
+   "Museum of Contemporary Art, Los Angeles",
+   "The Wexner Center for the Arts",
+   "Institute of Contemporary Arts",
+   "Tate Liverpool"
+  ],
+  "members": [
+   [
+    "ica boston",
+    "institute of contemporary art boston",
+    "institute of contemporary art ica boston"
+   ],
+   [
+    "art institute of chicago"
+   ],
+   [
+    "moma ps1"
+   ],
+   [
+    "metropolitan museum of art"
+   ],
+   [
+    "museum of modern art oxford"
+   ],
+   [
+    "ica london",
+    "ica london institute of contemporary arts london",
+    "institute of contemporary arts ica london",
+    "institute of contemporary arts london"
+   ],
+   [
+    "museum of contemporary art chicago"
+   ],
+   [
+    "museum of contemporary art los angeles"
+   ],
+   [
+    "wexner center for arts"
+   ],
+   [
+    "institute of contemporary arts"
+   ],
+   [
+    "tate liverpool"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false
+  },
+  "extracted": {
+   "ICA London (Institute of Contemporary Arts, London)": "ICA London (Institute of Contemporary Arts, London)",
+   "Institute of Contemporary Arts (ICA), London": "Institute of Contemporary Arts (ICA), London",
+   "The Institute of Contemporary Art (ICA), Boston": "The Institute of Contemporary Art (ICA), Boston"
+  },
+  "judge_merges": [
+   [
+    "Institute of Contemporary Art, Boston",
+    "ICA Boston"
+   ],
+   [
+    "Institute of Contemporary Arts, London",
+    "ICA London"
+   ],
+   [
+    "Institute of Contemporary Arts, London",
+    "ICA London (Institute of Contemporary Arts, London)"
+   ],
+   [
+    "Institute of Contemporary Arts, London",
+    "Institute of Contemporary Arts (ICA), London"
+   ],
+   [
+    "Institute of Contemporary Art, Boston",
+    "The Institute of Contemporary Art (ICA), Boston"
+   ]
+  ]
+ },
+ "135": {
+  "qid": "135",
+  "question": "What was the first and last name of the third director of the Metropolitan Museum of Art?",
+  "gold": "Edward Robinson",
+  "reps": [
+   "Henry Watson Kent",
+   "Herbert Eustis Winlock",
+   "Richard Howland Hunt",
+   "Francis Henry Taylor",
+   "Robert Goldwater",
+   "Thomas Hoving",
+   "Joseph Breck",
+   "Edward Robinson",
+   "Luigi Palma di Cesnola",
+   "Caspar Purdon Clarke",
+   "Francis Taylor"
+  ],
+  "members": [
+   [
+    "henry watson kent"
+   ],
+   [
+    "herbert e. winlock",
+    "herbert eustis winlock",
+    "herbert winlock"
+   ],
+   [
+    "richard howland hunt"
+   ],
+   [
+    "francis henry taylor"
+   ],
+   [
+    "robert goldwater"
+   ],
+   [
+    "thomas hoving"
+   ],
+   [
+    "joseph breck"
+   ],
+   [
+    "edward robinson"
+   ],
+   [
+    "luig palma di cesnola",
+    "luigi palma di cesnola",
+    "luigj palma di cesnola"
+   ],
+   [
+    "caspar purdon clarke",
+    "casper purdon clarke",
+    "sir caspar purdon clarke",
+    "sir casper purdon clarke"
+   ],
+   [
+    "francis taylor"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": true,
+   "8": false,
+   "9": false,
+   "10": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Herbert Eustis Winlock",
+    "Herbert Winlock"
+   ],
+   [
+    "Caspar Purdon Clarke",
+    "Sir Caspar Purdon Clarke"
+   ],
+   [
+    "Caspar Purdon Clarke",
+    "Sir Casper Purdon Clarke"
+   ],
+   [
+    "Caspar Purdon Clarke",
+    "Casper Purdon Clarke"
+   ],
+   [
+    "Luigi Palma di Cesnola",
+    "Luig Palma di Cesnola"
+   ],
+   [
+    "Luigi Palma di Cesnola",
+    "Luigj Palma di Cesnola"
+   ],
+   [
+    "Herbert Eustis Winlock",
+    "Herbert E. Winlock"
+   ]
+  ]
+ },
+ "3756": {
+  "qid": "3756",
+  "question": "Who killed Major Disaster?",
+  "gold": " Superboy-Prime",
+  "reps": [
+   "No one; he is alive",
+   "The Turtle",
+   "Manchester Black",
+   "a nuclear bomb",
+   "The Joker",
+   "the vampire Cortez",
+   "the Red Skull",
+   "Charon",
+   "Nocturne (Talia Wagner)",
+   "Legion of Super-Heroes",
+   "The Flash (Wally West)",
+   "Cancer Man",
+   "Mister Miracle",
+   "Superboy-Prime",
+   "The Trickster",
+   "The Order of St. Dumas",
+   "Earthquake",
+   "Guy Gardner",
+   "no one",
+   "The Deep",
+   "The Multitude",
+   "Grace (in the comics)",
+   "The Black Lantern Corps",
+   "Eclipso",
+   "The Spectre",
+   "Heritage",
+   "The Faultless Man",
+   "Superman",
+   "The Black Mask",
+   "Lady Quark",
+   "Prometheus",
+   "Neron",
+   "The Eradicator",
+   "The Mist (Nash)",
+   "The Mist",
+   "Killer Frost (Crystal Frost)",
+   "Major Force",
+   "The Calculator"
+  ],
+  "members": [
+   [
+    "major disaster is still alive",
+    "no one he is alive"
+   ],
+   [
+    "turtle"
+   ],
+   [
+    "manchester black"
+   ],
+   [
+    "nuclear bomb"
+   ],
+   [
+    "joker"
+   ],
+   [
+    "vampire cortez"
+   ],
+   [
+    "red skull"
+   ],
+   [
+    "charon"
+   ],
+   [
+    "nocturne talia wagner"
+   ],
+   [
+    "legion of super-heroes"
+   ],
+   [
+    "flash wally west"
+   ],
+   [
+    "cancer man"
+   ],
+   [
+    "mister miracle"
+   ],
+   [
+    "superboy-prime"
+   ],
+   [
+    "trickster"
+   ],
+   [
+    "order of st. dumas"
+   ],
+   [
+    "earthquake"
+   ],
+   [
+    "guy gardner"
+   ],
+   [
+    "no one"
+   ],
+   [
+    "deep"
+   ],
+   [
+    "multitude"
+   ],
+   [
+    "grace in comics"
+   ],
+   [
+    "black lantern corps"
+   ],
+   [
+    "eclipso"
+   ],
+   [
+    "spectre"
+   ],
+   [
+    "heritage"
+   ],
+   [
+    "faultless man"
+   ],
+   [
+    "superman"
+   ],
+   [
+    "black mask"
+   ],
+   [
+    "lady quark"
+   ],
+   [
+    "prometheus",
+    "villain prometheus"
+   ],
+   [
+    "neron"
+   ],
+   [
+    "eradicator"
+   ],
+   [
+    "mist nash"
+   ],
+   [
+    "mist"
+   ],
+   [
+    "killer frost crystal frost"
+   ],
+   [
+    "major force"
+   ],
+   [
+    "calculator"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": true,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "33": false,
+   "34": false,
+   "31": false,
+   "35": false,
+   "36": false,
+   "37": false
+  },
+  "extracted": {
+   "No one; he is alive": "No one; he is alive",
+   "Major Disaster was killed by a nuclear bomb": "a nuclear bomb",
+   "Major Disaster was killed by the vampire Cortez in the \"Bloodstorm\" series": "the vampire Cortez",
+   "Major Disaster was killed by the Red Skull": "the Red Skull",
+   "Major Disaster was killed by Nocturne (Talia Wagner) in the \"Exiles\" series": "Nocturne (Talia Wagner)",
+   "The Flash (Wally West)": "The Flash (Wally West)",
+   "no one (Major Disaster is a fictional DC Comics character who has not been killed)": "no one",
+   "Grace (in the comics)": "Grace (in the comics)",
+   "No one; Major Disaster is a DC Comics supervillain who has not been killed": "No one",
+   "Major Disaster was killed by the villain Prometheus, who slit his throat during the *Cry for Justice* storyline": "Prometheus",
+   "Major Disaster was killed by the villain **Neron** in the DC Comics storyline *Underworld Unleashed* (1995). Neron killed him as part of his scheme to": "Neron",
+   "The Mist (Nash)": "The Mist (Nash)",
+   "Major Disaster was killed by the villain **The Mist** (specifically, the Kyle Nimbus version, or his son, depending on the specific continuity, but most commonly attributed to **": "The Mist",
+   "Major Disaster was killed by the villain **Neron** during the *Underworld Unleashed* storyline (1995), when Neron destroyed his soul after Major Disaster refused to make": "Neron",
+   "Major Disaster was killed by the supervillain **Killer Frost** (Crystal Frost) during the *Underworld Unleashed* storyline in 1995": "Killer Frost (Crystal Frost)",
+   "Major Disaster was killed by the villain Prometheus in the DC Comics universe": "the villain Prometheus",
+   "Major Disaster was killed by the villain **Superboy-Prime** during the events of *Infinite Crisis* (2005-2006)": "Superboy-Prime",
+   "Major Disaster was killed by the villain **Superboy-Prime** during the *Infinite Crisis* event": "Superboy-Prime",
+   "Major Disaster was killed by the villain **The Calculator**": "The Calculator"
+  },
+  "judge_merges": [
+   [
+    "Prometheus",
+    "the villain Prometheus"
+   ],
+   [
+    "No one; he is alive",
+    "Major Disaster is still alive"
+   ]
+  ]
+ },
+ "3345": {
+  "qid": "3345",
+  "question": "What is the other name for Oont Kadal in Kashmir?",
+  "gold": "Camel Bridge",
+  "reps": [
+   "Zero Bridge",
+   "Naganagri Bridge",
+   "Camel Bridge",
+   "Nawa Kadal",
+   "Dal Lake"
+  ],
+  "members": [
+   [
+    "zero bridge"
+   ],
+   [
+    "naganagri bridge"
+   ],
+   [
+    "camel bridge",
+    "camels bridge"
+   ],
+   [
+    "nawa kadal"
+   ],
+   [
+    "dal lake"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Camel Bridge",
+    "Camels' Bridge"
+   ]
+  ]
+ },
+ "3724": {
+  "qid": "3724",
+  "question": "What year did John Mylopoulos (1943), professor at the University of Toronto, receive his AAAI Fellow award?",
+  "gold": "1993",
+  "reps": [
+   "2008",
+   "2006",
+   "2000",
+   "2010",
+   "1998",
+   "2007",
+   "2009",
+   "1994",
+   "2013",
+   "2014",
+   "2017",
+   "2019",
+   "2018",
+   "2016",
+   "1997",
+   "1995",
+   "1996",
+   "1999",
+   "2004",
+   "1990",
+   "1992",
+   "1991",
+   "2001",
+   "1993"
+  ],
+  "members": [
+   [
+    "2008"
+   ],
+   [
+    "2006"
+   ],
+   [
+    "2000"
+   ],
+   [
+    "2010"
+   ],
+   [
+    "1998"
+   ],
+   [
+    "2007"
+   ],
+   [
+    "2009"
+   ],
+   [
+    "1994"
+   ],
+   [
+    "2013"
+   ],
+   [
+    "2014"
+   ],
+   [
+    "2017"
+   ],
+   [
+    "2019"
+   ],
+   [
+    "2018"
+   ],
+   [
+    "2016"
+   ],
+   [
+    "1997"
+   ],
+   [
+    "1995"
+   ],
+   [
+    "1996"
+   ],
+   [
+    "1999"
+   ],
+   [
+    "2004"
+   ],
+   [
+    "1990"
+   ],
+   [
+    "1992"
+   ],
+   [
+    "1991"
+   ],
+   [
+    "2001"
+   ],
+   [
+    "1993"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "21": false,
+   "22": false,
+   "19": false,
+   "23": true,
+   "20": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3714": {
+  "qid": "3714",
+  "question": "In how many first-class matches did Douglas Bennett, the South African cricketer, play from 1912 to 1924?",
+  "gold": "7",
+  "reps": [
+   "12",
+   "16",
+   "22",
+   "6",
+   "9",
+   "17",
+   "19",
+   "18",
+   "28",
+   "23",
+   "15",
+   "7",
+   "3",
+   "4",
+   "1",
+   "8",
+   "2",
+   "11",
+   "5",
+   "33",
+   "14",
+   "21",
+   "24"
+  ],
+  "members": [
+   [
+    "12"
+   ],
+   [
+    "16"
+   ],
+   [
+    "22"
+   ],
+   [
+    "6"
+   ],
+   [
+    "9"
+   ],
+   [
+    "17"
+   ],
+   [
+    "19"
+   ],
+   [
+    "18"
+   ],
+   [
+    "28"
+   ],
+   [
+    "23"
+   ],
+   [
+    "15"
+   ],
+   [
+    "7"
+   ],
+   [
+    "3"
+   ],
+   [
+    "4"
+   ],
+   [
+    "1"
+   ],
+   [
+    "8"
+   ],
+   [
+    "2"
+   ],
+   [
+    "11"
+   ],
+   [
+    "5"
+   ],
+   [
+    "33"
+   ],
+   [
+    "14"
+   ],
+   [
+    "21"
+   ],
+   [
+    "24"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": true,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "20": false,
+   "19": false,
+   "21": false,
+   "22": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3699": {
+  "qid": "3699",
+  "question": "What day, month, and year did Sara Watkins marry Todd Cooper?",
+  "gold": "August 16, 2008",
+  "reps": [
+   "September 14, 2008",
+   "September 6, 2008",
+   "September 14, 2007",
+   "September 14, 2021",
+   "September 8, 2008",
+   "August 16, 2008",
+   "September 7, 2008",
+   "September 14, 2012",
+   "October 18, 2009",
+   "October 3, 2015",
+   "October 13, 2012",
+   "October 3, 2009",
+   "October 10, 2009",
+   "October 18, 2008",
+   "June 2013",
+   "June 2014",
+   "June 3, 2023",
+   "June 9, 2012",
+   "November 5, 2011",
+   "July 17, 2005",
+   "June 5, 2010",
+   "June 7, 2014",
+   "May 2014",
+   "April 2013",
+   "May 16, 2009",
+   "June 8, 2013",
+   "November 1, 2024",
+   "July 2014",
+   "August 28, 2010",
+   "July 2013",
+   "July 8, 2017",
+   "February 8, 2013",
+   "May 13, 2017",
+   "March 2013",
+   "September 2012",
+   "September 13, 2008"
+  ],
+  "members": [
+   [
+    "september 14 2008"
+   ],
+   [
+    "september 6 2008"
+   ],
+   [
+    "september 14 2007"
+   ],
+   [
+    "september 14 2021"
+   ],
+   [
+    "september 8 2008"
+   ],
+   [
+    "16 august 2008",
+    "august 16 2008"
+   ],
+   [
+    "september 7 2008"
+   ],
+   [
+    "september 14 2012"
+   ],
+   [
+    "october 18 2009"
+   ],
+   [
+    "october 3 2015"
+   ],
+   [
+    "october 13 2012"
+   ],
+   [
+    "october 3 2009"
+   ],
+   [
+    "october 10 2009"
+   ],
+   [
+    "october 18 2008"
+   ],
+   [
+    "june 2013"
+   ],
+   [
+    "june 2014"
+   ],
+   [
+    "june 3 2023"
+   ],
+   [
+    "june 9 2012"
+   ],
+   [
+    "november 5 2011"
+   ],
+   [
+    "july 17 2005"
+   ],
+   [
+    "june 5 2010"
+   ],
+   [
+    "june 7 2014"
+   ],
+   [
+    "may 2014"
+   ],
+   [
+    "april 2013"
+   ],
+   [
+    "may 16 2009"
+   ],
+   [
+    "june 8 2013"
+   ],
+   [
+    "november 1 2024"
+   ],
+   [
+    "july 2014"
+   ],
+   [
+    "august 28 2010"
+   ],
+   [
+    "july 2013"
+   ],
+   [
+    "july 8 2017"
+   ],
+   [
+    "february 8 2013"
+   ],
+   [
+    "may 13 2017"
+   ],
+   [
+    "march 2013"
+   ],
+   [
+    "september 2012"
+   ],
+   [
+    "september 13 2008"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": true,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false,
+   "32": false,
+   "33": false,
+   "34": false,
+   "35": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2631": {
+  "qid": "2631",
+  "question": "Which school in Kingston did Harry Belafonte attend?",
+  "gold": " Wolmer's Boys School",
+  "reps": [
+   "Wolmer's Schools",
+   "Wolmer's Boys' School",
+   "St. George's College",
+   "George Washington Carver School",
+   "George Washington Elementary School",
+   "George Washington Carver High School",
+   "George Washington Elementary School (P.S. 137)"
+  ],
+  "members": [
+   [
+    "wolmer s schools"
+   ],
+   [
+    "wolmer s boys school"
+   ],
+   [
+    "st. george s college"
+   ],
+   [
+    "george washington carver school"
+   ],
+   [
+    "george washington elementary school"
+   ],
+   [
+    "george washington carver high school"
+   ],
+   [
+    "george washington elementary school p.s. 137"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "extracted": {
+   "George Washington Elementary School (P.S. 137)": "George Washington Elementary School (P.S. 137)"
+  },
+  "judge_merges": []
+ },
+ "2656": {
+  "qid": "2656",
+  "question": "In which month of 1993 was the Jianbing-93 spacecraft launched?",
+  "gold": "October",
+  "reps": [
+   "October",
+   "September",
+   "November",
+   "December"
+  ],
+  "members": [
+   [
+    "october"
+   ],
+   [
+    "september"
+   ],
+   [
+    "november"
+   ],
+   [
+    "december"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3199": {
+  "qid": "3199",
+  "question": "To whom was A. Wallis Myers married?",
+  "gold": " Lilian Gentry",
+  "reps": [
+   "Nora Myers",
+   "Enid Margaret Newman",
+   "Edith Lamb",
+   "Eveleen Myers",
+   "Lilian Budden",
+   "Mary Ethel Myers (n\u00e9e Gascoyne)",
+   "Edith Mary Myers",
+   "Lilian \u042d\u043b\u043b\u0438\u043e\u0442\u0442",
+   "Gladys Mary Wigg",
+   "Elsie Whitworth",
+   "Norah Margaret Chapman",
+   "Ethel Myers",
+   "Lilian Gentry",
+   "Margaret Myers",
+   "Margaret Watkins",
+   "Margaret Marshall",
+   "Margaret Burr",
+   "Julia Marryat",
+   "Amy Blanche Winterton",
+   "Julia M. Pratt",
+   "Julia Sabina Maguire",
+   "Margaret Fisher",
+   "Margaret Murton",
+   "Margaret Frances Clough",
+   "Margaret Ryder",
+   "Edith Agnes Mary Soltau",
+   "Julia Fowler",
+   "Margaret Ludlow",
+   "Margaret Adair",
+   "Florence M. Wintle",
+   "Priscilla Myers"
+  ],
+  "members": [
+   [
+    "nora margaret myers",
+    "nora myers"
+   ],
+   [
+    "enid margaret newman"
+   ],
+   [
+    "edith lamb"
+   ],
+   [
+    "eveleen myers"
+   ],
+   [
+    "lilian budden"
+   ],
+   [
+    "mary ethel myers nee gascoyne"
+   ],
+   [
+    "edith mary myers"
+   ],
+   [
+    "lilian"
+   ],
+   [
+    "gladys mary wigg"
+   ],
+   [
+    "elsie whitworth"
+   ],
+   [
+    "norah margaret chapman"
+   ],
+   [
+    "ethel myers"
+   ],
+   [
+    "lilian gentry"
+   ],
+   [
+    "margaret e. myers",
+    "margaret f. myers",
+    "margaret myers",
+    "margaret winifred myers"
+   ],
+   [
+    "margaret watkins"
+   ],
+   [
+    "margaret marshall"
+   ],
+   [
+    "margaret burr"
+   ],
+   [
+    "julia marryat"
+   ],
+   [
+    "amy blanche winterton"
+   ],
+   [
+    "julia m. pratt"
+   ],
+   [
+    "julia sabina maguire"
+   ],
+   [
+    "margaret fisher"
+   ],
+   [
+    "margaret murton"
+   ],
+   [
+    "margaret frances clough"
+   ],
+   [
+    "margaret ryder"
+   ],
+   [
+    "edith agnes mary soltau"
+   ],
+   [
+    "julia fowler"
+   ],
+   [
+    "margaret ludlow"
+   ],
+   [
+    "margaret adair"
+   ],
+   [
+    "florence m. wintle"
+   ],
+   [
+    "priscilla myers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": true,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false
+  },
+  "extracted": {
+   "Mary Ethel Myers (n\u00e9e Gascoyne)": "Mary Ethel Myers (n\u00e9e Gascoyne)"
+  },
+  "judge_merges": [
+   [
+    "Nora Myers",
+    "Nora Margaret Myers"
+   ],
+   [
+    "Margaret Myers",
+    "Margaret F. Myers"
+   ],
+   [
+    "Margaret Myers",
+    "Margaret E. Myers"
+   ],
+   [
+    "Margaret Myers",
+    "Margaret Winifred Myers"
+   ]
+  ]
+ },
+ "2577": {
+  "qid": "2577",
+  "question": "Who was the spouse of the Indian gangster and politician Santokben Jadeja?",
+  "gold": "Sarman Munja Jadeja",
+  "reps": [
+   "Sarman Munja Jadeja",
+   "Mulubha Jadeja",
+   "Manoj Jadeja",
+   "Keshu Odedara",
+   "Manek Jadeja",
+   "Kala Jadeja"
+  ],
+  "members": [
+   [
+    "sarman munja",
+    "sarman munja jadeja",
+    "sarman munjha",
+    "sharman munjha jadeja"
+   ],
+   [
+    "mulubha jadeja"
+   ],
+   [
+    "manoj jadeja"
+   ],
+   [
+    "keshu odedara"
+   ],
+   [
+    "manek jadeja"
+   ],
+   [
+    "kala jadeja"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Sarman Munja Jadeja",
+    "Sarman Munjha"
+   ],
+   [
+    "Sarman Munja Jadeja",
+    "Sarman Munja"
+   ],
+   [
+    "Sarman Munja Jadeja",
+    "Sharman Munjha Jadeja"
+   ]
+  ]
+ },
+ "3630": {
+  "qid": "3630",
+  "question": "In Morrowind, whose body can you find the book \"The Lusty Argonian Maid\" in Vivec city?",
+  "gold": "Crassius Curio",
+  "reps": [
+   "Crassius Curio",
+   "Eno Hlaalu",
+   "Hides-His-Heart",
+   "Dondos Dralas",
+   "Dralosa Athren",
+   "Ygling",
+   "Skink-in-Tree's-Shade",
+   "Dreekius"
+  ],
+  "members": [
+   [
+    "crassius curio",
+    "crassius curio s"
+   ],
+   [
+    "eno hlaalu"
+   ],
+   [
+    "hides-his-heart"
+   ],
+   [
+    "dondos dralas"
+   ],
+   [
+    "dralosa athren"
+   ],
+   [
+    "ygling"
+   ],
+   [
+    "skink-in-tree s-shade"
+   ],
+   [
+    "dreekius"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Crassius Curio",
+    "Crassius Curio's"
+   ]
+  ]
+ },
+ "3601": {
+  "qid": "3601",
+  "question": "What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?",
+  "gold": "De Scientia et Humanitate Optime Meritis ",
+  "reps": [
+   "Medal of Merit",
+   "Medal of Merit for the Czech Republic",
+   "Jaroslav H\u00e1jek Medal",
+   "De Scientia et Humanitate Optime Meritis",
+   "Gold Medal",
+   "Bolzano Medal",
+   "Hans Schneider Prize",
+   "The Ernst Mach Medal",
+   "Honorary membership"
+  ],
+  "members": [
+   [
+    "medal of merit"
+   ],
+   [
+    "medal of merit for czech republic"
+   ],
+   [
+    "jaroslav hajek medal"
+   ],
+   [
+    "czech academy of sciences honorary medal de scientia et humanitate optime meritis",
+    "czech republic academy of sciences medal of honor de scientia et humanitate optime meritis",
+    "de scientia et humanitate optime meritis",
+    "de scientia et humanitate optime meritis medal",
+    "honorary medal de scientia at humanitate optime meritis",
+    "honorary medal de scientia et humanitate optime meritis",
+    "honorary medal of academy of sciences of czech republic de scientia et humanitate optime meritis"
+   ],
+   [
+    "gold medal"
+   ],
+   [
+    "bernard bolzano honorary medal for merit in mathematical sciences",
+    "bernard bolzano medal",
+    "bernhard bolzano honorary medal for merit in mathematical sciences",
+    "bernhard bolzano medal",
+    "bolzano medal",
+    "honorary bolzano medal"
+   ],
+   [
+    "hans schneider prize"
+   ],
+   [
+    "ernst mach medal"
+   ],
+   [
+    "honorary membership"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false
+  },
+  "extracted": {
+   "Medal of Merit for the Czech Republic": "Medal of Merit for the Czech Republic",
+   "The Czech Academy of Sciences Honorary Medal \"De scientia et humanitate optime meritis": "The Czech Academy of Sciences Honorary Medal \"De scientia et humanitate optime meritis",
+   "The Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences": "The Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences",
+   "The Czech Republic Academy of Sciences Medal of Honor (De scientia et humanitate optime meritis)": "The Czech Republic Academy of Sciences Medal of Honor (De scientia et humanitate optime meritis)",
+   "Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences": "Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences",
+   "Honorary membership (or honorary member)": "Honorary membership",
+   "The Bernhard Bolzano Honorary Medal for Merit in the Mathematical Sciences": "The Bernhard Bolzano Honorary Medal for Merit in the Mathematical Sciences",
+   "Honorary Medal \"De Scientia et Humanitate Optime Meritis": "Honorary Medal \"De Scientia et Humanitate Optime Meritis",
+   "Honorary Medal of the Academy of Sciences of the Czech Republic \"De scientia et humanitate optime meritis": "Honorary Medal of the Academy of Sciences of the Czech Republic \"De scientia et humanitate optime meritis",
+   "De scientia et humanitate optime meritis medal": "De scientia et humanitate optime meritis medal",
+   "Honorary medal \"De scientia et humanitate optime meritis": "Honorary medal \"De scientia et humanitate optime meritis",
+   "Honorary Medal \"De scientia et humanitate optime meritis": "Honorary Medal \"De scientia et humanitate optime meritis",
+   "Honorary Medal \u201cDe Scientia et Humanitate Optime Meritis\u201d": "Honorary Medal \u201cDe Scientia et Humanitate Optime Meritis\u201d",
+   "Honorary medal \"De scientia at humanitate optime meritis": "Honorary medal \"De scientia at humanitate optime meritis"
+  },
+  "judge_merges": [
+   [
+    "De Scientia et Humanitate Optime Meritis",
+    "The Czech Academy of Sciences Honorary Medal \"De scientia et humanitate optime meritis"
+   ],
+   [
+    "Bolzano Medal",
+    "The Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences"
+   ],
+   [
+    "De Scientia et Humanitate Optime Meritis",
+    "The Czech Republic Academy of Sciences Medal of Honor (De scientia et humanitate optime meritis)"
+   ],
+   [
+    "Bolzano Medal",
+    "Bernard Bolzano Medal"
+   ],
+   [
+    "Bolzano Medal",
+    "The honorary Bolzano Medal"
+   ],
+   [
+    "Bolzano Medal",
+    "The Bernhard Bolzano Honorary Medal for Merit in the Mathematical Sciences"
+   ],
+   [
+    "Bolzano Medal",
+    "Bernhard Bolzano Medal"
+   ],
+   [
+    "De Scientia et Humanitate Optime Meritis",
+    "Honorary Medal \"De Scientia et Humanitate Optime Meritis"
+   ],
+   [
+    "De Scientia et Humanitate Optime Meritis",
+    "Honorary Medal of the Academy of Sciences of the Czech Republic \"De scientia et humanitate optime meritis"
+   ],
+   [
+    "De Scientia et Humanitate Optime Meritis",
+    "De scientia et humanitate optime meritis medal"
+   ],
+   [
+    "De Scientia et Humanitate Optime Meritis",
+    "Honorary medal \"De scientia at humanitate optime meritis"
+   ]
+  ]
+ },
+ "713": {
+  "qid": "713",
+  "question": "What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?",
+  "gold": "Minister plenipotentiary",
+  "reps": [
+   "Minister of Education",
+   "Minister Plenipotentiary",
+   "Minister",
+   "Ambassador",
+   "Minister Counselor",
+   "Minister of State",
+   "Alternate Delegate",
+   "Alternate Minister",
+   "Minister of Social Welfare"
+  ],
+  "members": [
+   [
+    "minister of education"
+   ],
+   [
+    "minister plenipotentiary"
+   ],
+   [
+    "minister"
+   ],
+   [
+    "ambassador"
+   ],
+   [
+    "minister counselor"
+   ],
+   [
+    "minister of state"
+   ],
+   [
+    "alternate delegate"
+   ],
+   [
+    "alternate minister"
+   ],
+   [
+    "minister of social welfare"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false,
+   "8": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "347": {
+  "qid": "347",
+  "question": "What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",
+  "gold": "$155 million",
+  "reps": [
+   "$155 million",
+   "$45.3 million",
+   "$45.0 million",
+   "$15.5 million",
+   "$1.5 million",
+   "$45.7 million",
+   "$2.7 million",
+   "$45.9 million",
+   "$106.5 million",
+   "$10,649,000",
+   "$40,725,000",
+   "$106,482,500",
+   "$40,785,000",
+   "44 million",
+   "31.5 million",
+   "$28.5 million",
+   "44.9 million",
+   "$44,882,500",
+   "44.4 million",
+   "$1,585,000",
+   "$106 million",
+   "5,122,500",
+   "$179.4 million",
+   "$13.5 million"
+  ],
+  "members": [
+   [
+    "155 million",
+    "155 million usd",
+    "155000000"
+   ],
+   [
+    "45.3 million"
+   ],
+   [
+    "45 million",
+    "45.0 million"
+   ],
+   [
+    "15.5 million"
+   ],
+   [
+    "1.5 million"
+   ],
+   [
+    "45.7 million"
+   ],
+   [
+    "2.7 million"
+   ],
+   [
+    "45.9 million"
+   ],
+   [
+    "106.5 million",
+    "106500000"
+   ],
+   [
+    "10649000"
+   ],
+   [
+    "40725000"
+   ],
+   [
+    "106482500"
+   ],
+   [
+    "40785000"
+   ],
+   [
+    "44 million"
+   ],
+   [
+    "31.5 million"
+   ],
+   [
+    "28.5 million"
+   ],
+   [
+    "44.9 million"
+   ],
+   [
+    "44882500"
+   ],
+   [
+    "44.4 million"
+   ],
+   [
+    "1585000"
+   ],
+   [
+    "106 million"
+   ],
+   [
+    "5122500"
+   ],
+   [
+    "179.4 million"
+   ],
+   [
+    "13.5 million"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "20": false,
+   "21": false,
+   "19": false,
+   "22": false,
+   "23": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4265": {
+  "qid": "4265",
+  "question": "What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",
+  "gold": "\"Miss Annabel Lee\"",
+  "reps": [
+   "Annabel",
+   "Annabel Lee",
+   "Lady Annabel",
+   "The Lady Is a Tramp",
+   "The Lady of Shalott",
+   "The Ladybird",
+   "The Lady Isabel",
+   "The Ladybird's Song",
+   "The Lady Arabella",
+   "Lady Grinning Soul",
+   "Lady Annabel\" (from the musical *The Dancing Years*)"
+  ],
+  "members": [
+   [
+    "annabel"
+   ],
+   [
+    "annabel lee"
+   ],
+   [
+    "lady annabel"
+   ],
+   [
+    "lady is tramp"
+   ],
+   [
+    "lady of shalott"
+   ],
+   [
+    "ladybird"
+   ],
+   [
+    "lady isabel"
+   ],
+   [
+    "ladybird s song"
+   ],
+   [
+    "lady arabella"
+   ],
+   [
+    "lady grinning soul"
+   ],
+   [
+    "lady annabel from musical dancing years"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false
+  },
+  "extracted": {
+   "The Lady Isabel\" (a variant of the traditional ballad \"Lord Lovel\")": "The Lady Isabel",
+   "The Ladybird's Song\" (Sung by Annabel in \"Iolanthe\")": "The Ladybird's Song",
+   "Lady Annabel\" (from the musical *The Dancing Years*)": "Lady Annabel\" (from the musical *The Dancing Years*)"
+  },
+  "judge_merges": []
+ },
+ "1256": {
+  "qid": "1256",
+  "question": "In which year was the municipality of San Eduardo, Boyac\u00e1, Colombia, founded?",
+  "gold": "1914",
+  "reps": [
+   "1916",
+   "1911",
+   "1965",
+   "1977",
+   "1777",
+   "1809",
+   "1830",
+   "1904",
+   "1948",
+   "1960",
+   "1793",
+   "1789",
+   "1835",
+   "1953",
+   "1955",
+   "1794",
+   "1936",
+   "1958",
+   "1907",
+   "1915",
+   "1964",
+   "1930",
+   "1973",
+   "1974",
+   "1920",
+   "1914"
+  ],
+  "members": [
+   [
+    "1916"
+   ],
+   [
+    "1911"
+   ],
+   [
+    "1965"
+   ],
+   [
+    "1977"
+   ],
+   [
+    "1777"
+   ],
+   [
+    "1809"
+   ],
+   [
+    "1830"
+   ],
+   [
+    "1904"
+   ],
+   [
+    "1948"
+   ],
+   [
+    "1960"
+   ],
+   [
+    "1793"
+   ],
+   [
+    "1789"
+   ],
+   [
+    "1835"
+   ],
+   [
+    "1953"
+   ],
+   [
+    "1955"
+   ],
+   [
+    "1794"
+   ],
+   [
+    "1936"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1907"
+   ],
+   [
+    "1915"
+   ],
+   [
+    "1964"
+   ],
+   [
+    "1930"
+   ],
+   [
+    "1973"
+   ],
+   [
+    "1974"
+   ],
+   [
+    "1920"
+   ],
+   [
+    "1914"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1401": {
+  "qid": "1401",
+  "question": "In what year did Ruth Sager receive the Gilbert Morgan Smith Medal?",
+  "gold": "1988",
+  "reps": [
+   "1994",
+   "1988",
+   "1992",
+   "1979",
+   "1998",
+   "2005",
+   "2000",
+   "1973",
+   "1991",
+   "1987",
+   "1983",
+   "1985",
+   "1986"
+  ],
+  "members": [
+   [
+    "1994"
+   ],
+   [
+    "1988"
+   ],
+   [
+    "1992"
+   ],
+   [
+    "1979"
+   ],
+   [
+    "1998"
+   ],
+   [
+    "2005"
+   ],
+   [
+    "2000"
+   ],
+   [
+    "1973"
+   ],
+   [
+    "1991"
+   ],
+   [
+    "1987"
+   ],
+   [
+    "1983"
+   ],
+   [
+    "1985"
+   ],
+   [
+    "1986"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2032": {
+  "qid": "2032",
+  "question": "Who was awarded the IEEE/RSE James Clerk Maxwell Medal in 2021?",
+  "gold": "Evelyn Lynn Hu",
+  "reps": [
+   "John Cioffi",
+   "Steve Furber",
+   "Andrea J. Goldsmith",
+   "John C. Doyle",
+   "Torsten Hoefler",
+   "Michael Brady",
+   "Yasuhiko Tabata",
+   "Henry Samueli",
+   "Yvonne Rogers",
+   "Toshio Fukuda",
+   "Michael I. Jordan",
+   "David N. Payne",
+   "David A. B. Miller",
+   "Jacob Ziv",
+   "Boris Murmann",
+   "Katalin Karik\u00f3 and Drew Weissman",
+   "David D. Wentzloff and Ali Hajimiri",
+   "Kynan Tan",
+   "David J. Thouless, F. Duncan M. Haldane, and J. Michael Kosterlitz",
+   "Mary Lou Maher",
+   "Mary Lou Jepsen",
+   "Kourosh Kalantarzadeh",
+   "David D. Wentzloff and Jacob A. Abraham",
+   "Bjarne Stroustrup",
+   "Amar G. Bose",
+   "Irina Esteve",
+   "David D. Friedman and Robert H. Dennard",
+   "Federico Capasso",
+   "Andrew Viterbi",
+   "Abbas Jamipour",
+   "Akira Hirose",
+   "Abbas Ourmazd",
+   "Leonard Cimini",
+   "Naresh R. Shanbhag",
+   "Russell Dean Dupuis",
+   "Mordechai Guri",
+   "Ray Smith",
+   "Kenichi Iga",
+   "Trevor Hastie and Robert Tibshirani",
+   "Akira Chichibu",
+   "Osama W. Zigangirov",
+   "Andreas G. Andreou",
+   "David Payne",
+   "David Donoho",
+   "Robert G. Gallager",
+   "Ingo Wolff",
+   "Giorgio Parisi",
+   "David Tse",
+   "Andrew Blake"
+  ],
+  "members": [
+   [
+    "john cioffi"
+   ],
+   [
+    "steve furber"
+   ],
+   [
+    "andrea goldsmith",
+    "andrea j. goldsmith"
+   ],
+   [
+    "john c. doyle"
+   ],
+   [
+    "torsten hoefler"
+   ],
+   [
+    "michael brady"
+   ],
+   [
+    "yasuhiko tabata"
+   ],
+   [
+    "henry samueli"
+   ],
+   [
+    "yvonne rogers"
+   ],
+   [
+    "toshio fukuda"
+   ],
+   [
+    "michael i. jordan"
+   ],
+   [
+    "david n. payne"
+   ],
+   [
+    "david . b. miller",
+    "professor david . b. miller"
+   ],
+   [
+    "jacob ziv"
+   ],
+   [
+    "boris murmann"
+   ],
+   [
+    "katalin kariko and drew weissman"
+   ],
+   [
+    "david d. wentzloff and ali hajimiri"
+   ],
+   [
+    "kynan tan"
+   ],
+   [
+    "david j. thouless f. duncan m. haldane and j. michael kosterlitz"
+   ],
+   [
+    "mary lou maher"
+   ],
+   [
+    "mary lou jepsen"
+   ],
+   [
+    "kourosh kalantarzadeh"
+   ],
+   [
+    "david d. wentzloff and jacob . abraham"
+   ],
+   [
+    "bjarne stroustrup"
+   ],
+   [
+    "amar g. bose"
+   ],
+   [
+    "irina esteve"
+   ],
+   [
+    "david d. friedman and robert h. dennard"
+   ],
+   [
+    "federico capasso"
+   ],
+   [
+    "andrew viterbi"
+   ],
+   [
+    "abbas jamipour"
+   ],
+   [
+    "akira hirose"
+   ],
+   [
+    "abbas ourmazd"
+   ],
+   [
+    "leonard cimini"
+   ],
+   [
+    "naresh r. shanbhag"
+   ],
+   [
+    "russell dean dupuis"
+   ],
+   [
+    "mordechai guri"
+   ],
+   [
+    "ray smith"
+   ],
+   [
+    "kenichi iga"
+   ],
+   [
+    "trevor hastie and robert tibshirani"
+   ],
+   [
+    "akira chichibu"
+   ],
+   [
+    "osama w. zigangirov"
+   ],
+   [
+    "andreas g. andreou"
+   ],
+   [
+    "david payne",
+    "sir david payne"
+   ],
+   [
+    "david donoho"
+   ],
+   [
+    "robert g. gallager"
+   ],
+   [
+    "ingo wolff"
+   ],
+   [
+    "giorgio parisi"
+   ],
+   [
+    "david tse"
+   ],
+   [
+    "andrew blake"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false,
+   "32": false,
+   "33": false,
+   "34": false,
+   "35": false,
+   "36": false,
+   "37": false,
+   "38": false,
+   "39": false,
+   "40": false,
+   "41": false,
+   "42": false,
+   "43": false,
+   "44": false,
+   "45": false,
+   "46": false,
+   "47": false,
+   "48": false
+  },
+  "extracted": {
+   "David J. Thouless, F. Duncan M. Haldane, and J. Michael Kosterlitz": "David J. Thouless, F. Duncan M. Haldane, and J. Michael Kosterlitz",
+   "David D. Wentzloff and Jacob A. Abraham": "David D. Wentzloff and Jacob A. Abraham",
+   "David D. Friedman and Robert H. Dennard": "David D. Friedman and Robert H. Dennard"
+  },
+  "judge_merges": [
+   [
+    "David Payne",
+    "Sir David Payne"
+   ],
+   [
+    "Andrea J. Goldsmith",
+    "Andrea Goldsmith"
+   ],
+   [
+    "David A. B. Miller",
+    "Professor David A. B. Miller"
+   ]
+  ]
+ },
+ "3232": {
+  "qid": "3232",
+  "question": "What was the original air date of \"The Rules of Luton\" in Series 2 of *Space: 1999*?",
+  "gold": "October 23, 1976",
+  "reps": [
+   "6 November 1976",
+   "27 November 1976",
+   "3 December 1976",
+   "4 December 1976",
+   "20 November 1976",
+   "16 October 1976",
+   "15 January 1977",
+   "2 October 1976",
+   "29 October 1976",
+   "23 October 1976",
+   "October 28, 1976",
+   "12 November 1976",
+   "18 September 1976",
+   "10 September 1976",
+   "4 November 1976",
+   "15 October 1976",
+   "October 14, 1976",
+   "November 13, 1976",
+   "10 December 1976",
+   "November 5, 1976",
+   "9 September 1976"
+  ],
+  "members": [
+   [
+    "6 november 1976",
+    "november 6 1976"
+   ],
+   [
+    "27 november 1976",
+    "november 27 1976"
+   ],
+   [
+    "3 december 1976"
+   ],
+   [
+    "4 december 1976"
+   ],
+   [
+    "20 november 1976"
+   ],
+   [
+    "16 october 1976"
+   ],
+   [
+    "15 january 1977"
+   ],
+   [
+    "2 october 1976",
+    "october 2 1976"
+   ],
+   [
+    "29 october 1976"
+   ],
+   [
+    "23 october 1976"
+   ],
+   [
+    "28 october 1976",
+    "october 28 1976"
+   ],
+   [
+    "12 november 1976"
+   ],
+   [
+    "18 september 1976"
+   ],
+   [
+    "10 september 1976"
+   ],
+   [
+    "4 november 1976"
+   ],
+   [
+    "15 october 1976",
+    "october 15 1976"
+   ],
+   [
+    "october 14 1976"
+   ],
+   [
+    "13 november 1976",
+    "november 13 1976"
+   ],
+   [
+    "10 december 1976"
+   ],
+   [
+    "november 5 1976"
+   ],
+   [
+    "9 september 1976"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": true,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1303": {
+  "qid": "1303",
+  "question": "In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",
+  "gold": "1508 Cadiz Street, Dallas, TX, 75201",
+  "reps": [
+   "1723 North Street, Nacogdoches, Texas",
+   "1130 22nd Street, San Francisco, California",
+   "4515 Bobbitt Drive, Dallas, Texas",
+   "5020 W Oakland Park Blvd, Lauderdale Lakes, FL",
+   "910 North Ocean Boulevard, Delray Beach, Florida",
+   "1380 Massachusetts Avenue, Cambridge, Massachusetts",
+   "11735 Toepperwein Road, Converse, Texas",
+   "175 Huntington Avenue, Boston, Massachusetts",
+   "2700 Colorado Avenue, Santa Monica, California",
+   "1035 East South Temple, Salt Lake City, Utah",
+   "1105 North Wilton Place, Los Angeles, California",
+   "1026 South Tremont Street, Oceanside, California",
+   "1725 York Avenue, New York City",
+   "601 West 43rd Street, Austin, Texas",
+   "600 South Seguin Street, New Braunfels, Texas",
+   "3100 University Blvd, Dallas, Texas",
+   "3711 San Felipe Street, Houston, Texas",
+   "1600 Pennsylvania Avenue, Washington, D.C",
+   "1025 S. Beckley Ave., Dallas, TX",
+   "2501 Eagle Drive, Dallas, Texas",
+   "1700 E. Grand Ave., Dallas, TX",
+   "1808 Young Street, Dallas, Texas",
+   "2400 Columbus Road, Dallas, Texas",
+   "2301 S. Central Ave., Dallas, TX",
+   "2300 Ross Avenue, Dallas, Texas",
+   "10020 Midway Road, Dallas, Texas",
+   "2508 Swiss Avenue, Dallas, Texas",
+   "1908 Cadiz Street, Dallas, Texas",
+   "2415 Cedar Springs Road, Dallas, Texas",
+   "1508 Cadiz Street, Dallas, Texas",
+   "105 S. Oak Cliff Blvd., Dallas, TX",
+   "100 N. Main Street, Dallas, Texas",
+   "1901 San Jacinto Street, Dallas, Texas",
+   "2401 Eagle Drive, Dallas, Texas",
+   "2801 6th Avenue, San Diego, CA 92103",
+   "2801-2803 Park Boulevard, San Diego, California",
+   "2515 Fourth Avenue, San Diego, CA 92101",
+   "2801 University Avenue, San Diego, CA 92104",
+   "2801 4th Avenue, San Diego, CA 92103",
+   "2955 W. 25th Street, San Diego, California 92103",
+   "2801 S W S Young Dr, Killeen, TX 76542",
+   "2801 University Avenue, San Diego, California",
+   "2801 Sixth Avenue, San Diego, California 92103",
+   "1045 Josefa Lane, San Antonio, Texas",
+   "2950 Brackett Avenue, El Cajon, California 92006",
+   "2365 First Avenue, San Diego, CA 92101",
+   "2095 Orchard Way, Atlanta, Georgia",
+   "2801 Ash Street, San Diego, California 92102",
+   "2716 Capps Avenue, Tampa, Florida",
+   "2504 Sunset Boulevard, Houston, Texas",
+   "2401 Shadowlawn Drive, San Antonio, TX 78213",
+   "1901 Sunset Cliffs Boulevard, San Diego, CA 92107",
+   "1419 Preston Street, Dallas, Texas",
+   "1619 W. Colorado Blvd., Dallas, Texas",
+   "1303 North Pearl Street, Dallas, Texas",
+   "717 North Union Street, Natchez, Mississippi",
+   "1300 West Davis Street, Dallas, Texas",
+   "1920 E. 1st Street, Los Angeles, CA",
+   "1101 Cadiz Street, Dallas, Texas",
+   "2839 W. Davis Street, Dallas, Texas",
+   "1301 North Pearl Street, Dallas, Texas",
+   "3819 Turtle Creek Boulevard, Dallas, Texas",
+   "2011 N. Central Avenue, Phoenix, Arizona",
+   "1919 E. 14th Street, Oakland, California",
+   "1601 West 41st Street, Baltimore, Maryland",
+   "4017 Rawlins St., Dallas, Texas",
+   "7131 Kelsey Drive, Dallas, Texas",
+   "1201 Pennsylvania Avenue, Dallas, Texas",
+   "1101 6th Avenue, San Diego, California"
+  ],
+  "members": [
+   [
+    "1723 madison avenue memphis tennessee",
+    "1723 north street nacogdoches texas"
+   ],
+   [
+    "1130 22nd street san francisco california"
+   ],
+   [
+    "4515 bobbitt drive dallas texas"
+   ],
+   [
+    "5020 w oakland park blvd lauderdale lakes fl"
+   ],
+   [
+    "910 north ocean boulevard delray beach florida"
+   ],
+   [
+    "1380 massachusetts avenue cambridge massachusetts"
+   ],
+   [
+    "11735 toepperwein road converse texas"
+   ],
+   [
+    "175 huntington avenue boston massachusetts"
+   ],
+   [
+    "2700 colorado avenue santa monica california",
+    "2700 north street sacramento california",
+    "2700 san pedro dr ne albuquerque new mexico"
+   ],
+   [
+    "1035 east south temple salt lake city utah"
+   ],
+   [
+    "1105 north wilton place los angeles california"
+   ],
+   [
+    "1026 south tremont street oceanside california"
+   ],
+   [
+    "1725 york avenue new york city"
+   ],
+   [
+    "601 west 43rd street austin texas"
+   ],
+   [
+    "600 south seguin street new braunfels texas"
+   ],
+   [
+    "3100 university blvd dallas texas"
+   ],
+   [
+    "3711 san felipe street houston texas"
+   ],
+   [
+    "1600 pennsylvania avenue washington d.c"
+   ],
+   [
+    "1025 n. stemmons freeway dallas texas",
+    "1025 s. beckley ave. dallas tx"
+   ],
+   [
+    "2501 eagle drive dallas texas"
+   ],
+   [
+    "1700 e. grand ave. dallas tx",
+    "1700 east grand avenue dallas texas",
+    "1700 houston street dallas texas"
+   ],
+   [
+    "1808 young street dallas texas"
+   ],
+   [
+    "2400 columbus road dallas texas"
+   ],
+   [
+    "2301 s. central ave. dallas tx"
+   ],
+   [
+    "2300 ross avenue dallas texas"
+   ],
+   [
+    "10020 midway road dallas texas"
+   ],
+   [
+    "2508 swiss avenue dallas texas",
+    "2508 w. illinois avenue dallas texas"
+   ],
+   [
+    "1908 cadiz street dallas texas"
+   ],
+   [
+    "2415 cedar springs road dallas texas"
+   ],
+   [
+    "1508 cadiz street dallas texas"
+   ],
+   [
+    "105 s. oak cliff blvd. dallas tx"
+   ],
+   [
+    "100 n. main street dallas texas"
+   ],
+   [
+    "1901 san jacinto street dallas texas"
+   ],
+   [
+    "2401 eagle drive dallas texas"
+   ],
+   [
+    "2801 6th avenue san diego ca 92103"
+   ],
+   [
+    "2801-2803 park boulevard san diego california"
+   ],
+   [
+    "2515 fourth avenue san diego ca 92101"
+   ],
+   [
+    "2801 university avenue san diego ca 92104"
+   ],
+   [
+    "2801 4th avenue san diego ca 92103"
+   ],
+   [
+    "2955 w. 25th street san diego california 92103"
+   ],
+   [
+    "2801 s w s young dr killeen tx 76542"
+   ],
+   [
+    "2801 sunset boulevard houston texas",
+    "2801 university avenue san diego california"
+   ],
+   [
+    "2801 sixth avenue san diego california 92103"
+   ],
+   [
+    "1045 josefa lane san antonio texas",
+    "1045 south magnolia avenue san antonio texas"
+   ],
+   [
+    "2950 brackett avenue el cajon california 92006"
+   ],
+   [
+    "2365 first avenue san diego ca 92101"
+   ],
+   [
+    "2095 orchard way atlanta georgia"
+   ],
+   [
+    "2801 ash street san diego california 92102"
+   ],
+   [
+    "2716 capps avenue tampa florida"
+   ],
+   [
+    "2504 sunset boulevard houston texas"
+   ],
+   [
+    "2401 shadowlawn drive san antonio tx 78213"
+   ],
+   [
+    "1901 sunset cliffs boulevard san diego ca 92107"
+   ],
+   [
+    "1419 n. hudson avenue oklahoma city oklahoma",
+    "1419 north carroll avenue dallas texas",
+    "1419 preston street dallas texas"
+   ],
+   [
+    "1619 w. colorado blvd. dallas texas"
+   ],
+   [
+    "1303 north beckley avenue dallas texas",
+    "1303 north pearl street dallas texas"
+   ],
+   [
+    "717 mccallie avenue chattanooga tennessee",
+    "717 n. robinson avenue oklahoma city oklahoma",
+    "717 north macarthur boulevard irving texas",
+    "717 north union street natchez mississippi"
+   ],
+   [
+    "1300 west davis street dallas texas"
+   ],
+   [
+    "1920 e. 1st street los angeles ca"
+   ],
+   [
+    "1101 cadiz street dallas texas"
+   ],
+   [
+    "2839 w. davis street dallas texas"
+   ],
+   [
+    "1301 north pearl street dallas texas"
+   ],
+   [
+    "3819 turtle creek boulevard dallas texas"
+   ],
+   [
+    "2011 n. central avenue phoenix arizona"
+   ],
+   [
+    "1919 e. 14th street oakland california"
+   ],
+   [
+    "1601 west 41st street baltimore maryland"
+   ],
+   [
+    "4017 rawlins st. dallas texas"
+   ],
+   [
+    "7131 kelsey drive dallas texas"
+   ],
+   [
+    "1201 pennsylvania avenue dallas texas",
+    "1201 south main street dallas texas"
+   ],
+   [
+    "1101 6th avenue san diego california"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false,
+   "32": false,
+   "33": false,
+   "34": false,
+   "35": false,
+   "36": false,
+   "37": false,
+   "38": false,
+   "39": false,
+   "40": false,
+   "41": false,
+   "42": false,
+   "43": false,
+   "44": false,
+   "45": false,
+   "46": false,
+   "47": false,
+   "48": false,
+   "49": false,
+   "50": false,
+   "51": false,
+   "52": false,
+   "56": false,
+   "57": false,
+   "58": false,
+   "55": false,
+   "59": false,
+   "60": false,
+   "61": false,
+   "54": false,
+   "62": false,
+   "63": false,
+   "64": false,
+   "65": false,
+   "66": false,
+   "67": false,
+   "68": false
+  },
+  "extracted": {
+   "5020 W Oakland Park Blvd, Lauderdale Lakes, FL": "5020 W Oakland Park Blvd, Lauderdale Lakes, FL",
+   "910 North Ocean Boulevard, Delray Beach, Florida": "910 North Ocean Boulevard, Delray Beach, Florida",
+   "1035 East South Temple, Salt Lake City, Utah": "1035 East South Temple, Salt Lake City, Utah",
+   "1105 North Wilton Place, Los Angeles, California": "1105 North Wilton Place, Los Angeles, California",
+   "600 South Seguin Street, New Braunfels, Texas": "600 South Seguin Street, New Braunfels, Texas",
+   "2700 San Pedro Dr NE, Albuquerque, New Mexico": "2700 San Pedro Dr NE, Albuquerque, New Mexico",
+   "105 S. Oak Cliff Blvd., Dallas, TX": "105 S. Oak Cliff Blvd., Dallas, TX",
+   "2801 6th Avenue, San Diego, CA 92103": "2801 6th Avenue, San Diego, CA 92103",
+   "2515 Fourth Avenue, San Diego, CA 92101": "2515 Fourth Avenue, San Diego, CA 92101",
+   "2801 University Avenue, San Diego, CA 92104": "2801 University Avenue, San Diego, CA 92104",
+   "2801 4th Avenue, San Diego, CA 92103": "2801 4th Avenue, San Diego, CA 92103",
+   "2955 W. 25th Street, San Diego, California 92103": "2955 W. 25th Street, San Diego, California 92103",
+   "2801 S W S Young Dr, Killeen, TX 76542": "2801 S W S Young Dr, Killeen, TX 76542",
+   "2801 Sixth Avenue, San Diego, California 92103": "2801 Sixth Avenue, San Diego, California 92103",
+   "2950 Brackett Avenue, El Cajon, California 92006": "2950 Brackett Avenue, El Cajon, California 92006",
+   "2365 First Avenue, San Diego, CA 92101": "2365 First Avenue, San Diego, CA 92101",
+   "2801 Ash Street, San Diego, California 92102": "2801 Ash Street, San Diego, California 92102",
+   "1045 South Magnolia Avenue, San Antonio, Texas": "1045 South Magnolia Avenue, San Antonio, Texas",
+   "2401 Shadowlawn Drive, San Antonio, TX 78213": "2401 Shadowlawn Drive, San Antonio, TX 78213",
+   "1901 Sunset Cliffs Boulevard, San Diego, CA 92107": "1901 Sunset Cliffs Boulevard, San Diego, CA 92107",
+   "1920 E. 1st Street, Los Angeles, CA": "1920 E. 1st Street, Los Angeles, CA",
+   "1419 N. Hudson Avenue, Oklahoma City, Oklahoma": "1419 N. Hudson Avenue, Oklahoma City, Oklahoma",
+   "717 N. Robinson Avenue, Oklahoma City, Oklahoma": "717 N. Robinson Avenue, Oklahoma City, Oklahoma"
+  },
+  "judge_merges": []
+ },
+ "3149": {
+  "qid": "3149",
+  "question": "The K-class blimp (1938), the K-14, had a useful lift of what in kilograms?",
+  "gold": "3,524",
+  "reps": [
+   "2,900",
+   "3,600",
+   "3180",
+   "2,590",
+   "3,900",
+   "2,540",
+   "6,350",
+   "3,925",
+   "2,994",
+   "3,084",
+   "7,240",
+   "3270",
+   "2,948",
+   "2830",
+   "3175",
+   "2860",
+   "3,856",
+   "2880",
+   "5,900 kg",
+   "2,600 kg",
+   "1,450 kg",
+   "2,690 kg",
+   "2,700 kg",
+   "4,990 kg",
+   "4,627 kg",
+   "3,946 kg",
+   "2,270 kg",
+   "5,262 kg",
+   "4,763",
+   "4,900",
+   "4,173",
+   "5,897",
+   "5,216 kilograms",
+   "4,760 kilograms",
+   "4,200 kg",
+   "9,370 kg",
+   "4,540 kg",
+   "4040",
+   "4,350 kg",
+   "4,535 kg",
+   "4,352 kg",
+   "3,540 kg",
+   "7,397 kg",
+   "4,000 kg",
+   "3,810 kg",
+   "4,530 kg"
+  ],
+  "members": [
+   [
+    "2900"
+   ],
+   [
+    "3600",
+    "3600 kg"
+   ],
+   [
+    "3180"
+   ],
+   [
+    "2590"
+   ],
+   [
+    "3900"
+   ],
+   [
+    "2540"
+   ],
+   [
+    "6350"
+   ],
+   [
+    "3925"
+   ],
+   [
+    "2994"
+   ],
+   [
+    "3084"
+   ],
+   [
+    "7240"
+   ],
+   [
+    "3270"
+   ],
+   [
+    "2948"
+   ],
+   [
+    "2830"
+   ],
+   [
+    "3175",
+    "3175 kg"
+   ],
+   [
+    "2860"
+   ],
+   [
+    "3856"
+   ],
+   [
+    "2880"
+   ],
+   [
+    "5900",
+    "5900 kg"
+   ],
+   [
+    "2600 kg"
+   ],
+   [
+    "1450 kg"
+   ],
+   [
+    "2690 kg"
+   ],
+   [
+    "2700 kg"
+   ],
+   [
+    "4990",
+    "4990 kg"
+   ],
+   [
+    "4627 kg"
+   ],
+   [
+    "3946 kg"
+   ],
+   [
+    "2270 kg"
+   ],
+   [
+    "5262 kg"
+   ],
+   [
+    "4763",
+    "4763 kg"
+   ],
+   [
+    "4900"
+   ],
+   [
+    "4173",
+    "4173 kg"
+   ],
+   [
+    "5897"
+   ],
+   [
+    "5216 kilograms"
+   ],
+   [
+    "4760 kilograms"
+   ],
+   [
+    "4200 kg"
+   ],
+   [
+    "9370 kg"
+   ],
+   [
+    "4540",
+    "4540 kg"
+   ],
+   [
+    "4040",
+    "4040 kg"
+   ],
+   [
+    "4350",
+    "4350 kg"
+   ],
+   [
+    "4535 kg"
+   ],
+   [
+    "4352",
+    "4352 kg"
+   ],
+   [
+    "3540 kg"
+   ],
+   [
+    "7397 kg"
+   ],
+   [
+    "4000 kg"
+   ],
+   [
+    "3810 kg"
+   ],
+   [
+    "4530 kg"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false,
+   "32": false,
+   "33": false,
+   "34": false,
+   "35": false,
+   "36": false,
+   "39": false,
+   "40": false,
+   "41": false,
+   "37": false,
+   "42": false,
+   "38": false,
+   "43": false,
+   "44": false,
+   "45": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2874": {
+  "qid": "2874",
+  "question": "In which year was Ruth Wilson Gilmore honored with a mural painted in New Haven, Connecticut?",
+  "gold": "2023",
+  "reps": [
+   "2021",
+   "2019",
+   "2022",
+   "2020",
+   "2023",
+   "2018",
+   "2024"
+  ],
+  "members": [
+   [
+    "2021"
+   ],
+   [
+    "2019"
+   ],
+   [
+    "2022"
+   ],
+   [
+    "2020"
+   ],
+   [
+    "2023"
+   ],
+   [
+    "2018"
+   ],
+   [
+    "2024"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": true,
+   "5": false,
+   "6": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2034": {
+  "qid": "2034",
+  "question": "What was the official name of Terraria patch 1.4.1?",
+  "gold": "Rounding Out the Journey",
+  "reps": [
+   "Journey's Actual End",
+   "Journeys End",
+   "Betsy's Curse",
+   "Labor of Love",
+   "Terraria 1.4.1"
+  ],
+  "members": [
+   [
+    "journey s actual end"
+   ],
+   [
+    "journey s end",
+    "journeys end"
+   ],
+   [
+    "betsy s curse"
+   ],
+   [
+    "labor of love"
+   ],
+   [
+    "journey s end patch 1.4.1",
+    "terraria 1.4.1"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Journeys End",
+    "Journey's End"
+   ]
+  ]
+ },
+ "931": {
+  "qid": "931",
+  "question": "What academy did Isa Genzken transfer to and finish studying fine arts and art history?",
+  "gold": "Kunstakademie D\u00fcsseldorf (Arts Academy D\u00fcsseldorf)",
+  "reps": [
+   "Kunstakademie D\u00fcsseldorf",
+   "Berlin University of the Arts",
+   "Hochschule f\u00fcr bildende K\u00fcnste Hamburg",
+   "Universit\u00e4t der K\u00fcnste Berlin",
+   "Hamburg University of Fine Arts",
+   "University of Fine Arts, Berlin (Universit\u00e4t der K\u00fcnste Berlin)",
+   "University of Hamburg",
+   "University of Fine Arts, Berlin (Hochschule der K\u00fcnste Berlin)",
+   "Universit\u00e4t der K\u00fcnste Berlin (Berlin University of the Arts)"
+  ],
+  "members": [
+   [
+    "dusseldorf academy",
+    "dusseldorf academy of fine arts",
+    "kunstakademie dusseldorf"
+   ],
+   [
+    "berlin university of arts"
+   ],
+   [
+    "hochschule fur bildende kunste hamburg",
+    "university of fine arts hamburg hochschule fur bildende kunste hamburg"
+   ],
+   [
+    "universitat der kunste berlin"
+   ],
+   [
+    "hamburg university of fine arts",
+    "university of fine arts hamburg"
+   ],
+   [
+    "university of fine arts berlin universitat der kunste berlin"
+   ],
+   [
+    "university of hamburg"
+   ],
+   [
+    "university of fine arts berlin hochschule der kunste berlin"
+   ],
+   [
+    "universitat der kunste berlin berlin university of arts"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false
+  },
+  "extracted": {
+   "University of Fine Arts, Berlin (Universit\u00e4t der K\u00fcnste Berlin)": "University of Fine Arts, Berlin (Universit\u00e4t der K\u00fcnste Berlin)",
+   "University of Fine Arts, Berlin (Hochschule der K\u00fcnste Berlin)": "University of Fine Arts, Berlin (Hochschule der K\u00fcnste Berlin)",
+   "University of Fine Arts, Hamburg (Hochschule f\u00fcr Bildende K\u00fcnste Hamburg)": "University of Fine Arts, Hamburg (Hochschule f\u00fcr Bildende K\u00fcnste Hamburg)",
+   "Universit\u00e4t der K\u00fcnste Berlin (Berlin University of the Arts)": "Universit\u00e4t der K\u00fcnste Berlin (Berlin University of the Arts)",
+   "University of Fine Arts, Hamburg (Hochschule f\u00fcr bildende K\u00fcnste Hamburg)": "University of Fine Arts, Hamburg (Hochschule f\u00fcr bildende K\u00fcnste Hamburg)"
+  },
+  "judge_merges": [
+   [
+    "Hamburg University of Fine Arts",
+    "University of Fine Arts, Hamburg"
+   ],
+   [
+    "Hochschule f\u00fcr bildende K\u00fcnste Hamburg",
+    "University of Fine Arts, Hamburg (Hochschule f\u00fcr Bildende K\u00fcnste Hamburg)"
+   ],
+   [
+    "Kunstakademie D\u00fcsseldorf",
+    "D\u00fcsseldorf Academy of Fine Arts"
+   ],
+   [
+    "Kunstakademie D\u00fcsseldorf",
+    "D\u00fcsseldorf Academy"
+   ]
+  ]
+ },
+ "441": {
+  "qid": "441",
+  "question": "The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?",
+  "gold": "1.47",
+  "reps": [
+   "1.47",
+   "1.5",
+   "1.48",
+   "1.49 meters",
+   "1.397 meters",
+   "1.7 meters",
+   "1.98 meters",
+   "1.247 meters",
+   "1.75 meters",
+   "1.05 meters",
+   "1.27 meters",
+   "1.76 meters"
+  ],
+  "members": [
+   [
+    "1.47",
+    "1.47 meters"
+   ],
+   [
+    "1.5"
+   ],
+   [
+    "1.48"
+   ],
+   [
+    "1.49",
+    "1.49 meters"
+   ],
+   [
+    "1.397 meters"
+   ],
+   [
+    "1.7",
+    "1.7 meters"
+   ],
+   [
+    "1.98 meters"
+   ],
+   [
+    "1.247 meters"
+   ],
+   [
+    "1.75 meters"
+   ],
+   [
+    "1.05 meters"
+   ],
+   [
+    "1.27 meters"
+   ],
+   [
+    "1.76 meters"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "354": {
+  "qid": "354",
+  "question": "What day did India land its first spacecraft on the moon?",
+  "gold": "Wednesday, August 23, 2023",
+  "reps": [
+   "August 23, 2023",
+   "September 7, 2023",
+   "September 6, 2023",
+   "November 14, 2008"
+  ],
+  "members": [
+   [
+    "23 august 2023",
+    "august 23 2023"
+   ],
+   [
+    "september 7 2023"
+   ],
+   [
+    "september 6 2023"
+   ],
+   [
+    "november 14 2008"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1119": {
+  "qid": "1119",
+  "question": "What is the name of the 10th King of Nepal?",
+  "gold": "Birendra Bir Bikram Shah Dev",
+  "reps": [
+   "Surendra Bikram Shah",
+   "King Mahendra",
+   "Prithvi Bir Bikram Shah",
+   "Mahendra Bir Bikram Shah Dev",
+   "Tribhuvan Bir Bikram Shah",
+   "King Tribhuvan",
+   "Rajendra Bikram Shah",
+   "King Birendra",
+   "Gyanendra",
+   "Dipendra",
+   "Prithvi Narayan Shah"
+  ],
+  "members": [
+   [
+    "surendra bikram shah"
+   ],
+   [
+    "king mahendra",
+    "mahendra",
+    "mahendra of nepal"
+   ],
+   [
+    "prithvi bir bikram shah"
+   ],
+   [
+    "mahendra bir bikram shah dev"
+   ],
+   [
+    "tribhuvan",
+    "tribhuvan bir bikram shah",
+    "tribhuvan bir bikram shah dev"
+   ],
+   [
+    "king tribhuvan"
+   ],
+   [
+    "rajendra bikram shah"
+   ],
+   [
+    "birendra bir bikram shah",
+    "birendra bir bikram shah dev",
+    "king birendra",
+    "king birendra bir bikram shah dev"
+   ],
+   [
+    "gyanendra",
+    "gyanendra bir bikram shah dev",
+    "gyanendra shah"
+   ],
+   [
+    "dipendra"
+   ],
+   [
+    "prithvi narayan shah"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": true,
+   "8": false,
+   "9": false,
+   "10": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "King Mahendra",
+    "Mahendra"
+   ],
+   [
+    "Tribhuvan Bir Bikram Shah",
+    "Tribhuvan"
+   ],
+   [
+    "Gyanendra",
+    "Gyanendra Bir Bikram Shah Dev"
+   ],
+   [
+    "Tribhuvan Bir Bikram Shah",
+    "Tribhuvan Bir Bikram Shah Dev"
+   ],
+   [
+    "King Birendra",
+    "Birendra Bir Bikram Shah Dev"
+   ],
+   [
+    "King Birendra",
+    "King Birendra Bir Bikram Shah Dev"
+   ],
+   [
+    "King Mahendra",
+    "Mahendra of Nepal"
+   ],
+   [
+    "Gyanendra",
+    "Gyanendra Shah"
+   ],
+   [
+    "King Birendra",
+    "Birendra Bir Bikram Shah"
+   ]
+  ]
+ },
+ "1760": {
+  "qid": "1760",
+  "question": "What is the surname of the individual who won the Robert Boyle Prize for Analytical Science, formerly called the Boyle Medal, in 2004?",
+  "gold": "Valc\u00e1rcel",
+  "reps": [
+   "Thompson",
+   "Townshend",
+   "Sanger",
+   "Diamond",
+   "Smith",
+   "Woolfson",
+   "Tarlton",
+   "Glennon",
+   "Svec",
+   "Sargent",
+   "Kell",
+   "Worsfold",
+   "Craig",
+   "Compton",
+   "Harris",
+   "Pickup",
+   "Williams",
+   "Goodacre",
+   "Dobson",
+   "Hester",
+   "Geddes",
+   "Wilson",
+   "Sweedler",
+   "Svehla",
+   "Kennedy",
+   "Soper"
+  ],
+  "members": [
+   [
+    "thompson"
+   ],
+   [
+    "townshend"
+   ],
+   [
+    "sanger"
+   ],
+   [
+    "diamond"
+   ],
+   [
+    "smith"
+   ],
+   [
+    "woolfson"
+   ],
+   [
+    "tarlton"
+   ],
+   [
+    "glennon"
+   ],
+   [
+    "svec"
+   ],
+   [
+    "sargent"
+   ],
+   [
+    "kell"
+   ],
+   [
+    "worsfold"
+   ],
+   [
+    "craig"
+   ],
+   [
+    "compton"
+   ],
+   [
+    "harris"
+   ],
+   [
+    "pickup"
+   ],
+   [
+    "williams"
+   ],
+   [
+    "goodacre"
+   ],
+   [
+    "dobson"
+   ],
+   [
+    "hester"
+   ],
+   [
+    "geddes"
+   ],
+   [
+    "wilson"
+   ],
+   [
+    "sweedler"
+   ],
+   [
+    "svehla"
+   ],
+   [
+    "kennedy"
+   ],
+   [
+    "soper"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "24": false,
+   "25": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1520": {
+  "qid": "1520",
+  "question": "In feet, what is the draft length of the Goderich 35 fitted with a standard keel?",
+  "gold": "4.75 ft",
+  "reps": [
+   "5.5",
+   "5 feet 6 inches",
+   "5.25",
+   "5.75 feet",
+   "5 feet",
+   "5.2 feet",
+   "5.08 feet",
+   "4.5 feet",
+   "4.75 feet",
+   "4.9 feet"
+  ],
+  "members": [
+   [
+    "5.5",
+    "5.5 feet",
+    "5.50"
+   ],
+   [
+    "5 feet 6 inches"
+   ],
+   [
+    "5.25",
+    "5.25 feet"
+   ],
+   [
+    "5.75",
+    "5.75 feet"
+   ],
+   [
+    "5 feet",
+    "5.0 feet",
+    "5.00"
+   ],
+   [
+    "5.2 feet"
+   ],
+   [
+    "5.08 feet"
+   ],
+   [
+    "4.5",
+    "4.5 feet"
+   ],
+   [
+    "4.75",
+    "4.75 feet"
+   ],
+   [
+    "4.9",
+    "4.9 feet"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": true,
+   "9": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1981": {
+  "qid": "1981",
+  "question": "Name the father and mother of Mukul Chandra Dey, a Bengali artist.",
+  "gold": "Purnashashi Devi and Kula Chandra Dey",
+  "reps": [
+   "Hemendranath Dey and Sushila Devi",
+   "Hemendranath Dey and Kshirodbala Devi",
+   "Hemendranath Dey and Nirmala Dey",
+   "Father: Gagan Chandra Dey; Mother: (not widely recorded)",
+   "Hemendranath Dey and Sarbalasundari Devi",
+   "Hemendranath Dey and Tarubala Dey",
+   "Hemendranath Dey and Sushila Dey",
+   "Hemendranath Dey and Kamala Devi",
+   "Father: Hemendranath Dey; Mother: Tarangini Dey",
+   "Hemendranath Dey and Tarubala Devi",
+   "Hemendranath Dey and Tripti Dey",
+   "Hemendranath Dey and Shashibala Devi",
+   "Hemendranath Dey and Kanaklata Dey",
+   "Kula Chandra Dey and Purnamoyee Dey",
+   "Kula Chandra Dey and Purnashashi Devi",
+   "Purna Chandra Dey and Abhaya Sundari Dey",
+   "(no answer)",
+   "Purna Chandra Dey and Basanta Kumari Dey",
+   "Father: Purna Chandra Dey; Mother: Abala Dey",
+   "Purna Chandra Dey and Shuvashini Devi",
+   "Chattu Babu and Kantu Bua",
+   "Not widely documented",
+   "Kula Chandra Dey and Nirada Sundari Dey",
+   "Purna Chandra Dey and Shrimati Abala Bala Dey",
+   "Bankim Chandra Dey and Bhabatarini Dey",
+   "Bhuban Chandra Dey and Trailokya Devi",
+   "Kula Chandra Dey and Annapurna Devi",
+   "Kula Chandra Dey and Binodini Devi",
+   "Purnashashi Devi and Kula Chandra Dey",
+   "Kula Chandra Dey and Bhubanmohini Dey"
+  ],
+  "members": [
+   [
+    "hemendranath dey and sushila devi"
+   ],
+   [
+    "hemendranath dey and kshirodbala devi"
+   ],
+   [
+    "hemendranath dey and nirmala dey"
+   ],
+   [
+    "father gagan chandra dey mother not widely recorded"
+   ],
+   [
+    "hemendranath dey and sarbalasundari devi"
+   ],
+   [
+    "hemendranath dey and tarubala dey"
+   ],
+   [
+    "hemendranath dey and sushila dey"
+   ],
+   [
+    "hemendranath dey and kamala devi"
+   ],
+   [
+    "father hemendranath dey mother tarangini dey"
+   ],
+   [
+    "hemendranath dey and tarubala devi"
+   ],
+   [
+    "hemendranath dey and tripti dey"
+   ],
+   [
+    "hemendranath dey and shashibala devi"
+   ],
+   [
+    "hemendranath dey and kanaklata dey"
+   ],
+   [
+    "kula chandra dey and purnamoyee dey"
+   ],
+   [
+    "kula chandra dey and purnasashi devi",
+    "kula chandra dey and purnashashi devi"
+   ],
+   [
+    "father purna chandra dey mother abhaya sundari dey",
+    "purna chandra dey and abhaya sundari dey",
+    "purna chandra dey father and abhaya sundari dey mother"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "purna chandra dey and basanta kumari dey"
+   ],
+   [
+    "father purna chandra dey mother abala dey"
+   ],
+   [
+    "purna chandra dey and shuvashini devi"
+   ],
+   [
+    "chattu babu and kantu bua"
+   ],
+   [
+    "not definitively documented in standard sources",
+    "not widely documented"
+   ],
+   [
+    "kula chandra dey and nirada sundari dey"
+   ],
+   [
+    "purna chandra dey and shrimati abala bala dey"
+   ],
+   [
+    "bankim chandra dey and bhabatarini dey"
+   ],
+   [
+    "bhuban chandra dey and trailokya devi"
+   ],
+   [
+    "father kula chandra dey mother annapurna devi",
+    "kula chandra dey and annapurna devi"
+   ],
+   [
+    "kula chandra dey and binodini devi"
+   ],
+   [
+    "purnashashi devi and kula chandra dey"
+   ],
+   [
+    "kula chandra dey and bhubanmohini dey"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "27": false,
+   "26": false,
+   "28": true,
+   "29": false
+  },
+  "extracted": {
+   "Father: Gagan Chandra Dey; Mother: (not widely recorded)": "Father: Gagan Chandra Dey; Mother: (not widely recorded)",
+   "Father: Hemendranath Dey; Mother: Tarangini Dey": "Father: Hemendranath Dey; Mother: Tarangini Dey",
+   "Purna Chandra Dey and Abhaya Sundari Dey": "Purna Chandra Dey and Abhaya Sundari Dey",
+   "His father's name is not well-documented, and his mother's name is not well-documented": "(no answer)",
+   "Purna Chandra Dey and Basanta Kumari Dey": "Purna Chandra Dey and Basanta Kumari Dey",
+   "Father: Purna Chandra Dey; Mother: Abhaya Sundari Dey": "Father: Purna Chandra Dey; Mother: Abhaya Sundari Dey",
+   "Father: Purna Chandra Dey; Mother: Abala Dey": "Father: Purna Chandra Dey; Mother: Abala Dey",
+   "Purna Chandra Dey (father) and Abhaya Sundari Dey (mother)": "Purna Chandra Dey (father) and Abhaya Sundari Dey (mother)",
+   "Kula Chandra Dey and Nirada Sundari Dey": "Kula Chandra Dey and Nirada Sundari Dey",
+   "Purna Chandra Dey and Shrimati Abala Bala Dey": "Purna Chandra Dey and Shrimati Abala Bala Dey",
+   "Father: Kula Chandra Dey, Mother: Annapurna Devi": "Father: Kula Chandra Dey, Mother: Annapurna Devi",
+   "Father: Kula Chandra Dey; Mother: Annapurna Devi": "Father: Kula Chandra Dey; Mother: Annapurna Devi"
+  },
+  "judge_merges": [
+   [
+    "Kula Chandra Dey and Purnashashi Devi",
+    "Kula Chandra Dey and Purnasashi Devi"
+   ],
+   [
+    "Purna Chandra Dey and Abhaya Sundari Dey",
+    "Father: Purna Chandra Dey; Mother: Abhaya Sundari Dey"
+   ],
+   [
+    "Purna Chandra Dey and Abhaya Sundari Dey",
+    "Purna Chandra Dey (father) and Abhaya Sundari Dey (mother)"
+   ],
+   [
+    "Not widely documented",
+    "Not definitively documented in standard sources"
+   ],
+   [
+    "Kula Chandra Dey and Annapurna Devi",
+    "Father: Kula Chandra Dey, Mother: Annapurna Devi"
+   ]
+  ]
+ }
+}

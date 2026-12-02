@@ -1,0 +1,570 @@
+{
+ "deepseek": {
+  "n_trials": 3862,
+  "loglik": 1940.3882516294964,
+  "use_report": true,
+  "estimates": {
+   "alpha": {
+    "est": 0.460015858824915
+   },
+   "omegaP": {
+    "est": 10.277631826972037
+   },
+   "omegaR": {
+    "est": 9.627782922130068
+   },
+   "betaT": {
+    "est": 0.005746791182710316
+   },
+   "betaR": {
+    "est": 0.016982922345261192
+   },
+   "lam": {
+    "est": 0.0
+   },
+   "betaF": {
+    "est": 0.012517143393607197
+   },
+   "betaM": {
+    "est": 0.20920492133789095
+   },
+   "betaC": {
+    "est": 0.07569232676027758
+   },
+   "gamma": {
+    "est": 1.0
+   },
+   "tau": {
+    "est": 6.032702697092264
+   },
+   "eta": {
+    "est": 4342.139729277659
+   },
+   "D": {
+    "est": 7.826743773157306e-05
+   },
+   "kO": {
+    "est": -0.0003381851847775845
+   },
+   "kR": {
+    "est": -4.7259781903037105e-05
+   },
+   "h": {
+    "est": -0.0007204378693584937
+   },
+   "c": {
+    "est": 0.00026359059911614506
+   },
+   "lamc": {
+    "est": 0.0
+   },
+   "kC": {
+    "est": 0.00017334877262181086
+   },
+   "kD": {
+    "est": 0.0004888668953855716
+   },
+   "kN": {
+    "est": 2.284626221452471e-05
+   }
+  },
+  "test_R": null,
+  "heldout": {
+   "loglinear_R": 0.04389908528512056,
+   "loglinear_Rprime": 0.67143755318146,
+   "linear_R": 0.03146482495674383,
+   "degree_norm_R": 0.029756245733995892
+  },
+  "use_Rprime": true,
+  "degree_norm": false,
+  "linear_pooling_better": false,
+  "omega_rule": {
+   "omegaP": {
+    "n": 226,
+    "all_rejected": false,
+    "estimate": 10.277631826972037,
+    "decision": "estimate",
+    "rejection_rate": 0.9867256637168141
+   },
+   "omegaR": {
+    "n": 27,
+    "all_rejected": false,
+    "estimate": 9.627782922130068,
+    "decision": "estimate",
+    "rejection_rate": 0.9259259259259259
+   }
+  },
+  "betaT_ratio": null,
+  "simulation_params": {
+   "alpha": 0.460015858824915,
+   "omegaP": 10.277631826972037,
+   "omegaR": 9.627782922130068,
+   "betaT": 0.005746791182710316,
+   "betaR": 0.016982922345261192,
+   "lam": 0.0,
+   "betaF": 0.012517143393607197,
+   "betaM": 0.20920492133789095,
+   "betaC": 0.07569232676027758,
+   "gamma": 1.0,
+   "tau": 6.032702697092264,
+   "eta": 4342.139729277659,
+   "D": 7.826743773157306e-05,
+   "kO": -0.0003381851847775845,
+   "kR": -4.7259781903037105e-05,
+   "h": -0.0007204378693584937,
+   "c": 0.00026359059911614506,
+   "lamc": 0.0,
+   "kC": 0.00017334877262181086,
+   "kD": 0.0004888668953855716,
+   "kN": 2.284626221452471e-05,
+   "tau_call": 22.58028500695933,
+   "sigma": 0.55,
+   "Rprime": true,
+   "degree_norm": false
+  },
+  "noise_layers": {
+   "tau_total": 6.032702697092264,
+   "tau_call": 22.58028500695933,
+   "sigma": 0.55,
+   "inputs": 40,
+   "residual_var": 0.52148586178474,
+   "simulated_at_sigma": 0.5059496002508643,
+   "simulated_at_zero": 0.23793544322056162,
+   "n": 3107
+  },
+  "truth_tilt_diagnostic": {
+   "estimate": -0.25440874719288387,
+   "loglik_gain": 49.91019343493667,
+   "se": null,
+   "ci95": null
+  },
+  "seconds": 372.8
+ },
+ "glm": {
+  "n_trials": 3769,
+  "loglik": 4842.553599306257,
+  "use_report": true,
+  "estimates": {
+   "alpha": {
+    "est": 0.39768382170103633
+   },
+   "omegaP": {
+    "est": 30.0
+   },
+   "omegaR": {
+    "est": 30.0
+   },
+   "betaT": {
+    "est": 0.1640040439592728
+   },
+   "betaR": {
+    "est": 0.004467243869596472
+   },
+   "lam": {
+    "est": 0.0
+   },
+   "betaF": {
+    "est": 0.0
+   },
+   "betaM": {
+    "est": 0.3189314117822614
+   },
+   "betaC": {
+    "est": 0.07546815255308055
+   },
+   "gamma": {
+    "est": 1.0
+   },
+   "tau": {
+    "est": 7.295123458949862
+   },
+   "eta": {
+    "est": 141.87054854189483
+   },
+   "D": {
+    "est": 0.0022561030030364714
+   },
+   "kO": {
+    "est": -0.02467139241141032
+   },
+   "kR": {
+    "est": -0.015152403220103828
+   },
+   "h": {
+    "est": -0.01517629763109896
+   },
+   "c": {
+    "est": 0.013783958133549969
+   },
+   "lamc": {
+    "est": 0.0
+   },
+   "kC": {
+    "est": 0.008093935580025075
+   },
+   "kD": {
+    "est": 0.013245325000091585
+   },
+   "kN": {
+    "est": 0.007306604010247216
+   }
+  },
+  "test_R": null,
+  "heldout": {
+   "loglinear_R": 1.2459611358224534,
+   "loglinear_Rprime": 1.654374407486327,
+   "linear_R": 0.9566307968296972,
+   "degree_norm_R": 1.2866168914010558
+  },
+  "use_Rprime": true,
+  "degree_norm": true,
+  "linear_pooling_better": false,
+  "omega_rule": {
+   "omegaP": {
+    "n": 211,
+    "all_rejected": false,
+    "estimate": 30.0,
+    "decision": "estimate",
+    "rejection_rate": 0.995260663507109
+   },
+   "omegaR": {
+    "n": 26,
+    "all_rejected": true,
+    "estimate": 30.0,
+    "bound": 3.2733115614776573,
+    "decision": "infinite",
+    "note": "omegaR exceeds betaT*max testimony = 3.27"
+   }
+  },
+  "betaT_ratio": null,
+  "simulation_params": {
+   "alpha": 0.39768382170103633,
+   "omegaP": 30.0,
+   "omegaR": null,
+   "betaT": 0.1640040439592728,
+   "betaR": 0.004467243869596472,
+   "lam": 0.0,
+   "betaF": 0.0,
+   "betaM": 0.3189314117822614,
+   "betaC": 0.07546815255308055,
+   "gamma": 1.0,
+   "tau": 7.295123458949862,
+   "eta": 141.87054854189483,
+   "D": 0.0022561030030364714,
+   "kO": -0.02467139241141032,
+   "kR": -0.015152403220103828,
+   "h": -0.01517629763109896,
+   "c": 0.013783958133549969,
+   "lamc": 0.0,
+   "kC": 0.008093935580025075,
+   "kD": 0.013245325000091585,
+   "kN": 0.007306604010247216,
+   "tau_call": 24.08122493861464,
+   "sigma": 0.75,
+   "Rprime": true,
+   "degree_norm": true
+  },
+  "noise_layers": {
+   "tau_total": 7.295123458949862,
+   "tau_call": 24.08122493861464,
+   "sigma": 0.75,
+   "inputs": 40,
+   "residual_var": 0.6614414686553411,
+   "simulated_at_sigma": 0.6472834077684096,
+   "simulated_at_zero": 0.23227290678623264,
+   "n": 3006
+  },
+  "truth_tilt_diagnostic": {
+   "estimate": -0.042635282862745615,
+   "loglik_gain": -103.94354308377024,
+   "se": null,
+   "ci95": null
+  },
+  "seconds": 292.1
+ },
+ "beta_T_star": null,
+ "kimi": {
+  "n_trials": 3864,
+  "loglik": 5155.959646549769,
+  "use_report": true,
+  "estimates": {
+   "alpha": {
+    "est": 0.2737099118155218
+   },
+   "omegaP": {
+    "est": 30.0
+   },
+   "omegaR": {
+    "est": 30.0
+   },
+   "betaT": {
+    "est": 0.034186989910227644
+   },
+   "betaR": {
+    "est": 0.0134909579941398
+   },
+   "lam": {
+    "est": 0.0
+   },
+   "betaF": {
+    "est": 0.012874652544115116
+   },
+   "betaM": {
+    "est": 0.41459839949488797
+   },
+   "betaC": {
+    "est": 0.03628616554855833
+   },
+   "gamma": {
+    "est": 1.0
+   },
+   "tau": {
+    "est": 9.009882170104738
+   },
+   "eta": {
+    "est": 1059.785878886723
+   },
+   "D": {
+    "est": 0.0004900166067595997
+   },
+   "kO": {
+    "est": -0.0024210129142904985
+   },
+   "kR": {
+    "est": -0.0006681662723186612
+   },
+   "h": {
+    "est": -0.0009454671611987093
+   },
+   "c": {
+    "est": 0.001983537164844946
+   },
+   "lamc": {
+    "est": 0.0
+   },
+   "kC": {
+    "est": 0.0015812346207706445
+   },
+   "kD": {
+    "est": 0.0002868286698792185
+   },
+   "kN": {
+    "est": 0.0020267653556499485
+   }
+  },
+  "test_R": null,
+  "heldout": {
+   "loglinear_R": 0.7611878037736048,
+   "loglinear_Rprime": 1.260388016208407,
+   "linear_R": 0.6046396104287278,
+   "degree_norm_R": 0.7660880801900485
+  },
+  "use_Rprime": true,
+  "degree_norm": false,
+  "linear_pooling_better": false,
+  "omega_rule": {
+   "omegaP": {
+    "n": 227,
+    "all_rejected": false,
+    "estimate": 30.0,
+    "decision": "estimate",
+    "rejection_rate": 0.9911894273127754
+   },
+   "omegaR": {
+    "n": 28,
+    "all_rejected": true,
+    "estimate": 30.0,
+    "bound": 0.7040972845531875,
+    "decision": "infinite",
+    "note": "omegaR exceeds betaT*max testimony = 0.70"
+   }
+  },
+  "betaT_ratio": null,
+  "simulation_params": {
+   "alpha": 0.2737099118155218,
+   "omegaP": 30.0,
+   "omegaR": null,
+   "betaT": 0.034186989910227644,
+   "betaR": 0.0134909579941398,
+   "lam": 0.0,
+   "betaF": 0.012874652544115116,
+   "betaM": 0.41459839949488797,
+   "betaC": 0.03628616554855833,
+   "gamma": 1.0,
+   "tau": 9.009882170104738,
+   "eta": 1059.785878886723,
+   "D": 0.0004900166067595997,
+   "kO": -0.0024210129142904985,
+   "kR": -0.0006681662723186612,
+   "h": -0.0009454671611987093,
+   "c": 0.001983537164844946,
+   "lamc": 0.0,
+   "kC": 0.0015812346207706445,
+   "kD": 0.0002868286698792185,
+   "kN": 0.0020267653556499485,
+   "tau_call": 26.505971567487897,
+   "sigma": 0.45,
+   "Rprime": true,
+   "degree_norm": false
+  },
+  "noise_layers": {
+   "tau_total": 9.009882170104738,
+   "tau_call": 26.505971567487897,
+   "sigma": 0.45,
+   "inputs": 40,
+   "residual_var": 0.4094894855164546,
+   "simulated_at_sigma": 0.396397972552734,
+   "simulated_at_zero": 0.21661235243994434,
+   "n": 3122
+  },
+  "truth_tilt_diagnostic": {
+   "estimate": -0.014370109174701676,
+   "loglik_gain": 0.8019112978090561,
+   "se": null,
+   "ci95": null
+  },
+  "seconds": 380.3
+ },
+ "qwen": {
+  "n_trials": 3865,
+  "loglik": 2941.075926652097,
+  "use_report": true,
+  "estimates": {
+   "alpha": {
+    "est": 0.4747782374391242
+   },
+   "omegaP": {
+    "est": 30.0
+   },
+   "omegaR": {
+    "est": 30.0
+   },
+   "betaT": {
+    "est": 0.029409794599049743
+   },
+   "betaR": {
+    "est": 0.02188430723708606
+   },
+   "lam": {
+    "est": 0.0
+   },
+   "betaF": {
+    "est": 0.031003513480357105
+   },
+   "betaM": {
+    "est": 0.4095513774906107
+   },
+   "betaC": {
+    "est": 0.06467968294262562
+   },
+   "gamma": {
+    "est": 1.0
+   },
+   "tau": {
+    "est": 8.941224931082768
+   },
+   "eta": {
+    "est": 10.050123018773014
+   },
+   "D": {
+    "est": 0.03865247505168202
+   },
+   "kO": {
+    "est": 0.043315989665672704
+   },
+   "kR": {
+    "est": 0.4128079468009407
+   },
+   "h": {
+    "est": -1.0
+   },
+   "c": {
+    "est": 0.08707196140256769
+   },
+   "lamc": {
+    "est": 0.0
+   },
+   "kC": {
+    "est": 0.22860924834682375
+   },
+   "kD": {
+    "est": 0.04005904799920188
+   },
+   "kN": {
+    "est": -0.09040780404872557
+   }
+  },
+  "test_R": null,
+  "heldout": {
+   "loglinear_R": 0.565021832274664,
+   "loglinear_Rprime": 0.8695800953100336,
+   "linear_R": 0.2017351346693239,
+   "degree_norm_R": 0.5820214943501724
+  },
+  "use_Rprime": false,
+  "degree_norm": false,
+  "linear_pooling_better": false,
+  "omega_rule": {
+   "omegaP": {
+    "n": 227,
+    "all_rejected": false,
+    "estimate": 30.0,
+    "decision": "estimate",
+    "rejection_rate": 0.9955947136563876
+   },
+   "omegaR": {
+    "n": 28,
+    "all_rejected": true,
+    "estimate": 30.0,
+    "bound": 0.6057086795542346,
+    "decision": "infinite",
+    "note": "omegaR exceeds betaT*max testimony = 0.61"
+   }
+  },
+  "betaT_ratio": null,
+  "simulation_params": {
+   "alpha": 0.4747782374391242,
+   "omegaP": 30.0,
+   "omegaR": null,
+   "betaT": 0.029409794599049743,
+   "betaR": 0.02188430723708606,
+   "lam": 0.0,
+   "betaF": 0.031003513480357105,
+   "betaM": 0.4095513774906107,
+   "betaC": 0.06467968294262562,
+   "gamma": 1.0,
+   "tau": 8.941224931082768,
+   "eta": 10.050123018773014,
+   "D": 0.03865247505168202,
+   "kO": 0.043315989665672704,
+   "kR": 0.4128079468009407,
+   "h": -1.0,
+   "c": 0.08707196140256769,
+   "lamc": 0.0,
+   "kC": 0.22860924834682375,
+   "kD": 0.04005904799920188,
+   "kN": -0.09040780404872557,
+   "tau_call": 26.317492729442712,
+   "sigma": 0.30000000000000004,
+   "Rprime": false,
+   "degree_norm": false
+  },
+  "noise_layers": {
+   "tau_total": 8.941224931082768,
+   "tau_call": 26.317492729442712,
+   "sigma": 0.30000000000000004,
+   "inputs": 40,
+   "residual_var": 0.31056915188045436,
+   "simulated_at_sigma": 0.3139041510820107,
+   "simulated_at_zero": 0.22606104035571387,
+   "n": 2861
+  },
+  "truth_tilt_diagnostic": {
+   "estimate": -0.04901776459326145,
+   "loglik_gain": 5.8117856071280585,
+   "se": null,
+   "ci95": null
+  },
+  "seconds": 176.7
+ }
+}

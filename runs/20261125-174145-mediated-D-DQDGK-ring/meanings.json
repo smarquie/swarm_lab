@@ -1,0 +1,166 @@
+{
+ "613": {
+  "qid": "613",
+  "question": "On what day, month, and year did Mira Sintra-Mele\u00e7as railway station open for revenue service?",
+  "gold": "29 November 2004",
+  "reps": [
+   "October 2, 1887",
+   "29 May 2004",
+   "2 July 1887",
+   "28 May 1987",
+   "1 June 1887",
+   "25 May 1997",
+   "28 September 2001",
+   "2 April 1887"
+  ],
+  "members": [
+   [
+    "october 2 1887"
+   ],
+   [
+    "29 may 2004"
+   ],
+   [
+    "2 july 1887"
+   ],
+   [
+    "28 may 1987"
+   ],
+   [
+    "1 june 1887"
+   ],
+   [
+    "25 may 1997"
+   ],
+   [
+    "28 september 2001"
+   ],
+   [
+    "2 april 1887"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "157": {
+  "qid": "157",
+  "question": "In which episode and season of South Park is Mr. Mackey's first appearance? Please give me the number and title.",
+  "gold": "Season 1, Episode 9: Mr. Hankey, the Christmas Poo",
+  "reps": [
+   "Season 1, Episode 1, \"Cartman Gets an Anal Probe",
+   "Season 1, Episode 2: \"Volcano",
+   "Season 1, Episode 2, \"Weight Gain 4000"
+  ],
+  "members": [
+   [
+    "season 1 episode 1 - cartman gets anal probe",
+    "season 1 episode 1 cartman gets anal probe"
+   ],
+   [
+    "season 1 episode 2 volcano"
+   ],
+   [
+    "season 1 episode 2 - weight gain 4000",
+    "season 1 episode 2 weight gain 4000"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {
+   "Season 1, Episode 1, \"Cartman Gets an Anal Probe": "Season 1, Episode 1, \"Cartman Gets an Anal Probe",
+   "Season 1, Episode 1 \u2013 \"Cartman Gets an Anal Probe": "Season 1, Episode 1 \u2013 \"Cartman Gets an Anal Probe",
+   "Season 1, Episode 1 - \"Cartman Gets an Anal Probe": "Season 1, Episode 1 - \"Cartman Gets an Anal Probe",
+   "Season 1, Episode 2, \"Weight Gain 4000": "Season 1, Episode 2, \"Weight Gain 4000",
+   "Season 1, Episode 2 - \"Weight Gain 4000": "Season 1, Episode 2 - \"Weight Gain 4000"
+  },
+  "judge_merges": []
+ },
+ "494": {
+  "qid": "494",
+  "question": "Which is the largest saltwater lake in India?",
+  "gold": "Chilika Lake",
+  "reps": [
+   "Sambhar Lake",
+   "Chilika Lake"
+  ],
+  "members": [
+   [
+    "sambhar lake"
+   ],
+   [
+    "chilika lake"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "164": {
+  "qid": "164",
+  "question": "In the crest of the Agnew clan, what animal is depicted \"issuant and regardant Proper\"?",
+  "gold": "Eagle",
+  "reps": [
+   "A stag",
+   "Salamander",
+   "An eagle"
+  ],
+  "members": [
+   [
+    "stag"
+   ],
+   [
+    "salamander"
+   ],
+   [
+    "eagle"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3285": {
+  "qid": "3285",
+  "question": "Which year was Audrey McLaughlin sworn in as a member of the Queen's Privy Council for Canada?",
+  "gold": "1991",
+  "reps": [
+   "1987",
+   "1991",
+   "1992"
+  ],
+  "members": [
+   [
+    "1987"
+   ],
+   [
+    "1991"
+   ],
+   [
+    "1992"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ }
+}

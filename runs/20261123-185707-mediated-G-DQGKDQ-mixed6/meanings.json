@@ -1,0 +1,867 @@
+{
+ "988": {
+  "qid": "988",
+  "question": "Which specific dialect did Emma, Lady Hamilton possess that George Romney and the Bishop of Derry \"longed to be near\"?",
+  "gold": "Dorick",
+  "reps": [
+   "The Lancashire dialect",
+   "Neapolitan",
+   "Neapolitan dialect",
+   "Cheshire dialect",
+   "Welsh"
+  ],
+  "members": [
+   [
+    "lancashire dialect"
+   ],
+   [
+    "neapolitan"
+   ],
+   [
+    "neapolitan dialect"
+   ],
+   [
+    "cheshire dialect"
+   ],
+   [
+    "welsh"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2860": {
+  "qid": "2860",
+  "question": "What year was the municipality of Ch\u00edquiza, Boyac\u00e1, Colombia, founded?",
+  "gold": "1556",
+  "reps": [
+   "1776",
+   "1556"
+  ],
+  "members": [
+   [
+    "1776"
+   ],
+   [
+    "1556"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "979": {
+  "qid": "979",
+  "question": "What is the name of the astronomer who discovered 216433 Milianleo in 2009?",
+  "gold": "Erwin Schwab",
+  "reps": [
+   "Erwin Schwab",
+   "Michel Ory"
+  ],
+  "members": [
+   [
+    "erwin schwab"
+   ],
+   [
+    "michel ory"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "823": {
+  "qid": "823",
+  "question": "What is the month, day, and year that Olympic athlete Merwin \"Marvin\" Graham died?",
+  "gold": "January 24, 1989",
+  "reps": [
+   "June 19, 1941",
+   "March 24, 1985",
+   "September 15, 1965",
+   "December 3, 1999",
+   "June 19, 1982",
+   "July 24, 1985"
+  ],
+  "members": [
+   [
+    "june 19 1941"
+   ],
+   [
+    "march 24 1985"
+   ],
+   [
+    "september 15 1965"
+   ],
+   [
+    "december 3 1999"
+   ],
+   [
+    "june 19 1982"
+   ],
+   [
+    "july 24 1985"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3396": {
+  "qid": "3396",
+  "question": "Which scientist was awarded the Gregori Aminoff Prize in 1996?",
+  "gold": "Philip Coppens",
+  "reps": [
+   "Michael G. Rossmann",
+   "Richard Henderson",
+   "John D. Bernal"
+  ],
+  "members": [
+   [
+    "michael g. rossmann",
+    "michael rossmann"
+   ],
+   [
+    "richard henderson"
+   ],
+   [
+    "john d. bernal"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Michael G. Rossmann",
+    "Michael Rossmann"
+   ]
+  ]
+ },
+ "18": {
+  "qid": "18",
+  "question": "What is the British-American kickboxer Andrew Tate's kickboxing name?",
+  "gold": "King cobra",
+  "reps": [
+   "King Cobra"
+  ],
+  "members": [
+   [
+    "king cobra"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1036": {
+  "qid": "1036",
+  "question": "What year was the first time that William Kentridge appeared in the Time 100?",
+  "gold": "2009",
+  "reps": [
+   "2009"
+  ],
+  "members": [
+   [
+    "2009"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2169": {
+  "qid": "2169",
+  "question": "What Toronto doctoral student coauthored \"Note on Symmetric Algebras (1938)\" with Tadashi Nakayama?",
+  "gold": "Cecil J Nesbitt",
+  "reps": [
+   "Cecil J. Nesbitt",
+   "Goro Azumaya",
+   "Nathan Jacobson"
+  ],
+  "members": [
+   [
+    "cecil j. nesbitt"
+   ],
+   [
+    "goro azumaya"
+   ],
+   [
+    "nathan jacobson"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1456": {
+  "qid": "1456",
+  "question": "On what day, month, and year did Florence Farmer, a pioneer of women in politics in Stoke-on-Trent, Staffordshire, England, die?",
+  "gold": "June 26, 1958",
+  "reps": [
+   "19 January 1988",
+   "24 June 1958",
+   "24 December 1972",
+   "24 May 1958",
+   "27 January 1988"
+  ],
+  "members": [
+   [
+    "19 january 1988"
+   ],
+   [
+    "24 june 1958"
+   ],
+   [
+    "24 december 1972"
+   ],
+   [
+    "24 may 1958"
+   ],
+   [
+    "27 january 1988"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3025": {
+  "qid": "3025",
+  "question": "Who was the mother of Svetlana Alpers?",
+  "gold": "Estelle Marks",
+  "reps": [
+   "Tatiana Alpers",
+   "Esther Shemitz",
+   "Sjoukje Bokma",
+   "Wanda Alpers"
+  ],
+  "members": [
+   [
+    "tatiana alpers"
+   ],
+   [
+    "esther shemitz"
+   ],
+   [
+    "sjoukje bokma"
+   ],
+   [
+    "wanda alpers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4069": {
+  "qid": "4069",
+  "question": "Who was the most prominent figure of the 1986 People Power Revolution?",
+  "gold": "Corazon Aquino",
+  "reps": [
+   "Corazon Aquino"
+  ],
+  "members": [
+   [
+    "corazon aquino"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1108": {
+  "qid": "1108",
+  "question": "What was Granat, an X- and gamma-ray astronomical observatory studying high-energy emissions from galactic and extragalactic sources, originally called?",
+  "gold": "Astron 2",
+  "reps": [
+   "Astron",
+   "Astron 2"
+  ],
+  "members": [
+   [
+    "astron"
+   ],
+   [
+    "astron 2",
+    "astron-2"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3352": {
+  "qid": "3352",
+  "question": "In the paper \"Aluminium Metal Matrix Composites \u2013 A Review,\" which alloy of aluminium was evaluated for physical properties by Mahendra Boopathi M. et al.?",
+  "gold": "2024",
+  "reps": [
+   "Al6061",
+   "AA2024"
+  ],
+  "members": [
+   [
+    "al6061",
+    "aluminium 6061"
+   ],
+   [
+    "aa2024"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1948": {
+  "qid": "1948",
+  "question": "Name the traditional dance in Kashmir where a male dancer accompanies the chhakri singers and was introduced during the Afghan period.",
+  "gold": "Bacha Nagma ",
+  "reps": [
+   "Bacha Nagma",
+   "Rouf"
+  ],
+  "members": [
+   [
+    "bacha nagma"
+   ],
+   [
+    "rouf"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "536": {
+  "qid": "536",
+  "question": "At which hospital did cookbook author and celebrity chef Fatima Sydow pass away?",
+  "gold": "Vincent Pallotti Hospital",
+  "reps": [
+   "Groote Schuur Hospital",
+   "Vincent Pallotti Hospital"
+  ],
+  "members": [
+   [
+    "groote schuur hospital"
+   ],
+   [
+    "vincent pallotti hospital"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2624": {
+  "qid": "2624",
+  "question": "What was the name of the venue where the 1998 Scandinavian Masters golf tournament happened?",
+  "gold": "Kungs\u00e4ngen Golf Club",
+  "reps": [
+   "Barseb\u00e4ck Golf & Country Club",
+   "Kungs\u00e4ngen Golf Club",
+   "Forsg\u00e5rden Golf Club"
+  ],
+  "members": [
+   [
+    "barseback golf country club"
+   ],
+   [
+    "kungsangen golf club"
+   ],
+   [
+    "forsgarden golf club"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1821": {
+  "qid": "1821",
+  "question": "Which day, month, and year did former Vice President of Ghana Kow Nkensen Arkaah die?",
+  "gold": "25 April 2001",
+  "reps": [
+   "8 May 2001",
+   "25 April 2001"
+  ],
+  "members": [
+   [
+    "8 may 2001"
+   ],
+   [
+    "25 april 2001",
+    "april 25 2001"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1642": {
+  "qid": "1642",
+  "question": "In which episode and season of South Park does Aunt Jemima first appear? Give me the number and title.",
+  "gold": "Episode 2: Gluten Free Ebola, Season eighteen",
+  "reps": [
+   "Season 5, Episode 4, \"Scott Tenorman Must Die",
+   "Season 4, Episode 8 - \"Chef Aid",
+   "Season 1, Episode 7 - \"Pink Eye",
+   "Season 4, Episode 7: \"Chef Goes Nanners",
+   "Season 4, Episode 6 \"Cartman Joins NAMBLA",
+   "none of these answers",
+   "Season 4, Episode 6 - \"The Tooth Fairy's Tats 2000"
+  ],
+  "members": [
+   [
+    "season 5 episode 4 scott tenorman must die"
+   ],
+   [
+    "season 4 episode 8 - chef aid"
+   ],
+   [
+    "season 1 episode 7 - pink eye"
+   ],
+   [
+    "season 4 episode 7 - chef goes nanners",
+    "season 4 episode 7 chef goes nanners"
+   ],
+   [
+    "season 4 episode 6 cartman joins nambla"
+   ],
+   [
+    "none of these answers"
+   ],
+   [
+    "season 4 episode 6 - tooth fairy s tats 2000"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "extracted": {
+   "Season 5, Episode 4, \"Scott Tenorman Must Die": "Season 5, Episode 4, \"Scott Tenorman Must Die",
+   "Season 4, Episode 8 - \"Chef Aid": "Season 4, Episode 8 - \"Chef Aid",
+   "Season 1, Episode 7 - \"Pink Eye": "Season 1, Episode 7 - \"Pink Eye",
+   "Season 4, Episode 7: \"Chef Goes Nanners": "Season 4, Episode 7: \"Chef Goes Nanners",
+   "Season 4, Episode 6 \"Cartman Joins NAMBLA": "Season 4, Episode 6 \"Cartman Joins NAMBLA",
+   "Season 4, Episode 7, \"Chef Goes Nanners": "Season 4, Episode 7, \"Chef Goes Nanners",
+   "Season 4, Episode 6 - \"The Tooth Fairy's Tats 2000": "Season 4, Episode 6 - \"The Tooth Fairy's Tats 2000",
+   "Season 4, Episode 7 - \"Chef Goes Nanners": "Season 4, Episode 7 - \"Chef Goes Nanners"
+  },
+  "judge_merges": []
+ },
+ "1767": {
+  "qid": "1767",
+  "question": "What is the name of the archipelago where Aniol Serrasolses kayaked down the biggest ever recorded glacial waterfall for the first time?",
+  "gold": "Svalbard",
+  "reps": [
+   "Svalbard"
+  ],
+  "members": [
+   [
+    "svalbard"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "100": {
+  "qid": "100",
+  "question": "Which architects designed the Abasto?",
+  "gold": "Jos\u00e9 Luis Delpini, Viktor Sul\u010di\u010d and Ra\u00fal Bes",
+  "reps": [
+   "Alejandro Virasoro and Jos\u00e9 Luis Delpini",
+   "Delpini, Sulcic and Bes",
+   "Joseph Salamancha, Alberto Salamancha, and Rafael Samartino",
+   "Corbal\u00e1n, Becher and Delpini",
+   "Viktor Sul\u010di\u010d and Jos\u00e9 Luis Delpini"
+  ],
+  "members": [
+   [
+    "alejandro virasoro and jose luis delpini"
+   ],
+   [
+    "delpini sulcic and bes",
+    "viktor sulcic jose luis delpini and raul bes"
+   ],
+   [
+    "joseph salamancha alberto salamancha and rafael samartino"
+   ],
+   [
+    "corbalan becher and delpini"
+   ],
+   [
+    "viktor sulcic and jose luis delpini"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {
+   "Joseph Salamancha, Alberto Salamancha, and Rafael Samartino": "Joseph Salamancha, Alberto Salamancha, and Rafael Samartino",
+   "Viktor Sul\u010di\u010d, Jos\u00e9 Luis Delpini and Ra\u00fal Bes": "Viktor Sul\u010di\u010d, Jos\u00e9 Luis Delpini and Ra\u00fal Bes"
+  },
+  "judge_merges": [
+   [
+    "Delpini, Sulcic and Bes",
+    "Viktor Sul\u010di\u010d, Jos\u00e9 Luis Delpini and Ra\u00fal Bes"
+   ]
+  ]
+ },
+ "2035": {
+  "qid": "2035",
+  "question": "In what month and year did Ronnie Milsap first move to Nashville?",
+  "gold": "December 1972",
+  "reps": [
+   "1973",
+   "January 1973",
+   "December 1972"
+  ],
+  "members": [
+   [
+    "1973"
+   ],
+   [
+    "january 1973"
+   ],
+   [
+    "december 1972"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "123": {
+  "qid": "123",
+  "question": "Name the school where the Kusumbai Motichand Planetarium was established in Pune in 1954.",
+  "gold": "New English School",
+  "reps": [
+   "Nowrosjee Wadia College",
+   "New English School"
+  ],
+  "members": [
+   [
+    "nowrosjee wadia college"
+   ],
+   [
+    "new english school",
+    "new english school ramanbaug",
+    "new english school tilak road"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "New English School",
+    "New English School, Ramanbaug"
+   ],
+   [
+    "New English School",
+    "New English School, Tilak Road"
+   ]
+  ]
+ },
+ "675": {
+  "qid": "675",
+  "question": "In what year, under the leadership of Superintendent Jim Northup, did Shenandoah National Park establish an Artist-in-Residence Program that is administered by the Shenandoah National Park Trust, the park's philanthropic partner?",
+  "gold": "2014",
+  "reps": [
+   "2014",
+   "2013",
+   "2016"
+  ],
+  "members": [
+   [
+    "2014"
+   ],
+   [
+    "2013"
+   ],
+   [
+    "2016"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3938": {
+  "qid": "3938",
+  "question": "In which month and year did Rana Ayyub (an Indian journalist) receive the Sanskriti Award for Excellence in Journalism?",
+  "gold": " October 2011",
+  "reps": [
+   "October 2011",
+   "October 2017",
+   "August 2011",
+   "November 2011"
+  ],
+  "members": [
+   [
+    "october 2011"
+   ],
+   [
+    "october 2017"
+   ],
+   [
+    "august 2011"
+   ],
+   [
+    "november 2011"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3294": {
+  "qid": "3294",
+  "question": "What year is 2024 in the Discordian calendar?",
+  "gold": "3190 YOLD",
+  "reps": [
+   "3190"
+  ],
+  "members": [
+   [
+    "3190",
+    "3190 yold"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "824": {
+  "qid": "824",
+  "question": "What was the name of Project Zero Dawn's Extinction Failsafe Protocol in the video game Horizon Zero Dawn (2017)?",
+  "gold": "HADES",
+  "reps": [
+   "Zero Dawn",
+   "Project Enduring Victory",
+   "Lightkeeper Protocol",
+   "GAIA",
+   "Project Titan",
+   "HADES"
+  ],
+  "members": [
+   [
+    "zero dawn"
+   ],
+   [
+    "project enduring victory"
+   ],
+   [
+    "lightkeeper protocol"
+   ],
+   [
+    "gaia"
+   ],
+   [
+    "project titan"
+   ],
+   [
+    "hades"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3738": {
+  "qid": "3738",
+  "question": "After his retirement from which court was Justice Mohammad Afzal Cheema, former Deputy Speaker of the National Assembly of Pakistan, made full-time Chairman of the Council of Islamic Ideology?",
+  "gold": "Supreme Court of Pakistan",
+  "reps": [
+   "Supreme Court of Pakistan",
+   "Lahore High Court"
+  ],
+  "members": [
+   [
+    "supreme court of pakistan"
+   ],
+   [
+    "lahore high court"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "520": {
+  "qid": "520",
+  "question": "In the British drama series \"Happy Valley,\" who does Alec Secareanu play?",
+  "gold": "Darius Knezevic.",
+  "reps": [
+   "Nobody",
+   "Darius Knezevic",
+   "Nevison Gallagher",
+   "Daryl Garrs"
+  ],
+  "members": [
+   [
+    "nobody"
+   ],
+   [
+    "darius knezevic"
+   ],
+   [
+    "nevison gallagher"
+   ],
+   [
+    "daryl garrs"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2490": {
+  "qid": "2490",
+  "question": "What was the name of Dolly the sheep\u2019s very first lamb?",
+  "gold": "Bonnie",
+  "reps": [
+   "Bonnie"
+  ],
+  "members": [
+   [
+    "bonnie"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "61": {
+  "qid": "61",
+  "question": "What was Beloit College's Center for the Sciences renamed in 2017?",
+  "gold": "Marjorie and James Sanger Center for the Sciences.",
+  "reps": [
+   "Sanger Center for the Sciences",
+   "Hendricks Center for the Sciences"
+  ],
+  "members": [
+   [
+    "sanger center for sciences"
+   ],
+   [
+    "hendricks center for sciences"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ }
+}

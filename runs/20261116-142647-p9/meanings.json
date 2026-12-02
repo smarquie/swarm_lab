@@ -1,0 +1,1601 @@
+{
+ "135": {
+  "qid": "135",
+  "reps": [
+   "Herbert Eustis Winlock",
+   "William MacAdam",
+   "Henry Watson Kent",
+   "Edward Robinson",
+   "Robert Goldwater",
+   "Francis Henry Taylor",
+   "Henry Gurdon Marquand",
+   "Robert de Forest",
+   "William Louttit",
+   "Thomas Hoving"
+  ],
+  "members": [
+   [
+    "herbert eustis winlock",
+    "herbert winlock"
+   ],
+   [
+    "william macadam"
+   ],
+   [
+    "henry watson kent"
+   ],
+   [
+    "edward robinson"
+   ],
+   [
+    "robert goldwater"
+   ],
+   [
+    "francis henry taylor"
+   ],
+   [
+    "henry gurdon marquand"
+   ],
+   [
+    "robert de forest"
+   ],
+   [
+    "william louttit"
+   ],
+   [
+    "thomas hoving"
+   ]
+  ],
+  "correct": {
+   "3": true,
+   "0": false
+  }
+ },
+ "3756": {
+  "qid": "3756",
+  "reps": [
+   "Manchester Black",
+   "Doctor Polaris",
+   "No one; he is alive",
+   "Major Disaster was killed by the Demogoblin",
+   "The Justice League",
+   "Mister Mxyzptlk",
+   "The Turtle",
+   "Mister terrific",
+   "Major Disaster was killed by the Hood",
+   "Major Disaster was killed by the Justifiers (under the control of Prometheus) in Justice League: Cry for Justice",
+   "The Flash (Wally West)",
+   "No one; he was killed in a car crash",
+   "The Blazing Skull",
+   "The Karate Kid",
+   "The Joker",
+   "The General",
+   "Legion of Super-Heroes",
+   "Prometheus (killed Major Disaster in DC Comics' *JLA* #92 / Promethe"
+  ],
+  "members": [
+   [
+    "manchester black",
+    "manchester black. in dc comics major disaster is killed by manchester black during our worlds at war though some sources cite prometheus. i ll go with manchester black"
+   ],
+   [
+    "doctor polaris"
+   ],
+   [
+    "no one",
+    "no one he is alive"
+   ],
+   [
+    "major disaster was killed by demogoblin"
+   ],
+   [
+    "justice league"
+   ],
+   [
+    "mister mxyzptlk"
+   ],
+   [
+    "turtle"
+   ],
+   [
+    "mister terrific"
+   ],
+   [
+    "hood",
+    "major disaster was killed by hood"
+   ],
+   [
+    "major disaster was killed by justifiers under control of prometheus in justice league cry for justice",
+    "prometheus",
+    "prometheus in dc comics justice league cry for justice major disaster was kill"
+   ],
+   [
+    "flash wally west"
+   ],
+   [
+    "no one he was killed in car crash"
+   ],
+   [
+    "blazing skull"
+   ],
+   [
+    "karate kid"
+   ],
+   [
+    "joker"
+   ],
+   [
+    "general"
+   ],
+   [
+    "legion of super-heroes"
+   ],
+   [
+    "prometheus killed major disaster in dc comics jla 92 promethe"
+   ]
+  ],
+  "correct": {
+   "9": false,
+   "0": false
+  }
+ },
+ "3345": {
+  "qid": "3345",
+  "reps": [
+   "Zero Bridge",
+   "Bridge of Camels",
+   "Nullah Mar",
+   "Fourth Bridge (Chaar Pul / Chota Bazaar bridge)"
+  ],
+  "members": [
+   [
+    "camel bridge",
+    "zero bridge"
+   ],
+   [
+    "bridge of camels",
+    "fourth bridge",
+    "fourth bridge chaarum kadal",
+    "nagnav",
+    "nallah mar bridge",
+    "nawa kadal",
+    "nona kadal"
+   ],
+   [
+    "nullah mar"
+   ],
+   [
+    "fourth bridge chaar pul chota bazaar bridge",
+    "fourth bridge chautha kadal"
+   ]
+  ],
+  "correct": {
+   "1": true,
+   "0": true
+  }
+ },
+ "3724": {
+  "qid": "3724",
+  "reps": [
+   "2008",
+   "2002",
+   "2000",
+   "2010",
+   "2021",
+   "1996",
+   "2009",
+   "1994",
+   "2007",
+   "2001",
+   "2004",
+   "1998",
+   "1999",
+   "2005",
+   "2006",
+   "1997",
+   "1993"
+  ],
+  "members": [
+   [
+    "2008"
+   ],
+   [
+    "2002"
+   ],
+   [
+    "2000"
+   ],
+   [
+    "2010"
+   ],
+   [
+    "2021"
+   ],
+   [
+    "1996"
+   ],
+   [
+    "2009"
+   ],
+   [
+    "1994"
+   ],
+   [
+    "2007"
+   ],
+   [
+    "2001"
+   ],
+   [
+    "2004"
+   ],
+   [
+    "1998"
+   ],
+   [
+    "1999"
+   ],
+   [
+    "2005"
+   ],
+   [
+    "2006"
+   ],
+   [
+    "1997"
+   ],
+   [
+    "1993"
+   ]
+  ],
+  "correct": {
+   "16": true,
+   "0": false
+  }
+ },
+ "3714": {
+  "qid": "3714",
+  "reps": [
+   "12",
+   "6",
+   "15",
+   "9",
+   "13",
+   "16",
+   "11",
+   "2",
+   "5",
+   "17",
+   "14",
+   "7",
+   "10",
+   "4"
+  ],
+  "members": [
+   [
+    "12"
+   ],
+   [
+    "6"
+   ],
+   [
+    "15"
+   ],
+   [
+    "9"
+   ],
+   [
+    "13"
+   ],
+   [
+    "16"
+   ],
+   [
+    "11"
+   ],
+   [
+    "2"
+   ],
+   [
+    "5"
+   ],
+   [
+    "17"
+   ],
+   [
+    "14"
+   ],
+   [
+    "7"
+   ],
+   [
+    "10"
+   ],
+   [
+    "4"
+   ]
+  ],
+  "correct": {
+   "13": false,
+   "0": false
+  }
+ },
+ "3699": {
+  "qid": "3699",
+  "reps": [
+   "September 14, 2008",
+   "September 13, 2008",
+   "September 14, 2014",
+   "September 22, 2018",
+   "November 12, 2016",
+   "September 14, 2019",
+   "October 15, 2011",
+   "September 14, 2021",
+   "September 7, 2019",
+   "September 14, 2023",
+   "September 27, 2008",
+   "September 7, 2008",
+   "November 12, 2021",
+   "September 22, 2008",
+   "October 18, 2014",
+   "October 2, 2010",
+   "August 8, 2015",
+   "July 17, 2021",
+   "October 4, 2014"
+  ],
+  "members": [
+   [
+    "september 14 2008"
+   ],
+   [
+    "september 13 2008"
+   ],
+   [
+    "september 14 2014"
+   ],
+   [
+    "september 22 2018"
+   ],
+   [
+    "november 12 2016"
+   ],
+   [
+    "september 14 2019"
+   ],
+   [
+    "october 15 2011"
+   ],
+   [
+    "september 14 2021"
+   ],
+   [
+    "september 7 2019"
+   ],
+   [
+    "september 14 2023"
+   ],
+   [
+    "september 27 2008"
+   ],
+   [
+    "september 7 2008"
+   ],
+   [
+    "november 12 2021"
+   ],
+   [
+    "september 22 2008"
+   ],
+   [
+    "october 18 2014"
+   ],
+   [
+    "october 2 2010"
+   ],
+   [
+    "august 8 2015"
+   ],
+   [
+    "july 17 2021"
+   ],
+   [
+    "october 4 2014"
+   ]
+  ],
+  "correct": {
+   "14": false,
+   "0": false
+  }
+ },
+ "3199": {
+  "qid": "3199",
+  "reps": [
+   "Eveleen Myers",
+   "Gladys Mary Wigg",
+   "Betty Rowland",
+   "Ethel Mary Larking",
+   "Dorothea Lambert Chambers",
+   "Dorothea Douglass Lambert Chambers? No \u2014 Myers's wife was Joan (Joan"
+  ],
+  "members": [
+   [
+    "edith wallis myers",
+    "elsie myers",
+    "emily constance smith",
+    "eve gilmour",
+    "eveleen myers",
+    "eveleen myers nee tennant",
+    "eveleen wilson",
+    "eveline myers",
+    "eveline smith",
+    "lilian agnes evans",
+    "lilian green",
+    "lilian hartley",
+    "lilian myers",
+    "lillian myers",
+    "margaret wallis myers",
+    "mary hilda myers",
+    "nora myers",
+    "nora patteshall",
+    "queenie myers",
+    "vera myers"
+   ],
+   [
+    "dorothy myers",
+    "dorothy wynne boys",
+    "ethel myers",
+    "gladys mary wigg",
+    "lilian e. myers",
+    "queenie barrett"
+   ],
+   [
+    "betty rowland"
+   ],
+   [
+    "ethel mary larking"
+   ],
+   [
+    "dorothea lambert chambers"
+   ],
+   [
+    "dorothea douglass lambert chambers no myers s wife was joan joan"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  }
+ },
+ "3630": {
+  "qid": "3630",
+  "reps": [
+   "Crassius Curio",
+   "Ennbjof",
+   "Eno Hlaalu",
+   "A dead Argonian (Hlaalu Canton/Foreign Quarter\u2014a corpse), specif",
+   "A dead body in the Arena Canton (Vivec) \u2014 specifically, it's found on the corpse of a d"
+  ],
+  "members": [
+   [
+    "crassius curio",
+    "crassius curio s"
+   ],
+   [
+    "ennbjof"
+   ],
+   [
+    "eno hlaalu"
+   ],
+   [
+    "crassius curio s body is not it it s found on dead body in foreign quarter canton",
+    "dead argonian",
+    "dead argonian corpse in hlaalu canton foreign quarter",
+    "dead argonian corpse in hlaalu foreign quarter area",
+    "dead argonian hlaalu canton foreign quartera corpse specif",
+    "dead argonian in hlaalu canton",
+    "dead body corpse in arena canton s... actually foreign quarter canton"
+   ],
+   [
+    "dead body in arena canton vivec specifically it s found on corpse of d"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": true
+  }
+ },
+ "713": {
+  "qid": "713",
+  "reps": [
+   "Minister of Education",
+   "Minister Plenipotentiary"
+  ],
+  "members": [
+   [
+    "minister of education"
+   ],
+   [
+    "minister plenipotentiary"
+   ]
+  ],
+  "correct": {}
+ },
+ "347": {
+  "qid": "347",
+  "reps": [
+   "$155 million",
+   "$45,000,000",
+   "$45.7 million",
+   "$45.5 million",
+   "$155,000",
+   "$2.2 million",
+   "$7.4 million",
+   "$5.5 million",
+   "$45 million",
+   "$155,000,000",
+   "$3.1 million (approx.)",
+   "$41,000 (approximately)",
+   "$15.4 million (approximately $15,400,000)",
+   "$13,000,000 (approx.; not certain)",
+   "$5,000,000 (approx.)",
+   "$115 million"
+  ],
+  "members": [
+   [
+    "155 million"
+   ],
+   [
+    "45000000"
+   ],
+   [
+    "45.7 million"
+   ],
+   [
+    "45.5 million"
+   ],
+   [
+    "155000"
+   ],
+   [
+    "2.2 million"
+   ],
+   [
+    "7.4 million"
+   ],
+   [
+    "5.5 million"
+   ],
+   [
+    "45 million"
+   ],
+   [
+    "155000000"
+   ],
+   [
+    "3.1 million",
+    "3.1 million approx"
+   ],
+   [
+    "41000 approximately"
+   ],
+   [
+    "15.4 million approximately 15400000"
+   ],
+   [
+    "13000000 approx. not certain"
+   ],
+   [
+    "5000000 approx"
+   ],
+   [
+    "115 million"
+   ]
+  ],
+  "correct": {
+   "10": false,
+   "0": true
+  }
+ },
+ "4265": {
+  "qid": "4265",
+  "reps": [
+   "Annabel",
+   "The Lady in Red"
+  ],
+  "members": [
+   [
+    "annabel",
+    "annabel lee"
+   ],
+   [
+    "lady in red"
+   ]
+  ],
+  "correct": {}
+ },
+ "1256": {
+  "qid": "1256",
+  "reps": [
+   "1916",
+   "1913",
+   "1965",
+   "1914",
+   "1977",
+   "1926",
+   "1968"
+  ],
+  "members": [
+   [
+    "1916"
+   ],
+   [
+    "1913"
+   ],
+   [
+    "1965"
+   ],
+   [
+    "1914"
+   ],
+   [
+    "1977"
+   ],
+   [
+    "1926"
+   ],
+   [
+    "1968"
+   ]
+  ],
+  "correct": {
+   "6": false,
+   "0": false
+  }
+ },
+ "1401": {
+  "qid": "1401",
+  "reps": [
+   "1988",
+   "1979",
+   "1998",
+   "1994",
+   "2000",
+   "1985",
+   "1992",
+   "2005",
+   "1991",
+   "1980"
+  ],
+  "members": [
+   [
+    "1988"
+   ],
+   [
+    "1979"
+   ],
+   [
+    "1998"
+   ],
+   [
+    "1994"
+   ],
+   [
+    "2000"
+   ],
+   [
+    "1985"
+   ],
+   [
+    "1992"
+   ],
+   [
+    "2005"
+   ],
+   [
+    "1991"
+   ],
+   [
+    "1980"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": true
+  }
+ },
+ "2032": {
+  "qid": "2032",
+  "reps": [
+   "John C. Doyle",
+   "David Bogie",
+   "Alessio Balleri",
+   "Michael I. Jordan",
+   "Andrea Goldsmith",
+   "Henry Samueli",
+   "John Cioffi",
+   "Jan M. Rabaey",
+   "Nuria Oliver",
+   "Steve Furber",
+   "Ali Hajimiri",
+   "J. D. Joannopoulos",
+   "Gordon Moore",
+   "Alfons Kley",
+   "Andrew Viterbi",
+   "R. K. Shyamasundar",
+   "J. Fraser Stoddart",
+   "Daniel D. Stancil",
+   "Federico Capasso"
+  ],
+  "members": [
+   [
+    "john c. doyle"
+   ],
+   [
+    "david bogie"
+   ],
+   [
+    "alessio balleri"
+   ],
+   [
+    "michael i. jordan"
+   ],
+   [
+    "andrea goldsmith"
+   ],
+   [
+    "henry samueli"
+   ],
+   [
+    "john cioffi"
+   ],
+   [
+    "jan m. rabaey"
+   ],
+   [
+    "nuria oliver"
+   ],
+   [
+    "steve furber"
+   ],
+   [
+    "ali hajimiri",
+    "nurul islam"
+   ],
+   [
+    "j. d. joannopoulos"
+   ],
+   [
+    "gordon moore"
+   ],
+   [
+    "alfons kley"
+   ],
+   [
+    "andrew viterbi"
+   ],
+   [
+    "r. k. shyamasundar"
+   ],
+   [
+    "j. fraser stoddart"
+   ],
+   [
+    "daniel d. stancil"
+   ],
+   [
+    "federico capasso"
+   ]
+  ],
+  "correct": {
+   "18": false,
+   "0": false
+  }
+ },
+ "3232": {
+  "qid": "3232",
+  "reps": [
+   "20 November 1976",
+   "6 November 1976",
+   "4 December 1976",
+   "25 September 1976",
+   "27 November 1976",
+   "9 October 1976",
+   "15 January 1977",
+   "15 October 1976",
+   "The Rules of Luton aired 1 October 1977 (as the Series 2 opener? no \u2014 best guess",
+   "26 February 1977",
+   "13 November 1976"
+  ],
+  "members": [
+   [
+    "20 november 1976"
+   ],
+   [
+    "6 november 1976"
+   ],
+   [
+    "4 december 1976"
+   ],
+   [
+    "25 september 1976"
+   ],
+   [
+    "27 november 1976"
+   ],
+   [
+    "9 october 1976"
+   ],
+   [
+    "15 january 1977"
+   ],
+   [
+    "15 october 1976"
+   ],
+   [
+    "rules of luton aired 1 october 1977 as series 2 opener no best guess"
+   ],
+   [
+    "26 february 1977"
+   ],
+   [
+    "13 november 1976"
+   ]
+  ],
+  "correct": {
+   "6": false,
+   "0": false
+  }
+ },
+ "1303": {
+  "qid": "1303",
+  "reps": [
+   "5025 W 34th St, Houston, TX",
+   "1a South Terrace, Fremantle, Western Australia",
+   "1344 South Bundy Drive, Los Angeles, California",
+   "5025 N Central Ave, Phoenix, Arizona",
+   "800 Boylston Street, Boston, Massachusetts",
+   "175 Huntington Avenue, Boston, Massachusetts",
+   "720 North University Boulevard, Norman, Oklahoma",
+   "5554 Chancellor Way, Dallas, Texas",
+   "42 Fourth Street, Petaluma, California",
+   "1723 North Ballard Street, Wichita Falls, Texas",
+   "1723 East 24th Street, Oakland, California",
+   "1900 Memorial Drive, Houston, Texas",
+   "2545 Vermont Street, San Bernardino, California",
+   "5000 West 34th Street, Houston, Texas",
+   "4510 Boca Raton Boulevard, Fort Worth, Texas",
+   "1107 South Beacon Street, Los Angeles",
+   "3100 City Point Road, Hopewell, Virginia",
+   "4840 West 8th Street, Los Angeles, California",
+   "2700 Colorado Ave, Santa Monica, California",
+   "6444 San Leandro Drive, Houston, Texas",
+   "1026 East South Temple, Salt Lake City, Utah",
+   "601 West Street, Reno, Nevada",
+   "1108 South Oak Cliff Boulevard, Dallas, Texas",
+   "600 South Central Expressway, Richardson, Texas",
+   "102 South Main Street, Sunderland, Massachusetts",
+   "6903 Euclid Avenue, Cleveland, Ohio",
+   "4022 Swiss Avenue, Dallas, Texas",
+   "2246 West 14th Street, Cleveland, Ohio",
+   "1444 Main Street, Sarasota, Florida",
+   "5020 W 3rd St, Los Angeles, CA",
+   "1000 Pennsylvania Avenue, Fort Worth, Texas",
+   "1109 North Frances Street, Anaheim, California",
+   "1100 Douglas Avenue, Dallas, Texas",
+   "4144 Woodfin Drive, Dallas, Texas",
+   "4040 West 16th Street, Indianapolis, Indiana",
+   "4500 Gilbert Avenue? No\u2014best guess: 200 Fountain Street, Dallas",
+   "1301 W. 5th Street, Dallas, Texas",
+   "4900 Pitt Street? \u2014 correction: 1 Haynes Street? I cannot verify; best gu",
+   "1020 Ridgeway Avenue, Rochester, New York (not certain)"
+  ],
+  "members": [
+   [
+    "5025 w 34th st houston tx"
+   ],
+   [
+    "1 church street pittsburgh pennsylvania",
+    "1a south terrace fremantle western australia"
+   ],
+   [
+    "1344 south bundy drive los angeles california",
+    "1344 south hudson avenue los angeles",
+    "1344 south hudson avenue los angeles california"
+   ],
+   [
+    "5025 n central ave phoenix arizona"
+   ],
+   [
+    "800 boylston street boston massachusetts",
+    "800 n. los robles avenue pasadena california",
+    "800 north tennessee street mckinney texas"
+   ],
+   [
+    "175 huntington avenue boston massachusetts"
+   ],
+   [
+    "720 north university boulevard norman oklahoma"
+   ],
+   [
+    "5554 chancellor way dallas texas"
+   ],
+   [
+    "42 fourth street petaluma california"
+   ],
+   [
+    "1723 north ballard street wichita falls texas"
+   ],
+   [
+    "1723 east 24th street oakland california"
+   ],
+   [
+    "1900 memorial drive houston texas"
+   ],
+   [
+    "2545 vermont street san bernardino california"
+   ],
+   [
+    "5000 west 34th street houston texas"
+   ],
+   [
+    "4510 boca raton boulevard fort worth texas"
+   ],
+   [
+    "1107 south beacon street los angeles"
+   ],
+   [
+    "3100 city point road hopewell virginia",
+    "3100 macomb street nw washington d.c"
+   ],
+   [
+    "4840 west 8th street los angeles california"
+   ],
+   [
+    "2700 colorado ave santa monica california"
+   ],
+   [
+    "6444 san leandro drive houston texas"
+   ],
+   [
+    "1026 east south temple salt lake city utah"
+   ],
+   [
+    "601 west street reno nevada"
+   ],
+   [
+    "1108 south oak cliff boulevard dallas texas"
+   ],
+   [
+    "600 south central expressway richardson texas"
+   ],
+   [
+    "102 south main street sunderland massachusetts"
+   ],
+   [
+    "6903 euclid avenue cleveland ohio"
+   ],
+   [
+    "4022 swiss avenue dallas texas"
+   ],
+   [
+    "2246 west 14th street cleveland ohio"
+   ],
+   [
+    "1444 main street sarasota florida"
+   ],
+   [
+    "5020 w 3rd st los angeles ca"
+   ],
+   [
+    "1000 pennsylvania avenue fort worth texas"
+   ],
+   [
+    "1109 north frances street anaheim california"
+   ],
+   [
+    "1100 douglas avenue dallas texas"
+   ],
+   [
+    "4144 woodfin drive dallas texas"
+   ],
+   [
+    "4040 west 16th street indianapolis indiana"
+   ],
+   [
+    "4500 gilbert avenue nobest guess 200 fountain street dallas"
+   ],
+   [
+    "1301 w. 5th street dallas texas"
+   ],
+   [
+    "4900 pitt street correction 1 haynes street i cannot verify best gu"
+   ],
+   [
+    "1020 ridgeway avenue rochester new york not certain"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  }
+ },
+ "3149": {
+  "qid": "3149",
+  "reps": [
+   "3,856",
+   "3,600",
+   "2,600",
+   "3,800 kg",
+   "2,990",
+   "3,924",
+   "2,950",
+   "3175",
+   "6,350",
+   "2880",
+   "5,080",
+   "2,540",
+   "3,700",
+   "3000",
+   "3,573",
+   "3,200",
+   "3,400 kg",
+   "2,700",
+   "2,948",
+   "3,300 kg",
+   "7,788",
+   "2,900",
+   "7,290",
+   "2,994",
+   "3580",
+   "3,084",
+   "2812",
+   "2,100 kg",
+   "4,300 kg",
+   "2,200 kg"
+  ],
+  "members": [
+   [
+    "3856",
+    "3856 kg"
+   ],
+   [
+    "3600"
+   ],
+   [
+    "2600",
+    "2600 kg"
+   ],
+   [
+    "3800",
+    "3800 kg"
+   ],
+   [
+    "2990",
+    "2990 kg"
+   ],
+   [
+    "3924"
+   ],
+   [
+    "2950"
+   ],
+   [
+    "3175"
+   ],
+   [
+    "6350"
+   ],
+   [
+    "2880"
+   ],
+   [
+    "5080"
+   ],
+   [
+    "2540"
+   ],
+   [
+    "3700"
+   ],
+   [
+    "3000",
+    "3000 kg"
+   ],
+   [
+    "3573"
+   ],
+   [
+    "3200"
+   ],
+   [
+    "3400",
+    "3400 kg"
+   ],
+   [
+    "2700"
+   ],
+   [
+    "2948"
+   ],
+   [
+    "3300 kg"
+   ],
+   [
+    "7788"
+   ],
+   [
+    "2900"
+   ],
+   [
+    "7290"
+   ],
+   [
+    "2994"
+   ],
+   [
+    "3580"
+   ],
+   [
+    "3084"
+   ],
+   [
+    "2812"
+   ],
+   [
+    "2100 kg"
+   ],
+   [
+    "4300 kg"
+   ],
+   [
+    "2200 kg"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false
+  }
+ },
+ "2874": {
+  "qid": "2874",
+  "reps": [
+   "2021",
+   "2019",
+   "2020",
+   "2018",
+   "2024",
+   "2022"
+  ],
+  "members": [
+   [
+    "2021"
+   ],
+   [
+    "2019"
+   ],
+   [
+    "2020"
+   ],
+   [
+    "2018"
+   ],
+   [
+    "2024"
+   ],
+   [
+    "2022"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  }
+ },
+ "2034": {
+  "qid": "2034",
+  "reps": [
+   "Journey's Actual End",
+   "Journey's End",
+   "Journey's End Hotfix (Journey's End 1.4.1)",
+   "Journey's End Hotfix"
+  ],
+  "members": [
+   [
+    "journey s actual end",
+    "journeys actual end"
+   ],
+   [
+    "journey s end",
+    "journeys end"
+   ],
+   [
+    "journey s end hotfix journey s end 1.4.1",
+    "journey s end hotfix terraria 1.4.1 journey s end update patch"
+   ],
+   [
+    "journey s end hotfix"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false
+  }
+ },
+ "441": {
+  "qid": "441",
+  "reps": [
+   "1.47",
+   "1.45",
+   "1.27",
+   "1.168",
+   "1.5",
+   "1.23",
+   "1.63",
+   "1.30",
+   "3.66 meters (L/39 barrel, 105 mm bore)",
+   "3.7 m (about 3.69 m, 39 calibres)",
+   "3.7 m (approximately; 105 mm L/14, barrel length ~1.47 m)",
+   "3.7 m",
+   "3.7 m (approximately; 105 mm L/14 barrel)",
+   "3.66"
+  ],
+  "members": [
+   [
+    "1.47",
+    "1.47 meters"
+   ],
+   [
+    "1.45"
+   ],
+   [
+    "1.27"
+   ],
+   [
+    "1.168"
+   ],
+   [
+    "1.5"
+   ],
+   [
+    "1.23"
+   ],
+   [
+    "1.63"
+   ],
+   [
+    "1.30"
+   ],
+   [
+    "3.66 meters l 39 barrel 105 mm bore"
+   ],
+   [
+    "3.7 m about 3.69 m 39 calibres"
+   ],
+   [
+    "3.7 m approximately 105 mm l 14 barrel length 1.47 m"
+   ],
+   [
+    "3.7 m"
+   ],
+   [
+    "3.7 m approximately 105 mm l 14 barrel"
+   ],
+   [
+    "3.66"
+   ]
+  ],
+  "correct": {
+   "8": false,
+   "0": true
+  }
+ },
+ "1119": {
+  "qid": "1119",
+  "reps": [
+   "Surendra Bikram Shah",
+   "Mahendra Bir Bikram Shah Dev",
+   "Tribhuvan Bir Bikram Shah",
+   "Dipendra Bir Bikram Shah",
+   "King Prithvi Bir Bikram Shah",
+   "Rajendra Bikram Shah",
+   "Gyanendra"
+  ],
+  "members": [
+   [
+    "king surendra bikram shah",
+    "surendra bikram shah",
+    "surendra bir bikram shah",
+    "surendra bir bikram shah dev"
+   ],
+   [
+    "king mahendra",
+    "mahendra",
+    "mahendra bir bikram shah dev"
+   ],
+   [
+    "king tribhuvan",
+    "tribhuvan",
+    "tribhuvan bir bikram shah"
+   ],
+   [
+    "dipendra bir bikram shah"
+   ],
+   [
+    "king prithvi bir bikram shah"
+   ],
+   [
+    "rajendra bikram shah"
+   ],
+   [
+    "gyanendra",
+    "gyanendra shah"
+   ]
+  ],
+  "correct": {
+   "6": false,
+   "0": false
+  }
+ },
+ "1760": {
+  "qid": "1760",
+  "reps": [
+   "Thompson",
+   "O'Brien",
+   "K\u00f6hler",
+   "Haswell",
+   "Szpunar",
+   "Okafo",
+   "Nesterenko",
+   "Giamarchi",
+   "Gunther",
+   "Hieftje",
+   "Kalvoda",
+   "Timperley",
+   "Connellan",
+   "Ewing",
+   "Woolfson",
+   "Handley",
+   "Aebersold",
+   "Zare",
+   "Pendry"
+  ],
+  "members": [
+   [
+    "thompson"
+   ],
+   [
+    "diamond",
+    "o brien"
+   ],
+   [
+    "kohler"
+   ],
+   [
+    "brown",
+    "haswell",
+    "sargent",
+    "sharp",
+    "statham",
+    "townshend",
+    "wolff",
+    "worsfold"
+   ],
+   [
+    "szpunar"
+   ],
+   [
+    "okafo"
+   ],
+   [
+    "nesterenko"
+   ],
+   [
+    "giamarchi"
+   ],
+   [
+    "gunther"
+   ],
+   [
+    "hieftje"
+   ],
+   [
+    "kalvoda"
+   ],
+   [
+    "timperley"
+   ],
+   [
+    "connellan"
+   ],
+   [
+    "ewing"
+   ],
+   [
+    "woolfson"
+   ],
+   [
+    "handley"
+   ],
+   [
+    "aebersold"
+   ],
+   [
+    "zare"
+   ],
+   [
+    "pendry"
+   ]
+  ],
+  "correct": {
+   "17": false,
+   "0": false
+  }
+ },
+ "1520": {
+  "qid": "1520",
+  "reps": [
+   "5.5",
+   "4.9",
+   "5.75 feet",
+   "4 feet 6 inches",
+   "5 feet",
+   "5 feet 6 inches",
+   "4.92",
+   "4.5",
+   "5.0 feet (approximately 5'0\")"
+  ],
+  "members": [
+   [
+    "5.5",
+    "5.5 feet"
+   ],
+   [
+    "4.9"
+   ],
+   [
+    "5.75",
+    "5.75 feet"
+   ],
+   [
+    "4 feet 6 inches"
+   ],
+   [
+    "5",
+    "5 feet"
+   ],
+   [
+    "5 feet 6 inches"
+   ],
+   [
+    "4.92"
+   ],
+   [
+    "4.5"
+   ],
+   [
+    "5.0 feet approximately 5 0"
+   ]
+  ],
+  "correct": {
+   "4": false,
+   "0": false
+  }
+ },
+ "1981": {
+  "qid": "1981",
+  "reps": [
+   "Hemendranath Dey and Sushila Devi",
+   "Hemendranath Dey and Tarubala Dey",
+   "Hemendranath Dey and Tripti Devi",
+   "Father: Hemendranath Dey; Mother: Chandramani Dey",
+   "Hemendranath Dey and Ramlubhai Dey",
+   "Hemendranath Dey and Kamala Dey",
+   "Father: Hemendranath Dey; Mother: Nirmala Dey",
+   "Father: Chandranath Dey; Mother: Sandhyamoni Dey",
+   "Hemendranath Dey and Bina Dey",
+   "Hemendranath Dey and Indumati Devi",
+   "Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmay",
+   "Father: Kshetra Mohan Dey; Mother: Kshirodamoyee Dey",
+   "Father: Purna Chandra Dey; Mother: Bhabasundari Dey"
+  ],
+  "members": [
+   [
+    "father hemendranath dey mother sushila devi",
+    "hemendranath dey and kshitimohan sen s sister",
+    "hemendranath dey and sushila devi",
+    "hemendranath dey and sushila dey"
+   ],
+   [
+    "father hemendranath dey mother tarumoni dey",
+    "hemendranath dey and tarubala dey"
+   ],
+   [
+    "hemendranath dey and tripti devi"
+   ],
+   [
+    "father hemendranath dey mother chandramani dey"
+   ],
+   [
+    "hemendranath dey and ramlubhai dey"
+   ],
+   [
+    "hemendranath dey and kamala dey"
+   ],
+   [
+    "father hemendranath dey mother nirmala dey",
+    "hemendranath dey and nirmala devi"
+   ],
+   [
+    "father chandranath dey mother sandhyamoni dey"
+   ],
+   [
+    "hemendranath dey and bina dey"
+   ],
+   [
+    "hemendranath dey and indumati devi"
+   ],
+   [
+    "father purna chandra dey mother kshirodamoyee",
+    "father purna chandra dey mother kshirodamoyee devi",
+    "father purna chandra dey mother kshirodamoyee dey",
+    "father purna chandra dey mother kshirodamoyee khirodmay",
+    "father purna chandra dey mother kshirodamoyee khirodmay devi",
+    "father purna chandra dey mother kshirodamoyee khirodmayee",
+    "father purna chandra dey mother kshirodamoyee khirodmayee devi",
+    "father purna chandra dey mother kshirodamoyee khirodmayi",
+    "father purna chandra dey mother kshirodamoyee khirodmayi devi",
+    "father purna chandra dey mother kshirodamoyee khirodmoni devi",
+    "father purna chandra dey mother kshirodamoyee khirodmoyee",
+    "father purna chandra dey mother kshirodamoyee khirodmoyee devi",
+    "father purna chandra dey mother kshirodamoyi dey",
+    "father purna chandra dey mother kshirodamoyi kshirodm",
+    "purna chandra dey and kshirodamoyee",
+    "purna chandra dey and kshirodamoyee devi",
+    "purna chandra dey and kshirodamoyee khirodmay",
+    "purna chandra dey and kshirodamoyee khirodmayee",
+    "purna chandra dey and kshirodamoyee khirodmoyee devi"
+   ],
+   [
+    "father kshetra mohan dey mother kshirodamoyee dey"
+   ],
+   [
+    "father purna chandra dey mother bhabasundari dey"
+   ]
+  ],
+  "correct": {
+   "10": false,
+   "0": false
+  }
+ },
+ "3668": {
+  "qid": "3668",
+  "reps": [
+   "PLAY",
+   "LOVE",
+   "OPEN",
+   "STOP",
+   "Dado"
+  ],
+  "members": [
+   [
+    "play"
+   ],
+   [
+    "love"
+   ],
+   [
+    "open"
+   ],
+   [
+    "stop"
+   ],
+   [
+    "dado"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  }
+ }
+}

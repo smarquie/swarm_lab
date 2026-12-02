@@ -1,0 +1,854 @@
+{
+ "1974": {
+  "qid": "1974",
+  "question": "In what year was American chemist Eger Vaughan Murphree awarded the Perkin Medal?",
+  "gold": "1950",
+  "reps": [
+   "1950",
+   "1958",
+   "1962",
+   "1952",
+   "1955",
+   "1964"
+  ],
+  "members": [
+   [
+    "1950"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1962"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1955"
+   ],
+   [
+    "1964"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3668": {
+  "qid": "3668",
+  "question": "What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?",
+  "gold": "TREE",
+  "reps": [
+   "LOVE",
+   "Play",
+   "(no answer)",
+   "Fisher-Price"
+  ],
+  "members": [
+   [
+    "love"
+   ],
+   [
+    "play"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "fisher-price"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  },
+  "extracted": {
+   "Fisher-Price... no \u2014 \"PLAY": "PLAY",
+   "Fisher-Price... actually the magnet letters spell \"SCHOOL\"? No \u2014 four-letter:": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "4132": {
+  "qid": "4132",
+  "question": "What position did the album \"Expectations\" by Bebe Rexha place in the 2018 US Billboard 200 year-end chart?",
+  "gold": "147th",
+  "reps": [
+   "193",
+   "197",
+   "136",
+   "183",
+   "153",
+   "132",
+   "195",
+   "103",
+   "134",
+   "196",
+   "127",
+   "100",
+   "109",
+   "107",
+   "163",
+   "176",
+   "83",
+   "175",
+   "189",
+   "190",
+   "156",
+   "188"
+  ],
+  "members": [
+   [
+    "193"
+   ],
+   [
+    "197"
+   ],
+   [
+    "136"
+   ],
+   [
+    "183"
+   ],
+   [
+    "153"
+   ],
+   [
+    "132"
+   ],
+   [
+    "195"
+   ],
+   [
+    "103"
+   ],
+   [
+    "134"
+   ],
+   [
+    "196"
+   ],
+   [
+    "127"
+   ],
+   [
+    "100"
+   ],
+   [
+    "109"
+   ],
+   [
+    "107"
+   ],
+   [
+    "163"
+   ],
+   [
+    "176"
+   ],
+   [
+    "83"
+   ],
+   [
+    "175"
+   ],
+   [
+    "189"
+   ],
+   [
+    "190"
+   ],
+   [
+    "156"
+   ],
+   [
+    "188"
+   ]
+  ],
+  "correct": {
+   "6": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3097": {
+  "qid": "3097",
+  "question": "What is the first name of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1998?",
+  "gold": "Akkihebbal",
+  "reps": [
+   "James",
+   "Stephen",
+   "Michael",
+   "John",
+   "Richard",
+   "Ian",
+   "J\u00fcrgen",
+   "Gus"
+  ],
+  "members": [
+   [
+    "james"
+   ],
+   [
+    "stephen"
+   ],
+   [
+    "michael"
+   ],
+   [
+    "john"
+   ],
+   [
+    "richard"
+   ],
+   [
+    "ian"
+   ],
+   [
+    "jurgen"
+   ],
+   [
+    "gus"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1048": {
+  "qid": "1048",
+  "question": "What was the memory bandwidth of the Nvidia GeForce2 MX200 (2001) in gigabytes per second?",
+  "gold": "1.328",
+  "reps": [
+   "2.7 GB/s",
+   "1.3 GB/s",
+   "1.328 GB/s",
+   "2.656"
+  ],
+  "members": [
+   [
+    "2.7 gb s"
+   ],
+   [
+    "1.3 gb s"
+   ],
+   [
+    "1.328 gb s"
+   ],
+   [
+    "2.656"
+   ]
+  ],
+  "correct": {
+   "2": true,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3594": {
+  "qid": "3594",
+  "question": "What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.",
+  "gold": "FNB Stadium(Soccer City), Cape Town Stadium, Nelson Mandela Bay Stadium",
+  "reps": [
+   "Soccer City, Cape Town Stadium, Durban Stadium",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad",
+   "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape",
+   "Soccer City, Cape Town Stadium, Moses Mabhida Stadium"
+  ],
+  "members": [
+   [
+    "soccer city cape town stadium durban stadium",
+    "soccer city johannesburg cape town stadium durban stadium moses"
+   ],
+   [
+    "soccer city johannesburg cape town stadium green point moses mab"
+   ],
+   [
+    "soccer city johannesburg cape town stadium green point durban stad"
+   ],
+   [
+    "soccer city johannesburg moses mabhida stadium durban cape"
+   ],
+   [
+    "soccer city cape town stadium moses mabhida stadium"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false
+  },
+  "extracted": {
+   "Soccer City, Cape Town Stadium, Durban Stadium": "Soccer City, Cape Town Stadium, Durban Stadium",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab": "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad": "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad",
+   "Soccer City (Johannesburg), Cape Town Stadium, Durban Stadium (Moses": "Soccer City (Johannesburg), Cape Town Stadium, Durban Stadium (Moses",
+   "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape": "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape",
+   "Soccer City, Cape Town Stadium, Moses Mabhida Stadium": "Soccer City, Cape Town Stadium, Moses Mabhida Stadium"
+  },
+  "judge_merges": [
+   [
+    "Soccer City, Cape Town Stadium, Durban Stadium",
+    "Soccer City (Johannesburg), Cape Town Stadium, Durban Stadium (Moses"
+   ]
+  ]
+ },
+ "558": {
+  "qid": "558",
+  "question": "At which art institute did Cornelia Parker have her first solo museum exhibition?",
+  "gold": " Institute of Contemporary Art Boston",
+  "reps": [
+   "Institute of Contemporary Arts",
+   "ICA Boston",
+   "ICA London",
+   "Tate Britain",
+   "Institute of Contemporary Art, Philadelphia",
+   "Whitworth Art Gallery",
+   "Tate Gallery"
+  ],
+  "members": [
+   [
+    "institute of contemporary arts"
+   ],
+   [
+    "ica boston"
+   ],
+   [
+    "ica london",
+    "institute of contemporary arts ica london"
+   ],
+   [
+    "tate britain"
+   ],
+   [
+    "institute of contemporary art philadelphia",
+    "institute of contemporary arts ica philadelphia"
+   ],
+   [
+    "whitworth art gallery"
+   ],
+   [
+    "tate gallery"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false
+  },
+  "extracted": {
+   "Institute of Contemporary Arts (ICA), London": "Institute of Contemporary Arts (ICA), London",
+   "Institute of Contemporary Arts (ICA), Philadelphia": "Institute of Contemporary Arts (ICA), Philadelphia"
+  },
+  "judge_merges": [
+   [
+    "ICA London",
+    "Institute of Contemporary Arts (ICA), London"
+   ],
+   [
+    "Institute of Contemporary Art, Philadelphia",
+    "Institute of Contemporary Arts (ICA), Philadelphia"
+   ]
+  ]
+ },
+ "3756": {
+  "qid": "3756",
+  "question": "Who killed Major Disaster?",
+  "gold": " Superboy-Prime",
+  "reps": [
+   "Superboy-Prime",
+   "Deathstroke (Slade Wilson)",
+   "Prometheus"
+  ],
+  "members": [
+   [
+    "superboy-prime"
+   ],
+   [
+    "deathstroke",
+    "deathstroke slade wilson"
+   ],
+   [
+    "prometheus"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": true
+  },
+  "extracted": {
+   "Deathstroke (Slade Wilson) \u2014 in DC Comics' *Villains United*/*Infin": "Deathstroke (Slade Wilson)",
+   "Deathstroke (in the DC Comics \"Underworld Unleashed\"/\"Infinite Cris": "Deathstroke"
+  },
+  "judge_merges": [
+   [
+    "Deathstroke (Slade Wilson)",
+    "Deathstroke"
+   ]
+  ]
+ },
+ "3345": {
+  "qid": "3345",
+  "question": "What is the other name for Oont Kadal in Kashmir?",
+  "gold": "Camel Bridge",
+  "reps": [
+   "Camel Bridge",
+   "Fifth Bridge (Pancham Pul)",
+   "Fourth Bridge (Chaar Pull)",
+   "Fourth Bridge (Chautha Kadal)",
+   "Fourth Bridge (Zero Bridge)"
+  ],
+  "members": [
+   [
+    "camel bridge"
+   ],
+   [
+    "fifth bridge pancham pul"
+   ],
+   [
+    "fourth bridge",
+    "fourth bridge chaar pull"
+   ],
+   [
+    "fourth bridge chautha kadal"
+   ],
+   [
+    "fourth bridge zero bridge"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": true
+  },
+  "extracted": {
+   "Fifth Bridge (Pancham Pul)": "Fifth Bridge (Pancham Pul)",
+   "Fourth Bridge (Chaar Pull)": "Fourth Bridge (Chaar Pull)",
+   "Fourth Bridge (Chautha Kadal)": "Fourth Bridge (Chautha Kadal)",
+   "Fourth Bridge (Zero Bridge's neighbor, Oont Kadal is also known as": "Fourth Bridge",
+   "Fourth Bridge (Zero Bridge)": "Fourth Bridge (Zero Bridge)"
+  },
+  "judge_merges": [
+   [
+    "Fourth Bridge (Chaar Pull)",
+    "Fourth Bridge"
+   ]
+  ]
+ },
+ "3724": {
+  "qid": "3724",
+  "question": "What year did John Mylopoulos (1943), professor at the University of Toronto, receive his AAAI Fellow award?",
+  "gold": "1993",
+  "reps": [
+   "2013",
+   "2017",
+   "2019",
+   "2011",
+   "2016",
+   "2018",
+   "2009",
+   "2010",
+   "1993",
+   "2004"
+  ],
+  "members": [
+   [
+    "2013"
+   ],
+   [
+    "2017"
+   ],
+   [
+    "2019"
+   ],
+   [
+    "2011"
+   ],
+   [
+    "2016"
+   ],
+   [
+    "2018"
+   ],
+   [
+    "2009"
+   ],
+   [
+    "2010"
+   ],
+   [
+    "1993"
+   ],
+   [
+    "2004"
+   ]
+  ],
+  "correct": {
+   "8": true,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3714": {
+  "qid": "3714",
+  "question": "In how many first-class matches did Douglas Bennett, the South African cricketer, play from 1912 to 1924?",
+  "gold": "7",
+  "reps": [
+   "19",
+   "28",
+   "17",
+   "27",
+   "16",
+   "18",
+   "15",
+   "29",
+   "7",
+   "4",
+   "20"
+  ],
+  "members": [
+   [
+    "19"
+   ],
+   [
+    "28"
+   ],
+   [
+    "17"
+   ],
+   [
+    "27"
+   ],
+   [
+    "16"
+   ],
+   [
+    "18"
+   ],
+   [
+    "15"
+   ],
+   [
+    "29"
+   ],
+   [
+    "7"
+   ],
+   [
+    "4"
+   ],
+   [
+    "20"
+   ]
+  ],
+  "correct": {
+   "9": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3699": {
+  "qid": "3699",
+  "question": "What day, month, and year did Sara Watkins marry Todd Cooper?",
+  "gold": "August 16, 2008",
+  "reps": [
+   "October 18, 2008",
+   "October 10, 2015",
+   "October 23, 2009",
+   "October 10, 2009",
+   "October 3, 2009",
+   "October 17, 2009",
+   "October 3, 2015",
+   "October 17, 2015",
+   "October 18, 2009",
+   "October 20, 2012",
+   "October 26, 2019",
+   "September 14, 2019",
+   "October 12, 2013",
+   "August 4, 2012",
+   "October 6, 2012"
+  ],
+  "members": [
+   [
+    "october 18 2008"
+   ],
+   [
+    "october 10 2015"
+   ],
+   [
+    "october 23 2009"
+   ],
+   [
+    "october 10 2009"
+   ],
+   [
+    "october 3 2009"
+   ],
+   [
+    "october 17 2009"
+   ],
+   [
+    "october 3 2015"
+   ],
+   [
+    "october 17 2015"
+   ],
+   [
+    "october 18 2009"
+   ],
+   [
+    "october 20 2012"
+   ],
+   [
+    "october 26 2019"
+   ],
+   [
+    "september 14 2019"
+   ],
+   [
+    "october 12 2013"
+   ],
+   [
+    "august 4 2012"
+   ],
+   [
+    "october 6 2012"
+   ]
+  ],
+  "correct": {
+   "10": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3199": {
+  "qid": "3199",
+  "question": "To whom was A. Wallis Myers married?",
+  "gold": " Lilian Gentry",
+  "reps": [
+   "Lilian Gentry",
+   "Dorothea Douglass (Dorothea Lambert Chambers)",
+   "Ethel",
+   "Dorothy Myers",
+   "Dorothy Ethel Elwes"
+  ],
+  "members": [
+   [
+    "lilian gentry"
+   ],
+   [
+    "dorothea douglass dorothea lambert chambers"
+   ],
+   [
+    "ethel"
+   ],
+   [
+    "dorothy dolly wallis myers",
+    "dorothy myers"
+   ],
+   [
+    "dorothy ethel elwes"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": true
+  },
+  "extracted": {
+   "Dorothea Douglass (Dorothea Lambert Chambers)": "Dorothea Douglass (Dorothea Lambert Chambers)",
+   "Mary Ethel Walter Myers (n\u00e9e Hickson? unsure) \u2014 best guess: Ethel": "Ethel",
+   "Dorothy (Dolly) Wallis Myers": "Dorothy (Dolly) Wallis Myers"
+  },
+  "judge_merges": [
+   [
+    "Dorothy Myers",
+    "Dorothy (Dolly) Wallis Myers"
+   ]
+  ]
+ },
+ "3630": {
+  "qid": "3630",
+  "question": "In Morrowind, whose body can you find the book \"The Lusty Argonian Maid\" in Vivec city?",
+  "gold": "Crassius Curio",
+  "reps": [
+   "Crassius Curio",
+   "Lloros Sarano",
+   "Yagrum Bagam",
+   "Llaros Uvayn",
+   "Hlaalu Helseth",
+   "Yngling Half-Troll",
+   "Ygling",
+   "Drevlan",
+   "Hrundi",
+   "Skink-in-Tree's-Shade",
+   "Hides-His-Heart",
+   "Llerar Mandas",
+   "Hrisskar Flat-Foot",
+   "Llarasa Odran",
+   "(no answer)",
+   "a dead body (Telvanni/Dunmer commoner)",
+   "A dead Argonian (an Argonian corpse in the Foreign Quarter canalworks)",
+   "No one"
+  ],
+  "members": [
+   [
+    "crassius curio",
+    "crassius curio s"
+   ],
+   [
+    "lloros sarano"
+   ],
+   [
+    "yagrum bagam"
+   ],
+   [
+    "llaros uvayn"
+   ],
+   [
+    "hlaalu helseth"
+   ],
+   [
+    "yngling half-troll"
+   ],
+   [
+    "ygling"
+   ],
+   [
+    "drevlan"
+   ],
+   [
+    "hrundi"
+   ],
+   [
+    "skink-in-tree s-shade"
+   ],
+   [
+    "hides-his-heart"
+   ],
+   [
+    "llerar mandas"
+   ],
+   [
+    "hrisskar flat-foot"
+   ],
+   [
+    "llarasa odran"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "dead body telvanni dunmer commoner"
+   ],
+   [
+    "dead argonian argonian corpse in foreign quarter canalworks"
+   ],
+   [
+    "no one"
+   ]
+  ],
+  "correct": {
+   "14": false,
+   "0": true
+  },
+  "extracted": {
+   "A dead body (corpse) in the Foreign Quarter canalworks of Vivec \u2014 I believe it's": "(no answer)",
+   "A dead body (the corpse of a Dunmer named Sovor Trandel... no, actually it's in the": "(no answer)",
+   "Crassius Curio's... actually, a dead body (Telvanni/Dunmer commoner) in the": "a dead body (Telvanni/Dunmer commoner)",
+   "A dead Argonian (an Argonian corpse in the Foreign Quarter canalworks)": "A dead Argonian (an Argonian corpse in the Foreign Quarter canalworks)",
+   "Crassius Curio's... no \u2014 it is found on a dead body in the Vivec canton's canal (Hl": "(no answer)"
+  },
+  "judge_merges": [
+   [
+    "Crassius Curio",
+    "Crassius Curio's"
+   ]
+  ]
+ },
+ "347": {
+  "qid": "347",
+  "question": "What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",
+  "gold": "$155 million",
+  "reps": [
+   "$106.5 million",
+   "$41 million",
+   "$106,482,500",
+   "$41,605,000",
+   "$45,031,250",
+   "$40,725,000",
+   "$40,682,500",
+   "$41,087,500",
+   "$40.7 million",
+   "$5,200,000 (approx.)",
+   "$5,000",
+   "$13.9 million",
+   "$5.9 million",
+   "Approximately $1.5 million"
+  ],
+  "members": [
+   [
+    "106.5 million",
+    "106500000"
+   ],
+   [
+    "41 million",
+    "41000000"
+   ],
+   [
+    "106482500"
+   ],
+   [
+    "41605000"
+   ],
+   [
+    "45031250"
+   ],
+   [
+    "40725000"
+   ],
+   [
+    "40682500"
+   ],
+   [
+    "41087500"
+   ],
+   [
+    "40.7 million"
+   ],
+   [
+    "5.2 million",
+    "5200000 approx"
+   ],
+   [
+    "5000"
+   ],
+   [
+    "13.9 million"
+   ],
+   [
+    "5.9 million"
+   ],
+   [
+    "approximately 1.5 million"
+   ]
+  ],
+  "correct": {
+   "9": false,
+   "0": false
+  },
+  "extracted": {
+   "$5,200,000 (approx.)": "$5,200,000 (approx.)",
+   "$5,000 (approximately; a Picasso work sold at auction on that date)": "$5,000"
+  },
+  "judge_merges": []
+ }
+}

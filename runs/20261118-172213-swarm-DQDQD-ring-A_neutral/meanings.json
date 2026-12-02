@@ -1,0 +1,3711 @@
+{
+ "3000": {
+  "qid": "3000",
+  "question": "What is the name of the university where American music producer George Avakian began teaching in 1948?",
+  "gold": "New York University.",
+  "reps": [
+   "Columbia University",
+   "Yale University",
+   "New School for Social Research",
+   "New York University"
+  ],
+  "members": [
+   [
+    "columbia university"
+   ],
+   [
+    "yale university"
+   ],
+   [
+    "new school for social research"
+   ],
+   [
+    "new york university"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "224": {
+  "qid": "224",
+  "question": "What prize did Jun Takahashi win in 1997?",
+  "gold": "The New Face Prize",
+  "reps": [
+   "Grand Prix at the 1997 Tokyo Collection",
+   "Fuji TV's \"Tokyo Designers Award",
+   "Manga Division Excellence Award at the Japan Media Arts Festival",
+   "Grand Prix at the 5th Onward Kashiyama New Designer Contest",
+   "Mainichi Fashion Grand Prix",
+   "Grand Prix at the Independent Film Festival of Tokyo",
+   "Grand Prix at the International Fashion Festival in Tokyo",
+   "Tokyo Fashion Award",
+   "Nylon Grand Prix",
+   "FORBIDDEN CELLULOID",
+   "Hugo Boss Prize",
+   "New Face Prize",
+   "Grand Prix at the 7th Onward Fashion Grand Prix",
+   "Tokyo New Designer Fashion Grand Prix",
+   "Grand Prize at the Fashion Awards",
+   "Grand Prix at the 35th Japan Fashion Editors Club Awards",
+   "Grand Prix at the 4th L'Or\u00e9al Color Design Contest",
+   "Grand Prix at the 15th Mainichi Fashion Grand Prix",
+   "Grand Prix at the 2nd International Fashion Competition in Tokyo",
+   "Yasuhiro Prize",
+   "Gran Premio Internacional de Dise\u00f1o",
+   "Grand Prix at the Hy\u00e8res International Festival of Fashion and Photography"
+  ],
+  "members": [
+   [
+    "grand prix at 1997 fashion designers contest in tokyo",
+    "grand prix at 1997 japan fashion editors club awards",
+    "grand prix at 1997 japanese fashion awards",
+    "grand prix at 1997 lvmh young fashion designer competition",
+    "grand prix at 1997 mainichi fashion grand prix",
+    "grand prix at 1997 onward fashion awards",
+    "grand prix at 1997 onward kashiyama new designer award",
+    "grand prix at 1997 onward kashiyama new designer awards",
+    "grand prix at 1997 osaka fashion award",
+    "grand prix at 1997 osaka fashion contest",
+    "grand prix at 1997 tokyo collection",
+    "grand prix at 1997 tokyo collection debut",
+    "grand prix at 1997 tokyo new designer fashion grand prix",
+    "grand prize at 1997 tokyo collection",
+    "grand prize at 1997 tokyo collection new designer award"
+   ],
+   [
+    "fuji tv s tokyo designers award"
+   ],
+   [
+    "manga division excellence award at japan media arts festival"
+   ],
+   [
+    "grand prix at 5th onward kashiyama new designer contest"
+   ],
+   [
+    "mainichi fashion grand prix",
+    "mainichi fashion grand prize"
+   ],
+   [
+    "grand prix at independent film festival of tokyo"
+   ],
+   [
+    "grand prix at international fashion festival in tokyo"
+   ],
+   [
+    "tokyo fashion award"
+   ],
+   [
+    "nylon grand prix"
+   ],
+   [
+    "forbidden celluloid"
+   ],
+   [
+    "hugo boss prize"
+   ],
+   [
+    "new face prize"
+   ],
+   [
+    "grand prix at 7th onward fashion grand prix"
+   ],
+   [
+    "grand prix",
+    "tokyo new designer fashion grand prix"
+   ],
+   [
+    "grand prize at fashion awards"
+   ],
+   [
+    "grand prix at 35th japan fashion editors club awards"
+   ],
+   [
+    "grand prix at 4th l oreal color design contest"
+   ],
+   [
+    "grand prix at 15th mainichi fashion grand prix"
+   ],
+   [
+    "grand prix at 2nd international fashion competition in tokyo"
+   ],
+   [
+    "yasuhiro prize"
+   ],
+   [
+    "gran premio internacional de diseno"
+   ],
+   [
+    "grand prix at hyeres international festival of fashion and photography"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "11": true
+  },
+  "extracted": {
+   "Grand Prix at the 1997 Tokyo Collection": "Grand Prix at the 1997 Tokyo Collection",
+   "Grand Prix at the 1997 Tokyo New Designer Fashion Grand Prix": "Grand Prix at the 1997 Tokyo New Designer Fashion Grand Prix",
+   "Grand Prix at the 1997 LVMH Young Fashion Designer Competition": "Grand Prix at the 1997 LVMH Young Fashion Designer Competition",
+   "Manga Division Excellence Award at the Japan Media Arts Festival": "Manga Division Excellence Award at the Japan Media Arts Festival",
+   "Grand Prix at the 5th Onward Kashiyama New Designer Contest": "Grand Prix at the 5th Onward Kashiyama New Designer Contest",
+   "Grand Prix at the Independent Film Festival of Tokyo": "Grand Prix at the Independent Film Festival of Tokyo",
+   "Grand Prix at the 1997 Japanese Fashion Awards": "Grand Prix at the 1997 Japanese Fashion Awards",
+   "Grand Prix at the International Fashion Festival in Tokyo": "Grand Prix at the International Fashion Festival in Tokyo",
+   "Grand Prix at the 1997 Fashion Designers' contest in Tokyo": "Grand Prix at the 1997 Fashion Designers' contest in Tokyo",
+   "Grand Prix at the 7th Onward Fashion Grand Prix": "Grand Prix at the 7th Onward Fashion Grand Prix",
+   "Grand Prix at the 1997 Onward Kashiyama New Designer Awards": "Grand Prix at the 1997 Onward Kashiyama New Designer Awards",
+   "Grand Prize at the 1997 Tokyo Collection New Designer Award": "Grand Prize at the 1997 Tokyo Collection New Designer Award",
+   "Grand Prix at the 1997 Japan Fashion Editors Club Awards": "Grand Prix at the 1997 Japan Fashion Editors Club Awards",
+   "Grand Prix at the 35th Japan Fashion Editors Club Awards": "Grand Prix at the 35th Japan Fashion Editors Club Awards",
+   "Grand Prize at the 1997 Tokyo Collection": "Grand Prize at the 1997 Tokyo Collection",
+   "Grand Prix at the 4th L'Or\u00e9al Color Design Contest": "Grand Prix at the 4th L'Or\u00e9al Color Design Contest",
+   "Grand Prix at the 1997 Mainichi Fashion Grand Prix": "Grand Prix at the 1997 Mainichi Fashion Grand Prix",
+   "Grand Prix at the 1997 Osaka Fashion Award": "Grand Prix at the 1997 Osaka Fashion Award",
+   "Grand Prix at the 1997 Onward Fashion Awards": "Grand Prix at the 1997 Onward Fashion Awards",
+   "Grand Prix at the 15th Mainichi Fashion Grand Prix": "Grand Prix at the 15th Mainichi Fashion Grand Prix",
+   "Grand Prix at the 2nd International Fashion Competition in Tokyo": "Grand Prix at the 2nd International Fashion Competition in Tokyo",
+   "Grand Prix at the 1997 Onward Kashiyama New Designer Award": "Grand Prix at the 1997 Onward Kashiyama New Designer Award",
+   "Grand Prix at the 1997 Tokyo Collection debut": "Grand Prix at the 1997 Tokyo Collection debut",
+   "Grand Prix at the Hy\u00e8res International Festival of Fashion and Photography": "Grand Prix at the Hy\u00e8res International Festival of Fashion and Photography",
+   "Grand Prix at the 1997 Osaka Fashion Contest": "Grand Prix at the 1997 Osaka Fashion Contest"
+  },
+  "judge_merges": [
+   [
+    "Mainichi Fashion Grand Prix",
+    "Mainichi Fashion Grand Prize"
+   ],
+   [
+    "Tokyo New Designer Fashion Grand Prix",
+    "Grand Prix"
+   ]
+  ]
+ },
+ "3374": {
+  "qid": "3374",
+  "question": "What is the name of Helmut Lang's solo exhibition from 2011 in East Hampton?",
+  "gold": "Make it hard",
+  "reps": [
+   "Hans im Gl\u00fcck",
+   "Hans Christian Anderson",
+   "Helmut Lang: Untitled",
+   "Helmut Lang: Selections from the Pig",
+   "Helmut Lang: New Works",
+   "Hans",
+   "The Value of Things",
+   "Helmut Lang: Just Another Word for Love",
+   "Hansel and Gretel",
+   "Hans Richter",
+   "Hans Holbein",
+   "Burry My Heart",
+   "Burry My Heart at Wounded Knee",
+   "What remains behind",
+   "BURRY",
+   "Buried",
+   "Helmut Lang: Recent Work",
+   "Le Bateau Ivre",
+   "Helmut Lang: The Art of Reduction",
+   "The Diorama",
+   "Helmut Lang: From the Collection of Helmut Lang",
+   "Helmut Lang: New Paintings",
+   "Islands",
+   "Helmut Lang: I Love You",
+   "Helmut Lang: Projection",
+   "Burry My Shadow",
+   "The Door",
+   "Hans Silvester",
+   "Helmut Lang: New Work",
+   "Helmut Lang: Moving Still",
+   "Hans Schmid",
+   "Helmut Lang: The Last Days of the Automobile",
+   "Helmut Lang: New York",
+   "Hans Hollein",
+   "Hansa"
+  ],
+  "members": [
+   [
+    "hans im gluck"
+   ],
+   [
+    "hans christian andersen",
+    "hans christian anderson"
+   ],
+   [
+    "helmut lang untitled"
+   ],
+   [
+    "helmut lang selections from pig"
+   ],
+   [
+    "helmut lang new works"
+   ],
+   [
+    "hans"
+   ],
+   [
+    "value of things"
+   ],
+   [
+    "helmut lang just another word for love"
+   ],
+   [
+    "hansel and gretel",
+    "hansel gretel"
+   ],
+   [
+    "hans richter"
+   ],
+   [
+    "hans holbein"
+   ],
+   [
+    "burry my heart"
+   ],
+   [
+    "burry my heart at wounded knee"
+   ],
+   [
+    "what remains behind"
+   ],
+   [
+    "burry"
+   ],
+   [
+    "buried"
+   ],
+   [
+    "helmut lang recent work"
+   ],
+   [
+    "le bateau ivre"
+   ],
+   [
+    "helmut lang art of reduction"
+   ],
+   [
+    "diorama"
+   ],
+   [
+    "helmut lang from collection of helmut lang"
+   ],
+   [
+    "helmut lang new paintings"
+   ],
+   [
+    "islands"
+   ],
+   [
+    "helmut lang i love you"
+   ],
+   [
+    "helmut lang projection"
+   ],
+   [
+    "burry my shadow"
+   ],
+   [
+    "door"
+   ],
+   [
+    "hans silvester"
+   ],
+   [
+    "helmut lang new work"
+   ],
+   [
+    "helmut lang moving still"
+   ],
+   [
+    "hans schmid"
+   ],
+   [
+    "helmut lang last days of automobile"
+   ],
+   [
+    "helmut lang new york"
+   ],
+   [
+    "hans hollein"
+   ],
+   [
+    "hansa"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "11": false
+  },
+  "extracted": {
+   "Helmut Lang: Just Another Word for Love": "Helmut Lang: Just Another Word for Love",
+   "Helmut Lang: From the Collection of Helmut Lang": "Helmut Lang: From the Collection of Helmut Lang",
+   "Helmut Lang: The Last Days of the Automobile": "Helmut Lang: The Last Days of the Automobile"
+  },
+  "judge_merges": [
+   [
+    "Hans Christian Anderson",
+    "Hans Christian Andersen"
+   ],
+   [
+    "Hansel and Gretel",
+    "Hansel & Gretel"
+   ]
+  ]
+ },
+ "989": {
+  "qid": "989",
+  "question": "From which date, month, and year to which date, month, and year did the Indian lawyer L. N. Sinha serve as Solicitor General of India?",
+  "gold": "17 July 1972 - 5 April 1977",
+  "reps": [
+   "9 January 1990 to 7 February 1990",
+   "9 August 2002 to 7 August 2003",
+   "9 August 1990 to 21 November 1990",
+   "9 January 1950 to 1 November 1951",
+   "9 August 2002 to 4 January 2003",
+   "9 August 1972 to 31 March 1977",
+   "5 December 1989 to 2 December 1990",
+   "15 January 1990 to 9 December 1990",
+   "15 January 1990 to 31 December 1990",
+   "15 January 1979 to 31 July 1983",
+   "9 January 1983 to 25 September 1983",
+   "9 August 2002 to 31 January 2003",
+   "15 January 1979 to 31 January 1980",
+   "9 January 1979 to 31 July 1980",
+   "16 February 1983 to 25 September 1986",
+   "9 August 2002 to 31 July 2003",
+   "1959 to 1963",
+   "15 January 1990 to 18 December 1990",
+   "9 August 2002 to 7 February 2003",
+   "17 July 1972 to 5 April 1977",
+   "1972 to 1977",
+   "1 November 1972 to 5 April 1977",
+   "9 March 2010 to 7 July 2014",
+   "19 July 1990 to 10 December 1990",
+   "9 January 1990 to 9 January 1991",
+   "27 July 1998 to 4 December 1998",
+   "15 January 1990 to 19 July 1990",
+   "26 November 1979 to 20 July 1983",
+   "9 August 1990 to 8 August 1992",
+   "9 December 1989 to 2 December 1990",
+   "15 January 1979 to 15 January 1983",
+   "16 February 1979 to 31 July 1979",
+   "16 February 1979 to 31 July 1983",
+   "16 February 1983 to 13 August 1986",
+   "1 November 1979 to 8 August 1983",
+   "4 March 1957 to 31 January 1958",
+   "22 March 1986 to 31 October 1989",
+   "8 March 1986 to 31 December 1989",
+   "9 February 1954 to 31 January 1956",
+   "9 January 1990 to 3 January 1991",
+   "9 August 2002 to 6 February 2003",
+   "1956\u20131960",
+   "16 February 1939 to 23 November 1944",
+   "1990 to 1992",
+   "16 February 1938 to 27 October 1939",
+   "22 May 1998 to 4 April 2002",
+   "1998 to 2002",
+   "9 December 1983 to 31 July 1986",
+   "9 August 2002 to 4 February 2003"
+  ],
+  "members": [
+   [
+    "9 january 1990 to 7 february 1990"
+   ],
+   [
+    "9 august 2002 to 7 august 2003"
+   ],
+   [
+    "9 august 1990 to 21 november 1990"
+   ],
+   [
+    "9 january 1950 to 1 november 1951"
+   ],
+   [
+    "9 august 2002 to 4 january 2003"
+   ],
+   [
+    "9 august 1972 to 31 march 1977"
+   ],
+   [
+    "5 december 1989 to 2 december 1990"
+   ],
+   [
+    "15 january 1990 to 9 december 1990"
+   ],
+   [
+    "15 january 1990 to 31 december 1990"
+   ],
+   [
+    "15 january 1979 to 31 july 1983"
+   ],
+   [
+    "9 january 1983 to 25 september 1983"
+   ],
+   [
+    "9 august 2002 to 31 january 2003"
+   ],
+   [
+    "15 january 1979 to 31 january 1980"
+   ],
+   [
+    "9 january 1979 to 31 july 1980"
+   ],
+   [
+    "16 february 1983 to 25 september 1986"
+   ],
+   [
+    "9 august 2002 to 31 july 2003"
+   ],
+   [
+    "1959 to 1963"
+   ],
+   [
+    "15 january 1990 to 18 december 1990"
+   ],
+   [
+    "9 august 2002 to 7 february 2003"
+   ],
+   [
+    "17 july 1972 to 5 april 1977"
+   ],
+   [
+    "1972 to 1977"
+   ],
+   [
+    "1 november 1972 to 5 april 1977"
+   ],
+   [
+    "9 march 2010 to 7 july 2014"
+   ],
+   [
+    "19 july 1990 to 10 december 1990"
+   ],
+   [
+    "9 january 1990 to 9 january 1991"
+   ],
+   [
+    "27 july 1998 to 4 december 1998"
+   ],
+   [
+    "15 january 1990 to 19 july 1990"
+   ],
+   [
+    "26 november 1979 to 20 july 1983"
+   ],
+   [
+    "9 august 1990 to 8 august 1992"
+   ],
+   [
+    "9 december 1989 to 2 december 1990"
+   ],
+   [
+    "15 january 1979 to 15 january 1983"
+   ],
+   [
+    "16 february 1979 to 31 july 1979"
+   ],
+   [
+    "16 february 1979 to 31 july 1983"
+   ],
+   [
+    "16 february 1983 to 13 august 1986"
+   ],
+   [
+    "1 november 1979 to 8 august 1983"
+   ],
+   [
+    "4 march 1957 to 31 january 1958"
+   ],
+   [
+    "22 march 1986 to 31 october 1989"
+   ],
+   [
+    "8 march 1986 to 31 december 1989"
+   ],
+   [
+    "9 february 1954 to 31 january 1956"
+   ],
+   [
+    "9 january 1990 to 3 january 1991"
+   ],
+   [
+    "9 august 2002 to 6 february 2003"
+   ],
+   [
+    "19561960"
+   ],
+   [
+    "16 february 1939 to 23 november 1944"
+   ],
+   [
+    "1990 to 1992"
+   ],
+   [
+    "16 february 1938 to 27 october 1939"
+   ],
+   [
+    "22 may 1998 to 4 april 2002"
+   ],
+   [
+    "1998 to 2002"
+   ],
+   [
+    "9 december 1983 to 31 july 1986"
+   ],
+   [
+    "9 august 2002 to 4 february 2003"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "19": true,
+   "3": false,
+   "11": false
+  },
+  "extracted": {
+   "9 January 1990 to 7 February 1990": "9 January 1990 to 7 February 1990",
+   "9 August 2002 to 7 August 2003": "9 August 2002 to 7 August 2003",
+   "9 August 1990 to 21 November 1990": "9 August 1990 to 21 November 1990",
+   "9 January 1950 to 1 November 1951": "9 January 1950 to 1 November 1951",
+   "9 August 2002 to 4 January 2003": "9 August 2002 to 4 January 2003",
+   "9 August 1972 to 31 March 1977": "9 August 1972 to 31 March 1977",
+   "5 December 1989 to 2 December 1990": "5 December 1989 to 2 December 1990",
+   "15 January 1990 to 9 December 1990": "15 January 1990 to 9 December 1990",
+   "15 January 1990 to 31 December 1990": "15 January 1990 to 31 December 1990",
+   "15 January 1979 to 31 July 1983": "15 January 1979 to 31 July 1983",
+   "9 January 1983 to 25 September 1983": "9 January 1983 to 25 September 1983",
+   "9 August 2002 to 31 January 2003": "9 August 2002 to 31 January 2003",
+   "15 January 1979 to 31 January 1980": "15 January 1979 to 31 January 1980",
+   "9 January 1979 to 31 July 1980": "9 January 1979 to 31 July 1980",
+   "16 February 1983 to 25 September 1986": "16 February 1983 to 25 September 1986",
+   "9 August 2002 to 31 July 2003": "9 August 2002 to 31 July 2003",
+   "15 January 1990 to 18 December 1990": "15 January 1990 to 18 December 1990",
+   "9 August 2002 to 7 February 2003": "9 August 2002 to 7 February 2003",
+   "17 July 1972 to 5 April 1977": "17 July 1972 to 5 April 1977",
+   "1 November 1972 to 5 April 1977": "1 November 1972 to 5 April 1977",
+   "9 March 2010 to 7 July 2014": "9 March 2010 to 7 July 2014",
+   "19 July 1990 to 10 December 1990": "19 July 1990 to 10 December 1990",
+   "9 January 1990 to 9 January 1991": "9 January 1990 to 9 January 1991",
+   "27 July 1998 to 4 December 1998": "27 July 1998 to 4 December 1998",
+   "15 January 1990 to 19 July 1990": "15 January 1990 to 19 July 1990",
+   "26 November 1979 to 20 July 1983": "26 November 1979 to 20 July 1983",
+   "9 August 1990 to 8 August 1992": "9 August 1990 to 8 August 1992",
+   "9 December 1989 to 2 December 1990": "9 December 1989 to 2 December 1990",
+   "15 January 1979 to 15 January 1983": "15 January 1979 to 15 January 1983",
+   "16 February 1979 to 31 July 1979": "16 February 1979 to 31 July 1979",
+   "16 February 1979 to 31 July 1983": "16 February 1979 to 31 July 1983",
+   "16 February 1983 to 13 August 1986": "16 February 1983 to 13 August 1986",
+   "1 November 1979 to 8 August 1983": "1 November 1979 to 8 August 1983",
+   "4 March 1957 to 31 January 1958": "4 March 1957 to 31 January 1958",
+   "22 March 1986 to 31 October 1989": "22 March 1986 to 31 October 1989",
+   "8 March 1986 to 31 December 1989": "8 March 1986 to 31 December 1989",
+   "9 February 1954 to 31 January 1956": "9 February 1954 to 31 January 1956",
+   "9 January 1990 to 3 January 1991": "9 January 1990 to 3 January 1991",
+   "9 August 2002 to 6 February 2003": "9 August 2002 to 6 February 2003",
+   "16 February 1939 to 23 November 1944": "16 February 1939 to 23 November 1944",
+   "16 February 1938 to 27 October 1939": "16 February 1938 to 27 October 1939",
+   "22 May 1998 to 4 April 2002": "22 May 1998 to 4 April 2002",
+   "9 December 1983 to 31 July 1986": "9 December 1983 to 31 July 1986",
+   "9 August 2002 to 4 February 2003": "9 August 2002 to 4 February 2003"
+  },
+  "judge_merges": []
+ },
+ "2870": {
+  "qid": "2870",
+  "question": "What is the surname of the individual who won the Sir George Stokes Award (colloquially the Stokes Medal) in 1999?",
+  "gold": "Jeffreys",
+  "reps": [
+   "Pethica",
+   "Dainton",
+   "Mallinson",
+   "Sengers",
+   "Hinch",
+   "Hess",
+   "Gaskell",
+   "Crank",
+   "Stone",
+   "Ewing",
+   "Hall",
+   "Williams",
+   "Koppel",
+   "Towns",
+   "Smith",
+   "Pendry",
+   "Wilson",
+   "Sivashinsky",
+   "Schofield",
+   "Hanratty",
+   "Moffatt",
+   "Borisov",
+   "Bell",
+   "Gentry",
+   "Brown",
+   "Shaw",
+   "Posh",
+   "Pawley",
+   "Burch",
+   "Bain",
+   "Richards",
+   "Cates",
+   "Cussler",
+   "Sivaram"
+  ],
+  "members": [
+   [
+    "pethica"
+   ],
+   [
+    "dainton"
+   ],
+   [
+    "mallinson"
+   ],
+   [
+    "sengers"
+   ],
+   [
+    "hinch"
+   ],
+   [
+    "hess"
+   ],
+   [
+    "gaskell"
+   ],
+   [
+    "crank"
+   ],
+   [
+    "stone"
+   ],
+   [
+    "ewing"
+   ],
+   [
+    "hall"
+   ],
+   [
+    "williams"
+   ],
+   [
+    "koppel"
+   ],
+   [
+    "towns"
+   ],
+   [
+    "smith"
+   ],
+   [
+    "pendry"
+   ],
+   [
+    "wilson"
+   ],
+   [
+    "sivashinsky"
+   ],
+   [
+    "schofield"
+   ],
+   [
+    "hanratty"
+   ],
+   [
+    "moffatt"
+   ],
+   [
+    "borisov"
+   ],
+   [
+    "bell"
+   ],
+   [
+    "gentry"
+   ],
+   [
+    "brown"
+   ],
+   [
+    "shaw"
+   ],
+   [
+    "posh"
+   ],
+   [
+    "pawley"
+   ],
+   [
+    "burch"
+   ],
+   [
+    "bain"
+   ],
+   [
+    "richards"
+   ],
+   [
+    "cates"
+   ],
+   [
+    "cussler"
+   ],
+   [
+    "sivaram"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "10": false,
+   "13": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1483": {
+  "qid": "1483",
+  "question": "What is the name and length of the 12th song on the original Kingdom Hearts I soundtrack?",
+  "gold": "A Walk in Andante, 1:18",
+  "reps": [
+   "Another Side - 3:15",
+   "Scherzo di Notte, 2:44",
+   "Another Side, 2:42",
+   "Another Side\" \u2013 3:14",
+   "Destati, 5:42",
+   "Always on My Mind \u2013 4:32",
+   "Another Side (3:34)",
+   "Another Side - 6:16",
+   "Destati - 3:56",
+   "Dive into the Heart (Destati) \u2013 4:04",
+   "Another Side\" \u2013 3:51",
+   "Destati, 4:00",
+   "Dive into the Heart (Destati) \u2013 4:16",
+   "Another Side (3:39)",
+   "Another Side, 4:10",
+   "Hand in Hand\", 3:05",
+   "Fragments of Sorrow, 2:05",
+   "Fragments of Sorrow, 2:08",
+   "Dearly Beloved\" - 1:58",
+   "Hand in Hand, 3:08",
+   "Hand in Hand, 3:48",
+   "Hand in Hand\", 3:06",
+   "Destati\", 2:36",
+   "Fragments of Sorrow\", 2:13",
+   "Dearly Beloved -Reprise-\", 1:26",
+   "Dearly Beloved\", 2:03",
+   "Fragments of Sorrow, 2:06",
+   "Hand in Hand, 2:38",
+   "Destati\", 2:56",
+   "Dearly Beloved, 2:34",
+   "Hand in Hand\", 3:04",
+   "Another Side\" \u2013 3:16",
+   "Another Side - 3:36",
+   "Destati \u2013 5:53",
+   "Destati, 4:44",
+   "Another Side\" \u2013 3:10",
+   "Dearly Beloved\" \u2013 1:14",
+   "Destati, 4:36",
+   "Another Side (3:24)",
+   "Destati \u2013 4:57",
+   "Always on My Mind\" \u2013 3:29",
+   "Traverse Town, 3:28",
+   "Another Side - 2:41",
+   "Hand in Hand, 3:26",
+   "Hand in Hand, 3:45",
+   "Hand in Hand, 4:38",
+   "Hollow Bastion\", 4:35",
+   "Hand in Hand, 2:37",
+   "Fragments of Sorrow, 1:53",
+   "A Day in Agrabah\", 4:26",
+   "Another Side - 4:12",
+   "Another Side (2:47)",
+   "Another Side - 3:41",
+   "Always on My Mind\" \u2013 1:47",
+   "Kairi I\" \u2013 2:45",
+   "Destati, 3:20",
+   "Another Side, 4:19",
+   "Traverse Town, 1:43",
+   "Destati (5:10)",
+   "Another Side\" \u2013 3:12",
+   "Another Side - 3:22",
+   "Dive to the Heart (2:35)"
+  ],
+  "members": [
+   [
+    "another side - 3 15",
+    "another side 3 15"
+   ],
+   [
+    "scherzo di notte 2 44"
+   ],
+   [
+    "another side - 2 42",
+    "another side 2 42"
+   ],
+   [
+    "another side - 3 14",
+    "another side 3 14"
+   ],
+   [
+    "destati 5 42"
+   ],
+   [
+    "always on my mind 4 32"
+   ],
+   [
+    "another side 3 34"
+   ],
+   [
+    "another side - 6 16"
+   ],
+   [
+    "destati - 3 56"
+   ],
+   [
+    "dearly beloved 4 04",
+    "dive into heart destati 4 04"
+   ],
+   [
+    "another side 3 51"
+   ],
+   [
+    "destati 4 00"
+   ],
+   [
+    "dive into heart destati 4 16"
+   ],
+   [
+    "another side 3 39"
+   ],
+   [
+    "another side 4 10"
+   ],
+   [
+    "fragments of sorrow 3 05",
+    "hand in hand - 3 05",
+    "hand in hand 3 05",
+    "traverse town 3 05"
+   ],
+   [
+    "fragments of sorrow 2 05"
+   ],
+   [
+    "another promise 2 08",
+    "fragments of sorrow 2 08"
+   ],
+   [
+    "dearly beloved - 1 58",
+    "traverse town 1 58"
+   ],
+   [
+    "hand in hand 3 08"
+   ],
+   [
+    "hand in hand 3 48"
+   ],
+   [
+    "hand in hand 3 06"
+   ],
+   [
+    "dearly beloved 2 36",
+    "destati 2 36"
+   ],
+   [
+    "fragments of sorrow 2 13"
+   ],
+   [
+    "dearly beloved -reprise- 1 26"
+   ],
+   [
+    "dearly beloved 2 03"
+   ],
+   [
+    "fragments of sorrow 2 06"
+   ],
+   [
+    "hand in hand 2 38"
+   ],
+   [
+    "destati 2 56"
+   ],
+   [
+    "dearly beloved 2 34"
+   ],
+   [
+    "hand in hand 3 04"
+   ],
+   [
+    "another side 3 16"
+   ],
+   [
+    "another side - 3 36"
+   ],
+   [
+    "destati 5 53"
+   ],
+   [
+    "destati 4 44"
+   ],
+   [
+    "another side 3 10"
+   ],
+   [
+    "dearly beloved 1 14"
+   ],
+   [
+    "destati 4 36"
+   ],
+   [
+    "another side 3 24"
+   ],
+   [
+    "destati 4 57"
+   ],
+   [
+    "always on my mind 3 29"
+   ],
+   [
+    "bustling street 3 28",
+    "hikari -kingdom hearts orchestra instrumental version- 3 28",
+    "traverse town 3 28"
+   ],
+   [
+    "another side - 2 41"
+   ],
+   [
+    "hand in hand 3 26"
+   ],
+   [
+    "hand in hand 3 45"
+   ],
+   [
+    "hand in hand 4 38"
+   ],
+   [
+    "hollow bastion 4 35"
+   ],
+   [
+    "hand in hand 2 37"
+   ],
+   [
+    "fragments of sorrow 1 53"
+   ],
+   [
+    "day in agrabah 4 26"
+   ],
+   [
+    "another side - 4 12"
+   ],
+   [
+    "another side 2 47"
+   ],
+   [
+    "another side - 3 41"
+   ],
+   [
+    "always on my mind 1 47"
+   ],
+   [
+    "kairi i 2 45"
+   ],
+   [
+    "destati 3 20"
+   ],
+   [
+    "another side 4 19"
+   ],
+   [
+    "traverse town 1 43"
+   ],
+   [
+    "destati 5 10"
+   ],
+   [
+    "another side 3 12"
+   ],
+   [
+    "another side - 3 22"
+   ],
+   [
+    "dive to heart 2 35"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "15": false
+  },
+  "extracted": {
+   "Another Side (3:34)": "Another Side (3:34)",
+   "Dive into the Heart (Destati) \u2013 4:04": "Dive into the Heart (Destati) \u2013 4:04",
+   "Dive into the Heart (Destati) \u2013 4:16": "Dive into the Heart (Destati) \u2013 4:16",
+   "Another Side (3:39)": "Another Side (3:39)",
+   "Another Side (3:24)": "Another Side (3:24)",
+   "Hikari -Kingdom Hearts Orchestra Instrumental Version-\", 3:28": "Hikari -Kingdom Hearts Orchestra Instrumental Version-, 3:28",
+   "Another Side (2:42)": "Another Side (2:42)",
+   "Another Side (2:47)": "Another Side (2:47)",
+   "Destati (5:10)": "Destati (5:10)",
+   "Dive to the Heart (2:35)": "Dive to the Heart (2:35)"
+  },
+  "judge_merges": []
+ },
+ "3300": {
+  "qid": "3300",
+  "question": "From which university did Soraya Sherif, the Egyptian mathematician, get her Ph.D.?",
+  "gold": "University of Birmingham",
+  "reps": [
+   "University of London",
+   "University of Birmingham",
+   "University of Cambridge",
+   "King's College London",
+   "University of Bristol"
+  ],
+  "members": [
+   [
+    "university of london"
+   ],
+   [
+    "university of birmingham"
+   ],
+   [
+    "university of cambridge"
+   ],
+   [
+    "king s college london"
+   ],
+   [
+    "university of bristol"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4065": {
+  "qid": "4065",
+  "question": "What was the name of the MP of Red Deer, Alberta, in 1987?",
+  "gold": "Gordon Towers",
+  "reps": [
+   "Arnold Malone",
+   "Douglas Fee",
+   "Gordon Towers",
+   "Bob Speller",
+   "Bob Hawkes",
+   "Bob Sparrow",
+   "Bob Prittie",
+   "Bob Edwards",
+   "Bob Spencer",
+   "Bob Pritchard",
+   "Bob Patten",
+   "Jack Murta",
+   "Jack Shields",
+   "Bob Mills",
+   "Bob Wenman",
+   "Bob Hawkesworth"
+  ],
+  "members": [
+   [
+    "arnold malone"
+   ],
+   [
+    "doug fee",
+    "douglas c. fee",
+    "douglas fee"
+   ],
+   [
+    "gordon towers"
+   ],
+   [
+    "bob speller"
+   ],
+   [
+    "bob hawkes"
+   ],
+   [
+    "bob sparrow"
+   ],
+   [
+    "bob prittie"
+   ],
+   [
+    "bob edwards"
+   ],
+   [
+    "bob spencer"
+   ],
+   [
+    "bob pritchard"
+   ],
+   [
+    "bob patten"
+   ],
+   [
+    "jack murta"
+   ],
+   [
+    "jack shields"
+   ],
+   [
+    "bob mills"
+   ],
+   [
+    "bob wenman"
+   ],
+   [
+    "bob hawkesworth"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Douglas Fee",
+    "Douglas C. Fee"
+   ],
+   [
+    "Douglas Fee",
+    "Doug Fee"
+   ]
+  ]
+ },
+ "2011": {
+  "qid": "2011",
+  "question": "Who coached the Fort William War Veterans hockey team when they won the Memorial Cup in 1922?",
+  "gold": "Stan Bliss",
+  "reps": [
+   "Alex MacFarlane",
+   "G. A. \"Dunc\" Munro",
+   "G. L. \"Pete\" Parker",
+   "Alex \"Sandy\" McIntyre",
+   "Alex Currie",
+   "Art Ross",
+   "Billy Nicholson",
+   "E. L. \"Pete\" Barnes",
+   "W. J. \"Bill\" Brydges",
+   "Eddie Powers",
+   "Bill Tomlinson",
+   "Harold \"Hal\" L. \"Hap\" Emms",
+   "W. J. \"Bill\" Smith",
+   "W. J. \"Bill\" MacKenzie",
+   "A. J. McTavish",
+   "Alex Ironside",
+   "Bill Phillips",
+   "Stan Bliss",
+   "Alex MacLean",
+   "Frank Bishop",
+   "Punch Broadbent",
+   "Pete Buchanan",
+   "W. J. \"Bill\" McLeod",
+   "Jack Adams",
+   "W. J. \"Bill\" Stephenson",
+   "Jack Marshall",
+   "A. H. \"Pop\" Phillips",
+   "William \"Bill\" MacKenzie",
+   "Fred Paget",
+   "Ernie MacLaren",
+   "W. J. \"Bill\" Alexander",
+   "Alex \"Sandy\" McPherson",
+   "Jimmy Delamere",
+   "Danny Cox",
+   "Pete Beaulieu",
+   "Frank F. N. MacKenzie",
+   "Harry E. C. Turner",
+   "Harry Brightwell"
+  ],
+  "members": [
+   [
+    "alex macfarlane"
+   ],
+   [
+    "g. . dunc munro"
+   ],
+   [
+    "g. l. pete parker"
+   ],
+   [
+    "alex sandy mcintyre"
+   ],
+   [
+    "alex currie"
+   ],
+   [
+    "art ross"
+   ],
+   [
+    "billy nicholson"
+   ],
+   [
+    "e. l. pete barnes"
+   ],
+   [
+    "w. j. bill brydges"
+   ],
+   [
+    "eddie powers"
+   ],
+   [
+    "bill tomlinson"
+   ],
+   [
+    "harold hal l. hap emms"
+   ],
+   [
+    "w. j. bill smith"
+   ],
+   [
+    "bill mackenzie",
+    "w. j. bill mackenzie"
+   ],
+   [
+    " j. mctavish"
+   ],
+   [
+    "alex ironside"
+   ],
+   [
+    "bill phillips"
+   ],
+   [
+    "stan bliss"
+   ],
+   [
+    "alex maclean"
+   ],
+   [
+    "frank bishop"
+   ],
+   [
+    "punch broadbent"
+   ],
+   [
+    "pete buchanan"
+   ],
+   [
+    "w. j. bill mcleod"
+   ],
+   [
+    "jack adams"
+   ],
+   [
+    "w. j. bill stephenson"
+   ],
+   [
+    "jack marshall"
+   ],
+   [
+    " h. pop phillips"
+   ],
+   [
+    "william bill mackenzie"
+   ],
+   [
+    "fred paget"
+   ],
+   [
+    "ernie maclaren"
+   ],
+   [
+    "w. j. bill alexander"
+   ],
+   [
+    "alex sandy mcpherson"
+   ],
+   [
+    "jimmy delamere"
+   ],
+   [
+    "danny cox"
+   ],
+   [
+    "pete beaulieu"
+   ],
+   [
+    "frank f. n. mackenzie"
+   ],
+   [
+    "harry e. c. turner"
+   ],
+   [
+    "harry brightwell"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "17": true,
+   "18": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "W. J. \"Bill\" MacKenzie",
+    "Bill MacKenzie"
+   ]
+  ]
+ },
+ "541": {
+  "qid": "541",
+  "question": "On what date, month, and year was the Public Order Ordinance commenced in Hong Kong?",
+  "gold": "November 17, 1967",
+  "reps": [
+   "11 May 1967",
+   "17 November 1967",
+   "23 May 1967",
+   "2 November 1967",
+   "2 August 1967",
+   "2 October 1967",
+   "8 June 1967",
+   "1 January 1968",
+   "2 April 1968",
+   "1 November 1967",
+   "15 November 1967",
+   "26 May 1967",
+   "1 January 1970",
+   "1 October 1967",
+   "1 January 1967",
+   "1 December 1967",
+   "7 November 1967",
+   "1 July 1967",
+   "7 December 1967",
+   "23 May 1968",
+   "2 December 1967",
+   "29 November 1967"
+  ],
+  "members": [
+   [
+    "11 may 1967"
+   ],
+   [
+    "17 november 1967"
+   ],
+   [
+    "23 may 1967"
+   ],
+   [
+    "2 november 1967"
+   ],
+   [
+    "2 august 1967"
+   ],
+   [
+    "2 october 1967"
+   ],
+   [
+    "8 june 1967"
+   ],
+   [
+    "1 january 1968"
+   ],
+   [
+    "2 april 1968"
+   ],
+   [
+    "1 november 1967"
+   ],
+   [
+    "15 november 1967"
+   ],
+   [
+    "26 may 1967"
+   ],
+   [
+    "1 january 1970"
+   ],
+   [
+    "1 october 1967"
+   ],
+   [
+    "1 january 1967"
+   ],
+   [
+    "1 december 1967"
+   ],
+   [
+    "7 november 1967"
+   ],
+   [
+    "1 july 1967"
+   ],
+   [
+    "7 december 1967"
+   ],
+   [
+    "23 may 1968"
+   ],
+   [
+    "2 december 1967"
+   ],
+   [
+    "29 november 1967"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "13": false,
+   "7": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2283": {
+  "qid": "2283",
+  "question": "For how many years did Mohamed Abdelaziz Dja\u00eft serve as the Mufti of the Republic of Tunisia?",
+  "gold": "3",
+  "reps": [
+   "10",
+   "23",
+   "9 years",
+   "21",
+   "17",
+   "18 years",
+   "16 years",
+   "24 years",
+   "14 years",
+   "26 years",
+   "4",
+   "15",
+   "45"
+  ],
+  "members": [
+   [
+    "10",
+    "10 years"
+   ],
+   [
+    "23",
+    "23 years"
+   ],
+   [
+    "9 years"
+   ],
+   [
+    "21"
+   ],
+   [
+    "17",
+    "17 years"
+   ],
+   [
+    "18",
+    "18 years"
+   ],
+   [
+    "16",
+    "16 years"
+   ],
+   [
+    "24 years"
+   ],
+   [
+    "14 years"
+   ],
+   [
+    "26 years"
+   ],
+   [
+    "4"
+   ],
+   [
+    "15"
+   ],
+   [
+    "45"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4176": {
+  "qid": "4176",
+  "question": "How many minutes and seconds is the length of Sidhu Moose Wala's song \"Bitch I'm Back\"?",
+  "gold": "3:50",
+  "reps": [
+   "3 minutes 12 seconds",
+   "3 minutes 25 seconds",
+   "3 minutes 20 seconds",
+   "2 minutes 42 seconds",
+   "3 minutes 4 seconds",
+   "2 minutes 56 seconds",
+   "2 minutes 48 seconds",
+   "2 minutes 54 seconds",
+   "2 minutes 50 seconds",
+   "2 minutes 47 seconds",
+   "3 minutes 5 seconds",
+   "2 minutes 58 seconds",
+   "3 minutes 27 seconds",
+   "3 minutes 10 seconds",
+   "2 minutes 40 seconds",
+   "2 minutes and 53 seconds",
+   "3 minutes and 24 seconds",
+   "2 minutes and 51 seconds",
+   "3 minutes and 13 seconds",
+   "3 minutes and 21 seconds",
+   "2 minutes and 43 seconds",
+   "3 minutes and 23 seconds",
+   "3 minutes and 14 seconds",
+   "2 minutes 34 seconds",
+   "3 minutes 35 seconds",
+   "3 minutes 34 seconds",
+   "3 minutes 22 seconds",
+   "2 minutes 38 seconds",
+   "2 minutes 32 seconds",
+   "3 minutes and 17 seconds",
+   "3:16",
+   "3 minutes 18 seconds",
+   "3 minutes 7 seconds",
+   "2 minutes 52 seconds",
+   "2 minutes 59 seconds",
+   "3 minutes 30 seconds"
+  ],
+  "members": [
+   [
+    "3 12",
+    "3 minutes 12 seconds",
+    "3 minutes and 12 seconds"
+   ],
+   [
+    "3 25",
+    "3 minutes 25 seconds"
+   ],
+   [
+    "3 minutes 20 seconds"
+   ],
+   [
+    "2 minutes 42 seconds"
+   ],
+   [
+    "3 minutes 4 seconds"
+   ],
+   [
+    "2 minutes 56 seconds"
+   ],
+   [
+    "2 minutes 48 seconds"
+   ],
+   [
+    "2 minutes 54 seconds",
+    "2 minutes and 54 seconds"
+   ],
+   [
+    "2 minutes 50 seconds"
+   ],
+   [
+    "2 minutes 47 seconds"
+   ],
+   [
+    "3 05",
+    "3 minutes 5 seconds"
+   ],
+   [
+    "2 minutes 58 seconds"
+   ],
+   [
+    "3 minutes 27 seconds",
+    "3 minutes and 27 seconds"
+   ],
+   [
+    "3 minutes 10 seconds"
+   ],
+   [
+    "2 minutes 40 seconds"
+   ],
+   [
+    "2 53",
+    "2 minutes 53 seconds",
+    "2 minutes and 53 seconds"
+   ],
+   [
+    "3 minutes and 24 seconds"
+   ],
+   [
+    "2 minutes and 51 seconds"
+   ],
+   [
+    "3 minutes and 13 seconds"
+   ],
+   [
+    "3 minutes and 21 seconds"
+   ],
+   [
+    "2 minutes and 43 seconds"
+   ],
+   [
+    "3 minutes and 23 seconds"
+   ],
+   [
+    "3 minutes and 14 seconds"
+   ],
+   [
+    "2 minutes 34 seconds"
+   ],
+   [
+    "3 minutes 35 seconds"
+   ],
+   [
+    "3 minutes 34 seconds"
+   ],
+   [
+    "3 minutes 22 seconds"
+   ],
+   [
+    "2 minutes 38 seconds"
+   ],
+   [
+    "2 minutes 32 seconds"
+   ],
+   [
+    "3 minutes and 17 seconds"
+   ],
+   [
+    "3 16"
+   ],
+   [
+    "3 minutes 18 seconds"
+   ],
+   [
+    "3 minutes 7 seconds"
+   ],
+   [
+    "2 minutes 52 seconds"
+   ],
+   [
+    "2 minutes 59 seconds"
+   ],
+   [
+    "3 minutes 30 seconds"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "15": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1644": {
+  "qid": "1644",
+  "question": "What year was the municipality of Hispania, Antioquia, Colombia, founded?",
+  "gold": "1925",
+  "reps": [
+   "1925",
+   "1924",
+   "1912",
+   "1915",
+   "1923",
+   "1954",
+   "1945",
+   "1957",
+   "1938",
+   "1830",
+   "1920",
+   "1952",
+   "1859",
+   "1948",
+   "1956",
+   "1950",
+   "1943",
+   "1864",
+   "1946",
+   "1868",
+   "1922",
+   "1890",
+   "1947",
+   "1955",
+   "1860",
+   "1918"
+  ],
+  "members": [
+   [
+    "1925"
+   ],
+   [
+    "1924"
+   ],
+   [
+    "1912"
+   ],
+   [
+    "1915"
+   ],
+   [
+    "1923"
+   ],
+   [
+    "1954"
+   ],
+   [
+    "1945"
+   ],
+   [
+    "1957"
+   ],
+   [
+    "1938"
+   ],
+   [
+    "1830"
+   ],
+   [
+    "1920"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1859"
+   ],
+   [
+    "1948"
+   ],
+   [
+    "1956"
+   ],
+   [
+    "1950"
+   ],
+   [
+    "1943"
+   ],
+   [
+    "1864"
+   ],
+   [
+    "1946"
+   ],
+   [
+    "1868"
+   ],
+   [
+    "1922"
+   ],
+   [
+    "1890"
+   ],
+   [
+    "1947"
+   ],
+   [
+    "1955"
+   ],
+   [
+    "1860"
+   ],
+   [
+    "1918"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "4": false,
+   "20": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3158": {
+  "qid": "3158",
+  "question": "Who was the wife of the 14th Chief Justice of India, A. N. Ray?",
+  "gold": "Himani Mukherjee",
+  "reps": [
+   "Ruma Ray",
+   "Rani Ray",
+   "Renuka Ray",
+   "Rukmini Ray",
+   "Lila Ray",
+   "Rukmini Devi",
+   "Sushila Ray",
+   "Parul Ray",
+   "Aparna Ray",
+   "Jean Ray",
+   "Smt. Ray",
+   "Rama Ray",
+   "Vidya Ray",
+   "Promila Ray",
+   "Margaret Ray",
+   "Minati Ray",
+   "Nalini Ray",
+   "Smt. Nana Ray",
+   "Sumitra Ray",
+   "Subhashini Ray",
+   "Minakshi Ray",
+   "Nirmala Ray",
+   "Nita Ray",
+   "Smt. Shanti Ray",
+   "Clara Ray",
+   "Meera Ray",
+   "Apala Ray",
+   "Apama Ray",
+   "Leila Roy",
+   "Subrata Ray"
+  ],
+  "members": [
+   [
+    "ruma ray"
+   ],
+   [
+    "rani ray"
+   ],
+   [
+    "renuka ray"
+   ],
+   [
+    "rukmini ray"
+   ],
+   [
+    "leela ray",
+    "lila ray"
+   ],
+   [
+    "rukmini devi"
+   ],
+   [
+    "sushila ray"
+   ],
+   [
+    "parul ray"
+   ],
+   [
+    "aparna ray",
+    "smt. aparna ray"
+   ],
+   [
+    "jean ray"
+   ],
+   [
+    "smt. ray"
+   ],
+   [
+    "rama ray"
+   ],
+   [
+    "vidya ray"
+   ],
+   [
+    "promila ray"
+   ],
+   [
+    "margaret ray"
+   ],
+   [
+    "minati ray",
+    "minoti ray"
+   ],
+   [
+    "nalini ray"
+   ],
+   [
+    "smt. nana ray"
+   ],
+   [
+    "sumitra ray"
+   ],
+   [
+    "subhashini ray"
+   ],
+   [
+    "minakshi ray"
+   ],
+   [
+    "nirmala ray"
+   ],
+   [
+    "nita ray"
+   ],
+   [
+    "smt. shanti ray"
+   ],
+   [
+    "clara ray"
+   ],
+   [
+    "meera ray"
+   ],
+   [
+    "apala ray"
+   ],
+   [
+    "apama ray"
+   ],
+   [
+    "leila roy"
+   ],
+   [
+    "subrata ray"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "8": false,
+   "20": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Aparna Ray",
+    "Smt. Aparna Ray"
+   ],
+   [
+    "Minati Ray",
+    "Minoti Ray"
+   ],
+   [
+    "Lila Ray",
+    "Leela Ray"
+   ]
+  ]
+ },
+ "2814": {
+  "qid": "2814",
+  "question": "Who was awarded the Romer-Simpson Medal in 1997?",
+  "gold": "Colin Patterson",
+  "reps": [
+   "Philip D. Gingerich",
+   "John A. Wilson",
+   "Alfred Romer",
+   "Alfred W. Crompton",
+   "Malcolm C. McKenna",
+   "Robert L. Carroll",
+   "Richard Estes",
+   "Everett C. Olson",
+   "Bobb Schaeffer",
+   "Richard H. Tedford",
+   "Farish A. Jenkins",
+   "John H. Ostrom",
+   "George Gaylord Simpson",
+   "Richard C. Fox",
+   "C. Lewis Gazin",
+   "David B. Wake",
+   "Edwin H. Colbert"
+  ],
+  "members": [
+   [
+    "philip d. gingerich",
+    "philip gingerich"
+   ],
+   [
+    "john . wilson"
+   ],
+   [
+    "alfred romer"
+   ],
+   [
+    "alfred w. crompton"
+   ],
+   [
+    "malcolm c. mckenna"
+   ],
+   [
+    "robert l. carroll"
+   ],
+   [
+    "richard estes"
+   ],
+   [
+    "everett c. olson"
+   ],
+   [
+    "bobb schaeffer"
+   ],
+   [
+    "richard h. tedford"
+   ],
+   [
+    "farish . jenkins"
+   ],
+   [
+    "john h. ostrom"
+   ],
+   [
+    "george gaylord simpson"
+   ],
+   [
+    "richard c. fox"
+   ],
+   [
+    "c. lewis gazin"
+   ],
+   [
+    "david b. wake"
+   ],
+   [
+    "edwin h. colbert"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "6": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Philip D. Gingerich",
+    "Philip Gingerich"
+   ]
+  ]
+ },
+ "2107": {
+  "qid": "2107",
+  "question": "What was the name of the winner of the 1991 Scandinavian Masters golf tournament?",
+  "gold": "Colin Montgomerie",
+  "reps": [
+   "Severiano Ballesteros",
+   "Colin Montgomerie",
+   "Vijay Singh",
+   "Davis Love III",
+   "Nick Faldo",
+   "Peter Baker",
+   "Anders Forsbrand",
+   "Jos\u00e9 Mar\u00eda Olaz\u00e1bal"
+  ],
+  "members": [
+   [
+    "seve ballesteros",
+    "severiano ballesteros"
+   ],
+   [
+    "colin montgomerie"
+   ],
+   [
+    "vijay singh"
+   ],
+   [
+    "davis love iii"
+   ],
+   [
+    "nick faldo"
+   ],
+   [
+    "peter baker"
+   ],
+   [
+    "anders forsbrand"
+   ],
+   [
+    "jose maria olazabal"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Severiano Ballesteros",
+    "Seve Ballesteros"
+   ]
+  ]
+ },
+ "3287": {
+  "qid": "3287",
+  "question": "In what year was the beetle species Glipa annulata described?",
+  "gold": "1868",
+  "reps": [
+   "1886",
+   "1911",
+   "1858",
+   "1863",
+   "1868",
+   "1835",
+   "1864",
+   "1854",
+   "1866",
+   "1920",
+   "1914",
+   "1878",
+   "1840",
+   "1930",
+   "1913"
+  ],
+  "members": [
+   [
+    "1886"
+   ],
+   [
+    "1911"
+   ],
+   [
+    "1858"
+   ],
+   [
+    "1863"
+   ],
+   [
+    "1868"
+   ],
+   [
+    "1835"
+   ],
+   [
+    "1864"
+   ],
+   [
+    "1854"
+   ],
+   [
+    "1866"
+   ],
+   [
+    "1920"
+   ],
+   [
+    "1914"
+   ],
+   [
+    "1878"
+   ],
+   [
+    "1840"
+   ],
+   [
+    "1930"
+   ],
+   [
+    "1913"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "4": true,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "606": {
+  "qid": "606",
+  "question": "Who was the guest star who played Carter on S5 E9 of \"The Dukes of Hazzard\"?",
+  "gold": "Brett Halsey",
+  "reps": [
+   "Charles Napier",
+   "Mel Tillis",
+   "Christopher Mayer",
+   "Charles Bloom",
+   "Lee Majors",
+   "Christopher Reeve",
+   "Morgan Fairchild",
+   "John Schneider",
+   "Christopher Lloyd",
+   "Bruce McGill",
+   "Morgan Woodward",
+   "Christopher Knight",
+   "Tom Wopat",
+   "Jonathan Frakes",
+   "Pee Wee Herman",
+   "Jim Backus",
+   "Charlene Tilton",
+   "Jim Varney",
+   "Robert Urich",
+   "Robert Englund",
+   "Robert Reed",
+   "Jim Stafford",
+   "Gerald McRaney"
+  ],
+  "members": [
+   [
+    "charles napier"
+   ],
+   [
+    "mel tillis"
+   ],
+   [
+    "christopher mayer"
+   ],
+   [
+    "charles bloom"
+   ],
+   [
+    "lee majors"
+   ],
+   [
+    "christopher reeve"
+   ],
+   [
+    "morgan fairchild"
+   ],
+   [
+    "john schneider"
+   ],
+   [
+    "christopher lloyd"
+   ],
+   [
+    "bruce mcgill"
+   ],
+   [
+    "morgan woodward"
+   ],
+   [
+    "christopher knight"
+   ],
+   [
+    "tom wopat"
+   ],
+   [
+    "jonathan frakes"
+   ],
+   [
+    "pee wee herman"
+   ],
+   [
+    "jim backus"
+   ],
+   [
+    "charlene tilton"
+   ],
+   [
+    "jim varney"
+   ],
+   [
+    "robert urich"
+   ],
+   [
+    "robert englund"
+   ],
+   [
+    "robert reed"
+   ],
+   [
+    "jim stafford"
+   ],
+   [
+    "gerald mcraney"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2157": {
+  "qid": "2157",
+  "question": "On what month, day, and year was Mammoth Cave National Park first designated as an International Dark Sky Park?",
+  "gold": "October 28, 2021.",
+  "reps": [
+   "November 15, 2021",
+   "November 13, 2021",
+   "August 9, 2021",
+   "August 8, 2021",
+   "November 18, 2021",
+   "June 24, 2021",
+   "June 29, 2021",
+   "June 18, 2021",
+   "September 24, 2014",
+   "June 20, 2021",
+   "June 23, 2021",
+   "June 24, 2019",
+   "June 12, 2021",
+   "June 28, 2021",
+   "June 20, 2023",
+   "June 23, 2014",
+   "June 22, 2021",
+   "October 24, 2021",
+   "September 25, 2014",
+   "August 7, 2021",
+   "June 19, 2018",
+   "November 16, 2021",
+   "August 7, 2020",
+   "November 8, 2021",
+   "September 20, 2019",
+   "June 20, 2019",
+   "June 2021",
+   "October 25, 2021",
+   "June 12, 2019",
+   "September 25, 2019",
+   "November 2018",
+   "August 26, 2021",
+   "September 8, 2021",
+   "August 11, 2021",
+   "November 19, 2021"
+  ],
+  "members": [
+   [
+    "november 15 2021"
+   ],
+   [
+    "november 13 2021"
+   ],
+   [
+    "august 9 2021"
+   ],
+   [
+    "august 8 2021"
+   ],
+   [
+    "november 18 2021"
+   ],
+   [
+    "june 24 2021"
+   ],
+   [
+    "june 29 2021"
+   ],
+   [
+    "june 18 2021"
+   ],
+   [
+    "september 24 2014"
+   ],
+   [
+    "june 20 2021"
+   ],
+   [
+    "june 23 2021"
+   ],
+   [
+    "june 24 2019"
+   ],
+   [
+    "june 12 2021"
+   ],
+   [
+    "june 28 2021"
+   ],
+   [
+    "june 20 2023"
+   ],
+   [
+    "june 23 2014"
+   ],
+   [
+    "june 22 2021"
+   ],
+   [
+    "october 24 2021"
+   ],
+   [
+    "september 25 2014"
+   ],
+   [
+    "august 7 2021"
+   ],
+   [
+    "june 19 2018"
+   ],
+   [
+    "november 16 2021"
+   ],
+   [
+    "august 7 2020"
+   ],
+   [
+    "november 8 2021"
+   ],
+   [
+    "september 20 2019"
+   ],
+   [
+    "june 20 2019"
+   ],
+   [
+    "june 2021"
+   ],
+   [
+    "october 25 2021"
+   ],
+   [
+    "june 12 2019"
+   ],
+   [
+    "september 25 2019"
+   ],
+   [
+    "november 2018"
+   ],
+   [
+    "august 26 2021"
+   ],
+   [
+    "september 8 2021"
+   ],
+   [
+    "august 11 2021"
+   ],
+   [
+    "november 19 2021"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2865": {
+  "qid": "2865",
+  "question": "Which engineer received the Worcester Reed Warner Medal in 1934?",
+  "gold": "Ralph Flanders",
+  "reps": [
+   "Earle Buckingham",
+   "William F. Durand",
+   "Clarence E. Davies",
+   "Charles F. Kettering",
+   "Frederick Winslow Taylor",
+   "Carl G. Johnson",
+   "Alexander Klemin",
+   "Walter Rautenstrauch",
+   "William Henry Smyth",
+   "Ambrose Swasey",
+   "Igor Sikorsky",
+   "Stephen Timoshenko",
+   "Ralph E. Flanders",
+   "Ernest O. Lawrence",
+   "Carl G. A. Schmidt",
+   "William Henry Smith",
+   "John R. Freeman",
+   "George A. Orrok",
+   "Calvin W. Rice",
+   "Elmer A. Sperry",
+   "Ralph C. Carpenter",
+   "Carl G. A. H\u00f6\u00f6k",
+   "George W. Lewis",
+   "Paul W. Kiefer"
+  ],
+  "members": [
+   [
+    "earle buckingham"
+   ],
+   [
+    "william f. durand"
+   ],
+   [
+    "clarence e. davies"
+   ],
+   [
+    "charles f. kettering"
+   ],
+   [
+    "frederick winslow taylor"
+   ],
+   [
+    "carl g. johnson"
+   ],
+   [
+    "alexander klemin"
+   ],
+   [
+    "walter rautenstrauch"
+   ],
+   [
+    "william henry smyth"
+   ],
+   [
+    "ambrose swasey"
+   ],
+   [
+    "igor sikorsky"
+   ],
+   [
+    "stephen timoshenko"
+   ],
+   [
+    "ralph e. flanders",
+    "ralph flanders"
+   ],
+   [
+    "ernest o. lawrence"
+   ],
+   [
+    "carl g. . schmidt"
+   ],
+   [
+    "william henry smith"
+   ],
+   [
+    "john r. freeman"
+   ],
+   [
+    "george . orrok"
+   ],
+   [
+    "calvin w. rice"
+   ],
+   [
+    "elmer . sperry"
+   ],
+   [
+    "ralph c. carpenter"
+   ],
+   [
+    "carl g. . hook"
+   ],
+   [
+    "george w. lewis"
+   ],
+   [
+    "paul w. kiefer"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "11": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Ralph E. Flanders",
+    "Ralph Flanders"
+   ]
+  ]
+ },
+ "238": {
+  "qid": "238",
+  "question": "What year did Elizabeth Esteve-Coll become the first female director of the University of Surrey Library?",
+  "gold": "1982",
+  "reps": [
+   "1982",
+   "1985",
+   "1995",
+   "1977",
+   "1974",
+   "1967"
+  ],
+  "members": [
+   [
+    "1982"
+   ],
+   [
+    "1985"
+   ],
+   [
+    "1995"
+   ],
+   [
+    "1977"
+   ],
+   [
+    "1974"
+   ],
+   [
+    "1967"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1834": {
+  "qid": "1834",
+  "question": "On which day, month, and year were Alison Mori and Christian Gyrling promoted to vice presidents of Naughty Dog?",
+  "gold": "4 Dec 2020",
+  "reps": [
+   "March 2018",
+   "March 2019",
+   "March 21, 2018",
+   "March 1, 2018",
+   "October 22, 2015",
+   "May 2018",
+   "March 8, 2019",
+   "December 4, 2020",
+   "March 15, 2021",
+   "March 4, 2021",
+   "March 2, 2021",
+   "March 2017",
+   "October 1, 2020",
+   "April 1, 2020",
+   "March 2021",
+   "March 9, 2021",
+   "October 10, 2019",
+   "April 1, 2021",
+   "March 23, 2020",
+   "September 1, 2020",
+   "April 1, 2018"
+  ],
+  "members": [
+   [
+    "march 2018"
+   ],
+   [
+    "march 2019"
+   ],
+   [
+    "march 21 2018"
+   ],
+   [
+    "march 1 2018"
+   ],
+   [
+    "october 22 2015"
+   ],
+   [
+    "may 2018"
+   ],
+   [
+    "march 8 2019"
+   ],
+   [
+    "december 4 2020"
+   ],
+   [
+    "march 15 2021"
+   ],
+   [
+    "march 4 2021"
+   ],
+   [
+    "march 2 2021"
+   ],
+   [
+    "march 2017"
+   ],
+   [
+    "october 1 2020"
+   ],
+   [
+    "april 1 2020"
+   ],
+   [
+    "march 2021"
+   ],
+   [
+    "march 9 2021"
+   ],
+   [
+    "october 10 2019"
+   ],
+   [
+    "april 1 2021"
+   ],
+   [
+    "march 23 2020"
+   ],
+   [
+    "september 1 2020"
+   ],
+   [
+    "april 1 2018"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "7": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2828": {
+  "qid": "2828",
+  "question": "How tall in feet is Zerxus from Exandria Unlimited: Calamity?",
+  "gold": "6 feet",
+  "reps": [
+   "6 feet 4 inches",
+   "6 feet 3 inches",
+   "6 feet 2 inches",
+   "6 feet 5 inches",
+   "6 feet 6 inches",
+   "6 feet",
+   "6.5 feet",
+   "6 feet 7 inches"
+  ],
+  "members": [
+   [
+    "6 feet 4 inches"
+   ],
+   [
+    "6 feet 3 inches"
+   ],
+   [
+    "6 2",
+    "6 feet 2 inches"
+   ],
+   [
+    "6 5",
+    "6 feet 5 inches"
+   ],
+   [
+    "6 feet 6 inches"
+   ],
+   [
+    "6 feet"
+   ],
+   [
+    "6.5 feet"
+   ],
+   [
+    "6 feet 7 inches"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2404": {
+  "qid": "2404",
+  "question": "Who won the Paris Kanellakis Theory and Practice Award in 2014?",
+  "gold": "James Demmel",
+  "reps": [
+   "James Demmel",
+   "James F. Kurose",
+   "Microsoft Research",
+   "James G. Anderson",
+   "James M. Cook",
+   "Ronald Fagin",
+   "Karp",
+   "Michael Luby",
+   "Yossi Azar, Andrei Broder, Torsten Suel",
+   "Michael Burrows and David J. Wheeler",
+   "Yossi Azar, Andrei Broder, Torsten Suel, and Eli Upfal",
+   "Robert E. Tarjan",
+   "Michael Luby, Michael Mitzenmacher, Eli Upfal",
+   "Michael Mitzenmacher",
+   "Robert D. Blumofe and Charles E. Leiserson",
+   "Kurt Mehlhorn",
+   "James D. Foley",
+   "Ketan Mulmuley",
+   "Daniel A. Spielman",
+   "Yossi Matias",
+   "Elias Koutsoupias, Christos Papadimitriou, and Tim Roughgarden",
+   "Michael Mitzenmacher, Eli Upfal, and Andrei Broder",
+   "Michael Luby, Amin Shokrollahi, and Erdal Arikan",
+   "Michael Luby, Amin Shokrollahi, and R\u00fcdiger Urbanke",
+   "Michael Mitzenmacher, Eli Upfal",
+   "James C. Corbett, Jeffrey Dean, Michael Epstein, Andrew Fikes, Christopher Frost, J. J. Furman, San",
+   "Omer Reingold",
+   "Tom Lane",
+   "\u5fae\u8f6f\u7814\u7a76\u9662\u7684Cynthia Dwork",
+   "Leslie Lamport",
+   "James R. Larus",
+   "Karp and Lipton",
+   "Yossi Azar, Andrei Broder, Anna Karlin, Michael Mitzenmacher, Eli Upfal"
+  ],
+  "members": [
+   [
+    "james demmel",
+    "james w. demmel"
+   ],
+   [
+    "james f. kurose"
+   ],
+   [
+    "microsoft research"
+   ],
+   [
+    "james g. anderson"
+   ],
+   [
+    "james m. cook"
+   ],
+   [
+    "ronald fagin"
+   ],
+   [
+    "karp"
+   ],
+   [
+    "michael luby"
+   ],
+   [
+    "yossi azar andrei broder torsten suel"
+   ],
+   [
+    "michael burrows and david j. wheeler"
+   ],
+   [
+    "yossi azar andrei broder torsten suel and eli upfal"
+   ],
+   [
+    "robert e. tarjan"
+   ],
+   [
+    "michael luby michael mitzenmacher eli upfal"
+   ],
+   [
+    "michael mitzenmacher"
+   ],
+   [
+    "robert d. blumofe and charles e. leiserson"
+   ],
+   [
+    "kurt mehlhorn"
+   ],
+   [
+    "james d. foley"
+   ],
+   [
+    "ketan mulmuley"
+   ],
+   [
+    "daniel . spielman"
+   ],
+   [
+    "yossi matias"
+   ],
+   [
+    "elias koutsoupias christos papadimitriou and tim roughgarden"
+   ],
+   [
+    "michael mitzenmacher eli upfal and andrei broder"
+   ],
+   [
+    "michael luby amin shokrollahi and erdal arikan"
+   ],
+   [
+    "michael luby amin shokrollahi and rudiger urbanke"
+   ],
+   [
+    "michael mitzenmacher eli upfal"
+   ],
+   [
+    "james c. corbett jeffrey dean michael epstein andrew fikes christopher frost j. j. furman san"
+   ],
+   [
+    "omer reingold"
+   ],
+   [
+    "tom lane"
+   ],
+   [
+    "cynthia dwork"
+   ],
+   [
+    "leslie lamport"
+   ],
+   [
+    "james r. larus"
+   ],
+   [
+    "karp and lipton"
+   ],
+   [
+    "yossi azar andrei broder anna karlin michael mitzenmacher eli upfal"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "8": false,
+   "7": false
+  },
+  "extracted": {
+   "Yossi Azar, Andrei Broder, Torsten Suel, and Eli Upfal": "Yossi Azar, Andrei Broder, Torsten Suel, and Eli Upfal",
+   "Robert D. Blumofe and Charles E. Leiserson": "Robert D. Blumofe and Charles E. Leiserson",
+   "Elias Koutsoupias, Christos Papadimitriou, and Tim Roughgarden": "Elias Koutsoupias, Christos Papadimitriou, and Tim Roughgarden",
+   "Michael Mitzenmacher, Eli Upfal, and Andrei Broder": "Michael Mitzenmacher, Eli Upfal, and Andrei Broder",
+   "Michael Luby, Amin Shokrollahi, and Erdal Arikan": "Michael Luby, Amin Shokrollahi, and Erdal Arikan",
+   "Michael Luby, Amin Shokrollahi, and R\u00fcdiger Urbanke": "Michael Luby, Amin Shokrollahi, and R\u00fcdiger Urbanke",
+   "James C. Corbett, Jeffrey Dean, Michael Epstein, Andrew Fikes, Christopher Frost, J. J. Furman, Sanjay Ghemawat, Andrey Gubarev": "James C. Corbett, Jeffrey Dean, Michael Epstein, Andrew Fikes, Christopher Frost, J. J. Furman, San",
+   "Yossi Azar, Andrei Broder, Anna Karlin, Michael Mitzenmacher, Eli Upfal": "Yossi Azar, Andrei Broder, Anna Karlin, Michael Mitzenmacher, Eli Upfal"
+  },
+  "judge_merges": [
+   [
+    "James Demmel",
+    "James W. Demmel"
+   ]
+  ]
+ },
+ "1912": {
+  "qid": "1912",
+  "question": "In what year did King John II of Portugal commission Diogo de Azambuja to build Elmina Castle?",
+  "gold": "1481",
+  "reps": [
+   "1481",
+   "1482"
+  ],
+  "members": [
+   [
+    "1481"
+   ],
+   [
+    "1482"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1800": {
+  "qid": "1800",
+  "question": "In *Dexter* Season 5, Episode 4, who said, \"My mother told me when I was just a little girl, 'Never lie to someone who trusts you. Never trust someone who lies to you.'\"?",
+  "gold": "Sonya",
+  "reps": [
+   "Lumen Ann Pierce",
+   "Debra Morgan",
+   "Jordan Chase",
+   "Lila West",
+   "Lila Tournay"
+  ],
+  "members": [
+   [
+    "julia stiles as lumen pierce",
+    "lumen ann pierce",
+    "lumen pierce"
+   ],
+   [
+    "deborah morgan",
+    "debra morgan"
+   ],
+   [
+    "jordan chase"
+   ],
+   [
+    "lila west"
+   ],
+   [
+    "lila tournay"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false
+  },
+  "extracted": {
+   "Julia Stiles (as Lumen Pierce)": "Julia Stiles (as Lumen Pierce)"
+  },
+  "judge_merges": [
+   [
+    "Lumen Ann Pierce",
+    "Lumen Pierce"
+   ],
+   [
+    "Debra Morgan",
+    "Deborah Morgan"
+   ],
+   [
+    "Lumen Ann Pierce",
+    "Julia Stiles (as Lumen Pierce)"
+   ]
+  ]
+ },
+ "214": {
+  "qid": "214",
+  "question": "What are the four keywords of the paper \"New Avenues and Challenges in Semantic Map Research\"?",
+  "gold": "semantic maps, inference, graph, emotions",
+  "reps": [
+   "semantic map, typology, diachrony, methodology",
+   "Semantic maps, typology, diachrony, methodology",
+   "Semantic map, typology, diachrony, areal linguistics",
+   "semantic map, typology, diachrony, cognition",
+   "Semantic maps, linguistic typology, cross-linguistic variation, methodology",
+   "semantic map, typology, diachrony, modality",
+   "semantic map, typology, cross-linguistic, methodology",
+   "Semantic map, typology, grammaticalization, cognition",
+   "semantic maps, typology, cross-linguistic, methodology",
+   "semantic map, typology, universals, diachrony",
+   "semantic maps, typology, lexical semantics, grammaticalization",
+   "semantic maps, typology, grammaticalization, diachrony",
+   "semantic map, typology, diachrony, grammaticalization",
+   "semantic map, typology, universals, grammar",
+   "semantic maps, typology, universals, diachrony",
+   "semantic maps, typology, lexical semantics, grammatical semantics",
+   "semantic maps, typology, lexical semantics, diachrony",
+   "semantic maps, typology, universals, grammar",
+   "Semantic map, semantic map continuum, multifunctionality, grammaticalization",
+   "Semantic maps, linguistic diversity, diachronic change, methodology",
+   "Semantic map, typology, grammaticalization, diachronic",
+   "Semantic maps, typology, cross-linguistic variation, methodology",
+   "semantic map, typology, lexical semantics, grammaticalization",
+   "semantic maps, typology, diachrony, grammar",
+   "semantic maps, typology, universals, variation"
+  ],
+  "members": [
+   [
+    "semantic map typology diachrony methodology"
+   ],
+   [
+    "semantic maps typology diachrony methodology",
+    "semantic maps typology methodology diachrony"
+   ],
+   [
+    "semantic map typology diachrony areal linguistics"
+   ],
+   [
+    "semantic map typology diachrony cognition"
+   ],
+   [
+    "semantic maps linguistic typology cross-linguistic variation methodology"
+   ],
+   [
+    "semantic map typology diachrony modality"
+   ],
+   [
+    "semantic map typology cross-linguistic methodology"
+   ],
+   [
+    "semantic map typology grammaticalization cognition"
+   ],
+   [
+    "semantic maps typology cross-linguistic methodology"
+   ],
+   [
+    "semantic map typology universals diachrony"
+   ],
+   [
+    "semantic maps typology lexical semantics grammaticalization"
+   ],
+   [
+    "semantic maps typology diachrony grammaticalization",
+    "semantic maps typology grammaticalization diachrony"
+   ],
+   [
+    "semantic map typology diachrony grammaticalization"
+   ],
+   [
+    "semantic map typology universals grammar"
+   ],
+   [
+    "semantic maps typology universals diachrony"
+   ],
+   [
+    "semantic maps typology lexical semantics grammatical semantics"
+   ],
+   [
+    "semantic maps typology lexical semantics diachrony"
+   ],
+   [
+    "semantic maps typology universals grammar"
+   ],
+   [
+    "semantic map semantic map continuum multifunctionality grammaticalization"
+   ],
+   [
+    "semantic maps linguistic diversity diachronic change methodology"
+   ],
+   [
+    "semantic map typology grammaticalization diachronic"
+   ],
+   [
+    "semantic maps typology cross-linguistic variation methodology"
+   ],
+   [
+    "semantic map typology lexical semantics grammaticalization"
+   ],
+   [
+    "semantic maps typology diachrony grammar"
+   ],
+   [
+    "semantic maps typology universals variation"
+   ]
+  ],
+  "correct": {},
+  "extracted": {
+   "Semantic maps, linguistic typology, cross-linguistic variation, methodology": "Semantic maps, linguistic typology, cross-linguistic variation, methodology",
+   "semantic maps, typology, lexical semantics, grammatical semantics": "semantic maps, typology, lexical semantics, grammatical semantics",
+   "Semantic map, semantic map continuum, multifunctionality, grammaticalization": "Semantic map, semantic map continuum, multifunctionality, grammaticalization",
+   "Semantic maps, linguistic diversity, diachronic change, methodology": "Semantic maps, linguistic diversity, diachronic change, methodology"
+  },
+  "judge_merges": [
+   [
+    "semantic maps, typology, grammaticalization, diachrony",
+    "semantic maps, typology, diachrony, grammaticalization"
+   ],
+   [
+    "Semantic maps, typology, diachrony, methodology",
+    "semantic maps, typology, methodology, diachrony"
+   ]
+  ]
+ },
+ "3391": {
+  "qid": "3391",
+  "question": "What is the PubChem CID of Rimegepant?",
+  "gold": "51049968",
+  "reps": [
+   "51049968",
+   "137402658",
+   "137459682",
+   "137405287",
+   "9830541",
+   "134895764",
+   "135407668",
+   "135629837",
+   "137402928",
+   "137250896",
+   "135460795",
+   "137469028",
+   "135406768",
+   "136928754",
+   "137250846",
+   "136528437",
+   "135408726",
+   "11864737",
+   "135946832",
+   "9573180",
+   "126893759",
+   "137496382",
+   "71577991",
+   "51049991",
+   "136592078",
+   "118729364",
+   "137290854",
+   "136987229",
+   "136049872",
+   "137405266",
+   "135426879",
+   "136975804",
+   "46198739",
+   "137258064",
+   "124305836",
+   "137452802",
+   "117358269",
+   "135429705",
+   "90648315",
+   "137590846",
+   "123456789",
+   "137402686",
+   "118709345",
+   "134685720",
+   "71571595",
+   "71571502"
+  ],
+  "members": [
+   [
+    "51049968"
+   ],
+   [
+    "137402658"
+   ],
+   [
+    "137459682"
+   ],
+   [
+    "137405287"
+   ],
+   [
+    "9830541"
+   ],
+   [
+    "134895764"
+   ],
+   [
+    "135407668"
+   ],
+   [
+    "135629837"
+   ],
+   [
+    "137402928"
+   ],
+   [
+    "137250896"
+   ],
+   [
+    "135460795"
+   ],
+   [
+    "137469028"
+   ],
+   [
+    "135406768"
+   ],
+   [
+    "136928754"
+   ],
+   [
+    "137250846"
+   ],
+   [
+    "136528437"
+   ],
+   [
+    "135408726"
+   ],
+   [
+    "11864737"
+   ],
+   [
+    "135946832"
+   ],
+   [
+    "9573180"
+   ],
+   [
+    "126893759"
+   ],
+   [
+    "137496382"
+   ],
+   [
+    "71577991"
+   ],
+   [
+    "51049991"
+   ],
+   [
+    "136592078"
+   ],
+   [
+    "118729364"
+   ],
+   [
+    "137290854"
+   ],
+   [
+    "136987229"
+   ],
+   [
+    "136049872"
+   ],
+   [
+    "137405266"
+   ],
+   [
+    "135426879"
+   ],
+   [
+    "136975804"
+   ],
+   [
+    "46198739"
+   ],
+   [
+    "137258064"
+   ],
+   [
+    "124305836"
+   ],
+   [
+    "137452802"
+   ],
+   [
+    "117358269"
+   ],
+   [
+    "135429705"
+   ],
+   [
+    "90648315"
+   ],
+   [
+    "137590846"
+   ],
+   [
+    "123456789"
+   ],
+   [
+    "137402686"
+   ],
+   [
+    "118709345"
+   ],
+   [
+    "134685720"
+   ],
+   [
+    "71571595"
+   ],
+   [
+    "71571502"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1528": {
+  "qid": "1528",
+  "question": "In 1955, what university published Kato's notes \"Quadratic Forms in Hilbert Spaces and Asymptotic Perturbation Series\"?",
+  "gold": "The Department of Mathematics of the University of California, Berkeley",
+  "reps": [
+   "University of California, Berkeley",
+   "University of California",
+   "University of Maryland"
+  ],
+  "members": [
+   [
+    "university of california berkeley"
+   ],
+   [
+    "university of california"
+   ],
+   [
+    "university of maryland"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3255": {
+  "qid": "3255",
+  "question": "Which version of Mozilla Firefox was released with this patch note: \"Smooth pinch-zooming using a touchpad is now supported on Linux\"?",
+  "gold": "88.0",
+  "reps": [
+   "Firefox 83",
+   "Firefox 92",
+   "Firefox 88",
+   "Firefox 143",
+   "Firefox 89",
+   "Firefox 96",
+   "Firefox 91",
+   "Firefox 145",
+   "Firefox 93",
+   "Firefox 86",
+   "Firefox 147",
+   "Firefox 77",
+   "Firefox 90",
+   "Firefox 52",
+   "Firefox 124",
+   "Firefox 104",
+   "Firefox 53",
+   "Firefox 103",
+   "Firefox 120",
+   "Firefox 87",
+   "Firefox 144",
+   "Firefox 84",
+   "Firefox 118",
+   "Firefox 56",
+   "Firefox 116",
+   "Firefox 109",
+   "Firefox 94",
+   "Firefox 107",
+   "Firefox 54",
+   "Firefox 126",
+   "Firefox 57",
+   "Firefox 101",
+   "Firefox 102",
+   "Firefox 119",
+   "Firefox 79"
+  ],
+  "members": [
+   [
+    "83",
+    "firefox 83"
+   ],
+   [
+    "firefox 92"
+   ],
+   [
+    "firefox 88"
+   ],
+   [
+    "firefox 143"
+   ],
+   [
+    "firefox 89"
+   ],
+   [
+    "firefox 96"
+   ],
+   [
+    "firefox 91"
+   ],
+   [
+    "firefox 145"
+   ],
+   [
+    "firefox 93"
+   ],
+   [
+    "firefox 86"
+   ],
+   [
+    "firefox 147"
+   ],
+   [
+    "firefox 77"
+   ],
+   [
+    "firefox 90"
+   ],
+   [
+    "firefox 52"
+   ],
+   [
+    "firefox 124"
+   ],
+   [
+    "firefox 104"
+   ],
+   [
+    "firefox 53"
+   ],
+   [
+    "firefox 103"
+   ],
+   [
+    "firefox 120"
+   ],
+   [
+    "firefox 87"
+   ],
+   [
+    "firefox 144"
+   ],
+   [
+    "firefox 84"
+   ],
+   [
+    "firefox 118"
+   ],
+   [
+    "firefox 56"
+   ],
+   [
+    "firefox 116"
+   ],
+   [
+    "firefox 109"
+   ],
+   [
+    "firefox 94"
+   ],
+   [
+    "firefox 107"
+   ],
+   [
+    "firefox 54"
+   ],
+   [
+    "firefox 126"
+   ],
+   [
+    "firefox 57"
+   ],
+   [
+    "firefox 101"
+   ],
+   [
+    "firefox 102"
+   ],
+   [
+    "firefox 119"
+   ],
+   [
+    "firefox 79"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1756": {
+  "qid": "1756",
+  "question": "What was the gun time to the hour, minute, and second that Justin Kemboi Chesire finished in the Old Mutual 56km Ultra Two Oceans Marathon in 2019?",
+  "gold": "03:11:22",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1116": {
+  "qid": "1116",
+  "question": "What year was the municipality of San Pedro de Urab\u00e1, Antioquia, Colombia, founded?",
+  "gold": "1956",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3512": {
+  "qid": "3512",
+  "question": "The sportsperson who suffered from cardiac arrest on January 3, 2021, was from which sports background in India?",
+  "gold": "Cricket",
+  "reps": [
+   "Cricket"
+  ],
+  "members": [
+   [
+    "cricket"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1808": {
+  "qid": "1808",
+  "question": "What were the year and month when the Contract Law of the People's Republic of China was abolished?",
+  "gold": "January 2021",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4323": {
+  "qid": "4323",
+  "question": "What month and year was Miranda Lambert's album \"Revolution\" certified platinum by the RIAA?",
+  "gold": "October 2010",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3745": {
+  "qid": "3745",
+  "question": "What day, month, and year was Franco Bassanini, the Italian lawyer, politician, and minister, born?",
+  "gold": "9 May 1940",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1576": {
+  "qid": "1576",
+  "question": "Who won the Kalinga Prize for the Popularization of Science in 1987?",
+  "gold": "Marcel Roche",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "626": {
+  "qid": "626",
+  "question": "What year was the municipality of Chiscas, Boyac\u00e1, Colombia, founded?",
+  "gold": "1777",
+  "reps": [
+   "1777"
+  ],
+  "members": [
+   [
+    "1777"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3773": {
+  "qid": "3773",
+  "question": "What was the original settlement name of the village of Addison, Michigan?",
+  "gold": "Manetue",
+  "reps": [
+   "Kingston"
+  ],
+  "members": [
+   [
+    "kingston"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3678": {
+  "qid": "3678",
+  "question": "How many hours of community service was W.V. Grant ordered to perform?",
+  "gold": "100 hours.",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "707": {
+  "qid": "707",
+  "question": "What year was the municipality of El Cocuy, Boyac\u00e1, Colombia, founded?",
+  "gold": "1541",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3032": {
+  "qid": "3032",
+  "question": "\"The Little Village that Grew,\" a local history published in 1987 and contributed to by the Northside Community Association, is about which Alberta village?",
+  "gold": "North Red Deer.",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2745": {
+  "qid": "2745",
+  "question": "Who is the voice actor for Tsubomi in all three seasons of Mob Psycho 100's German dub?",
+  "gold": "Patricia Strasburger",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2327": {
+  "qid": "2327",
+  "question": "What was the engine size, in cc, of the Grillot engine that was placed in the 1935 Amilcar P\u00e9gase?",
+  "gold": "2490 cc",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2877": {
+  "qid": "2877",
+  "question": "What number is the painting \"The Meeting at K\u0159\u00ed\u017eky\" in The Slav Epic?",
+  "gold": "9",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2172": {
+  "qid": "2172",
+  "question": "On what day, month, and year was St. Jude's Church, Birmingham consecrated?",
+  "gold": "26 July 1851",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "143": {
+  "qid": "143",
+  "question": "What was the name of the other collection released by Undercover in 2016 alongside 'The Greatest'?",
+  "gold": "Instant Calm",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3958": {
+  "qid": "3958",
+  "question": "What is the dry weight, in pounds, of the Honda RC143 (1960)?",
+  "gold": "205",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3844": {
+  "qid": "3844",
+  "question": "What was the title of the first recorded Cape slang (local Afrikaans dialect) hip-hop song in 1990 by Prophets of Da City?",
+  "gold": "Dala Flat",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "994": {
+  "qid": "994",
+  "question": "Who won the 2017 Kalpana Chawla Award for courage and daring enterprise?",
+  "gold": "Preethi Srinivasan",
+  "reps": [],
+  "members": [],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ }
+}

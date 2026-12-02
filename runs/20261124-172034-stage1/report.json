@@ -1,0 +1,13 @@
+{
+ "stage1": {
+  "models": {
+   "mistral_large": {
+    "k_answer_accuracy": 0.2,
+    "n": 40,
+    "mode_share_when_right": 0.6681818181818181,
+    "mode_share_when_wrong": 0.34655172413793106
+   }
+  },
+  "pairs": {}
+ }
+}

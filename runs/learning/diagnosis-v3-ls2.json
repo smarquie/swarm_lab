@@ -1,0 +1,2485 @@
+{
+ "dev-mixed6-full": {
+  "onestep": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 37,
+    "real": 1.0,
+    "model": 0.9999269462037574
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 27,
+    "real": 0.4074074074074074,
+    "model": 0.29576851354595274
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 32,
+    "real": 0.03125,
+    "model": 8.694193227307037e-05
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 25,
+    "real": 0.4,
+    "model": 0.32656973646996673
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 42,
+    "real": 1.0,
+    "model": 0.9999280163057361
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 53,
+    "real": 0.3018867924528302,
+    "model": 0.17112771559168238
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 72,
+    "real": 0.013888888888888888,
+    "model": 7.202394708165543e-05
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 103,
+    "real": 0.24271844660194175,
+    "model": 0.21330328130278975
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 69,
+    "real": 1.0,
+    "model": 0.9998716910098645
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 221,
+    "real": 0.08144796380090498,
+    "model": 0.056335226392806234
+   },
+   "on the truth, leaves it [full]": {
+    "n": 430,
+    "real": 0.013953488372093023,
+    "model": 0.016343620625783196
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 330,
+    "real": 0.7515151515151515,
+    "model": 0.6530684201314904
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 115,
+    "real": 1.0,
+    "model": 0.9017162480994829
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 215,
+    "real": 0.6186046511627907,
+    "model": 0.5200707447067502
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 53,
+    "real": 0.5849056603773585,
+    "model": 0.45560377701596655
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 277,
+    "real": 0.7833935018050542,
+    "model": 0.6908504637600923
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 115,
+    "real": 0.808695652173913,
+    "model": 0.7349542391513323
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 215,
+    "real": 0.7209302325581395,
+    "model": 0.6092690285627375
+   },
+   "cites a clue every neighbour already has": {
+    "n": 1785,
+    "real": 0.8487394957983193,
+    "model": 0.7904343592564956
+   },
+   "repeats exactly last round's citations": {
+    "n": 508,
+    "real": 0.7755905511811023
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 594,
+    "real": 0.10381593714927048
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 720,
+    "real": 0.14722222222222223
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 115,
+    "real": 1.0,
+    "model": 0.9017162480994829
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 103,
+    "real": 0.8446601941747572,
+    "model": 0.6842690491376235
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 54,
+    "real": 0.6666666666666666,
+    "model": 0.537634671866864
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 19,
+    "real": 0.3684210526315789,
+    "model": 0.24484906609454204
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 27,
+    "real": 0.0,
+    "model": 0.1859714214729601
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 415,
+    "real": 2.6650602409638555,
+    "model": 2.4881396107162974
+   },
+   "clues cited per message | some disagree": {
+    "n": 224,
+    "real": 2.40625,
+    "model": 2.1899001569934033
+   }
+  },
+  "simulated": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 578,
+    "real": 1.0
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 709,
+    "real": 0.2454160789844852
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 621,
+    "real": 0.0
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 915,
+    "real": 0.23060109289617486
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 794,
+    "real": 1.0
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 1744,
+    "real": 0.17488532110091742
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 1695,
+    "real": 0.0
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 3990,
+    "real": 0.19899749373433584
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 1198,
+    "real": 1.0
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 5894,
+    "real": 0.07074991516796743
+   },
+   "on the truth, leaves it [full]": {
+    "n": 7308,
+    "real": 0.021209633278598795
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 8430,
+    "real": 0.5594306049822064
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 2849,
+    "real": 0.8062478062478062
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 5581,
+    "real": 0.43343486830317146
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 585,
+    "real": 0.4341880341880342
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 7845,
+    "real": 0.5687699171446782
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 3153,
+    "real": 0.5867427846495401
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 5277,
+    "real": 0.5431116164487398
+   },
+   "cites a clue every neighbour already has": {
+    "n": 31419,
+    "real": 0.7429580826888189
+   },
+   "repeats exactly last round's citations": {
+    "n": 9858,
+    "real": 0.6768107121119903
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 11509,
+    "real": 0.11252063602398123
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 14400,
+    "real": 0.1925
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 2300,
+    "real": 0.8860869565217391
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 2090,
+    "real": 0.6665071770334928
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 1258,
+    "real": 0.5
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 803,
+    "real": 0.32503113325031135
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 1364,
+    "real": 0.18328445747800587
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 6501,
+    "real": 2.2391939701584374
+   },
+   "clues cited per message | some disagree": {
+    "n": 6091,
+    "real": 1.8487933015925135
+   }
+  },
+  "flow": {
+   "real": [
+    [
+     0.0,
+     0.0,
+     0.03333333333333333
+    ],
+    [
+     0.0,
+     0.0,
+     0.04444444444444444
+    ],
+    [
+     0.25555555555555554,
+     0.25555555555555554,
+     0.3
+    ],
+    [
+     0.6666666666666666,
+     0.6666666666666666,
+     0.7111111111111111
+    ],
+    [
+     0.8111111111111111,
+     0.8111111111111111,
+     0.8777777777777778
+    ],
+    [
+     0.8333333333333334,
+     0.8333333333333334,
+     0.9333333333333333
+    ],
+    [
+     0.8666666666666667,
+     0.8666666666666667,
+     0.9444444444444445
+    ],
+    [
+     0.8666666666666667,
+     0.8666666666666667,
+     0.9333333333333333
+    ],
+    [
+     0.8666666666666667,
+     0.8666666666666667,
+     0.9333333333333333
+    ]
+   ],
+   "model": [
+    [
+     0.0,
+     0.0,
+     0.06444444444444447
+    ],
+    [
+     0.0,
+     0.0,
+     0.057777777777777775
+    ],
+    [
+     0.19444444444444398,
+     0.19444444444444398,
+     0.268888888888889
+    ],
+    [
+     0.4505555555555553,
+     0.4505555555555553,
+     0.5450000000000002
+    ],
+    [
+     0.5911111111111109,
+     0.5911111111111109,
+     0.69
+    ],
+    [
+     0.6783333333333336,
+     0.6783333333333336,
+     0.7661111111111111
+    ],
+    [
+     0.7333333333333335,
+     0.7333333333333335,
+     0.8161111111111113
+    ],
+    [
+     0.7733333333333335,
+     0.7733333333333335,
+     0.8516666666666667
+    ],
+    [
+     0.802777777777778,
+     0.802777777777778,
+     0.8755555555555554
+    ]
+   ]
+  }
+ },
+ "dev-ring5-answers": {
+  "onestep": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 2,
+    "real": 0.0,
+    "model": 0.0
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 50,
+    "real": 0.12,
+    "model": 0.10687317374347892
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 30,
+    "real": 0.0,
+    "model": 0.013425854018795725
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 398,
+    "real": 0.09296482412060302,
+    "model": 0.08278299037103459
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "on the truth, leaves it [full]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 585,
+    "real": 0.0017094017094017094,
+    "model": 0.00492793754365957
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 15,
+    "real": 0.13333333333333333,
+    "model": 0.8966666666666665
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue every neighbour already has": {
+    "n": 0,
+    "real": null
+   },
+   "repeats exactly last round's citations": {
+    "n": 0,
+    "real": null
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 0,
+    "real": null
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "clues cited per message | some disagree": {
+    "n": 0,
+    "real": null,
+    "model": null
+   }
+  },
+  "simulated": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 281,
+    "real": 0.02491103202846975
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 1858,
+    "real": 0.09956942949407965
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 831,
+    "real": 0.036101083032490974
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 9524,
+    "real": 0.09880302393952121
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 0,
+    "real": null
+   },
+   "on the truth, leaves it [full]": {
+    "n": 0,
+    "real": null
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 11537,
+    "real": 0.014301811562797955
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 463,
+    "real": 0.4449244060475162
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue every neighbour already has": {
+    "n": 0,
+    "real": null
+   },
+   "repeats exactly last round's citations": {
+    "n": 0,
+    "real": null
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 0,
+    "real": null
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 0,
+    "real": null
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 0,
+    "real": null
+   },
+   "clues cited per message | some disagree": {
+    "n": 0,
+    "real": null
+   }
+  },
+  "flow": {
+   "real": [
+    [
+     0.0,
+     0.0,
+     0.04000000000000001
+    ],
+    [
+     0.0,
+     0.0,
+     0.013333333333333334
+    ],
+    [
+     0.0,
+     0.0,
+     0.013333333333333334
+    ],
+    [
+     0.0,
+     0.0,
+     0.02666666666666667
+    ],
+    [
+     0.0,
+     0.0,
+     0.02666666666666667
+    ],
+    [
+     0.0,
+     0.0,
+     0.02666666666666667
+    ],
+    [
+     0.0,
+     0.0,
+     0.02666666666666667
+    ],
+    [
+     0.0,
+     0.0,
+     0.02666666666666667
+    ],
+    [
+     0.0,
+     0.0,
+     0.02666666666666667
+    ]
+   ],
+   "model": [
+    [
+     0.0,
+     0.0,
+     0.05799999999999993
+    ],
+    [
+     0.0,
+     0.0,
+     0.0413333333333333
+    ],
+    [
+     0.0,
+     0.0,
+     0.04333333333333331
+    ],
+    [
+     0.0,
+     0.0,
+     0.04133333333333331
+    ],
+    [
+     0.0,
+     0.0,
+     0.03399999999999999
+    ],
+    [
+     0.0,
+     0.0,
+     0.02666666666666668
+    ],
+    [
+     0.0,
+     0.0,
+     0.030666666666666672
+    ],
+    [
+     0.0,
+     0.0,
+     0.03333333333333333
+    ],
+    [
+     0.0,
+     0.0,
+     0.030666666666666672
+    ]
+   ]
+  }
+ },
+ "dev-ring5-evidence": {
+  "onestep": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "on the truth, leaves it [full]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 66,
+    "real": 1.0,
+    "model": 0.9998727198498758
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 152,
+    "real": 0.03289473684210526,
+    "model": 0.024427741006706083
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 382,
+    "real": 0.002617801047120419,
+    "model": 0.0029267055656418297
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 290,
+    "real": 0.7517241379310344,
+    "model": 0.6586046574213335
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 108,
+    "real": 1.0,
+    "model": 0.8956524360156983
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 182,
+    "real": 0.6043956043956044,
+    "model": 0.5179389426510511
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 32,
+    "real": 0.9375,
+    "model": 0.6704863250698843
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 258,
+    "real": 0.7286821705426356,
+    "model": 0.6571309622091102
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 113,
+    "real": 0.6548672566371682,
+    "model": 0.5981848328840953
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 177,
+    "real": 0.8135593220338984,
+    "model": 0.6971777657417172
+   },
+   "cites a clue every neighbour already has": {
+    "n": 1553,
+    "real": 0.7057308435286542,
+    "model": 0.698911587114418
+   },
+   "repeats exactly last round's citations": {
+    "n": 397,
+    "real": 0.6926952141057935
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 463,
+    "real": 0.17818574514038876
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 600,
+    "real": 0.225
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 108,
+    "real": 1.0,
+    "model": 0.8956524360156983
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 108,
+    "real": 0.7407407407407407,
+    "model": 0.6511921763713088
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 48,
+    "real": 0.4375,
+    "model": 0.38773837380513226
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 16,
+    "real": 0.5,
+    "model": 0.2646761476718939
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 6,
+    "real": 0.0,
+    "model": 0.11474156287331579
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 333,
+    "real": 2.4654654654654653,
+    "model": 2.3407866756583102
+   },
+   "clues cited per message | some disagree": {
+    "n": 212,
+    "real": 2.0707547169811322,
+    "model": 2.1158389193481666
+   }
+  },
+  "simulated": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 0,
+    "real": null
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 0,
+    "real": null
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 0,
+    "real": null
+   },
+   "on the truth, leaves it [full]": {
+    "n": 0,
+    "real": null
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 1166,
+    "real": 1.0
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 3981,
+    "real": 0.053252951519718664
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 6853,
+    "real": 0.018969794250693128
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 7118,
+    "real": 0.6091598763697668
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 2698,
+    "real": 0.7939214232765011
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 4420,
+    "real": 0.49638009049773757
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 388,
+    "real": 0.5412371134020618
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 6730,
+    "real": 0.6130757800891531
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 2956,
+    "real": 0.5345060893098782
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 4162,
+    "real": 0.6621816434406536
+   },
+   "cites a clue every neighbour already has": {
+    "n": 28465,
+    "real": 0.7131565079922713
+   },
+   "repeats exactly last round's citations": {
+    "n": 8512,
+    "real": 0.6307565789473685
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 9909,
+    "real": 0.17198170013792174
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 12000,
+    "real": 0.3194166666666667
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 2160,
+    "real": 0.8851851851851852
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 2160,
+    "real": 0.6300925925925925
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 1372,
+    "real": 0.47667638483965014
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 600,
+    "real": 0.37333333333333335
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 514,
+    "real": 0.1867704280155642
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 4951,
+    "real": 2.355685720056554
+   },
+   "clues cited per message | some disagree": {
+    "n": 5885,
+    "real": 2.022429906542056
+   }
+  },
+  "flow": {
+   "real": [
+    [
+     0.0,
+     0.0,
+     0.04000000000000001
+    ],
+    [
+     0.0,
+     0.0,
+     0.04000000000000001
+    ],
+    [
+     0.33333333333333337,
+     0.33333333333333337,
+     0.38666666666666666
+    ],
+    [
+     0.7866666666666667,
+     0.7866666666666667,
+     0.8
+    ],
+    [
+     0.8933333333333332,
+     0.8933333333333332,
+     0.9066666666666666
+    ],
+    [
+     0.9600000000000001,
+     0.9600000000000001,
+     0.9733333333333333
+    ],
+    [
+     0.9733333333333333,
+     0.9733333333333333,
+     0.9733333333333333
+    ],
+    [
+     0.9733333333333333,
+     0.9733333333333333,
+     0.9733333333333333
+    ],
+    [
+     0.9733333333333333,
+     0.9733333333333333,
+     0.9733333333333333
+    ]
+   ],
+   "model": [
+    [
+     0.0,
+     0.0,
+     0.10066666666666647
+    ],
+    [
+     0.0,
+     0.0,
+     0.09466666666666651
+    ],
+    [
+     0.2646666666666675,
+     0.2646666666666675,
+     0.35266666666666785
+    ],
+    [
+     0.5186666666666668,
+     0.5186666666666668,
+     0.5906666666666668
+    ],
+    [
+     0.7260000000000001,
+     0.7260000000000001,
+     0.7626666666666669
+    ],
+    [
+     0.8326666666666668,
+     0.8326666666666668,
+     0.855333333333334
+    ],
+    [
+     0.876666666666668,
+     0.876666666666668,
+     0.8940000000000011
+    ],
+    [
+     0.906666666666668,
+     0.906666666666668,
+     0.918000000000001
+    ],
+    [
+     0.9233333333333344,
+     0.9233333333333344,
+     0.9326666666666676
+    ]
+   ]
+  }
+ },
+ "dev-star5-full": {
+  "onestep": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 25,
+    "real": 0.96,
+    "model": 0.9999486746000821
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 27,
+    "real": 0.5555555555555556,
+    "model": 0.5691838444370155
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 14,
+    "real": 0.0,
+    "model": 7.998491951851325e-05
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 4,
+    "real": 0.75,
+    "model": 0.7393917810382076
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 34,
+    "real": 0.9705882352941176,
+    "model": 0.9999235421817119
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 73,
+    "real": 0.2876712328767123,
+    "model": 0.2835894332328487
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 53,
+    "real": 0.0,
+    "model": 6.908088575764442e-05
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 55,
+    "real": 0.16363636363636364,
+    "model": 0.20930040371173103
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 46,
+    "real": 0.9782608695652174,
+    "model": 0.9999186714988856
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 182,
+    "real": 0.13186813186813187,
+    "model": 0.1253103564384074
+   },
+   "on the truth, leaves it [full]": {
+    "n": 372,
+    "real": 0.008064516129032258,
+    "model": 0.02073026486805592
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 366,
+    "real": 0.5409836065573771,
+    "model": 0.533544211647734
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 75,
+    "real": 1.0,
+    "model": 0.9124834361617699
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 291,
+    "real": 0.422680412371134,
+    "model": 0.4358794630616423
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 60,
+    "real": 0.3,
+    "model": 0.35627059381934234
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 306,
+    "real": 0.5882352941176471,
+    "model": 0.5683037445552619
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 113,
+    "real": 0.584070796460177,
+    "model": 0.6274047571566924
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 253,
+    "real": 0.5217391304347826,
+    "model": 0.491622307922389
+   },
+   "cites a clue every neighbour already has": {
+    "n": 1502,
+    "real": 0.8402130492676432,
+    "model": 0.7692328340797664
+   },
+   "repeats exactly last round's citations": {
+    "n": 409,
+    "real": 0.8410757946210269
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 480,
+    "real": 0.0923611111111111
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 600,
+    "real": 0.14833333333333334
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 75,
+    "real": 1.0,
+    "model": 0.9124834361617699
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 141,
+    "real": 0.7659574468085106,
+    "model": 0.657041200742741
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 33,
+    "real": 0.0,
+    "model": 0.22865618398831977
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 33,
+    "real": 0.09090909090909091,
+    "model": 0.2452447848519379
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 54,
+    "real": 0.0,
+    "model": 0.23849545904619257
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 342,
+    "real": 2.698830409356725,
+    "model": 2.5005924839631986
+   },
+   "clues cited per message | some disagree": {
+    "n": 183,
+    "real": 2.371584699453552,
+    "model": 2.140034714679823
+   }
+  },
+  "simulated": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 356,
+    "real": 1.0
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 610,
+    "real": 0.419672131147541
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 457,
+    "real": 0.0
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 370,
+    "real": 0.24594594594594596
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 631,
+    "real": 1.0
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 1642,
+    "real": 0.25091352009744217
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 1131,
+    "real": 0.0
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 2060,
+    "real": 0.19029126213592232
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 868,
+    "real": 1.0
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 4352,
+    "real": 0.11856617647058823
+   },
+   "on the truth, leaves it [full]": {
+    "n": 6780,
+    "real": 0.02256637168141593
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 7891,
+    "real": 0.5056393359523508
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 1780,
+    "real": 0.8376404494382023
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 6111,
+    "real": 0.40893470790378006
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 680,
+    "real": 0.43529411764705883
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 7211,
+    "real": 0.5122729163777562
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 2564,
+    "real": 0.5444617784711389
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 5327,
+    "real": 0.48695325699267883
+   },
+   "cites a clue every neighbour already has": {
+    "n": 28477,
+    "real": 0.7164027109597219
+   },
+   "repeats exactly last round's citations": {
+    "n": 8273,
+    "real": 0.6882630242959024
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 9661,
+    "real": 0.100731463271573
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 12000,
+    "real": 0.16016666666666668
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 1500,
+    "real": 0.9053333333333333
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 2704,
+    "real": 0.6523668639053254
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 1045,
+    "real": 0.3311004784688995
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 771,
+    "real": 0.2243839169909209
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 1249,
+    "real": 0.16653322658126501
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 6186,
+    "real": 2.245877788554801
+   },
+   "clues cited per message | some disagree": {
+    "n": 4295,
+    "real": 1.958556461001164
+   }
+  },
+  "flow": {
+   "real": [
+    [
+     0.0,
+     0.0,
+     0.06666666666666667
+    ],
+    [
+     0.0,
+     0.0,
+     0.08
+    ],
+    [
+     0.24000000000000005,
+     0.24000000000000005,
+     0.33333333333333337
+    ],
+    [
+     0.6266666666666668,
+     0.6266666666666668,
+     0.8266666666666667
+    ],
+    [
+     0.6266666666666668,
+     0.6266666666666668,
+     0.8666666666666667
+    ],
+    [
+     0.6666666666666667,
+     0.6666666666666667,
+     0.8933333333333332
+    ],
+    [
+     0.7600000000000001,
+     0.7600000000000001,
+     0.9466666666666667
+    ],
+    [
+     0.7600000000000001,
+     0.7600000000000001,
+     0.9466666666666667
+    ],
+    [
+     0.7600000000000001,
+     0.7600000000000001,
+     0.9466666666666667
+    ]
+   ],
+   "model": [
+    [
+     0.0,
+     0.0,
+     0.10533333333333317
+    ],
+    [
+     0.0,
+     0.0,
+     0.09466666666666651
+    ],
+    [
+     0.18266666666666714,
+     0.18266666666666714,
+     0.27800000000000097
+    ],
+    [
+     0.42933333333333595,
+     0.42933333333333595,
+     0.6506666666666667
+    ],
+    [
+     0.5740000000000017,
+     0.5740000000000017,
+     0.7680000000000006
+    ],
+    [
+     0.667333333333334,
+     0.667333333333334,
+     0.8293333333333337
+    ],
+    [
+     0.7393333333333337,
+     0.7393333333333337,
+     0.8833333333333341
+    ],
+    [
+     0.7833333333333337,
+     0.7833333333333337,
+     0.9106666666666674
+    ],
+    [
+     0.8086666666666671,
+     0.8086666666666671,
+     0.9260000000000004
+    ]
+   ]
+  }
+ },
+ "train-ring5-full": {
+  "onestep": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 35,
+    "real": 1.0,
+    "model": 0.9999292469225172
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 23,
+    "real": 0.391304347826087,
+    "model": 0.3864119240047622
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 43,
+    "real": 0.0,
+    "model": 7.738519291870546e-05
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 12,
+    "real": 0.25,
+    "model": 0.3245744669666128
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 43,
+    "real": 1.0,
+    "model": 0.9999320417747379
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 39,
+    "real": 0.358974358974359,
+    "model": 0.26420874150708207
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 116,
+    "real": 0.0,
+    "model": 7.0607331765302e-05
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 116,
+    "real": 0.22413793103448276,
+    "model": 0.22766977196354782
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 81,
+    "real": 1.0,
+    "model": 0.9998600845874254
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 189,
+    "real": 0.08994708994708994,
+    "model": 0.07100800032018997
+   },
+   "on the truth, leaves it [full]": {
+    "n": 530,
+    "real": 0.005660377358490566,
+    "model": 0.007381862220247553
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 380,
+    "real": 0.7736842105263158,
+    "model": 0.6797059805179628
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 142,
+    "real": 1.0,
+    "model": 0.9058955294484561
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 238,
+    "real": 0.6386554621848739,
+    "model": 0.5447525521644754
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 55,
+    "real": 0.5454545454545454,
+    "model": 0.5520783064877781
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 325,
+    "real": 0.8123076923076923,
+    "model": 0.7013045099692251
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 128,
+    "real": 0.828125,
+    "model": 0.7231733933203255
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 252,
+    "real": 0.746031746031746,
+    "model": 0.6576272946500963
+   },
+   "cites a clue every neighbour already has": {
+    "n": 2053,
+    "real": 0.7959084266926449,
+    "model": 0.75593371426153
+   },
+   "repeats exactly last round's citations": {
+    "n": 575,
+    "real": 0.7495652173913043
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 668,
+    "real": 0.15868263473053892
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 800,
+    "real": 0.22375
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 142,
+    "real": 1.0,
+    "model": 0.9058955294484561
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 142,
+    "real": 0.7535211267605634,
+    "model": 0.6711758224898549
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 64,
+    "real": 0.5625,
+    "model": 0.4122186499467799
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 16,
+    "real": 0.5625,
+    "model": 0.2797411393578949
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 12,
+    "real": 0.0,
+    "model": 0.21624029371395959
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 477,
+    "real": 2.6855345911949686,
+    "model": 2.5335592441278574
+   },
+   "clues cited per message | some disagree": {
+    "n": 251,
+    "real": 2.2948207171314743,
+    "model": 2.1410113383901037
+   }
+  },
+  "simulated": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 633,
+    "real": 1.0
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 675,
+    "real": 0.2962962962962963
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 852,
+    "real": 0.0
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 770,
+    "real": 0.1987012987012987
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 901,
+    "real": 1.0
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 1473,
+    "real": 0.21249151391717583
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 2684,
+    "real": 0.0
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 3693,
+    "real": 0.18331979420525318
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 1485,
+    "real": 1.0
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 4633,
+    "real": 0.09389164688107059
+   },
+   "on the truth, leaves it [full]": {
+    "n": 9882,
+    "real": 0.013964784456587736
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 0,
+    "real": null
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 8966,
+    "real": 0.6424269462413562
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 3308,
+    "real": 0.8555018137847642
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 5658,
+    "real": 0.5178508306822198
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 1001,
+    "real": 0.4125874125874126
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 7965,
+    "real": 0.6713119899560578
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 3241,
+    "real": 0.6507250848503549
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 5725,
+    "real": 0.6377292576419213
+   },
+   "cites a clue every neighbour already has": {
+    "n": 38372,
+    "real": 0.7300114666944647
+   },
+   "repeats exactly last round's citations": {
+    "n": 11702,
+    "real": 0.6536489488976244
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 13581,
+    "real": 0.16595488795621333
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 16000,
+    "real": 0.3045
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 2840,
+    "real": 0.9119718309859155
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 2840,
+    "real": 0.672887323943662
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 1678,
+    "real": 0.4892729439809297
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 678,
+    "real": 0.3333333333333333
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 562,
+    "real": 0.20106761565836298
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 7868,
+    "real": 2.3777325876970004
+   },
+   "clues cited per message | some disagree": {
+    "n": 6651,
+    "real": 2.0521726056232144
+   }
+  },
+  "flow": {
+   "real": [
+    [
+     0.0,
+     0.0,
+     0.05
+    ],
+    [
+     0.0,
+     0.0,
+     0.06999999999999999
+    ],
+    [
+     0.3200000000000001,
+     0.3200000000000001,
+     0.36000000000000004
+    ],
+    [
+     0.78,
+     0.78,
+     0.8500000000000003
+    ],
+    [
+     0.9200000000000002,
+     0.9200000000000002,
+     0.9700000000000001
+    ],
+    [
+     0.9800000000000001,
+     0.9800000000000001,
+     1.0
+    ],
+    [
+     0.9800000000000001,
+     0.9800000000000001,
+     1.0
+    ],
+    [
+     0.9800000000000001,
+     0.9800000000000001,
+     1.0
+    ],
+    [
+     0.9800000000000001,
+     0.9800000000000001,
+     1.0
+    ]
+   ],
+   "model": [
+    [
+     0.0,
+     0.0,
+     0.09499999999999993
+    ],
+    [
+     0.0,
+     0.0,
+     0.08899999999999993
+    ],
+    [
+     0.2635000000000012,
+     0.2635000000000012,
+     0.3475000000000006
+    ],
+    [
+     0.5585000000000008,
+     0.5585000000000008,
+     0.6710000000000016
+    ],
+    [
+     0.7810000000000017,
+     0.7810000000000017,
+     0.8635000000000009
+    ],
+    [
+     0.8675000000000014,
+     0.8675000000000014,
+     0.9320000000000005
+    ],
+    [
+     0.910500000000001,
+     0.910500000000001,
+     0.9635000000000002
+    ],
+    [
+     0.9355000000000004,
+     0.9355000000000004,
+     0.9795
+    ],
+    [
+     0.9505000000000006,
+     0.9505000000000006,
+     0.9860000000000002
+    ]
+   ]
+  }
+ },
+ "ALL": {
+  "onestep": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 97,
+    "real": 0.9896907216494846,
+    "model": 0.9999333764621567
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 79,
+    "real": 0.4430379746835443,
+    "model": 0.40811630275505917
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 89,
+    "real": 0.011235955056179775,
+    "model": 8.123026967979518e-05
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 91,
+    "real": 0.24175824175824176,
+    "model": 0.2237402508425857
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 119,
+    "real": 0.9915966386554622,
+    "model": 0.9999281925658225
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 195,
+    "real": 0.26153846153846155,
+    "model": 0.20758314918819068
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 241,
+    "real": 0.004149377593360996,
+    "model": 7.069486149298497e-05
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 672,
+    "real": 0.14434523809523808,
+    "model": 0.13815339865145218
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 196,
+    "real": 0.9948979591836735,
+    "model": 0.99987792051128
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 592,
+    "real": 0.09966216216216216,
+    "model": 0.08222480061675037
+   },
+   "on the truth, leaves it [full]": {
+    "n": 1332,
+    "real": 0.009009009009009009,
+    "model": 0.014002854637188273
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null,
+    "model": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 585,
+    "real": 0.0017094017094017094,
+    "model": 0.00492793754365957
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 15,
+    "real": 0.13333333333333333,
+    "model": 0.8966666666666665
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 66,
+    "real": 1.0,
+    "model": 0.9998727198498758
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 152,
+    "real": 0.03289473684210526,
+    "model": 0.024427741006706083
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 382,
+    "real": 0.002617801047120419,
+    "model": 0.0029267055656418297
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 1366,
+    "real": 0.7013177159590044,
+    "model": 0.629629123979118
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 440,
+    "real": 1.0,
+    "model": 0.9034119420794305
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 926,
+    "real": 0.5593952483801296,
+    "model": 0.49953793611287867
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 200,
+    "real": 0.545,
+    "model": 0.48671552535035423
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 1166,
+    "real": 0.7281303602058319,
+    "model": 0.6541426057336228
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 469,
+    "real": 0.7228144989339019,
+    "model": 0.6728732527121831
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 897,
+    "real": 0.6900780379041248,
+    "model": 0.6070187601264897
+   },
+   "cites a clue every neighbour already has": {
+    "n": 6893,
+    "real": 0.798926447120267,
+    "model": 0.7549187085780162
+   },
+   "repeats exactly last round's citations": {
+    "n": 1889,
+    "real": 0.764425622022234
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 2205,
+    "real": 0.13356009070294786
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 2720,
+    "real": 0.18713235294117647
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 440,
+    "real": 1.0,
+    "model": 0.9034119420794305
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 494,
+    "real": 0.7732793522267206,
+    "model": 0.665502516614499
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 199,
+    "real": 0.46733668341708545,
+    "model": 0.4099063411641481
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 84,
+    "real": 0.32142857142857145,
+    "model": 0.25542722319508177
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 99,
+    "real": 0.0,
+    "model": 0.2139728895966842
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 1567,
+    "real": 2.6362476068921508,
+    "model": 2.4733696811779726
+   },
+   "clues cited per message | some disagree": {
+    "n": 870,
+    "real": 2.2850574712643676,
+    "model": 2.147259407805353
+   }
+  },
+  "simulated": {
+   "follow after a neighbour switched | target is the truth | agent already informed": {
+    "n": 1567,
+    "real": 1.0
+   },
+   "follow after a neighbour switched | target is the truth | agent not informed": {
+    "n": 2275,
+    "real": 0.28
+   },
+   "follow after a neighbour switched | target is not the truth | agent already informed": {
+    "n": 1930,
+    "real": 0.0
+   },
+   "follow after a neighbour switched | target is not the truth | agent not informed": {
+    "n": 3913,
+    "real": 0.16355737285969843
+   },
+   "follow any differing neighbour | target is the truth | agent already informed": {
+    "n": 2326,
+    "real": 1.0
+   },
+   "follow any differing neighbour | target is the truth | agent not informed": {
+    "n": 5690,
+    "real": 0.18629173989455183
+   },
+   "follow any differing neighbour | target is not the truth | agent already informed": {
+    "n": 5510,
+    "real": 0.0
+   },
+   "follow any differing neighbour | target is not the truth | agent not informed": {
+    "n": 19267,
+    "real": 0.14553381429387036
+   },
+   "informed, on a wrong answer, moves to the truth [full]": {
+    "n": 3551,
+    "real": 1.0
+   },
+   "not informed, on a wrong answer, moves to the truth [full]": {
+    "n": 14879,
+    "real": 0.0919416627461523
+   },
+   "on the truth, leaves it [full]": {
+    "n": 23970,
+    "real": 0.01860659157279933
+   },
+   "informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 0,
+    "real": null
+   },
+   "not informed, on a wrong answer, moves to the truth [answers]": {
+    "n": 11537,
+    "real": 0.014301811562797955
+   },
+   "on the truth, leaves it [answers]": {
+    "n": 463,
+    "real": 0.4449244060475162
+   },
+   "informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 1166,
+    "real": 1.0
+   },
+   "not informed, on a wrong answer, moves to the truth [evidence]": {
+    "n": 3981,
+    "real": 0.053252951519718664
+   },
+   "on the truth, leaves it [evidence]": {
+    "n": 6853,
+    "real": 0.018969794250693128
+   },
+   "cites a clue a neighbour lacks [all]": {
+    "n": 32405,
+    "real": 0.5802191019904336
+   },
+   "cites a clue a neighbour lacks [own clue]": {
+    "n": 10635,
+    "real": 0.8236953455571228
+   },
+   "cites a clue a neighbour lacks [relayed clue]": {
+    "n": 21770,
+    "real": 0.4612769866789159
+   },
+   "cites a clue a neighbour lacks [all neighbours agree with the agent]": {
+    "n": 2654,
+    "real": 0.44197437829691033
+   },
+   "cites a clue a neighbour lacks [some neighbour disagrees]": {
+    "n": 29751,
+    "real": 0.592551510873584
+   },
+   "cites a clue a neighbour lacks [the clue rules out that neighbour's answer]": {
+    "n": 11914,
+    "real": 0.5820882994796038
+   },
+   "cites a clue a neighbour lacks [the clue does not touch that neighbour's answer]": {
+    "n": 20491,
+    "real": 0.5791323019862379
+   },
+   "cites a clue every neighbour already has": {
+    "n": 126733,
+    "real": 0.7263775023080019
+   },
+   "repeats exactly last round's citations": {
+    "n": 38345,
+    "real": 0.6619898291824228
+   },
+   "share of cited clues that were news to some neighbour": {
+    "n": 44660,
+    "real": 0.1394125988953575
+   },
+   "holds a clue some neighbour lacks (share of agent-rounds)": {
+    "n": 54400,
+    "real": 0.24630514705882353
+   },
+   "cites a clue a neighbour lacks [round 1]": {
+    "n": 8800,
+    "real": 0.8975
+   },
+   "cites a clue a neighbour lacks [round 2]": {
+    "n": 9794,
+    "real": 0.6564222993669594
+   },
+   "cites a clue a neighbour lacks [round 3]": {
+    "n": 5353,
+    "real": 0.45768727816177845
+   },
+   "cites a clue a neighbour lacks [round 4]": {
+    "n": 2852,
+    "real": 0.30995792426367463
+   },
+   "cites a clue a neighbour lacks [round 6+]": {
+    "n": 3689,
+    "real": 0.18080780699376525
+   },
+   "clues cited per message | all neighbours agree": {
+    "n": 25506,
+    "real": 2.30616325570454
+   },
+   "clues cited per message | some disagree": {
+    "n": 22922,
+    "real": 1.9729517494110462
+   }
+  },
+  "flow": {
+   "real": [
+    [
+     0.0,
+     0.0,
+     0.04625000000000001
+    ],
+    [
+     0.0,
+     0.0,
+     0.050833333333333355
+    ],
+    [
+     0.23541666666666652,
+     0.23541666666666652,
+     0.28374999999999984
+    ],
+    [
+     0.5849999999999997,
+     0.5849999999999997,
+     0.655833333333333
+    ],
+    [
+     0.6670833333333331,
+     0.6670833333333331,
+     0.7445833333333332
+    ],
+    [
+     0.7062499999999998,
+     0.7062499999999998,
+     0.78
+    ],
+    [
+     0.7324999999999998,
+     0.7324999999999998,
+     0.7920833333333334
+    ],
+    [
+     0.7324999999999998,
+     0.7324999999999998,
+     0.7899999999999999
+    ],
+    [
+     0.7324999999999998,
+     0.7324999999999998,
+     0.7899999999999999
+    ]
+   ],
+   "model": [
+    [
+     0.0,
+     0.0,
+     0.08533333333333382
+    ],
+    [
+     0.0,
+     0.0,
+     0.07633333333333385
+    ],
+    [
+     0.18620833333333142,
+     0.18620833333333142,
+     0.2636666666666633
+    ],
+    [
+     0.4018541666666634,
+     0.4018541666666634,
+     0.5104374999999975
+    ],
+    [
+     0.5498333333333307,
+     0.5498333333333307,
+     0.638624999999998
+    ],
+    [
+     0.6253124999999982,
+     0.6253124999999982,
+     0.697520833333332
+    ],
+    [
+     0.6681249999999983,
+     0.6681249999999983,
+     0.732895833333332
+    ],
+    [
+     0.695749999999999,
+     0.695749999999999,
+     0.7536874999999987
+    ],
+    [
+     0.7128958333333325,
+     0.7128958333333325,
+     0.7649166666666655
+    ]
+   ]
+  }
+ }
+}

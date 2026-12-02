@@ -1,0 +1,2563 @@
+{
+ "214": {
+  "qid": "214",
+  "question": "What are the four keywords of the paper \"New Avenues and Challenges in Semantic Map Research\"?",
+  "gold": "semantic maps, inference, graph, emotions",
+  "reps": [
+   "Semantic maps, typology, diachrony, methodology",
+   "Semantic maps, typology, cross-linguistic variation, methodology",
+   "semantic map, typology, diachrony, cognition",
+   "Semantic map, typology, diachrony, methodology",
+   "Semantic maps, typology, grammaticalization, diachrony",
+   "semantic map, diachrony, typology, areal linguistics",
+   "semantic map, semantic map connectivity hypothesis, multifunctionality, semantic shifts",
+   "Semantic maps, typology, cognition, methodology",
+   "semantic map, semantic map research, new avenues, challenges",
+   "Semantic maps, typology, linguistic typology, cross-linguistic variation",
+   "semantic maps, typology, lexical semantics, grammaticalization",
+   "semantic map, typology, lexical semantics, grammaticalization",
+   "semantic map, typology, universals, diachrony",
+   "semantic maps, typology, lexical semantics, diachrony",
+   "semantic map, typology, lexical semantics, grammatical semantics",
+   "semantic maps, typology, grammaticalization, polysemy",
+   "semantic map, typology, universals, variation",
+   "semantic maps, typology, universals, diachrony",
+   "semantic map, typology, grammaticalization, lexical semantics",
+   "semantic map, typology, lexical semantics, diachrony",
+   "Semantic maps, typology, semantic change, methodology",
+   "Semantic maps, typology, cross-linguistic, methodology",
+   "semantic map, linguistic typology, cross-linguistic variation, diachrony",
+   "semantic map, typology, diachrony, polysemy",
+   "semantic maps, typology, diachrony, polysemy",
+   "semantic maps, typology, universals, grammaticalization",
+   "Semantic maps, typology, methodology, challenges",
+   "(no answer)",
+   "semantic map, cross-linguistic, typology, methodology",
+   "spatialization, semantic maps, typology, methodology"
+  ],
+  "members": [
+   [
+    "semantic maps diachrony typology methodology",
+    "semantic maps methodology typology diachrony",
+    "semantic maps typology diachrony methodology"
+   ],
+   [
+    "semantic maps typology cross-linguistic variation methodology"
+   ],
+   [
+    "semantic map typology diachrony cognition"
+   ],
+   [
+    "semantic map typology diachrony methodology",
+    "semantic map typology methodology diachrony"
+   ],
+   [
+    "semantic map typology diachrony grammaticalization",
+    "semantic maps typology diachrony grammaticalization",
+    "semantic maps typology grammaticalization diachrony"
+   ],
+   [
+    "semantic map diachrony typology areal linguistics"
+   ],
+   [
+    "semantic map semantic map connectivity hypothesis multifunctionality semantic shifts"
+   ],
+   [
+    "semantic maps typology cognition methodology"
+   ],
+   [
+    "semantic map semantic map research new avenues challenges"
+   ],
+   [
+    "semantic maps typology linguistic typology cross-linguistic variation"
+   ],
+   [
+    "semantic maps typology grammaticalization lexical semantics",
+    "semantic maps typology lexical semantics grammaticalization"
+   ],
+   [
+    "semantic map typology lexical semantics grammaticalization"
+   ],
+   [
+    "semantic map typology universals diachrony"
+   ],
+   [
+    "semantic maps typology lexical semantics diachrony"
+   ],
+   [
+    "semantic map typology lexical semantics grammatical semantics"
+   ],
+   [
+    "semantic maps typology grammaticalization polysemy"
+   ],
+   [
+    "semantic map typology universals variation"
+   ],
+   [
+    "semantic maps typology universals diachrony"
+   ],
+   [
+    "semantic map typology grammaticalization lexical semantics"
+   ],
+   [
+    "semantic map typology diachrony lexical semantics",
+    "semantic map typology lexical semantics diachrony"
+   ],
+   [
+    "semantic maps typology semantic change methodology"
+   ],
+   [
+    "semantic maps typology cross-linguistic methodology"
+   ],
+   [
+    "semantic map linguistic typology cross-linguistic variation diachrony"
+   ],
+   [
+    "semantic map typology diachrony polysemy"
+   ],
+   [
+    "semantic maps typology diachrony polysemy"
+   ],
+   [
+    "semantic maps typology universals grammaticalization"
+   ],
+   [
+    "semantic maps typology methodology challenges"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "semantic map cross-linguistic typology methodology"
+   ],
+   [
+    "spatialization semantic maps typology methodology"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "10": false
+  },
+  "extracted": {
+   "semantic map, semantic map connectivity hypothesis, multifunctionality, semantic shifts": "semantic map, semantic map connectivity hypothesis, multifunctionality, semantic shifts",
+   "semantic map, semantic map research, new avenues, challenges": "semantic map, semantic map research, new avenues, challenges",
+   "Semantic maps, typology, linguistic typology, cross-linguistic variation": "Semantic maps, typology, linguistic typology, cross-linguistic variation",
+   "semantic map, typology, lexical semantics, grammatical semantics": "semantic map, typology, lexical semantics, grammatical semantics",
+   "semantic map, linguistic typology, cross-linguistic variation, diachrony": "semantic map, linguistic typology, cross-linguistic variation, diachrony",
+   "I don't know": "(no answer)"
+  },
+  "judge_merges": [
+   [
+    "Semantic map, typology, diachrony, methodology",
+    "semantic map, typology, methodology, diachrony"
+   ],
+   [
+    "Semantic maps, typology, grammaticalization, diachrony",
+    "semantic maps, typology, diachrony, grammaticalization"
+   ],
+   [
+    "Semantic maps, typology, grammaticalization, diachrony",
+    "semantic map, typology, diachrony, grammaticalization"
+   ],
+   [
+    "semantic maps, typology, lexical semantics, grammaticalization",
+    "semantic maps, typology, grammaticalization, lexical semantics"
+   ],
+   [
+    "Semantic maps, typology, diachrony, methodology",
+    "Semantic maps, methodology, typology, diachrony"
+   ],
+   [
+    "Semantic maps, typology, diachrony, methodology",
+    "Semantic maps, diachrony, typology, methodology"
+   ],
+   [
+    "semantic map, typology, lexical semantics, diachrony",
+    "semantic map, typology, diachrony, lexical semantics"
+   ]
+  ]
+ },
+ "3391": {
+  "qid": "3391",
+  "question": "What is the PubChem CID of Rimegepant?",
+  "gold": "51049968",
+  "reps": [
+   "51049968",
+   "71566991",
+   "135420897",
+   "136470895",
+   "137450286",
+   "135592678",
+   "49853823",
+   "134902788",
+   "137406523",
+   "134670982",
+   "9562077",
+   "9830657",
+   "136542809",
+   "136807944",
+   "9823760",
+   "135402984",
+   "137402653",
+   "136957082",
+   "135740839",
+   "137425680",
+   "118567693",
+   "135409677",
+   "57958308",
+   "71560304",
+   "136094782",
+   "118529346",
+   "135629045",
+   "11729688",
+   "9568740",
+   "126095488",
+   "118735096",
+   "135426850",
+   "11703425",
+   "137286499",
+   "135620989",
+   "117249680",
+   "135429877",
+   "117369528",
+   "126870345",
+   "137465098",
+   "137268540",
+   "9570827",
+   "135425809",
+   "118530726",
+   "86703807",
+   "71566714",
+   "71571502"
+  ],
+  "members": [
+   [
+    "51049968"
+   ],
+   [
+    "71566991"
+   ],
+   [
+    "135420897"
+   ],
+   [
+    "136470895"
+   ],
+   [
+    "137450286"
+   ],
+   [
+    "135592678"
+   ],
+   [
+    "49853823"
+   ],
+   [
+    "134902788"
+   ],
+   [
+    "137406523"
+   ],
+   [
+    "134670982"
+   ],
+   [
+    "9562077"
+   ],
+   [
+    "9830657"
+   ],
+   [
+    "136542809"
+   ],
+   [
+    "136807944"
+   ],
+   [
+    "9823760"
+   ],
+   [
+    "135402984"
+   ],
+   [
+    "137402653"
+   ],
+   [
+    "136957082"
+   ],
+   [
+    "135740839"
+   ],
+   [
+    "137425680"
+   ],
+   [
+    "118567693"
+   ],
+   [
+    "135409677"
+   ],
+   [
+    "57958308"
+   ],
+   [
+    "71560304"
+   ],
+   [
+    "136094782"
+   ],
+   [
+    "118529346"
+   ],
+   [
+    "135629045"
+   ],
+   [
+    "11729688"
+   ],
+   [
+    "9568740"
+   ],
+   [
+    "126095488"
+   ],
+   [
+    "118735096"
+   ],
+   [
+    "135426850"
+   ],
+   [
+    "11703425"
+   ],
+   [
+    "137286499"
+   ],
+   [
+    "135620989"
+   ],
+   [
+    "117249680"
+   ],
+   [
+    "135429877"
+   ],
+   [
+    "117369528"
+   ],
+   [
+    "126870345"
+   ],
+   [
+    "137465098"
+   ],
+   [
+    "137268540"
+   ],
+   [
+    "9570827"
+   ],
+   [
+    "135425809"
+   ],
+   [
+    "118530726"
+   ],
+   [
+    "86703807"
+   ],
+   [
+    "71566714"
+   ],
+   [
+    "71571502"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1528": {
+  "qid": "1528",
+  "question": "In 1955, what university published Kato's notes \"Quadratic Forms in Hilbert Spaces and Asymptotic Perturbation Series\"?",
+  "gold": "The Department of Mathematics of the University of California, Berkeley",
+  "reps": [
+   "University of California, Berkeley",
+   "University of California",
+   "University of Maryland"
+  ],
+  "members": [
+   [
+    "university of california berkeley"
+   ],
+   [
+    "university of california"
+   ],
+   [
+    "university of maryland"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3255": {
+  "qid": "3255",
+  "question": "Which version of Mozilla Firefox was released with this patch note: \"Smooth pinch-zooming using a touchpad is now supported on Linux\"?",
+  "gold": "88.0",
+  "reps": [
+   "Firefox 83",
+   "Firefox 147",
+   "Firefox 139",
+   "Firefox 108",
+   "Firefox 90",
+   "Firefox 89",
+   "Firefox 87",
+   "Firefox 142",
+   "Firefox 85",
+   "Firefox 94",
+   "Firefox 119",
+   "Firefox 150",
+   "Firefox 112",
+   "Firefox 145",
+   "Firefox 143",
+   "Firefox 97",
+   "Firefox 101",
+   "Firefox 91",
+   "Firefox 93",
+   "Firefox 123",
+   "Firefox 57",
+   "Firefox 120",
+   "Firefox 125",
+   "Firefox 53",
+   "Firefox 92",
+   "Firefox 103",
+   "Firefox 144",
+   "Firefox 109",
+   "Firefox 72",
+   "Firefox 136",
+   "Firefox 117",
+   "Firefox 50",
+   "Firefox 115",
+   "Firefox 105",
+   "Firefox 127",
+   "Firefox 128",
+   "Firefox 121",
+   "Firefox 74",
+   "Firefox 84",
+   "Firefox 122",
+   "Firefox 148",
+   "Firefox 77",
+   "Firefox 146"
+  ],
+  "members": [
+   [
+    "firefox 83"
+   ],
+   [
+    "firefox 147"
+   ],
+   [
+    "firefox 139"
+   ],
+   [
+    "firefox 108"
+   ],
+   [
+    "firefox 90"
+   ],
+   [
+    "firefox 89"
+   ],
+   [
+    "firefox 87"
+   ],
+   [
+    "firefox 142"
+   ],
+   [
+    "firefox 85"
+   ],
+   [
+    "firefox 94"
+   ],
+   [
+    "firefox 119"
+   ],
+   [
+    "firefox 150"
+   ],
+   [
+    "firefox 112"
+   ],
+   [
+    "firefox 145"
+   ],
+   [
+    "firefox 143"
+   ],
+   [
+    "firefox 97"
+   ],
+   [
+    "firefox 101"
+   ],
+   [
+    "firefox 91"
+   ],
+   [
+    "firefox 93"
+   ],
+   [
+    "firefox 123"
+   ],
+   [
+    "firefox 57"
+   ],
+   [
+    "firefox 120"
+   ],
+   [
+    "firefox 125"
+   ],
+   [
+    "firefox 53"
+   ],
+   [
+    "firefox 92"
+   ],
+   [
+    "firefox 103"
+   ],
+   [
+    "firefox 144"
+   ],
+   [
+    "firefox 109"
+   ],
+   [
+    "firefox 72"
+   ],
+   [
+    "firefox 136"
+   ],
+   [
+    "firefox 117"
+   ],
+   [
+    "firefox 50"
+   ],
+   [
+    "firefox 115"
+   ],
+   [
+    "firefox 105"
+   ],
+   [
+    "firefox 127"
+   ],
+   [
+    "firefox 128"
+   ],
+   [
+    "firefox 121"
+   ],
+   [
+    "firefox 74"
+   ],
+   [
+    "firefox 84"
+   ],
+   [
+    "firefox 122"
+   ],
+   [
+    "firefox 148"
+   ],
+   [
+    "firefox 77"
+   ],
+   [
+    "firefox 146"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "17": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1756": {
+  "qid": "1756",
+  "question": "What was the gun time to the hour, minute, and second that Justin Kemboi Chesire finished in the Old Mutual 56km Ultra Two Oceans Marathon in 2019?",
+  "gold": "03:11:22",
+  "reps": [
+   "3:08:54",
+   "3:08:00",
+   "3:07:59",
+   "3:08:40",
+   "3:08:39",
+   "3:08:36",
+   "3:08:38",
+   "3:08:41",
+   "3:08:34",
+   "3:08:19",
+   "3:09:12",
+   "3:08:55",
+   "3:09:45",
+   "3:09:21",
+   "03:31:28",
+   "3:08:46",
+   "03:06:40",
+   "3:08:24",
+   "3:08:08",
+   "3:09:00",
+   "3:09:02",
+   "3:12:40",
+   "3:09:56",
+   "03:08:07"
+  ],
+  "members": [
+   [
+    "3 08 54"
+   ],
+   [
+    "3 08 00"
+   ],
+   [
+    "3 07 59"
+   ],
+   [
+    "3 08 40"
+   ],
+   [
+    "3 08 39"
+   ],
+   [
+    "03 08 36",
+    "3 08 36"
+   ],
+   [
+    "3 08 38"
+   ],
+   [
+    "3 08 41"
+   ],
+   [
+    "03 08 34",
+    "3 08 34"
+   ],
+   [
+    "3 08 19"
+   ],
+   [
+    "3 09 12"
+   ],
+   [
+    "3 08 55"
+   ],
+   [
+    "3 09 45"
+   ],
+   [
+    "3 09 21"
+   ],
+   [
+    "03 31 28"
+   ],
+   [
+    "3 08 46"
+   ],
+   [
+    "03 06 40"
+   ],
+   [
+    "3 08 24"
+   ],
+   [
+    "3 08 08"
+   ],
+   [
+    "3 09 00"
+   ],
+   [
+    "3 09 02"
+   ],
+   [
+    "3 12 40"
+   ],
+   [
+    "3 09 56"
+   ],
+   [
+    "03 08 07"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1116": {
+  "qid": "1116",
+  "question": "What year was the municipality of San Pedro de Urab\u00e1, Antioquia, Colombia, founded?",
+  "gold": "1956",
+  "reps": [
+   "1956",
+   "1958",
+   "1978",
+   "1953",
+   "1952",
+   "1982",
+   "1954",
+   "1950",
+   "1963",
+   "1986"
+  ],
+  "members": [
+   [
+    "1956"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1978"
+   ],
+   [
+    "1953"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1982"
+   ],
+   [
+    "1954"
+   ],
+   [
+    "1950"
+   ],
+   [
+    "1963"
+   ],
+   [
+    "1986"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3512": {
+  "qid": "3512",
+  "question": "The sportsperson who suffered from cardiac arrest on January 3, 2021, was from which sports background in India?",
+  "gold": "Cricket",
+  "reps": [
+   "Cricket",
+   "Wrestling",
+   "Kabaddi",
+   "Football"
+  ],
+  "members": [
+   [
+    "cricket"
+   ],
+   [
+    "wrestling"
+   ],
+   [
+    "kabaddi"
+   ],
+   [
+    "football"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1808": {
+  "qid": "1808",
+  "question": "What were the year and month when the Contract Law of the People's Republic of China was abolished?",
+  "gold": "January 2021",
+  "reps": [
+   "October 2020",
+   "January 2021",
+   "2021\u5e741\u6708",
+   "December 2020",
+   "2020\u5e745\u6708"
+  ],
+  "members": [
+   [
+    "october 2020"
+   ],
+   [
+    "2021 january",
+    "january 2021"
+   ],
+   [
+    "20211"
+   ],
+   [
+    "2020 december",
+    "december 2020"
+   ],
+   [
+    "20205"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4323": {
+  "qid": "4323",
+  "question": "What month and year was Miranda Lambert's album \"Revolution\" certified platinum by the RIAA?",
+  "gold": "October 2010",
+  "reps": [
+   "January 2010",
+   "October 2010",
+   "December 2009",
+   "March 2010",
+   "September 2010",
+   "February 2010",
+   "September 2009",
+   "May 2010",
+   "August 2010",
+   "July 2010",
+   "December 2010"
+  ],
+  "members": [
+   [
+    "january 2010"
+   ],
+   [
+    "october 2010"
+   ],
+   [
+    "december 2009"
+   ],
+   [
+    "march 2010"
+   ],
+   [
+    "september 2010"
+   ],
+   [
+    "february 2010"
+   ],
+   [
+    "september 2009"
+   ],
+   [
+    "may 2010"
+   ],
+   [
+    "august 2010"
+   ],
+   [
+    "july 2010"
+   ],
+   [
+    "december 2010"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3745": {
+  "qid": "3745",
+  "question": "What day, month, and year was Franco Bassanini, the Italian lawyer, politician, and minister, born?",
+  "gold": "9 May 1940",
+  "reps": [
+   "9 October 1940",
+   "9 November 1940",
+   "9 May 1940",
+   "9 April 1940",
+   "9 June 1940",
+   "9 August 1940",
+   "9 March 1940",
+   "9 December 1940",
+   "9 July 1940",
+   "9 January 1940",
+   "9 September 1940"
+  ],
+  "members": [
+   [
+    "9 october 1940",
+    "october 9 1940"
+   ],
+   [
+    "9 november 1940"
+   ],
+   [
+    "9 may 1940"
+   ],
+   [
+    "9 april 1940"
+   ],
+   [
+    "9 june 1940"
+   ],
+   [
+    "9 august 1940"
+   ],
+   [
+    "9 march 1940"
+   ],
+   [
+    "9 december 1940"
+   ],
+   [
+    "9 july 1940"
+   ],
+   [
+    "9 january 1940"
+   ],
+   [
+    "9 september 1940"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1576": {
+  "qid": "1576",
+  "question": "Who won the Kalinga Prize for the Popularization of Science in 1987?",
+  "gold": "Marcel Roche",
+  "reps": [
+   "Yash Pal",
+   "(no answer)",
+   "Marcel Roche",
+   "Jayant Narlikar",
+   "P. V. S. Rao",
+   "John D. Barrow",
+   "Kenneth Boulding",
+   "Richard Dawkins",
+   "Yuri Gagarin",
+   "Dr. Igor Moiseev",
+   "Peter Medawar",
+   "Arthur C. Clarke",
+   "Stephen Hawking",
+   "David Attenborough",
+   "Pierre Auger",
+   "David Suzuki",
+   "Pierre Thuillier",
+   "Sergei Kapitza",
+   "Peter Lawrence",
+   "Arturo G\u00f3mez",
+   "Stephen Jay Gould",
+   "Philip H. Abelson",
+   "R. R. Kelkar",
+   "Erik Johansson",
+   "Armin R. Kubli",
+   "Robert May",
+   "Nikolai G. Basov",
+   "Kjell Sandved",
+   "Igor Petryanov",
+   "Arturo G\u00f3mez Pompa",
+   "Peter Gluck",
+   "Jean-Marc Legay",
+   "Paul Sereno",
+   "Janusz Karpinski",
+   "Aarati Saxena"
+  ],
+  "members": [
+   [
+    "yash pal"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "marcel roche"
+   ],
+   [
+    "jayant narlikar"
+   ],
+   [
+    "p. v. s. rao"
+   ],
+   [
+    "john d. barrow"
+   ],
+   [
+    "kenneth boulding"
+   ],
+   [
+    "richard dawkins"
+   ],
+   [
+    "yuri gagarin"
+   ],
+   [
+    "dr. igor moiseev"
+   ],
+   [
+    "peter brian medawar",
+    "peter medawar"
+   ],
+   [
+    "arthur c. clarke"
+   ],
+   [
+    "stephen hawking"
+   ],
+   [
+    "david attenborough"
+   ],
+   [
+    "pierre auger"
+   ],
+   [
+    "david suzuki"
+   ],
+   [
+    "pierre thuillier"
+   ],
+   [
+    "sergei kapitsa",
+    "sergei kapitza"
+   ],
+   [
+    "peter lawrence"
+   ],
+   [
+    "arturo gomez"
+   ],
+   [
+    "stephen jay gould"
+   ],
+   [
+    "philip h. abelson"
+   ],
+   [
+    "r. r. kelkar"
+   ],
+   [
+    "erik johansson"
+   ],
+   [
+    "armin r. kubli"
+   ],
+   [
+    "robert may"
+   ],
+   [
+    "nikolai g. basov"
+   ],
+   [
+    "kjell sandved"
+   ],
+   [
+    "igor petryanov"
+   ],
+   [
+    "arturo gomez pompa"
+   ],
+   [
+    "peter gluck"
+   ],
+   [
+    "jean-marc legay"
+   ],
+   [
+    "paul sereno"
+   ],
+   [
+    "janusz karpinski"
+   ],
+   [
+    "aarati saxena"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "11": false,
+   "15": false
+  },
+  "extracted": {
+   "Yuri Gagarin? No\u2014that is incorrect. The 1987 Kalinga Prize was awarded to **Vikram Sarabhai**? Also incorrect. The correct winner": "(no answer)"
+  },
+  "judge_merges": [
+   [
+    "Sergei Kapitza",
+    "Sergei Kapitsa"
+   ],
+   [
+    "Peter Medawar",
+    "Peter Brian Medawar"
+   ]
+  ]
+ },
+ "626": {
+  "qid": "626",
+  "question": "What year was the municipality of Chiscas, Boyac\u00e1, Colombia, founded?",
+  "gold": "1777",
+  "reps": [
+   "1777",
+   "1776",
+   "1756",
+   "1540",
+   "1625",
+   "1705",
+   "1642",
+   "1753",
+   "1613",
+   "1629",
+   "1628",
+   "1541",
+   "1743",
+   "1601",
+   "1604",
+   "1758",
+   "1745",
+   "1726",
+   "1765",
+   "1622"
+  ],
+  "members": [
+   [
+    "1777"
+   ],
+   [
+    "1776"
+   ],
+   [
+    "1756"
+   ],
+   [
+    "1540"
+   ],
+   [
+    "1625"
+   ],
+   [
+    "1705"
+   ],
+   [
+    "1642"
+   ],
+   [
+    "1753"
+   ],
+   [
+    "1613"
+   ],
+   [
+    "1629"
+   ],
+   [
+    "1628"
+   ],
+   [
+    "1541"
+   ],
+   [
+    "1743"
+   ],
+   [
+    "1601"
+   ],
+   [
+    "1604"
+   ],
+   [
+    "1758"
+   ],
+   [
+    "1745"
+   ],
+   [
+    "1726"
+   ],
+   [
+    "1765"
+   ],
+   [
+    "1622"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3773": {
+  "qid": "3773",
+  "question": "What was the original settlement name of the village of Addison, Michigan?",
+  "gold": "Manetue",
+  "reps": [
+   "Georgetown",
+   "Squan",
+   "Kingston",
+   "Kingsland",
+   "Killmaster",
+   "Peru",
+   "Manetou",
+   "Addisonville",
+   "Ridgeville",
+   "Adrian",
+   "Oxford",
+   "Podunk",
+   "Kinyonville",
+   "Knopp",
+   "Addison Mills",
+   "Manetue",
+   "Bellville",
+   "Stony Creek",
+   "Little Bear Lake",
+   "Squaw Prairie"
+  ],
+  "members": [
+   [
+    "georgetown"
+   ],
+   [
+    "squan"
+   ],
+   [
+    "kingston"
+   ],
+   [
+    "kingsland"
+   ],
+   [
+    "killmaster"
+   ],
+   [
+    "peru"
+   ],
+   [
+    "manetou"
+   ],
+   [
+    "addisonville"
+   ],
+   [
+    "ridgeville"
+   ],
+   [
+    "adrian"
+   ],
+   [
+    "oxford"
+   ],
+   [
+    "podunk"
+   ],
+   [
+    "kinyonville"
+   ],
+   [
+    "knopp"
+   ],
+   [
+    "addison mills"
+   ],
+   [
+    "manetue"
+   ],
+   [
+    "bellville"
+   ],
+   [
+    "stony creek"
+   ],
+   [
+    "little bear lake"
+   ],
+   [
+    "squaw prairie"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3678": {
+  "qid": "3678",
+  "question": "How many hours of community service was W.V. Grant ordered to perform?",
+  "gold": "100 hours.",
+  "reps": [
+   "1,000 hours",
+   "3,000",
+   "100 hours",
+   "800 hours"
+  ],
+  "members": [
+   [
+    "1000",
+    "1000 hours"
+   ],
+   [
+    "3000"
+   ],
+   [
+    "100 hours"
+   ],
+   [
+    "800 hours"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "707": {
+  "qid": "707",
+  "question": "What year was the municipality of El Cocuy, Boyac\u00e1, Colombia, founded?",
+  "gold": "1541",
+  "reps": [
+   "1541",
+   "1756",
+   "1636",
+   "1642",
+   "1635",
+   "1645",
+   "1632",
+   "1840"
+  ],
+  "members": [
+   [
+    "1541"
+   ],
+   [
+    "1756"
+   ],
+   [
+    "1636"
+   ],
+   [
+    "1642"
+   ],
+   [
+    "1635"
+   ],
+   [
+    "1645"
+   ],
+   [
+    "1632"
+   ],
+   [
+    "1840"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3032": {
+  "qid": "3032",
+  "question": "\"The Little Village that Grew,\" a local history published in 1987 and contributed to by the Northside Community Association, is about which Alberta village?",
+  "gold": "North Red Deer.",
+  "reps": [
+   "Nanton",
+   "Cayley",
+   "Norglenwold",
+   "Bowness",
+   "Edgemont",
+   "Delburne",
+   "Calgary",
+   "Fort McMurray",
+   "Delacour",
+   "Edmonton's Northside",
+   "Lavoy",
+   "Edmonton",
+   "Northside",
+   "Barrhead",
+   "Rockyford",
+   "Pickardville",
+   "Lavesta",
+   "Balzac",
+   "Mundare",
+   "Gleichen",
+   "Ashmont",
+   "Black Diamond",
+   "Clive",
+   "Ghost Pine Creek",
+   "Thorsby",
+   "Cremona",
+   "Grouard"
+  ],
+  "members": [
+   [
+    "nanton"
+   ],
+   [
+    "cayley"
+   ],
+   [
+    "norglenwold"
+   ],
+   [
+    "bowness"
+   ],
+   [
+    "edgemont"
+   ],
+   [
+    "delburne"
+   ],
+   [
+    "calgary"
+   ],
+   [
+    "fort mcmurray"
+   ],
+   [
+    "delacour"
+   ],
+   [
+    "edmonton s northside"
+   ],
+   [
+    "lavoy"
+   ],
+   [
+    "edmonton"
+   ],
+   [
+    "northside"
+   ],
+   [
+    "barrhead"
+   ],
+   [
+    "rockyford"
+   ],
+   [
+    "pickardville"
+   ],
+   [
+    "lavesta"
+   ],
+   [
+    "balzac"
+   ],
+   [
+    "mundare"
+   ],
+   [
+    "gleichen"
+   ],
+   [
+    "ashmont"
+   ],
+   [
+    "black diamond"
+   ],
+   [
+    "clive"
+   ],
+   [
+    "ghost pine creek"
+   ],
+   [
+    "thorsby"
+   ],
+   [
+    "cremona"
+   ],
+   [
+    "grouard"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "12": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2745": {
+  "qid": "2745",
+  "question": "Who is the voice actor for Tsubomi in all three seasons of Mob Psycho 100's German dub?",
+  "gold": "Patricia Strasburger",
+  "reps": [
+   "Julia Bautz",
+   "Maximiliane H\u00e4cke",
+   "Maresa Sedlmeir",
+   "Sarah Tkotsch",
+   "Maximilian Belle",
+   "Aileen Wrozyna",
+   "Julia Meynen",
+   "Jennifer Wei\u00df",
+   "Ute Noack",
+   "Daniela Reidies",
+   "Julia Koep",
+   "Uta D\u00f6rling",
+   "Laura Jenni",
+   "Marie-Christin Morgenstern",
+   "Sarah Alles",
+   "Derya Flechtner",
+   "Dalia Mya Schmidt-Fo\u00df",
+   "Marie-Luise Schramm",
+   "Shanti Chakraborty",
+   "Derya Florin",
+   "Marie Hinze",
+   "Angela Wiederhold",
+   "Katharina von Daake",
+   "Uta D\u00e4nekamp",
+   "Patrick Keller",
+   "Lisa Dzyadyk",
+   "Lisa M\u00fcller",
+   "Shanti Chakra",
+   "Marieke Oeffinger",
+   "Derya Fleck",
+   "Laura Maire",
+   "Shandra Schadt",
+   "Uta Kienast",
+   "Laura Oettel",
+   "Amira Leisner",
+   "Daniela Molina"
+  ],
+  "members": [
+   [
+    "julia bautz"
+   ],
+   [
+    "maximiliane hacke"
+   ],
+   [
+    "maresa sedlmeir"
+   ],
+   [
+    "sarah tkotsch"
+   ],
+   [
+    "maximilian belle"
+   ],
+   [
+    "aileen wrozyna"
+   ],
+   [
+    "julia meynen"
+   ],
+   [
+    "jennifer wei"
+   ],
+   [
+    "ute noack"
+   ],
+   [
+    "daniela reidies"
+   ],
+   [
+    "julia koep"
+   ],
+   [
+    "uta dorling"
+   ],
+   [
+    "laura jenni"
+   ],
+   [
+    "marie-christin morgenstern"
+   ],
+   [
+    "sarah alles"
+   ],
+   [
+    "derya flechtner"
+   ],
+   [
+    "dalia mya schmidt-fo"
+   ],
+   [
+    "marie-luise schramm"
+   ],
+   [
+    "shanti chakraborty"
+   ],
+   [
+    "derya florin"
+   ],
+   [
+    "marie hinze"
+   ],
+   [
+    "angela wiederhold"
+   ],
+   [
+    "katharina von daake"
+   ],
+   [
+    "uta danekamp"
+   ],
+   [
+    "patrick keller"
+   ],
+   [
+    "lisa dzyadyk"
+   ],
+   [
+    "lisa muller"
+   ],
+   [
+    "shanti chakra"
+   ],
+   [
+    "marieke oeffinger"
+   ],
+   [
+    "derya fleck"
+   ],
+   [
+    "laura maire"
+   ],
+   [
+    "shandra schadt"
+   ],
+   [
+    "uta kienast"
+   ],
+   [
+    "laura oettel"
+   ],
+   [
+    "amira leisner"
+   ],
+   [
+    "daniela molina"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "12": false,
+   "8": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2327": {
+  "qid": "2327",
+  "question": "What was the engine size, in cc, of the Grillot engine that was placed in the 1935 Amilcar P\u00e9gase?",
+  "gold": "2490 cc",
+  "reps": [
+   "2490",
+   "2494",
+   "2500",
+   "2480",
+   "2150 cc",
+   "2492",
+   "1100"
+  ],
+  "members": [
+   [
+    "2490",
+    "2490 cc"
+   ],
+   [
+    "2494"
+   ],
+   [
+    "2500"
+   ],
+   [
+    "2480"
+   ],
+   [
+    "2150",
+    "2150 cc"
+   ],
+   [
+    "2492"
+   ],
+   [
+    "1100"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "4": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2877": {
+  "qid": "2877",
+  "question": "What number is the painting \"The Meeting at K\u0159\u00ed\u017eky\" in The Slav Epic?",
+  "gold": "9",
+  "reps": [
+   "16",
+   "12",
+   "14",
+   "6",
+   "17",
+   "18",
+   "13",
+   "15",
+   "10",
+   "8",
+   "9",
+   "7",
+   "5",
+   "19",
+   "3",
+   "11"
+  ],
+  "members": [
+   [
+    "16"
+   ],
+   [
+    "12"
+   ],
+   [
+    "14"
+   ],
+   [
+    "6"
+   ],
+   [
+    "17"
+   ],
+   [
+    "18"
+   ],
+   [
+    "13"
+   ],
+   [
+    "15"
+   ],
+   [
+    "10"
+   ],
+   [
+    "8"
+   ],
+   [
+    "9"
+   ],
+   [
+    "7"
+   ],
+   [
+    "5"
+   ],
+   [
+    "19"
+   ],
+   [
+    "3"
+   ],
+   [
+    "11"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "8": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2172": {
+  "qid": "2172",
+  "question": "On what day, month, and year was St. Jude's Church, Birmingham consecrated?",
+  "gold": "26 July 1851",
+  "reps": [
+   "22 October 1848",
+   "22 June 1847",
+   "23 October 1868",
+   "26 October 1847",
+   "23 October 1849",
+   "22 October 1846",
+   "7 July 1863",
+   "26 October 1848",
+   "27 October 1847",
+   "23 September 1847",
+   "22 July 1846",
+   "1863-05-27",
+   "22 September 1873",
+   "23 July 1873",
+   "1847-06-29",
+   "13 July 1852",
+   "23 October 1873",
+   "23 October 1848",
+   "25 July 1848",
+   "26 July 1851",
+   "26 July 1850",
+   "26 August 1851",
+   "22 October 1847",
+   "26 October 1864",
+   "23 July 1847",
+   "22 September 1838",
+   "23 October 1850",
+   "1871-10-03",
+   "15 July 1847",
+   "22 June 1864",
+   "26 June 1847",
+   "22 November 1848",
+   "21 October 1967",
+   "22 October 1898",
+   "22 September 1847",
+   "15 December 1864",
+   "22 October 1868",
+   "22 July 1847",
+   "16 July 1869",
+   "26 December 1850",
+   "23 October 1865",
+   "19 May 1848",
+   "22 April 1847",
+   "22 July 1845",
+   "22 July 1868",
+   "October 27, 1841",
+   "1845-06-19"
+  ],
+  "members": [
+   [
+    "22 october 1848"
+   ],
+   [
+    "22 june 1847"
+   ],
+   [
+    "23 october 1868"
+   ],
+   [
+    "26 october 1847"
+   ],
+   [
+    "23 october 1849"
+   ],
+   [
+    "22 october 1846"
+   ],
+   [
+    "7 july 1863"
+   ],
+   [
+    "26 october 1848"
+   ],
+   [
+    "27 october 1847"
+   ],
+   [
+    "23 september 1847"
+   ],
+   [
+    "22 july 1846"
+   ],
+   [
+    "1863-05-27"
+   ],
+   [
+    "22 september 1873"
+   ],
+   [
+    "23 july 1873"
+   ],
+   [
+    "1847-06-29"
+   ],
+   [
+    "13 july 1852"
+   ],
+   [
+    "23 october 1873"
+   ],
+   [
+    "23 october 1848"
+   ],
+   [
+    "25 july 1848"
+   ],
+   [
+    "26 july 1851"
+   ],
+   [
+    "26 july 1850"
+   ],
+   [
+    "26 august 1851"
+   ],
+   [
+    "22 october 1847"
+   ],
+   [
+    "26 october 1864"
+   ],
+   [
+    "23 july 1847"
+   ],
+   [
+    "22 september 1838"
+   ],
+   [
+    "23 october 1850"
+   ],
+   [
+    "1871-10-03"
+   ],
+   [
+    "15 july 1847"
+   ],
+   [
+    "22 june 1864"
+   ],
+   [
+    "26 june 1847"
+   ],
+   [
+    "22 november 1848"
+   ],
+   [
+    "21 october 1967"
+   ],
+   [
+    "22 october 1898"
+   ],
+   [
+    "22 september 1847"
+   ],
+   [
+    "15 december 1864"
+   ],
+   [
+    "22 october 1868"
+   ],
+   [
+    "22 july 1847"
+   ],
+   [
+    "16 july 1869"
+   ],
+   [
+    "26 december 1850"
+   ],
+   [
+    "23 october 1865"
+   ],
+   [
+    "19 may 1848"
+   ],
+   [
+    "22 april 1847"
+   ],
+   [
+    "22 july 1845"
+   ],
+   [
+    "22 july 1868"
+   ],
+   [
+    "october 27 1841"
+   ],
+   [
+    "1845-06-19"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "19": true,
+   "22": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "143": {
+  "qid": "143",
+  "question": "What was the name of the other collection released by Undercover in 2016 alongside 'The Greatest'?",
+  "gold": "Instant Calm",
+  "reps": [
+   "The Greatest Hits",
+   "Gyakuten",
+   "The Strange Ones",
+   "The End",
+   "The Strange",
+   "The Stranglers",
+   "The Strange World of Barry Morgan",
+   "The Strange Case Of",
+   "The Strangest Things",
+   "The Last Great Song",
+   "Last Judgment",
+   "The Strangest Thing",
+   "Instant Calm",
+   "The Greatest",
+   "Gyakusou",
+   "The Knife",
+   "Mirror",
+   "The Grateful",
+   "The Strange Fruit",
+   "The New Warriors",
+   "The True Collection",
+   "The Last Great Adventure",
+   "The Fall",
+   "Joe",
+   "JoJo",
+   "The Trilogy",
+   "The Modern Age",
+   "REBIRTH"
+  ],
+  "members": [
+   [
+    "greatest hits"
+   ],
+   [
+    "gyakuten"
+   ],
+   [
+    "strange ones"
+   ],
+   [
+    "end"
+   ],
+   [
+    "strange"
+   ],
+   [
+    "stranglers"
+   ],
+   [
+    "strange world of barry morgan"
+   ],
+   [
+    "strange case of"
+   ],
+   [
+    "strangest things"
+   ],
+   [
+    "last great song"
+   ],
+   [
+    "last judgment"
+   ],
+   [
+    "strangest thing"
+   ],
+   [
+    "instant calm"
+   ],
+   [
+    "greatest"
+   ],
+   [
+    "gyakusou"
+   ],
+   [
+    "knife"
+   ],
+   [
+    "mirror"
+   ],
+   [
+    "grateful"
+   ],
+   [
+    "strange fruit"
+   ],
+   [
+    "new warriors"
+   ],
+   [
+    "true collection"
+   ],
+   [
+    "last great adventure"
+   ],
+   [
+    "fall"
+   ],
+   [
+    "joe"
+   ],
+   [
+    "jojo"
+   ],
+   [
+    "trilogy"
+   ],
+   [
+    "modern age"
+   ],
+   [
+    "rebirth"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "12": true,
+   "7": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3958": {
+  "qid": "3958",
+  "question": "What is the dry weight, in pounds, of the Honda RC143 (1960)?",
+  "gold": "205",
+  "reps": [
+   "187",
+   "216",
+   "238",
+   "231",
+   "229",
+   "218",
+   "220 lbs",
+   "225 lbs",
+   "214 lbs",
+   "176 lbs",
+   "249",
+   "280",
+   "189"
+  ],
+  "members": [
+   [
+    "187",
+    "187 lbs"
+   ],
+   [
+    "216",
+    "216 lbs"
+   ],
+   [
+    "238"
+   ],
+   [
+    "231",
+    "231 lbs"
+   ],
+   [
+    "229"
+   ],
+   [
+    "218",
+    "218 lbs"
+   ],
+   [
+    "220",
+    "220 lbs"
+   ],
+   [
+    "225",
+    "225 lbs"
+   ],
+   [
+    "214 lbs"
+   ],
+   [
+    "176 lbs"
+   ],
+   [
+    "249"
+   ],
+   [
+    "280"
+   ],
+   [
+    "189"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "6": false,
+   "7": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3844": {
+  "qid": "3844",
+  "question": "What was the title of the first recorded Cape slang (local Afrikaans dialect) hip-hop song in 1990 by Prophets of Da City?",
+  "gold": "Dala Flat",
+  "reps": [
+   "Understand Where I'm Coming From",
+   "The Hunt",
+   "The Dj",
+   "The Black Thing",
+   "The Boom Style",
+   "Boom Shaka Laka",
+   "Hip Hop Rules",
+   "The Forces of Evil",
+   "The Real Shit",
+   "Hip Hop (Cape Flats Style)",
+   "Doin' It",
+   "The Cape of Good Hope",
+   "The Voice of the People",
+   "The New Pose",
+   "The Cape Flats",
+   "Our World",
+   "Our Land",
+   "The Game",
+   "The Hidden Truth",
+   "The Old Skool",
+   "The Dala Flat",
+   "The Big Bang",
+   "Hip Hop Hooray",
+   "The Black Truth",
+   "The Voice of the Cape",
+   "The Hunta",
+   "Hip Hop",
+   "The Hustler",
+   "The Crossroads",
+   "The Original",
+   "The No Skip"
+  ],
+  "members": [
+   [
+    "understand where i m coming from"
+   ],
+   [
+    "hunt"
+   ],
+   [
+    "dj"
+   ],
+   [
+    "black thing"
+   ],
+   [
+    "boom style"
+   ],
+   [
+    "boom shaka laka"
+   ],
+   [
+    "hip hop rules"
+   ],
+   [
+    "forces of evil"
+   ],
+   [
+    "real shit"
+   ],
+   [
+    "hip hop cape flats style"
+   ],
+   [
+    "doin it"
+   ],
+   [
+    "cape of good hope"
+   ],
+   [
+    "voice of people"
+   ],
+   [
+    "new pose"
+   ],
+   [
+    "cape flats"
+   ],
+   [
+    "our world"
+   ],
+   [
+    "our land"
+   ],
+   [
+    "game"
+   ],
+   [
+    "hidden truth"
+   ],
+   [
+    "old skool"
+   ],
+   [
+    "dala flat"
+   ],
+   [
+    "big bang"
+   ],
+   [
+    "hip hop hooray"
+   ],
+   [
+    "black truth"
+   ],
+   [
+    "voice of cape"
+   ],
+   [
+    "hunta"
+   ],
+   [
+    "hip hop"
+   ],
+   [
+    "hustler"
+   ],
+   [
+    "crossroads"
+   ],
+   [
+    "original"
+   ],
+   [
+    "no skip"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "15": false
+  },
+  "extracted": {
+   "Hip Hop (Cape Flats Style)": "Hip Hop (Cape Flats Style)"
+  },
+  "judge_merges": []
+ },
+ "994": {
+  "qid": "994",
+  "question": "Who won the 2017 Kalpana Chawla Award for courage and daring enterprise?",
+  "gold": "Preethi Srinivasan",
+  "reps": [
+   "R. S. S. Vetrivel",
+   "K. S. Chithra",
+   "R. S. Sathish",
+   "M. S. Sunil",
+   "R. Sathyalakshmi",
+   "S. S. Suba",
+   "T. S. S. Mani",
+   "R. S. Rekha",
+   "S. S. Shabnam",
+   "R. R. Patil",
+   "V. Nanammal",
+   "Fathima Beevi",
+   "N. S. Rathore",
+   "S. Vijayalakshmi",
+   "R. S. Gita",
+   "Shalini Saravanan",
+   "A. S. Dinesh Kumar",
+   "R. S. Sandhya",
+   "Preethi Srinivasan",
+   "P. Kanaka Durga",
+   "G. S. Sreekumar",
+   "S. S. Nandini",
+   "Durga Devi",
+   "P. Balasubramaniam",
+   "S. Sridevi",
+   "R. S. Jaya",
+   "P. G. Sathyanarayanan",
+   "D. S. Mythri",
+   "V. S. S. Mani",
+   "Dr. R. S. Geetha",
+   "R. S. R. Devi",
+   "R. S. S. V. Prasad",
+   "R. Pavithra",
+   "R. S. Lalitha",
+   "Akshata Krishnamurthy",
+   "A. S. Sasikala",
+   "K. V. Rabiya",
+   "N. Valarmathi",
+   "Dr. Y. S. Rajan",
+   "Akshaya Patra Foundation",
+   "C. Sylendra Babu",
+   "P. P. S. Devakumar",
+   "R. S. Sreelekshmi",
+   "Bhumika Sharma",
+   "R. S. Jegadeesh",
+   "S. P. Balasubrahmanyam",
+   "R. S. Umadevi",
+   "R. S. Kamalaveni",
+   "Devika",
+   "P. S. S. Sundaram"
+  ],
+  "members": [
+   [
+    "r. s. s. vetrivel"
+   ],
+   [
+    "k. s. chithra"
+   ],
+   [
+    "r. s. sathish"
+   ],
+   [
+    "m. s. sunil"
+   ],
+   [
+    "r. sathyalakshmi"
+   ],
+   [
+    "s. s. suba"
+   ],
+   [
+    "t. s. s. mani"
+   ],
+   [
+    "r. s. rekha"
+   ],
+   [
+    "s. s. shabnam"
+   ],
+   [
+    "r. r. patil"
+   ],
+   [
+    "v. nanammal"
+   ],
+   [
+    "fathima beevi"
+   ],
+   [
+    "n. s. rathore"
+   ],
+   [
+    "s. vijayalakshmi"
+   ],
+   [
+    "r. s. gita"
+   ],
+   [
+    "shalini saravanan"
+   ],
+   [
+    " s. dinesh kumar"
+   ],
+   [
+    "r. s. sandhya"
+   ],
+   [
+    "preethi srinivasan"
+   ],
+   [
+    "p. kanaka durga"
+   ],
+   [
+    "g. s. sreekumar"
+   ],
+   [
+    "s. s. nandini"
+   ],
+   [
+    "durga devi"
+   ],
+   [
+    "p. balasubramaniam"
+   ],
+   [
+    "s. sridevi"
+   ],
+   [
+    "r. s. jaya"
+   ],
+   [
+    "p. g. sathyanarayanan"
+   ],
+   [
+    "d. s. mythri"
+   ],
+   [
+    "v. s. s. mani"
+   ],
+   [
+    "dr. r. s. geetha"
+   ],
+   [
+    "r. s. r. devi"
+   ],
+   [
+    "r. s. s. v. prasad"
+   ],
+   [
+    "r. pavithra"
+   ],
+   [
+    "r. s. lalitha"
+   ],
+   [
+    "akshata krishnamurthy"
+   ],
+   [
+    " s. sasikala"
+   ],
+   [
+    "k. v. rabiya"
+   ],
+   [
+    "n. valarmathi"
+   ],
+   [
+    "dr. y. s. rajan"
+   ],
+   [
+    "akshaya patra foundation"
+   ],
+   [
+    "c. sylendra babu"
+   ],
+   [
+    "p. p. s. devakumar"
+   ],
+   [
+    "r. s. sreelekshmi"
+   ],
+   [
+    "bhumika sharma"
+   ],
+   [
+    "r. s. jegadeesh"
+   ],
+   [
+    "s. p. balasubrahmanyam"
+   ],
+   [
+    "r. s. umadevi"
+   ],
+   [
+    "r. s. kamalaveni"
+   ],
+   [
+    "devika"
+   ],
+   [
+    "p. s. s. sundaram"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "18": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ }
+}

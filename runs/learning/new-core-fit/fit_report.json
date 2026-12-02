@@ -1,0 +1,574 @@
+{
+ "deepseek": {
+  "n_trials": 3862,
+  "loglik": 708.2712770756339,
+  "use_report": true,
+  "estimates": {
+   "alpha": {
+    "est": 0.5436678439189616
+   },
+   "omegaP": {
+    "est": 30.0
+   },
+   "omegaR": {
+    "est": 30.0
+   },
+   "betaT": {
+    "est": 0.07716923107607737
+   },
+   "betaR": {
+    "est": 0.0
+   },
+   "lam": {
+    "est": 0.0
+   },
+   "betaF": {
+    "est": 0.0
+   },
+   "betaM": {
+    "est": 0.0
+   },
+   "betaC": {
+    "est": 0.0
+   },
+   "gamma": {
+    "est": 1.0
+   },
+   "tau": {
+    "est": 5.504575973297397
+   },
+   "eta": {
+    "est": 19999.999996437677
+   },
+   "D": {
+    "est": 0.0
+   },
+   "kO": {
+    "est": 7.866169888286025e-06
+   },
+   "kR": {
+    "est": 7.866169888286025e-06
+   },
+   "h": {
+    "est": -4.521540211219535e-05
+   },
+   "c": {
+    "est": 0.0
+   },
+   "lamc": {
+    "est": 0.0
+   },
+   "kC": {
+    "est": 0.0
+   },
+   "kD": {
+    "est": 0.0
+   },
+   "kN": {
+    "est": 4.123943528219005e-05
+   }
+  },
+  "test_R": null,
+  "heldout": {
+   "loglinear_R": -0.39356145460759556,
+   "loglinear_Rprime": 0.2943098673802005,
+   "linear_R": 0.012085301168777937,
+   "degree_norm_R": -0.38953330234580374
+  },
+  "use_Rprime": true,
+  "degree_norm": false,
+  "linear_pooling_better": true,
+  "omega_rule": {
+   "omegaP": {
+    "n": 226,
+    "all_rejected": false,
+    "estimate": 30.0,
+    "decision": "estimate",
+    "rejection_rate": 0.9867256637168141
+   },
+   "omegaR": {
+    "n": 27,
+    "all_rejected": false,
+    "estimate": 30.0,
+    "decision": "estimate",
+    "rejection_rate": 0.9259259259259259
+   }
+  },
+  "betaT_ratio": null,
+  "simulation_params": {
+   "alpha": 0.5436678439189616,
+   "omegaP": 30.0,
+   "omegaR": 30.0,
+   "betaT": 0.07716923107607737,
+   "betaR": 0.0,
+   "lam": 0.0,
+   "betaF": 0.0,
+   "betaM": 0.0,
+   "betaC": 0.0,
+   "gamma": 1.0,
+   "tau": 5.504575973297397,
+   "eta": 19999.999996437677,
+   "D": 0.0,
+   "kO": 7.866169888286025e-06,
+   "kR": 7.866169888286025e-06,
+   "h": -4.521540211219535e-05,
+   "c": 0.0,
+   "lamc": 0.0,
+   "kC": 0.0,
+   "kD": 0.0,
+   "kN": 4.123943528219005e-05,
+   "tau_call": 22.58028500695933,
+   "sigma": 0.6000000000000001,
+   "Rprime": true,
+   "degree_norm": false
+  },
+  "noise_layers": {
+   "tau_total": 5.504575973297397,
+   "tau_call": 22.58028500695933,
+   "sigma": 0.6000000000000001,
+   "inputs": 40,
+   "residual_var": 0.5805496156826616,
+   "simulated_at_sigma": 0.5609310548243741,
+   "simulated_at_zero": 0.23465704667557066,
+   "n": 3107
+  },
+  "truth_tilt_diagnostic": {
+   "estimate": -0.11565756257154783,
+   "loglik_gain": 11.24219699065975,
+   "se": null,
+   "ci95": null
+  },
+  "seconds": 146.3,
+  "warning": "linear pooling improves the held-out score beyond the registered margin: the specification must be revised before validation (section 8.4)"
+ },
+ "glm": {
+  "n_trials": 3769,
+  "loglik": 3355.5448365661478,
+  "use_report": true,
+  "estimates": {
+   "alpha": {
+    "est": 0.5009481972300766
+   },
+   "omegaP": {
+    "est": 30.0
+   },
+   "omegaR": {
+    "est": 30.0
+   },
+   "betaT": {
+    "est": 0.1326267349908027
+   },
+   "betaR": {
+    "est": 0.0
+   },
+   "lam": {
+    "est": 0.0
+   },
+   "betaF": {
+    "est": 0.0
+   },
+   "betaM": {
+    "est": 0.0
+   },
+   "betaC": {
+    "est": 0.0
+   },
+   "gamma": {
+    "est": 1.0
+   },
+   "tau": {
+    "est": 5.925858916014702
+   },
+   "eta": {
+    "est": 124.60221678572007
+   },
+   "D": {
+    "est": 0.0
+   },
+   "kO": {
+    "est": -0.015089076221291426
+   },
+   "kR": {
+    "est": -0.015089076221291426
+   },
+   "h": {
+    "est": 0.003941718743638195
+   },
+   "c": {
+    "est": 0.0
+   },
+   "lamc": {
+    "est": 0.0
+   },
+   "kC": {
+    "est": 0.0
+   },
+   "kD": {
+    "est": 0.0
+   },
+   "kN": {
+    "est": 0.017416606291530978
+   }
+  },
+  "test_R": null,
+  "heldout": {
+   "loglinear_R": 0.7485543926001773,
+   "loglinear_Rprime": 1.2293619119525,
+   "linear_R": 0.9167135604123429,
+   "degree_norm_R": 0.7564441075661777
+  },
+  "use_Rprime": true,
+  "degree_norm": false,
+  "linear_pooling_better": true,
+  "omega_rule": {
+   "omegaP": {
+    "n": 211,
+    "all_rejected": false,
+    "estimate": 30.0,
+    "decision": "estimate",
+    "rejection_rate": 0.995260663507109
+   },
+   "omegaR": {
+    "n": 26,
+    "all_rejected": true,
+    "estimate": 30.0,
+    "bound": 2.647060490253736,
+    "decision": "infinite",
+    "note": "omegaR exceeds betaT*max testimony = 2.65"
+   }
+  },
+  "betaT_ratio": null,
+  "simulation_params": {
+   "alpha": 0.5009481972300766,
+   "omegaP": 30.0,
+   "omegaR": null,
+   "betaT": 0.1326267349908027,
+   "betaR": 0.0,
+   "lam": 0.0,
+   "betaF": 0.0,
+   "betaM": 0.0,
+   "betaC": 0.0,
+   "gamma": 1.0,
+   "tau": 5.925858916014702,
+   "eta": 124.60221678572007,
+   "D": 0.0,
+   "kO": -0.015089076221291426,
+   "kR": -0.015089076221291426,
+   "h": 0.003941718743638195,
+   "c": 0.0,
+   "lamc": 0.0,
+   "kC": 0.0,
+   "kD": 0.0,
+   "kN": 0.017416606291530978,
+   "tau_call": 24.08122493861464,
+   "sigma": 0.8500000000000001,
+   "Rprime": true,
+   "degree_norm": false
+  },
+  "noise_layers": {
+   "tau_total": 5.925858916014702,
+   "tau_call": 24.08122493861464,
+   "sigma": 0.8500000000000001,
+   "inputs": 40,
+   "residual_var": 0.7888562773664479,
+   "simulated_at_sigma": 0.7928410911280892,
+   "simulated_at_zero": 0.2221358008856172,
+   "n": 3025
+  },
+  "truth_tilt_diagnostic": {
+   "estimate": 0.08464282474535444,
+   "loglik_gain": 30.560147402127313,
+   "se": null,
+   "ci95": null
+  },
+  "seconds": 92.4,
+  "warning": "linear pooling improves the held-out score beyond the registered margin: the specification must be revised before validation (section 8.4)"
+ },
+ "beta_T_star": null,
+ "kimi": {
+  "n_trials": 3864,
+  "loglik": 2850.387915172855,
+  "use_report": true,
+  "estimates": {
+   "alpha": {
+    "est": 0.39648677651758824
+   },
+   "omegaP": {
+    "est": 30.0
+   },
+   "omegaR": {
+    "est": 30.0
+   },
+   "betaT": {
+    "est": 0.12678657548698472
+   },
+   "betaR": {
+    "est": 0.0
+   },
+   "lam": {
+    "est": 0.0
+   },
+   "betaF": {
+    "est": 0.0
+   },
+   "betaM": {
+    "est": 0.0
+   },
+   "betaC": {
+    "est": 0.0
+   },
+   "gamma": {
+    "est": 1.0
+   },
+   "tau": {
+    "est": 6.291380728739513
+   },
+   "eta": {
+    "est": 5770.00449660268
+   },
+   "D": {
+    "est": 0.0
+   },
+   "kO": {
+    "est": -0.0002922360757628986
+   },
+   "kR": {
+    "est": -0.0002922360757628986
+   },
+   "h": {
+    "est": 0.0001355697119299847
+   },
+   "c": {
+    "est": 0.0
+   },
+   "lamc": {
+    "est": 0.0
+   },
+   "kC": {
+    "est": 0.0
+   },
+   "kD": {
+    "est": 0.0
+   },
+   "kN": {
+    "est": 0.00028135915433593977
+   }
+  },
+  "test_R": null,
+  "heldout": {
+   "loglinear_R": 0.13939482147153318,
+   "loglinear_Rprime": 0.7651182461272265,
+   "linear_R": 0.6093893816802278,
+   "degree_norm_R": 0.13370088941573877
+  },
+  "use_Rprime": true,
+  "degree_norm": false,
+  "linear_pooling_better": true,
+  "omega_rule": {
+   "omegaP": {
+    "n": 227,
+    "all_rejected": false,
+    "estimate": 30.0,
+    "decision": "estimate",
+    "rejection_rate": 0.9911894273127754
+   },
+   "omegaR": {
+    "n": 28,
+    "all_rejected": true,
+    "estimate": 30.0,
+    "bound": 2.611229703246759,
+    "decision": "infinite",
+    "note": "omegaR exceeds betaT*max testimony = 2.61"
+   }
+  },
+  "betaT_ratio": null,
+  "simulation_params": {
+   "alpha": 0.39648677651758824,
+   "omegaP": 30.0,
+   "omegaR": null,
+   "betaT": 0.12678657548698472,
+   "betaR": 0.0,
+   "lam": 0.0,
+   "betaF": 0.0,
+   "betaM": 0.0,
+   "betaC": 0.0,
+   "gamma": 1.0,
+   "tau": 6.291380728739513,
+   "eta": 5770.00449660268,
+   "D": 0.0,
+   "kO": -0.0002922360757628986,
+   "kR": -0.0002922360757628986,
+   "h": 0.0001355697119299847,
+   "c": 0.0,
+   "lamc": 0.0,
+   "kC": 0.0,
+   "kD": 0.0,
+   "kN": 0.00028135915433593977,
+   "tau_call": 26.505971567487897,
+   "sigma": 0.65,
+   "Rprime": true,
+   "degree_norm": false
+  },
+  "noise_layers": {
+   "tau_total": 6.291380728739513,
+   "tau_call": 26.505971567487897,
+   "sigma": 0.65,
+   "inputs": 40,
+   "residual_var": 0.5937088573931926,
+   "simulated_at_sigma": 0.5751516923913201,
+   "simulated_at_zero": 0.20012172268216347,
+   "n": 3122
+  },
+  "truth_tilt_diagnostic": {
+   "estimate": 0.16281555280073332,
+   "loglik_gain": 33.155025765087885,
+   "se": null,
+   "ci95": null
+  },
+  "seconds": 255.6,
+  "warning": "linear pooling improves the held-out score beyond the registered margin: the specification must be revised before validation (section 8.4)"
+ },
+ "qwen": {
+  "n_trials": 3865,
+  "loglik": -774.9130929581264,
+  "use_report": true,
+  "estimates": {
+   "alpha": {
+    "est": 0.6251171600396443
+   },
+   "omegaP": {
+    "est": 30.0
+   },
+   "omegaR": {
+    "est": 30.0
+   },
+   "betaT": {
+    "est": 0.1378402507703105
+   },
+   "betaR": {
+    "est": 0.0
+   },
+   "lam": {
+    "est": 0.0
+   },
+   "betaF": {
+    "est": 0.0
+   },
+   "betaM": {
+    "est": 0.0
+   },
+   "betaC": {
+    "est": 0.0
+   },
+   "gamma": {
+    "est": 1.0
+   },
+   "tau": {
+    "est": 5.929240981726889
+   },
+   "eta": {
+    "est": 10.901574309793807
+   },
+   "D": {
+    "est": 0.0
+   },
+   "kO": {
+    "est": 0.1559078307618189
+   },
+   "kR": {
+    "est": 0.1559078307618189
+   },
+   "h": {
+    "est": -1.0
+   },
+   "c": {
+    "est": 0.0
+   },
+   "lamc": {
+    "est": 0.0
+   },
+   "kC": {
+    "est": 0.0
+   },
+   "kD": {
+    "est": 0.0
+   },
+   "kN": {
+    "est": -0.3322086144866477
+   }
+  },
+  "test_R": null,
+  "heldout": {
+   "loglinear_R": -0.013220462512523184,
+   "loglinear_Rprime": 0.3995060981391695,
+   "linear_R": 0.22493990595919106,
+   "degree_norm_R": -0.028766568831401912
+  },
+  "use_Rprime": false,
+  "degree_norm": false,
+  "linear_pooling_better": true,
+  "omega_rule": {
+   "omegaP": {
+    "n": 227,
+    "all_rejected": false,
+    "estimate": 30.0,
+    "decision": "estimate",
+    "rejection_rate": 0.9955947136563876
+   },
+   "omegaR": {
+    "n": 28,
+    "all_rejected": true,
+    "estimate": 30.0,
+    "bound": 2.838885392494615,
+    "decision": "infinite",
+    "note": "omegaR exceeds betaT*max testimony = 2.84"
+   }
+  },
+  "betaT_ratio": null,
+  "simulation_params": {
+   "alpha": 0.6251171600396443,
+   "omegaP": 30.0,
+   "omegaR": null,
+   "betaT": 0.1378402507703105,
+   "betaR": 0.0,
+   "lam": 0.0,
+   "betaF": 0.0,
+   "betaM": 0.0,
+   "betaC": 0.0,
+   "gamma": 1.0,
+   "tau": 5.929240981726889,
+   "eta": 10.901574309793807,
+   "D": 0.0,
+   "kO": 0.1559078307618189,
+   "kR": 0.1559078307618189,
+   "h": -1.0,
+   "c": 0.0,
+   "lamc": 0.0,
+   "kC": 0.0,
+   "kD": 0.0,
+   "kN": -0.3322086144866477,
+   "tau_call": 26.317492729442712,
+   "sigma": 0.5,
+   "Rprime": false,
+   "degree_norm": false
+  },
+  "noise_layers": {
+   "tau_total": 5.929240981726889,
+   "tau_call": 26.317492729442712,
+   "sigma": 0.5,
+   "inputs": 40,
+   "residual_var": 0.45060582439297436,
+   "simulated_at_sigma": 0.4360964695185422,
+   "simulated_at_zero": 0.21211901541817405,
+   "n": 2864
+  },
+  "truth_tilt_diagnostic": {
+   "estimate": 0.24479779735514734,
+   "loglik_gain": 71.12646247911437,
+   "se": null,
+   "ci95": null
+  },
+  "seconds": 126.3,
+  "warning": "linear pooling improves the held-out score beyond the registered margin: the specification must be revised before validation (section 8.4)"
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "time": "2026-11-30 13:36:44",
+ "files": {
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/__init__.py": "76b31784d7999b922623e315682ff656d933a2653b753ea1b98576f12a42d367",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/benchmark.py": "65a5cca320ffbf3753f61c5031aa6492be92c8305041434e2d13709af9260493",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/fit.py": "42cbb3ccf0b80d67fdaff9304aa3dbd05dd1c8de3e7ad4ce825b104ce5db08f6",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/model.py": "76539ac126c3742a547091b28fa92383040f923c4ddbc2cb03757a8aaea53500",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/networks.py": "110a8a5c0e602eec5584c1e53bcb01445e91b3efa824f2aaeacad85e584184d2",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/planted.py": "7475cdad31777d25659e0af3a437952d058b2498a97bd5c406a6e11ae58a9a1b",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/problems.py": "5e62d5890ec6ec951c0fc4cb572ce3a52764f2241f7f0e55c029b87db7f25586",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/protocol.py": "f9cf7b8c6f31c8c706903eff7996ffb03f8050c3ab709a3ec186b88c53d2d9e9",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/runner.py": "cffa6ef9646a45d015f5a84205ccd5592fe7bf3cdcbd30515c913b701a67eda3",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/swarm.py": "36c208f5ec6408aaa5a7a7e60292cbc11452fd3776103688241036daad86d82e",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/validate.py": "5499a69d632e799f2711dc6c8947d9710d0b689b2b8dec7419b445f1446180d7",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/learning.py": "0531d3313c0da77f38281b5d93b07f3c6f08c07e96e96c89d6c7d0b71328f94e",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/learning.yaml": "cb6fd284eaeea2658a833d847cd194ed3341f12d0fea7f0669ff6a1ab25d7c97",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning/ls4-choice-fit/params.json": "afce37dc34c4c1fcbb302e3890caacc61cb00c70ae60283c2fef4f8ee781c901",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning/validation3/problems.json": "ec1139a25e6fe3ee9f6705e0f5335d81a4bdd65c6be4e10cd5e1c8a16b1794a3",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning/validation3/jobs.json": "a6ffd0421a37db433fe12430637bd3031a51a060011be74fbe48377bdb55cf5f"
+ },
+ "name": "ls4-choice",
+ "params": "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning/ls4-choice-fit/params.json",
+ "prompt_version": "ls-4",
+ "sims_per_problem": 200,
+ "bootstrap": 2000,
+ "rule3_interval": 0.95,
+ "cells": [
+  {
+   "name": "v3-ring5",
+   "group": "familiar",
+   "network": "ring5",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-star5",
+   "group": "familiar",
+   "network": "star5",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-mixed6",
+   "group": "familiar",
+   "network": "mixed6",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-ring8",
+   "group": "density",
+   "network": "ring8",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-circ8_4",
+   "group": "density",
+   "network": "circ8_4",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-complete8",
+   "group": "density",
+   "network": "complete8",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-ring10",
+   "group": "new",
+   "network": "ring10",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 14,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-ring5-deep",
+   "group": "new",
+   "network": "ring5",
+   "depth": 3,
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  }
+ ],
+ "validation_folder": "validation3",
+ "rules": {
+  "cell": "log score beats every rival; curve error below best rival with 95% CI < 0; three discovery rates inside predictive intervals at rule3_interval; mean belief in x* within 0.05 at every round",
+  "overall": "Directional skeleton test, stated before the data. (1) Next-move log score beats every rival in every cell. (2) The model ranks the cells by final all-correct share and by informed share at round 8 in the same order as the real swarms (Spearman rank correlation >= 0.7 over the 8 cells). (3) Density: across ring8, circ8_4 and complete8 the model's change in final all-correct share and in round-8 informed share has the same sign as the real change. (4) Curve error no worse than the best rival by more than 0.02 in at least 6 of 8 cells. (5) The three discovery rates fall inside the 95% predictive interval in at least 5 of 8 cells. Model choice among the registered models: the smallest whose mean curve error is within 0.01 and mean log score within 0.02 of the best."
+ }
+}

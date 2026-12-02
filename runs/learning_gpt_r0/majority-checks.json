@@ -1,0 +1,290 @@
+{
+ "circ8_4|lapse | none": [
+  0.002312673450508788,
+  0.00032608695652173916,
+  2162,
+  9200
+ ],
+ "circ8_4|lapse | wrong majority": [
+  0.04580152671755725,
+  0.0041841004184100415,
+  131,
+  478
+ ],
+ "circ8_4|early wrong majority": [
+  0.6222222222222222,
+  0.37333333333333335,
+  56,
+  168
+ ],
+ "circ8_4|  refutation held at round 0": [
+  1.0,
+  1.0,
+  56,
+  168
+ ],
+ "circ8_4|  refutation sent by round 5 (if held)": [
+  0.8214285714285714,
+  0.7976190476190477,
+  56,
+  168
+ ],
+ "circ8_4|  ends on a wrong majority": [
+  0.10714285714285714,
+  0.05952380952380952,
+  56,
+  168
+ ],
+ "complete8|lapse | none": [
+  0.00146484375,
+  0.0,
+  2048,
+  13070
+ ],
+ "complete8|lapse | wrong majority": [
+  0.1827956989247312,
+  0.0012300123001230013,
+  279,
+  813
+ ],
+ "complete8|early wrong majority": [
+  0.8,
+  0.5311111111111111,
+  72,
+  239
+ ],
+ "complete8|  refutation held at round 0": [
+  1.0,
+  1.0,
+  72,
+  239
+ ],
+ "complete8|  refutation sent by round 5 (if held)": [
+  0.8472222222222222,
+  0.9330543933054394,
+  72,
+  239
+ ],
+ "complete8|  ends on a wrong majority": [
+  0.125,
+  0.008368200836820083,
+  72,
+  239
+ ],
+ "mixed6|lapse | none": [
+  0.006993006993006993,
+  0.0005296610169491525,
+  1001,
+  3776
+ ],
+ "mixed6|lapse | wrong majority": [
+  0.041666666666666664,
+  0.0040650406504065045,
+  144,
+  492
+ ],
+ "mixed6|early wrong majority": [
+  0.5,
+  0.23777777777777778,
+  45,
+  107
+ ],
+ "mixed6|  refutation held at round 0": [
+  1.0,
+  1.0,
+  45,
+  107
+ ],
+ "mixed6|  refutation sent by round 5 (if held)": [
+  0.8444444444444444,
+  0.7102803738317757,
+  45,
+  107
+ ],
+ "mixed6|  ends on a wrong majority": [
+  0.2,
+  0.12149532710280374,
+  45,
+  107
+ ],
+ "ring10|lapse | none": [
+  0.010842368640533779,
+  0.0015869417365676718,
+  1199,
+  4411
+ ],
+ "ring10|lapse | wrong majority": [
+  0.04,
+  0.0,
+  25,
+  192
+ ],
+ "ring10|early wrong majority": [
+  0.5555555555555556,
+  0.20444444444444446,
+  50,
+  92
+ ],
+ "ring10|  refutation held at round 0": [
+  1.0,
+  1.0,
+  50,
+  92
+ ],
+ "ring10|  refutation sent by round 5 (if held)": [
+  0.98,
+  0.7391304347826086,
+  50,
+  92
+ ],
+ "ring10|  ends on a wrong majority": [
+  0.14,
+  0.15217391304347827,
+  50,
+  92
+ ],
+ "ring5|lapse | none": [
+  0.012106537530266344,
+  0.000223463687150838,
+  1239,
+  4475
+ ],
+ "ring5|lapse | wrong majority": [
+  0.0,
+  0.0032258064516129032,
+  55,
+  310
+ ],
+ "ring5|early wrong majority": [
+  0.5777777777777777,
+  0.4266666666666667,
+  52,
+  192
+ ],
+ "ring5|  refutation held at round 0": [
+  1.0,
+  1.0,
+  52,
+  192
+ ],
+ "ring5|  refutation sent by round 5 (if held)": [
+  0.8461538461538461,
+  0.6666666666666666,
+  52,
+  192
+ ],
+ "ring5|  ends on a wrong majority": [
+  0.19230769230769232,
+  0.13541666666666666,
+  52,
+  192
+ ],
+ "ring5-deep|lapse | none": [
+  0.0007062146892655367,
+  0.0010778184953653806,
+  1416,
+  4639
+ ],
+ "ring5-deep|lapse | wrong majority": [
+  0.0,
+  0.0,
+  36,
+  262
+ ],
+ "ring5-deep|early wrong majority": [
+  0.5777777777777777,
+  0.48444444444444446,
+  52,
+  218
+ ],
+ "ring5-deep|  refutation held at round 0": [
+  1.0,
+  1.0,
+  52,
+  218
+ ],
+ "ring5-deep|  refutation sent by round 5 (if held)": [
+  0.7884615384615384,
+  0.6834862385321101,
+  52,
+  218
+ ],
+ "ring5-deep|  ends on a wrong majority": [
+  0.07692307692307693,
+  0.21100917431192662,
+  52,
+  218
+ ],
+ "ring8|lapse | none": [
+  0.009268795056642637,
+  0.0017356089094590686,
+  971,
+  3457
+ ],
+ "ring8|lapse | wrong majority": [
+  0.037037037037037035,
+  0.0,
+  27,
+  160
+ ],
+ "ring8|early wrong majority": [
+  0.43333333333333335,
+  0.16666666666666666,
+  39,
+  75
+ ],
+ "ring8|  refutation held at round 0": [
+  1.0,
+  1.0,
+  39,
+  75
+ ],
+ "ring8|  refutation sent by round 5 (if held)": [
+  0.9487179487179487,
+  0.8133333333333334,
+  39,
+  75
+ ],
+ "ring8|  ends on a wrong majority": [
+  0.15384615384615385,
+  0.08,
+  39,
+  75
+ ],
+ "star5|lapse | none": [
+  0.006543075245365322,
+  0.0,
+  917,
+  3201
+ ],
+ "star5|lapse | wrong majority": [
+  0.025,
+  0.0,
+  160,
+  856
+ ],
+ "star5|early wrong majority": [
+  0.7777777777777778,
+  0.4955555555555556,
+  70,
+  223
+ ],
+ "star5|  refutation held at round 0": [
+  1.0,
+  1.0,
+  70,
+  223
+ ],
+ "star5|  refutation sent by round 5 (if held)": [
+  0.9428571428571428,
+  0.7399103139013453,
+  70,
+  223
+ ],
+ "star5|  ends on a wrong majority": [
+  0.04285714285714286,
+  0.19730941704035873,
+  70,
+  223
+ ]
+}

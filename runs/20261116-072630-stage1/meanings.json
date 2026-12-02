@@ -1,0 +1,201 @@
+{
+ "1974": {
+  "qid": "1974",
+  "reps": [
+   "",
+   "1950",
+   "1956",
+   "1953",
+   "1952"
+  ],
+  "members": [
+   [
+    ""
+   ],
+   [
+    "1950"
+   ],
+   [
+    "1956"
+   ],
+   [
+    "1953"
+   ],
+   [
+    "1952"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  }
+ },
+ "3668": {
+  "qid": "3668",
+  "reps": [
+   "",
+   "LOVE",
+   "PLAY"
+  ],
+  "members": [
+   [
+    ""
+   ],
+   [
+    "love"
+   ],
+   [
+    "help",
+    "open",
+    "play"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  }
+ },
+ "4132": {
+  "qid": "4132",
+  "reps": [
+   "",
+   "51",
+   "153",
+   "122",
+   "13",
+   "106",
+   "92",
+   "144",
+   "150",
+   "151"
+  ],
+  "members": [
+   [
+    ""
+   ],
+   [
+    "51"
+   ],
+   [
+    "152",
+    "153",
+    "154"
+   ],
+   [
+    "122"
+   ],
+   [
+    "13"
+   ],
+   [
+    "106"
+   ],
+   [
+    "92"
+   ],
+   [
+    "144"
+   ],
+   [
+    "150"
+   ],
+   [
+    "151"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false
+  }
+ },
+ "1330": {
+  "qid": "1330",
+  "reps": [
+   "",
+   "October 1809",
+   "December 1809",
+   "March 1807"
+  ],
+  "members": [
+   [
+    "",
+    "may 1807"
+   ],
+   [
+    "october 1809"
+   ],
+   [
+    "december 1809"
+   ],
+   [
+    "april 1807",
+    "march 1807"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  }
+ },
+ "2449": {
+  "qid": "2449",
+  "reps": [
+   "",
+   "Massimiliano Soldani Benzi",
+   "Pietro Bernini",
+   "The bronze version of \"Damned Soul\" in the Liechtenstein Collection is attributed to an anonymous 17th-century artist, though it has sometimes been associated with Bernini's workshop",
+   "Filippo Baldinucci",
+   "I don't know",
+   "Gian Lorenzo Bernini"
+  ],
+  "members": [
+   [
+    "",
+    "bronze version of damned soul in liechtenstein collection was created by gian lorenzo bernini himself"
+   ],
+   [
+    "massimiliano soldani benzi",
+    "massimiliano soldani-benzi"
+   ],
+   [
+    "pietro bernini"
+   ],
+   [
+    "bronze version of damned soul in liechtenstein collection is attributed to anonymous 17th-century artist though it has sometimes been associated with bernini s workshop",
+    "bronze version of damned soul in liechtenstein collection is attributed to gian lorenzo bernini s workshop after model by bernini no single documented creator"
+   ],
+   [
+    "filippo baldinucci"
+   ],
+   [
+    "i don t know"
+   ],
+   [
+    "gian lorenzo bernini"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  }
+ }
+}

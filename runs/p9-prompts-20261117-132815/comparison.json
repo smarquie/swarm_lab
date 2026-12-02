@@ -1,0 +1,70 @@
+{
+ "A_neutral": {
+  "run": "20261117-132817-p9-A_neutral",
+  "n_questions": 57,
+  "w_self": 12.737,
+  "r_self": 0.053,
+  "v_sender": 14.817,
+  "v_alt": 14.562,
+  "v_impl": 15.0,
+  "r": 0.058,
+  "eta": 0.147,
+  "delta": 0.621,
+  "w_self / v_sender": 0.86,
+  "v_impl / v_sender": 1.01
+ },
+ "B_open": {
+  "run": "20261117-132818-p9-B_open",
+  "n_questions": 57,
+  "w_self": 5.648,
+  "r_self": 0.02,
+  "v_sender": 9.397,
+  "v_alt": 8.753,
+  "v_impl": 8.34,
+  "r": 0.048,
+  "eta": 0.134,
+  "delta": 0.903,
+  "w_self / v_sender": 0.6,
+  "v_impl / v_sender": 0.89
+ },
+ "C_independent": {
+  "run": "20261117-132820-p9-C_independent",
+  "n_questions": 56,
+  "w_self": 7.698,
+  "r_self": 0.163,
+  "v_sender": 10.2,
+  "v_alt": 9.7,
+  "v_impl": 10.425,
+  "r": 0.106,
+  "eta": 0.257,
+  "delta": 0.752,
+  "w_self / v_sender": 0.75,
+  "v_impl / v_sender": 1.02
+ },
+ "D_no_own": {
+  "run": "20261117-132822-p9-D_no_own",
+  "n_questions": 57,
+  "v_sender": 11.055,
+  "v_alt": 11.011,
+  "v_impl": 9.619,
+  "r": 0.122,
+  "eta": 0.179,
+  "delta": 0.967,
+  "w_self / v_sender": null,
+  "v_impl / v_sender": 0.87
+ },
+ "E_turns": {
+  "run": "20261117-132824-p9-E_turns",
+  "n_questions": 56,
+  "w_self": 3.354,
+  "r_self": 0.402,
+  "v_sender": 7.087,
+  "v_alt": 6.749,
+  "v_impl": 7.426,
+  "r": 0.233,
+  "eta": 0.35,
+  "delta": 0.916,
+  "w_self / v_sender": 0.47,
+  "v_impl / v_sender": 1.05
+ }
+}

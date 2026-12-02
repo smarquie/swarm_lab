@@ -1,0 +1,909 @@
+{
+ "3038": {
+  "qid": "3038",
+  "question": "Which school did Carl Van Vechten graduate from in 1898?",
+  "gold": "Washington High School.",
+  "reps": [
+   "University of Chicago",
+   "Washington High School"
+  ],
+  "members": [
+   [
+    "university of chicago"
+   ],
+   [
+    "washington high school"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1290": {
+  "qid": "1290",
+  "question": "What is the name of the member of the judging panel who crowned Reita Faria, the winner of Miss World 1966?",
+  "gold": "Lady Annabel Birley",
+  "reps": [
+   "Eric Morley",
+   "Gene Kelly",
+   "Penelope Coelen",
+   "Bob Hope",
+   "Sid James",
+   "Lady Annabel Vane-Tempest-Stewart"
+  ],
+  "members": [
+   [
+    "eric morley"
+   ],
+   [
+    "gene kelly"
+   ],
+   [
+    "penelope coelen"
+   ],
+   [
+    "bob hope"
+   ],
+   [
+    "sid james"
+   ],
+   [
+    "lady annabel vane-tempest-stewart"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "1": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4255": {
+  "qid": "4255",
+  "question": "What was the ancient name of Orak Island?",
+  "gold": "Drepano",
+  "reps": [
+   "Karyanda",
+   "Proil\u0113",
+   "Arginusae",
+   "Backis",
+   "Doliche",
+   "Syrna",
+   "Bacchium",
+   "Drepanon"
+  ],
+  "members": [
+   [
+    "karyanda"
+   ],
+   [
+    "proile"
+   ],
+   [
+    "arginusae"
+   ],
+   [
+    "backis"
+   ],
+   [
+    "doliche"
+   ],
+   [
+    "syrna"
+   ],
+   [
+    "bacchium"
+   ],
+   [
+    "drepanon"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "7": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1681": {
+  "qid": "1681",
+  "question": "What was the name of the establishment that opened at 653 Broadway in NYC in 1975?",
+  "gold": "Infinity",
+  "reps": [
+   "The Bitter End",
+   "CBGB",
+   "The Kitchen",
+   "The Bottom Line"
+  ],
+  "members": [
+   [
+    "bitter end"
+   ],
+   [
+    "cbgb"
+   ],
+   [
+    "kitchen"
+   ],
+   [
+    "bottom line"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "3": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2384": {
+  "qid": "2384",
+  "question": "On which date, month, and year was the \"King Shaka International Airport\" name approved by the South African Geographical Names Council?",
+  "gold": "14 January 2010",
+  "reps": [
+   "14 August 2009",
+   "30 May 2008",
+   "8 December 2009",
+   "8 October 2009",
+   "3 March 2009",
+   "14 January 2010"
+  ],
+  "members": [
+   [
+    "14 august 2009"
+   ],
+   [
+    "30 may 2008"
+   ],
+   [
+    "8 december 2009"
+   ],
+   [
+    "8 october 2009"
+   ],
+   [
+    "3 march 2009"
+   ],
+   [
+    "14 january 2010"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": true,
+   "1": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "583": {
+  "qid": "583",
+  "question": "Which two months did Pep Guardiola win the Manager of the Month award in the 2021-22 Premier League season?",
+  "gold": "November and December 2021",
+  "reps": [
+   "November and December",
+   "September and December",
+   "December 2021 and April 2022",
+   "November 2021 and January 2022",
+   "December and January",
+   "December 2021 and January 2022",
+   "August 2021 and December 2021",
+   "November 2021 and December 2021"
+  ],
+  "members": [
+   [
+    "november and december"
+   ],
+   [
+    "september and december"
+   ],
+   [
+    "december 2021 and april 2022"
+   ],
+   [
+    "november 2021 and january 2022"
+   ],
+   [
+    "december and january"
+   ],
+   [
+    "december 2021 and january 2022"
+   ],
+   [
+    "august 2021 and december 2021"
+   ],
+   [
+    "november 2021 and december 2021"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "370": {
+  "qid": "370",
+  "question": "What day, month, and year was James Young (Missouri politician) born?",
+  "gold": " 11 May, 1800",
+  "reps": [
+   "January 1, 1800",
+   "January 1, 1870",
+   "April 18, 1956",
+   "December 7, 1848",
+   "May 18, 1848",
+   "June 18, 1948",
+   "January 15, 1824",
+   "11 November 1800"
+  ],
+  "members": [
+   [
+    "january 1 1800"
+   ],
+   [
+    "january 1 1870"
+   ],
+   [
+    "april 18 1956"
+   ],
+   [
+    "december 7 1848"
+   ],
+   [
+    "may 18 1848"
+   ],
+   [
+    "june 18 1948"
+   ],
+   [
+    "january 15 1824"
+   ],
+   [
+    "11 november 1800"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "7": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "959": {
+  "qid": "959",
+  "question": "What month, day, and year did the second session of the 4th Parliament of Singapore commence?",
+  "gold": "December 26, 1978",
+  "reps": [
+   "12 January 1979",
+   "17 May 1971",
+   "March 7, 1994",
+   "January 5, 1970",
+   "7 May 2003",
+   "7 December 1966",
+   "2 May 1978",
+   "7 February 1977"
+  ],
+  "members": [
+   [
+    "12 january 1979",
+    "january 12 1979"
+   ],
+   [
+    "17 may 1971"
+   ],
+   [
+    "march 7 1994"
+   ],
+   [
+    "january 5 1970"
+   ],
+   [
+    "7 may 2003"
+   ],
+   [
+    "7 december 1966"
+   ],
+   [
+    "2 may 1978"
+   ],
+   [
+    "7 february 1977"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "7": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1772": {
+  "qid": "1772",
+  "question": "India\u2019s first-ever micro drama festival \u201cThespis\u201d started in which city?",
+  "gold": "New Delhi",
+  "reps": [
+   "Bhopal",
+   "New Delhi"
+  ],
+  "members": [
+   [
+    "bhopal"
+   ],
+   [
+    "new delhi"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4167": {
+  "qid": "4167",
+  "question": "How many wickets did Dwayne Bravo take in the 2015 IPL final?",
+  "gold": "2 wickets",
+  "reps": [
+   "2",
+   "0"
+  ],
+  "members": [
+   [
+    "2"
+   ],
+   [
+    "0"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "418": {
+  "qid": "418",
+  "question": "Who was the lead programmer of Project Firebreak who helped create CYAN in Horizon Zero Dawn: The Frozen Wilds?",
+  "gold": "Anita Sandoval",
+  "reps": [
+   "Leszek Szczepanski",
+   "Annie Ashford",
+   "Travis",
+   "Anita Sandoval",
+   "Travis Tate",
+   "Travis Boles",
+   "Elisabet Sobeck"
+  ],
+  "members": [
+   [
+    "leszek szczepanski"
+   ],
+   [
+    "annie ashford"
+   ],
+   [
+    "travis"
+   ],
+   [
+    "anita sandoval"
+   ],
+   [
+    "travis tate"
+   ],
+   [
+    "travis boles"
+   ],
+   [
+    "elisabet sobeck"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "6": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "314": {
+  "qid": "314",
+  "question": "What is the name of the entomologist who described the species Acanthops bidens in 1922?",
+  "gold": "Morgan Hebard",
+  "reps": [
+   "Hebard",
+   "Ermanno Giglio-Tos",
+   "Werner"
+  ],
+  "members": [
+   [
+    "hebard",
+    "morgan hebard"
+   ],
+   [
+    "ermanno giglio-tos"
+   ],
+   [
+    "werner"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Hebard",
+    "Morgan Hebard"
+   ]
+  ]
+ },
+ "3736": {
+  "qid": "3736",
+  "question": "What date, month, and year was TCG Yavuz (F240) commissioned?",
+  "gold": "17 July 1987",
+  "reps": [
+   "11 July 1988",
+   "July 1971",
+   "11 October 1996",
+   "17 July 1989",
+   "17 July 1987"
+  ],
+  "members": [
+   [
+    "11 july 1988"
+   ],
+   [
+    "july 1971"
+   ],
+   [
+    "11 october 1996"
+   ],
+   [
+    "17 july 1989"
+   ],
+   [
+    "17 july 1987"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "4": true,
+   "1": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3316": {
+  "qid": "3316",
+  "question": "What day, month, and year did Ivan Karlovi\u0107 die?",
+  "gold": "August 9, 1531",
+  "reps": [
+   "1531",
+   "August 9, 1553",
+   "9 August 1531"
+  ],
+  "members": [
+   [
+    "1531"
+   ],
+   [
+    "august 9 1553"
+   ],
+   [
+    "9 august 1531",
+    "august 9 1531"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "291": {
+  "qid": "291",
+  "question": "Which two instruments was John Cage's experimental piece *Two^5* written for?",
+  "gold": "Tenor trombone and piano",
+  "reps": [
+   "Two pianos",
+   "Piano and toy piano",
+   "Trombone and piano",
+   "Tenor trombone and piano"
+  ],
+  "members": [
+   [
+    "two pianos"
+   ],
+   [
+    "piano and toy piano"
+   ],
+   [
+    "trombone and piano"
+   ],
+   [
+    "tenor trombone and piano"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "303": {
+  "qid": "303",
+  "question": "In what month and year did the Merce Cunningham Dance Company launch its \"Legacy Tour\"?",
+  "gold": "Feb 2010",
+  "reps": [
+   "December 2011",
+   "February 2010",
+   "October 2010"
+  ],
+  "members": [
+   [
+    "december 2011"
+   ],
+   [
+    "february 2010"
+   ],
+   [
+    "october 2010"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2961": {
+  "qid": "2961",
+  "question": "Who painted \"The Octoroon Girl\" in 1925?",
+  "gold": "The painter Archibald J. Motley Jr. painted \"The Octoroon Girl\" in 1925.",
+  "reps": [
+   "Archibald Motley",
+   "James A. Porter"
+  ],
+  "members": [
+   [
+    "archibald motley"
+   ],
+   [
+    "james . porter"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1384": {
+  "qid": "1384",
+  "question": "What is the other name of the \"Nallah Mar or Mar Canal\" of Srinagar, Kashmir?",
+  "gold": "Mar Kol",
+  "reps": [
+   "Tsunt-e-Kul",
+   "Mar Canal",
+   "Tschunt Kol",
+   "Mar Kol"
+  ],
+  "members": [
+   [
+    "tsunt kol",
+    "tsunt-e-kul",
+    "tsunt-i-kul"
+   ],
+   [
+    "mar canal"
+   ],
+   [
+    "tschunt kol"
+   ],
+   [
+    "mar kol"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Tsunt-e-Kul",
+    "Tsunt Kol"
+   ],
+   [
+    "Tsunt-e-Kul",
+    "Tsunt-i-Kul"
+   ]
+  ]
+ },
+ "3849": {
+  "qid": "3849",
+  "question": "Who was awarded the ICTP Ramanujan Prize in 2013?",
+  "gold": "Ye Tian",
+  "reps": [
+   "Hoang Xuan Phu",
+   "Eduardo Teixeira",
+   "Ya-tang Li",
+   "Yaiza Canzani",
+   "Ritabrata Munshi",
+   "Ya-tin Koo",
+   "Ye Tian"
+  ],
+  "members": [
+   [
+    "hoang xuan phu"
+   ],
+   [
+    "eduardo teixeira"
+   ],
+   [
+    "ya-tang li"
+   ],
+   [
+    "yaiza canzani"
+   ],
+   [
+    "ritabrata munshi"
+   ],
+   [
+    "ya-tin koo"
+   ],
+   [
+    "ye tian"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "6": true,
+   "1": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2819": {
+  "qid": "2819",
+  "question": "In what year did Bahattin Baysal win the T\u00dcB\u0130TAK Science Award?",
+  "gold": "1968",
+  "reps": [
+   "1993",
+   "1986",
+   "1991",
+   "1980",
+   "1971",
+   "1982"
+  ],
+  "members": [
+   [
+    "1993"
+   ],
+   [
+    "1986"
+   ],
+   [
+    "1991"
+   ],
+   [
+    "1980"
+   ],
+   [
+    "1971"
+   ],
+   [
+    "1982"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "1": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1419": {
+  "qid": "1419",
+  "question": "Who was awarded the V. M. Goldschmidt Award in 2015?",
+  "gold": "Miriam Kastner",
+  "reps": [
+   "Bernard Wood",
+   "James Farquhar",
+   "Bernard Marty",
+   "Roberta L. Rudnick",
+   "Richard W. Carlson",
+   "Jillian Banfield"
+  ],
+  "members": [
+   [
+    "bernard wood"
+   ],
+   [
+    "james farquhar"
+   ],
+   [
+    "bernard marty"
+   ],
+   [
+    "roberta l. rudnick",
+    "roberta rudnick"
+   ],
+   [
+    "richard w. carlson"
+   ],
+   [
+    "jillian banfield"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "1": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Roberta L. Rudnick",
+    "Roberta Rudnick"
+   ]
+  ]
+ },
+ "2926": {
+  "qid": "2926",
+  "question": "What month and year was the Tigray People's Liberation Front removed from the list of terrorist organizations by the Ethiopian government?",
+  "gold": "March 2023.",
+  "reps": [
+   "May 2023",
+   "January 2024",
+   "March 2023"
+  ],
+  "members": [
+   [
+    "may 2023"
+   ],
+   [
+    "january 2024"
+   ],
+   [
+    "march 2023"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "35": {
+  "qid": "35",
+  "question": "From which high school did the first female governor of Hawaii, United States, graduate?",
+  "gold": "Birmingham High School",
+  "reps": [
+   "McKinley High School",
+   "Maui High School",
+   "Punahou School",
+   "Kamehameha Schools",
+   "President William McKinley High School",
+   "President Theodore Roosevelt High School",
+   "Birmingham High School",
+   "Palisades High School"
+  ],
+  "members": [
+   [
+    "mckinley high school"
+   ],
+   [
+    "maui high school"
+   ],
+   [
+    "punahou school"
+   ],
+   [
+    "kamehameha schools"
+   ],
+   [
+    "president william mckinley high school"
+   ],
+   [
+    "president theodore roosevelt high school"
+   ],
+   [
+    "birmingham high school"
+   ],
+   [
+    "palisades high school"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false,
+   "1": false,
+   "6": true,
+   "7": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "5": {
+  "qid": "5",
+  "question": "How much money, in euros, was the surgeon held responsible for Stella Obasanjo's death ordered to pay her son?",
+  "gold": "120,000",
+  "reps": [
+   "\u20ac120,000",
+   "175,000 euros"
+  ],
+  "members": [
+   [
+    "120000",
+    "120000 euros"
+   ],
+   [
+    "175000",
+    "175000 euros"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1530": {
+  "qid": "1530",
+  "question": "How many years did Magen Fieramusca receive for killing Heidi Broussard?",
+  "gold": "55",
+  "reps": [
+   "55 years",
+   "40 years"
+  ],
+  "members": [
+   [
+    "55 years"
+   ],
+   [
+    "40 years"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "stage1": "runs/learning/20261127-125456-stage1",
+ "stage2": "runs/learning/20261127-125818-stage2",
+ "stage2b": "runs/learning/20261127-143823-stage2b",
+ "stage0": "runs/learning/20261127-125145-stage0",
+ "bootstrap": 200,
+ "note": "fitted in the cloud session on staged copies of these runs with the committed code"
+}

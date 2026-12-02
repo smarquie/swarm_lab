@@ -1,0 +1,66 @@
+{
+ "prompt_version": "ls-4",
+ "merged_from": [
+  "runs/learning_gpt/20261130-213823-fit-ls-4",
+  "runs/learning_gpt/gptline-gpt-plain-fit"
+ ],
+ "per_fit": {
+  "runs/learning_gpt/20261130-213823-fit-ls-4": {
+   "types": [
+    "deepseek",
+    "glm",
+    "qwen"
+   ],
+   "stage1": "runs/learning/20261130-080135-stage1n-ls-4",
+   "stage2": "runs/learning/20261130-080617-stage2r-ls-4",
+   "stage2b": "None",
+   "stage2c": "runs/learning/20261130-082135-stage2cr-ls-4",
+   "stage3": "None",
+   "stage4": "None",
+   "spec": "choice",
+   "balance_real": false,
+   "extra": [
+    "runs/learning_gpt/20261130-185339-stage4m1b-ls-4"
+   ],
+   "stage3m1": "None",
+   "stage4m1": "runs/learning_gpt/20261130-184901-stage4m1-ls-4",
+   "stage0": "runs/learning/20261130-075048-stage0-ls-4",
+   "bootstrap": 0,
+   "prompt_version": "ls-4"
+  },
+  "runs/learning_gpt/gptline-gpt-plain-fit": {
+   "types": [
+    "gpt"
+   ],
+   "stage1": "runs/learning_gpt/20261130-182627-stage1n-ls-4",
+   "stage2": "runs/learning_gpt/20261130-182656-stage2r-ls-4",
+   "stage2b": "None",
+   "stage2c": "runs/learning_gpt/20261130-182836-stage2cr-ls-4",
+   "stage3": "None",
+   "stage4": "None",
+   "spec": "choice",
+   "balance_real": false,
+   "extra": [
+    "runs/learning_gpt/20261130-185339-stage4m1b-ls-4"
+   ],
+   "stage3m1": "None",
+   "stage4m1": "runs/learning_gpt/20261130-184901-stage4m1-ls-4",
+   "stage0": "runs/learning_gpt/20261130-182526-stage0-ls-4",
+   "bootstrap": 30,
+   "prompt_version": "ls-4"
+  }
+ },
+ "round0_rule": {
+  "source_params": "runs/learning_gpt/gptline-choice-plain-fit/params.json",
+  "stage1_runs": [
+   "runs/learning/20261130-080135-stage1n-ls-4",
+   "runs/learning_gpt/20261130-182627-stage1n-ls-4"
+  ],
+  "q0": {
+   "deepseek": 0.7766666666666666,
+   "qwen": 0.87,
+   "glm": 0.9133333333333333,
+   "gpt": 0.6233333333333333
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "deepseek": {
+  "real": 0.7266666666666667,
+  "model, no offset": 0.39077777777777783,
+  "model, with offset": 0.32016666666666665
+ },
+ "glm": {
+  "real": 0.83,
+  "model, no offset": 0.40411111111111114,
+  "model, with offset": 0.2831666666666666
+ },
+ "gpt": {
+  "real": 0.5533333333333333,
+  "model, no offset": 0.23822222222222217,
+  "model, with offset": 0.22466666666666668
+ },
+ "qwen": {
+  "real": 0.7866666666666666,
+  "model, no offset": 0.3384315772448028,
+  "model, with offset": 0.31033333333333335
+ }
+}

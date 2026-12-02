@@ -1,0 +1,5 @@
+deepseek   pooled 1.00 PASS   misled 0.95 PASS   report MAD 0.154 FAIL   (logit-consistent MAD 0.049 at eta 27; modal answer = top report 0.95)
+glm        pooled 0.95 PASS   misled 0.95 PASS   report MAD 0.166 FAIL   (logit-consistent MAD 0.022 at eta 24; modal answer = top report 1.00)
+kimi       pooled 1.00 PASS   misled 0.88 PASS   report MAD 0.160 FAIL   (logit-consistent MAD 0.035 at eta 30; modal answer = top report 0.95)
+qwen       pooled 1.00 PASS   misled 0.90 PASS   report MAD 0.169 FAIL   (logit-consistent MAD 0.044 at eta 30; modal answer = top report 0.90)
+written runs/learning/20261128-140416-stage0-ls-2/stage0_report.json

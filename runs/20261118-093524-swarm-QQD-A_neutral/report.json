@@ -1,0 +1,37 @@
+{
+ "swarm": {
+  "accuracy_by_round": [
+   0.24666666666666665,
+   0.30666666666666664,
+   0.3066666666666667,
+   0.3066666666666667,
+   0.29333333333333333,
+   0.29333333333333333
+  ],
+  "consensus_by_round": [
+   0.0,
+   0.54,
+   0.66,
+   0.66,
+   0.74,
+   0.74
+  ],
+  "tasks": 50,
+  "final": {
+   "correct consensus": 0.24,
+   "wrong consensus": 0.5,
+   "disagreement": 0.26
+  },
+  "consensus_round_among_initial_disagreements": {
+   "n": 37,
+   "mean": 1.4864864864864864,
+   "distribution": [
+    0,
+    27,
+    6,
+    0,
+    4
+   ]
+  }
+ }
+}

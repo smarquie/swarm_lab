@@ -1,0 +1,62 @@
+{
+ "deepseek": {
+  "params": {
+   "alpha": 0.9,
+   "omegaP": 6.0,
+   "omegaR": 4.0,
+   "betaT": 0.6,
+   "betaR": 0.1,
+   "tau": 25.0,
+   "eta": 25.0,
+   "D": 0.3,
+   "k": 0.02,
+   "Rprime": false,
+   "degree_norm": false
+  }
+ },
+ "qwen": {
+  "params": {
+   "alpha": 0.7,
+   "omegaP": 5.0,
+   "omegaR": 2.5,
+   "betaT": 0.9,
+   "betaR": 0.2,
+   "tau": 15.0,
+   "eta": 15.0,
+   "D": 0.45,
+   "k": 0.03,
+   "Rprime": false,
+   "degree_norm": false
+  }
+ },
+ "glm": {
+  "params": {
+   "alpha": 1.1,
+   "omegaP": 7.0,
+   "omegaR": 5.0,
+   "betaT": 0.4,
+   "betaR": 0.05,
+   "tau": 40.0,
+   "eta": 35.0,
+   "D": 0.2,
+   "k": 0.01,
+   "Rprime": false,
+   "degree_norm": false
+  }
+ },
+ "kimi": {
+  "params": {
+   "alpha": 0.8,
+   "omegaP": 4.0,
+   "omegaR": 3.0,
+   "betaT": 0.7,
+   "betaR": 0.15,
+   "tau": 20.0,
+   "eta": 20.0,
+   "D": 0.35,
+   "k": 0.04,
+   "Rprime": false,
+   "degree_norm": false
+  }
+ }
+}

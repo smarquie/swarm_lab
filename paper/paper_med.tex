@@ -1,0 +1,1180 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,graphicx,xcolor,enumitem,multirow}
+\usepackage[numbers,sort]{natbib}
+\usepackage[hidelinks,pdfauthor={Serge Marquie},pdftitle={Swarm Answer Formation}]{hyperref}
+\usepackage{cleveref}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+\usepackage{listings}
+\lstset{basicstyle=\footnotesize\ttfamily,breaklines=true,columns=fullflexible,frame=single,framerule=0.3pt,xleftmargin=2pt,xrightmargin=2pt}
+\setlist{itemsep=1pt,topsep=3pt}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{assumption}{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\one}{\mathbf 1}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Om}{\Omega}
+\newcommand{\Nb}{N(i)}
+\newcommand{\Loc}{R_i}
+\newcommand{\Part}{\mathcal P}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator{\sgn}{sgn}
+
+\title{Swarm Answer Formation\\[4pt]
+\large Mediated Bayesian exchange in swarms of LLM agents:\\ protocol, agent model, dynamics, and registered tests on real swarms}
+\author{Serge Marquie}
+\date{Working draft, November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Agents that run large language models answer the same question on a fixed network and revise their answers over several rounds. We study a \emph{mediated} version of this process. In each round a panel of referee models judges which answers in each agent's neighbourhood say the same thing, and a mediator turns these judgements into the Bayesian posterior over the true answer implied by the neighbourhood's statements and the measured accuracy of each model. The agent receives its own previous answer and justification and the posterior probability of each answer in its neighbourhood. When its own answer is in a close call with another, it also receives two short cases, one for its answer and one against it, written by referees from the agents' justifications, in the order the probabilities favour. Justifications are written apart from the display, so that they argue about the question and not about the process.
+
+The mediator's posterior has a closed form, including with an error shared by all models, and the referees' error rates are identified without ground truth once there are three referees. The agent's response is a quantal response to the displayed probabilities with five interpretable terms: salience of the most probable answer, self-commitment, private knowledge of one's own answer, recognition of a correct alternative, and creation of new answers. The rounds form a Markov chain. Under best responses salience acts as a reduction of self-commitment, and with two answers in play every orbit has period one or two; self-commitment above a threshold set by the smallest eigenvalue of the network's adjacency matrix rules out the two-cycles, and knowledge and recognition act as a field towards the truth that leaves both results intact.
+
+Every behavioural parameter is measured on single agents by planting mediator outputs, and the model is then used to predict real swarms registered in advance. In about 16{,}000 planted trials with five agent models, salience and private knowledge are large, agents recognize a correct alternative more often than its probability implies, and how argument content is presented decides whether it helps.
+
+The main result concerns the protocol in which agents see the probabilities alone. With four agent models and parameters fitted only on single agents, and given which agents' round-0 answers are correct, the registered model predicted the final accuracy of real swarms within one point in all six tests on three fresh sets of 60 questions, on a ring of five and on a six-agent network, and had the lowest curve error in all six; pooled over the three sets, its curve error was less than half that of the best rival, with a 95\% interval of the difference below zero on both networks, and its one systematic error is an under-prediction of wrong consensus by 2--3 points. Much of the accuracy prediction comes from conditioning on correctness: refitted without the knowledge and recognition terms, the model still predicts who agrees with whom best of all, but under-predicts final accuracy by 3--4 points and beats the best rival significantly only on the ring. With a fifth agent model fitted alone, the model again predicted the ring, and tied the best rival on the six-agent network. Over all 36 registered tests on 1{,}553 swarms of three, five and six agents, including earlier protocols, it has the lowest curve error in 27 and passes the strictest registered rule in five, the failures of which are documented.
+
+Argument content is predicted only in part. Two cases, for and against an agent's answer, shown on close calls, make swarms decisive: more correct consensus when some agent holds the right answer, more wrong consensus when none does; they raised accuracy on one question set and not on three others. Shown repeatedly, they persuade agents that had resisted them far less than the single exposure measured in the planted trials, and the model over-predicts accuracy; shown once per agent, the model predicts them within a point on the ring of five but not on the six-agent network, where they move agents about ten points less than predicted. Reporting each consensus with the mediator's posterior given the round-0 statements separates correct from wrong consensus: consensus with this confidence above $0.9$ was correct in 83\% of cases, and below $0.5$ in about 30\%.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Several LLM agents answer the same question, see what their neighbours answered, and answer again. When does the swarm reach a better answer than its best member? When does it lock in on a wrong one? When does interaction produce an answer no agent would have given alone? The aim of this paper is a model of that process precise enough to be fitted on single agents and then to predict whole swarms.
+
+An earlier version of this work let agents see their neighbours' raw answers, labelled by model. On 400 real swarms it showed three things. Real agents only selected: across 11{,}000 decisions no agent gave an answer that was not already in its swarm at the start. How an agent digested a set of raw answers depended on details of the prompt and of the messages, such as whether neighbours agreed with each other, in ways that a compact update rule captured on a three-agent network and not on a ring of five. And agents treated their own previous answer as strong evidence for it.
+
+This paper therefore changes the protocol rather than the agents. Between rounds, the information an agent receives from its neighbours is reduced to objects with a precise meaning: the posterior probability of each answer in its neighbourhood, computed by a fixed Bayesian rule, and, on close calls, the arguments for and against its own answer. Three consequences follow.
+\begin{enumerate}
+\item The part of the process that aggregates evidence is exact and known: it is the mediator's rule (\Cref{sec:mediator}). Only the agent's response to the mediated input is behavioural, and it can be measured by planting that input (\Cref{sec:agent,sec:design}).
+\item Rounds are memoryless, so the swarm is a Markov chain on answer profiles, and its dynamics can be analysed with standard tools (\Cref{sec:dynamics}).
+\item The value of interaction beyond selection is a measured parameter: the probability that an answer an agent writes after reading the mediated input is right when no displayed answer is.
+\end{enumerate}
+
+The experiments (\Cref{sec:results}) test the model by registered predictions on real swarms. The main result is that, for the protocol in which agents see the probabilities alone, a model fitted only on single agents predicts real swarms of four different LLMs on new questions, given which agents' first answers are correct: final accuracy within one point in six of six tests, and the lowest curve error in each (\Cref{tab:dmain}). The prediction is conditional on that knowledge, and \Cref{sec:robust} measures how much of it the conditioning provides. The experiments also shaped the protocol. The first version showed the referees' accounts with every display, and agents wrote justifications while seeing the probabilities. Their justifications then cited the probabilities, the accounts built from them repeated the mediator's ranking, and swarms converged on wrong answers more often than the model predicted. Each later version removed one channel by which content could carry the ranking back to the agents, and was tested by a registered prediction. The protocol of \Cref{sec:mediator} is the result.
+
+The mediator is a mediator in the sense of mediated communication \citep{myerson1982optimal}: a device that receives the agents' messages and sends each a private recommendation. Here its rule is fixed and non-strategic, chosen to be the Bayesian posterior under a model of what each LLM knows (\Cref{sec:world}), not designed to shape incentives as in information design \citep{kamenica2011bayesian}.
+
+\paragraph{Related work.}
+\begin{itemize}
+\item \emph{Pooling and voting.} Logarithmic opinion pooling \citep{genest1986combining} and the aggregation of noisy raters \citep{dawid1979maximum} underlie the mediator's rule and the referee panel; identification of latent-class models rests on \citet{kruskal1977three} and \citet{allman2009identifiability}.
+\item \emph{Choice.} The agent's response is a quantal response \citep{mckelvey1995quantal}, here with logarithmic utilities, which gives Luce's power rule \citep{luce1959individual}.
+\item \emph{Learning and dynamics in networks.} Naive and Bayesian learning in networks \citep{degroot1974reaching,demarzo2003persuasion,golub2010naive,gale2003bayesian,acemoglu2011bayesian,mossel2015strategic}, herding \citep{bikhchandani1992theory}, and synchronous threshold networks with symmetric weights \citep{goles1980periodic,poljak1983periodical}.
+\item \emph{LLM swarms.} Multi-agent debate \citep{du2024improving,choi2025debate}, semantic clustering of answers \citep{kuhn2023semantic,farquhar2024detecting}, correlated errors across models \citep{kim2025correlated} and sycophancy \citep{sharma2024towards}.
+\end{itemize}
+
+\section{The world: meanings and what models know}\label{sec:world}
+
+\subsection{Meanings and answers}
+
+Fix one question. Let $\Om$ be the set of its possible answers up to meaning, with $M=|\Om|$ elements: answers that say the same thing in different words are one element of $\Om$. The true answer is $x^\star\in\Om$. We restrict attention to questions whose answers fall into such a set: facts, names, numbers, short conclusions, and short constructed answers such as estimates. $M$ is the effective number of meanings a model can plausibly give, which is measured (\Cref{sec:design}). An agent's answer is a wording of a meaning $a\in\Om$.
+
+\subsection{What a model knows on a question}
+
+Agents run one of $G$ model types; agent $i$ has type $g(i)$. On a given question, type $g$ has a predictive distribution $q_g\in\Delta(\Om)$, drawn once per question and identical at every run of that model on the same prompt:
+\begin{equation}\label{eq:q}
+q_g=\begin{cases}(1-\varepsilon)\,\delta_{x^\star}+\varepsilon\,u & \text{with probability } k_g\quad\text{(the model knows)},\\
+c_g\,\delta_{y_g}+(1-c_g)\,u & \text{with probability } 1-k_g\quad\text{(the model is mistaken)},\end{cases}
+\end{equation}
+where $u$ is the uniform distribution on $\Om$. The wrong answer $y_g$ is a \emph{shared trap} $y_0$ with probability $\gamma$, and a type-specific distractor drawn uniformly from $\Om\setminus\{x^\star\}$ otherwise. The trap is a fixed wrong answer for the question, uniform over the wrong answers a priori. Draws are independent across types given $(x^\star,y_0)$.
+
+A round-0 answer is decoded at temperature zero, so it is the mode of $q_g$: $x^\star$ if the model knows, $y_g$ otherwise.
+
+\subsection{What one answer says about the truth}
+
+\begin{lemma}[Credibility kernel]\label{lem:kernel}
+Under \eqref{eq:q}, at temperature zero and for an observer who does not know which wrong answer is the trap, the probability that a type-$g$ agent answers $a$ when the truth is $x$ is
+\begin{equation}\label{eq:kernel}
+Q_g(a\mid x)=\rho_g\,\one\{a=x\}+(1-\rho_g)\,\frac{\one\{a\neq x\}}{M-1},\qquad \rho_g=k_g.
+\end{equation}
+\end{lemma}
+
+We call $\rho_g$ the \emph{credibility} of type $g$ and write
+\begin{equation}\label{eq:lambda}
+\lambda_g=\frac{\rho_g\,(M-1)}{1-\rho_g},\qquad \ell_g=\log\lambda_g .
+\end{equation}
+For a statement by agent $j$ we write $\lambda_j=\lambda_{g(j)}$ and $\ell_j=\ell_{g(j)}$. A type is \emph{informative} if $\rho_g>1/M$, equivalently $\lambda_g>1$ or $\ell_g>0$. All types are assumed informative.
+
+\begin{lemma}[Shared errors]\label{lem:shared}
+For two agents of different types, conditional on $x^\star$, the probability that both answer a given wrong answer $y$ is $(1-\rho_g)(1-\rho_h)\,\frac{1+\gamma^2(M-2)}{(M-1)^2}$. Their answers are independent given $x^\star$ if and only if $\gamma=0$.
+\end{lemma}
+
+\begin{lemma}[Copies]\label{lem:copies}
+Two agents of the same type hold the same $q_g$ and, at temperature zero, give the same answer. The second answer carries no information about $x^\star$ beyond the first.
+\end{lemma}
+
+Proofs are in \Cref{app:proofs}. \Cref{lem:kernel} makes credibility measurable: it is the type's accuracy in isolated runs. \Cref{lem:shared} quantifies how far the independence assumption of the simplest posterior is wrong when models share an error. \Cref{lem:copies} says that copies of one model should be counted once.
+
+\section{The mediated protocol}\label{sec:mediator}
+
+\subsection{One round}
+
+Agents sit on a fixed undirected graph with adjacency matrix $A$; $\Nb$ is agent $i$'s set of neighbours and $\Loc=\{i\}\cup\Nb$ its \emph{neighbourhood}, including itself. There are $\mathcal R$ referees, indexed by $r$, each a language model that is not one of the agents' models. A statement is $\sigma_i^t=(a_i^t,c_i^t,J_i^t)$: an answer, a confidence in $[0,1]$ and a short justification.
+
+\begin{definition}[Mediated protocol]\label{def:protocol}
+In round $0$, every agent answers the question alone and states $\sigma_i^0$. In every round $t\ge1$:
+\begin{enumerate}
+\item \emph{Judgement.} For each agent $i$, every referee $r$ receives the question and the answers $\{a_j^{t-1}:j\in\Loc\}$, without model labels, and returns for each pair $j<k$ in $\Loc$ a judgement $z_r(j,k)\in\{0,1\}$, with $1$ meaning that the two answers say the same thing.
+\item \emph{Mediation.} The mediator computes from the judgements the displayed groups of answers $\mathcal G_i^t$ and their probabilities $\tau_i^t$ (\Cref{def:display}).
+\item \emph{Content.} If agent $i$'s answer is in a close call (\Cref{def:cases}), two referees write the case for and the case against it.
+\item \emph{Response.} Agent $i$ receives the question, its own previous statement $\sigma_i^{t-1}$, one wording of each displayed group with its probability, the probability $\tau_i^t(\varnothing)$ that the truth is none of them, and the cases if any. It states an answer $a_i^t$ and a confidence $c_i^t$.
+\item \emph{Justification.} If $a_i^t$ has the meaning of $a_i^{t-1}$, then $J_i^t=J_i^{t-1}$. Otherwise $J_i^t$ is written by agent $i$'s model in a separate call that receives only the question and $a_i^t$, and asks why that answer is right and others are wrong.
+\end{enumerate}
+The agent receives nothing else: no earlier rounds, no counts of neighbours, no model labels. The mediator knows every agent's type.
+\end{definition}
+
+The justification rule matters. An agent that writes its justification while it sees the displayed probabilities tends to cite them, and in the first experiments most later justifications did (\Cref{sec:results}). Any content built from such justifications then repeats the mediator's ranking to the agents. A justification written from the question and the answer alone cannot refer to the process.
+
+\begin{lemma}[Markov property]\label{lem:markov}
+Conditional on the statements of round $t-1$, the statements of round $t$ are independent of the statements of all earlier rounds.
+\end{lemma}
+\begin{proof}
+Every input to round $t$ is a function of the round-$(t-1)$ statements and of the referees' and agents' own randomness in round $t$, which is independent of the past.
+\end{proof}
+
+\subsection{The mediator's posterior}
+
+Fix agent $i$ and round $t$, and suppose for now that the partition of $\Loc$ into groups of agents stating the same meaning is known. Write it $P$, with classes $C$, and $K=|P|$ for the number of distinct meanings stated in the neighbourhood. The mediator uses a uniform prior on $\Om$ and treats each statement as a report with kernel \eqref{eq:kernel}. To respect \Cref{lem:copies} it counts a type's statements of one meaning with a tempering exponent: for a class $C$ in which type $g$ has $n_{g,C}$ agents,
+\begin{equation}\label{eq:LambdaC}
+\Lambda_C=\prod_{g}\lambda_g^{\,1+w\,(n_{g,C}-1)}\qquad (w\in[0,1]),
+\end{equation}
+the product running over the types present in $C$. With $w=0$ each type counts once per meaning, as \Cref{lem:copies} requires; with $w=1$ every agent counts. When all agents in $\Loc$ have distinct types, $\Lambda_C=\prod_{j\in C}\lambda_j$ for every $w$.
+
+\begin{definition}[Mediator posterior]\label{def:posterior}
+Given $P$, the mediator's posterior gives each stated class $C$ and the set $U$ of unstated meanings the probabilities
+\begin{equation}\label{eq:posterior}
+\hat\pi_i(C\mid P)=\frac{\Lambda_C}{Z},\qquad \hat\pi_i(U\mid P)=\frac{M-K}{Z},\qquad Z=\sum_{C\in P}\Lambda_C+M-K .
+\end{equation}
+Agent $i$'s own posterior probability is $p_i=\hat\pi_i(C_i\mid P)$, where $C_i$ is its own class.
+\end{definition}
+
+\begin{proposition}[Exactness]\label{prop:exact}
+Suppose $\gamma=0$, the agents of $\Loc$ have distinct types, and their statements are round-0 answers generated by \eqref{eq:q}. Then \eqref{eq:posterior} is the exact posterior distribution of $x^\star$ given those statements, relative to the uniform prior on $\Om$.
+\end{proposition}
+
+In later rounds the statements depend on earlier exchanges, so they are no longer independent given $x^\star$, and \eqref{eq:posterior} is a working posterior. It is still a fixed and known function of the current statements, which is what the analysis of \Cref{sec:dynamics} requires.
+
+With a shared trap ($\gamma>0$), agreement between two mistaken models is more likely than \eqref{eq:posterior} assumes (\Cref{lem:shared}). The exact posterior is obtained by summing over the trap's location.
+
+\begin{proposition}[Exact posterior with a shared trap]\label{prop:trap}
+Under the assumptions of \Cref{prop:exact} but with $\gamma\in[0,1]$, let
+\[
+f_j(a\mid x,y)=\rho_j\,\one\{a=x\}+(1-\rho_j)\Big(\gamma\,\one\{a=y\}+\frac{1-\gamma}{M-1}\Big)\one\{a\ne x\}
+\]
+be the probability that agent $j$ states $a$ when the truth is $x$ and the trap is $y\ne x$. The exact posterior is $\Pr(x^\star=x\mid a)\propto L(x)$ with
+\[
+L(x)=\frac{1}{M-1}\Big[\sum_{y\in S\setminus\{x\}}\ \prod_{j\in\Loc}f_j(a_j\mid x,y)\;+\;\big(M-1-|S\setminus\{x\}|\big)\prod_{j\in\Loc}f_j(a_j\mid x,\bar y)\Big],
+\]
+where $S$ is the set of stated meanings and $\bar y$ is any meaning outside $S\cup\{x\}$. $L$ takes one value on each stated meaning and a common value on all unstated ones, so the posterior is computed from $K+1$ numbers. At $\gamma=0$ it reduces to \eqref{eq:posterior}.
+\end{proposition}
+
+The mediator therefore has two exact versions, for $\gamma=0$ and for a measured $\gamma>0$. The theory below uses \eqref{eq:posterior}; the experiments estimate $\gamma$ in isolated runs and use \Cref{prop:trap} when it is not negligible.
+
+\begin{corollary}[Agreement and conflict]\label{cor:conflict}
+Under \eqref{eq:posterior} with informative types:
+\begin{enumerate}[label=(\alph*)]
+\item A neighbour who joins agent $i$'s class raises $p_i$. A neighbour who joins another class, or states a new meaning, lowers $p_i$.
+\item Let agent $i$ have one dissenting neighbour $j$ and add a second dissenter $k$, all of distinct types. The odds against $i$'s answer, $(1-p_i)/p_i$, are multiplied by
+\[
+1+\frac{\lambda_k-1}{\lambda_j+M-2}\quad\text{if $k$ states a third meaning,}\qquad 1+\lambda_j\,\frac{\lambda_k-1}{\lambda_j+M-2}\quad\text{if $k$ agrees with $j$.}
+\]
+A dissenter who joins an existing dissent therefore adds $\lambda_j$ times as much to the odds against the agent as one who dissents alone.
+\end{enumerate}
+\end{corollary}
+
+Part (b) is the conflict effect measured on real agents in the earlier, unmediated protocol (\Cref{sec:intro}), where two neighbours who disagreed with each other moved an agent about a quarter less than an additive update predicted. Here it is a consequence of the posterior, not an added discount.
+
+\subsection{The referee panel}
+
+The partition $P$ is not known: referees judge it, with errors.
+
+\begin{assumption}[Referee errors]\label{ass:referees}
+Conditional on the true partition, the judgements $z_r(j,k)$ are independent across referees and pairs, with
+\begin{align*}
+\Pr\big(z_r(j,k)=1\mid j,k\text{ in different classes}\big)&=\alpha_r,\\
+\Pr\big(z_r(j,k)=0\mid j,k\text{ in the same class}\big)&=\beta_r,
+\end{align*}
+and $\alpha_r+\beta_r<1$.
+\end{assumption}
+
+\begin{definition}[Displayed groups and probabilities]\label{def:display}
+Let $\varpi$ be a prior on the partitions of $\Loc$. Given the judgements $z$, the posterior over partitions is
+\[
+\Pr(P\mid z)\propto\varpi(P)\prod_{r}\prod_{j<k}\alpha_r^{\,z(1-e)}(1-\alpha_r)^{(1-z)(1-e)}\beta_r^{\,(1-z)e}(1-\beta_r)^{\,ze},
+\]
+with $z=z_r(j,k)$ and $e=e_P(j,k)=1$ if $j$ and $k$ are in the same class of $P$. The \emph{displayed groups} $\mathcal G_i$ are the classes of the most probable partition. The probability that agent $j$'s answer is true is
+\[
+\bar\pi_i(j)=\sum_{P}\Pr(P\mid z)\,\hat\pi_i\big(C_P(j)\mid P\big),\qquad \bar\pi_i(\varnothing)=\sum_P\Pr(P\mid z)\,\hat\pi_i(U\mid P),
+\]
+where $C_P(j)$ is $j$'s class in $P$. Each displayed group $G$ receives $\bar\pi_i(G)=|G|^{-1}\sum_{j\in G}\bar\pi_i(j)$, and the displayed probabilities $\tau_i(G)$ and $\tau_i(\varnothing)$ are the values $\bar\pi_i(G)$ and $\bar\pi_i(\varnothing)$ normalized to sum to one.
+\end{definition}
+
+\begin{proposition}[What the panel does]\label{prop:panel}
+\begin{enumerate}[label=(\alph*)]
+\item If $\varpi(P^\ast)>0$, every referee reports the judgements of one partition $P^\ast$, and $\max_r(\alpha_r,\beta_r)\to0$, then $\Pr(P^\ast\mid z)\to1$ and $\tau_i\to\hat\pi_i(\cdot\mid P^\ast)$.
+\item Let $\Loc=\{i,j\}$ with distinct types, and let $q$ be the posterior probability that $i$ and $j$ agree. Then
+\[
+\bar\pi_i(i)=q\,\frac{\lambda_i\lambda_j}{\lambda_i\lambda_j+M-1}+(1-q)\,\frac{\lambda_i}{\lambda_i+\lambda_j+M-2}.
+\]
+An uncertain judgement interpolates between agreement and dissent. Referees who disagree among themselves leave $q$ near its prior, so the neighbour counts neither fully as agreeing nor fully as dissenting.
+\end{enumerate}
+\end{proposition}
+
+The error rates are estimated without ground truth. Treat each judged pair as an item with a latent indicator $e\in\{0,1\}$ of agreement, judged by all referees.
+
+\begin{proposition}[Identification of referee error rates]\label{prop:ident}
+Suppose the items are independent, each with $\Pr(e=1)\in(0,1)$, and each judged by $\mathcal R\ge3$ referees satisfying \Cref{ass:referees}. Then $\Pr(e=1)$ and all $(\alpha_r,\beta_r)$ are identified from the joint distribution of the judgements.
+\end{proposition}
+
+The maximum-likelihood estimates are computed by the EM algorithm of \citet{dawid1979maximum}. Two cautions apply. Pairs from one neighbourhood are not independent, because sameness is transitive; the estimation treats them as independent, and its accuracy is checked on a subset graded by hand. And with two referees the rates are not identified without ground truth, which is one reason for a panel of three.
+
+\subsection{Content: the two cases on a close call}
+
+The probabilities say how likely each answer is; they do not say why answers differ. Content that carries the agents' arguments can let an agent that is wrong recognize a better answer. It must not carry the referee's own view of the truth, or the mediator's ranking a second time, or the swarm would converge on the referees' opinion or on the ranking rather than on the arguments.
+
+For a display $(\mathcal G_i,\tau_i)$ let $G_i$ be the agent's own group and
+\begin{equation}\label{eq:gap}
+\delta_i=\Big|\tau_i(G_i)-\max_{G\in\mathcal G_i\setminus\{G_i\}}\tau_i(G)\Big|,
+\end{equation}
+with $\delta_i=1$ if $G_i$ is the only group. The agent's answer is in a \emph{close call} if $\delta_i<\bar\delta$ for a fixed threshold $\bar\delta$.
+
+\begin{definition}[Cases]\label{def:cases}
+On a close call, two different referees write, in two or three sentences each and from the justifications alone:
+\begin{itemize}
+\item the \emph{case for} $a_i^{t-1}$, from $J_i^{t-1}$ and the justifications of the neighbours in $G_i$;
+\item the \emph{case against} $a_i^{t-1}$, from the justifications of the neighbours outside $G_i$.
+\end{itemize}
+The agent is told whether its answer is ahead of, level with or behind its strongest rival, and receives the two cases, the one for the side the probabilities favour first (the case for on a tie). In the variant \emph{cases once}, an agent receives the cases at most once per question, at its first close call; later close calls show it the display alone.
+\end{definition}
+
+\begin{definition}[Neutral content]\label{def:neutral}
+Content is \emph{neutral} if its distribution given the statements of $\Loc$ does not depend on $x^\star$. Checkable consequences are that a case names no answer outside the statements (N1), adds no fact absent from the justifications it summarizes (N2), mentions no count of agents, probability or referee (N3), and does not weigh one side against the other (N4).
+\end{definition}
+
+Referees are instructed to satisfy N1--N4, and compliance is measured (\Cref{sec:design}). Under neutrality the cases carry no information about $x^\star$ beyond the justifications, so any improvement they produce comes from the agents' use of the arguments, not from the referees' knowledge. N4 is what separates the cases from a referee's synthesis: the probabilities alone decide which side comes first, and no referee says which way the arguments lean. Other forms of content, with and without these properties, were tested as alternatives (\Cref{tab:arms}).
+
+\subsection{Reading a consensus}
+
+A swarm can end in consensus on a wrong answer, most often when no agent held the right one. The protocol therefore reports with a consensus how much independent evidence supports it.
+
+\begin{definition}[Confidence of a consensus]\label{def:confidence}
+If every agent states meaning $m$ in the last round, the \emph{confidence} of the consensus is the mediator's posterior probability of $m$ given all agents' round-0 statements, $\hat\pi(m)$ of \eqref{eq:posterior} computed over the whole swarm with the referees' partition of the round-0 answers; it is $0$ if no agent stated $m$ in round 0.
+\end{definition}
+
+Round-0 statements are made alone, so they are independent given the truth and the posterior over them is exact (\Cref{prop:exact}). Later statements are not independent, and a consensus reached by agents that copy one another adds little evidence of its own. The confidence measures the evidence the swarm started with for the answer it ended on.
+
+\section{The agent}\label{sec:agent}
+
+The agent's response is the only behavioural part of the model. In round $t\ge1$ agent $i$ chooses among the displayed groups and a new answer.
+
+\begin{definition}[Response]\label{def:response}
+Agent $i$'s options are $\mathcal O_i=\mathcal G_i\cup\{\text{new}\}$, with values
+\begin{equation}\label{eq:values}
+\begin{aligned}
+v_i(G)&=\log\tau_i(G)+\kappa_i\,\one\{a_i^{t-1}\in G\}+\omega_{g(i)}\,\one\{G=G_i^{\rm top}\}+\kappa^{\rm R}_{g(i)}\,\one\{x^\star\in G,\ a_i^{t-1}\notin G\},\\
+v_i(\text{new})&=\log\tau_i(\varnothing)+\nu_{g(i)},
+\end{aligned}
+\end{equation}
+and it chooses option $o$ with probability
+\begin{equation}\label{eq:qr}
+\Pr(o)=\frac{e^{\beta_{g(i)} v_i(o)}}{\sum_{o'\in\mathcal O_i}e^{\beta_{g(i)} v_i(o')}} ,
+\end{equation}
+where $G_i^{\rm top}$ is the displayed group with the highest probability. Choosing $G$ means stating its meaning, in any wording. Choosing ``new'' means stating a meaning outside the displayed groups; it is the truth with probability $\zeta_{g(i)}$ if the truth is not displayed, and wrong otherwise. The self-commitment of agent $i$ is
+\begin{equation}\label{eq:kappa}
+\kappa_i=\kappa_{g(i)}+\kappa^{\rm K}_{g(i)}\,\one\{a_i^{t-1}=x^\star\}.
+\end{equation}
+\end{definition}
+
+The parameters $(\beta_g,\kappa_g,\kappa^{\rm K}_g,\kappa^{\rm R}_g,\omega_g,\nu_g,\zeta_g)$ are indexed by type and by the content the agent receives with the probabilities: none, or the cases of \Cref{def:cases} (or, in the experiments, one of the alternative forms of \Cref{tab:arms}), since content may change them (\Cref{app:content} gives a model of that channel). Under a close-call rule the content, and so the parameter set, is chosen decision by decision from the agent's current display, by the same rule as in the protocol.
+
+\paragraph{Interpretation.} The values \eqref{eq:values} are utilities, and \eqref{eq:qr} is a quantal response to them \citep{mckelvey1995quantal}:
+\begin{itemize}
+\item \emph{Accuracy.} With $\kappa_i=\omega_g=\kappa^{\rm R}_g=0$, the value of a displayed group is the log of its posterior probability of being right. As $\beta_g\to\infty$ the agent picks the most probable group, which is the best response to the 0/1 payoff $\one\{a_i^t=x^\star\}$ under the mediator's posterior. The value of a new answer starts from $\log\tau_i(\varnothing)$, the probability that the truth lies outside the displayed groups, and $\nu_g$ adjusts it. At $\beta_g=1$ and all other terms zero the agent matches probabilities.
+\item \emph{Salience of the top answer.} $\omega_g\ge0$ is extra weight on the most probable displayed group, beyond its probability: the tendency to treat the mediator's ranking as a recommendation. $\omega_g\to\infty$ is the rule ``adopt the top answer''. Real agents lie in between (\Cref{sec:results}).
+\item \emph{Self-commitment and private knowledge.} $\kappa_i$ is a utility for keeping one's own answer, beyond its posterior probability; it may be negative, which is deference. Its knowledge term $\kappa^{\rm K}_g$ is how private knowledge enters a response the mediator does not see: an agent holds a correct answer more firmly than a wrong one.
+\item \emph{Recognition.} $\kappa^{\rm R}_g$ is extra weight on a correct answer offered by others: an agent that is wrong recognizes the right answer when it sees it more often than its probability alone implies. It is the counterpart of $\kappa^{\rm K}_g$ for answers other than one's own.
+\item \emph{Creation.} $\nu_g$ is the propensity to write a new answer and $\zeta_g$ its quality. Its value is measured against the baseline $\zeta^0_g$, the probability that the same model, asked again alone, states the truth when its new answer lies outside the displayed groups. Interaction creates information if and only if $\zeta_g>\zeta^0_g$.
+\end{itemize}
+The knowledge and recognition terms depend on the truth, which the mediator does not know; the experimenter does, so predictions are conditional on the round-0 profile and its correctness. In logarithmic form, \eqref{eq:qr} is Luce's power rule \citep{luce1959individual}.
+
+\section{Dynamics}\label{sec:dynamics}
+
+We analyse the swarm under the following simplifications, each relaxed in the experiments.
+
+\begin{assumption}[Analytical benchmark]\label{ass:bench}
+Referees judge the partition exactly; the mediator uses \eqref{eq:posterior} with $w=1$, or all agents have distinct types; every type is informative ($\ell_g>0$); and parameters are generic, so that no two options ever have equal values. In \Cref{thm:period,thm:pd,prop:three} the self-commitments $\kappa_i$ are constant over time and $\kappa^{\rm R}=0$; \Cref{cor:know} treats the knowledge and recognition terms.
+\end{assumption}
+
+Under \Cref{def:response} and \Cref{ass:bench} an agent's next answer depends only on the current statements of its neighbourhood, their correctness and its type, so the answer profile $a^t=(a_1^t,\dots,a_n^t)$ is a Markov chain. The salience of the top answer acts, under best responses, as a reduction of self-commitment. Define the \emph{effective self-commitment}
+\begin{equation}\label{eq:keff}
+\tilde\kappa_i=\sgn(\kappa_i)\,\big(|\kappa_i|-\omega_{g(i)}\big)_+ ,
+\end{equation}
+and, for agent $i$ facing profile $a$, the scores
+\begin{equation}\label{eq:scores}
+S_i(x)=\sum_{j\in\Loc:\,a_j=x}\ell_j+\tilde\kappa_i\,\one\{x=a_i\}\quad(x\text{ stated in }\Loc),\qquad S_i(\text{new})=\log(M-K_i)+\nu_{g(i)},
+\end{equation}
+with $K_i$ the number of meanings stated in $\Loc$.
+
+\begin{lemma}[Values are scores]\label{lem:scores}
+Under \Cref{ass:bench}, write $S^0_i(x)=\sum_{j\in\Loc:\,a_j=x}\ell_j$. Then $v_i(G)=S^0_i(x_G)+\kappa_i\one\{x_G=a_i\}+\omega_{g(i)}\one\{G=G^{\rm top}_i\}-\log Z_i$ for every displayed group $G$ with meaning $x_G$, and $v_i(\text{new})=S_i(\text{new})-\log Z_i$, where $Z_i$ is the normalizing constant of \eqref{eq:posterior}. The top group is the one with the largest $S^0_i$.
+\end{lemma}
+
+\begin{lemma}[Salience reduces commitment]\label{lem:keff}
+Under \Cref{ass:bench}, as $\beta\to\infty$, an agent that does not choose a new answer states $\argmax_x S_i(x)$, with the effective self-commitment \eqref{eq:keff}. In particular, if
+\begin{equation}\label{eq:nonew}
+\log(M-1)+\nu_{g(i)}<\ell_i+\tilde\kappa_i ,
+\end{equation}
+a new answer is never chosen and agent $i$'s best response is $\argmax_o S_i(o)$.
+\end{lemma}
+
+So the best-response dynamics are a weighted local-plurality dynamic: each statement in the neighbourhood weighs its model's log credibility, the agent's own previous answer weighs $\ell_i+\tilde\kappa_i$, and a new answer weighs $\log(M-K_i)+\nu$. The salience of the top answer enters only through $\tilde\kappa_i$: an agent whose commitment is smaller than the salience, $|\kappa_i|\le\omega$, behaves as if it had none. With finite $\beta$ the two parameters are distinct, and the data identify both (\Cref{sec:results}).
+
+\begin{proposition}[Fixed points]\label{prop:fixed}
+Under best responses, a profile $a$ is a fixed point if and only if, for every agent $i$, $S_i(a_i)>S_i(x)$ for every other meaning $x$ stated in $\Loc$, and the value of $i$'s own group exceeds that of a new answer; under \eqref{eq:nonew} the second condition always holds. In particular, a consensus is a fixed point if and only if
+\begin{equation}\label{eq:consensus}
+\sum_{j\in\Loc}\ell_j+\kappa_i+\omega_{g(i)}>\log(M-1)+\nu_{g(i)}\qquad\text{for every agent }i,
+\end{equation}
+a condition that does not depend on whether the consensus is right or wrong.
+\end{proposition}
+
+\begin{proposition}[No lock-in of confidence]\label{prop:nolockin}
+The displayed probability of an agent's own answer depends only on the current statements of its neighbourhood. In a consensus it equals $\Lambda_{\Loc}/(\Lambda_{\Loc}+M-1)<1$, however many rounds the consensus has lasted, and it is the same for a right and a wrong consensus.
+\end{proposition}
+
+This is the main difference from updates in which agents accumulate evidence: there every round of an unchanged profile adds the same evidence again, so confidence in any equilibrium, right or wrong, tends to one. Under mediation, displayed confidence is a function of the configuration, not of its duration.
+
+\paragraph{Two meanings.} The next two results concern the case in which only two meanings are ever stated. A sufficient condition is that only two are stated in round 0 and that \eqref{eq:nonew} holds for every agent. Then no new meaning appears, and every agent states one of the two meanings in every round. Code them $x_i=+1$ and $x_i=-1$, and let $D=\operatorname{diag}(\ell_1,\dots,\ell_n)$, $\mathcal K=\operatorname{diag}(\tilde\kappa_1,\dots,\tilde\kappa_n)$ and
+\begin{equation}\label{eq:W}
+W=D\,(A+I)\,D+D\mathcal K .
+\end{equation}
+
+\begin{theorem}[Period one or two]\label{thm:period}
+Under \Cref{ass:bench} and \eqref{eq:nonew}, with two meanings stated in round 0, the best-response dynamics satisfy $x(t+1)=\sgn\big(Wx(t)\big)$, and every orbit eventually has period one or two.
+\end{theorem}
+
+\begin{theorem}[Self-commitment rules out cycles]\label{thm:pd}
+Under the assumptions of \Cref{thm:period}, if $W$ is positive definite then every orbit converges to a fixed point. $W$ is positive definite if
+\begin{equation}\label{eq:pd}
+\tilde\kappa_i>\ell_i\,\big(|\lambda_{\min}(A)|-1\big)\qquad\text{for every agent } i,
+\end{equation}
+where $\lambda_{\min}(A)$ is the smallest eigenvalue of the adjacency matrix.
+\end{theorem}
+
+\begin{corollary}[Networks]\label{cor:networks}
+Condition \eqref{eq:pd} reads:
+\begin{itemize}
+\item on a complete network, $\tilde\kappa_i>0$, since $\lambda_{\min}=-1$;
+\item on a ring of five, $\tilde\kappa_i>(2\cos\tfrac{\pi}{5}-1)\,\ell_i\approx0.618\,\ell_i$;
+\item on a $d$-regular bipartite network, for instance an even ring ($d=2$), $\tilde\kappa_i>(d-1)\,\ell_i$.
+\end{itemize}
+Without effective self-commitment, cycles occur: on an even ring with equal credibilities, $\tilde\kappa=0$, \eqref{eq:nonew} and alternating initial answers, every agent switches in every round.
+\end{corollary}
+
+Self-commitment, which hurts a swarm by making agents hold wrong answers, therefore also stabilizes it: past a threshold set by the network's spectrum, it removes oscillation. Salience of the top answer works the other way, since it lowers $\tilde\kappa_i$. The threshold is zero on complete networks and, for a given degree, largest on bipartite ones.
+
+\paragraph{Knowledge and recognition.} The knowledge and recognition terms make an agent's commitment depend on whether its answer is right. With two meanings, one of them the truth, they decompose into a constant commitment and a field towards the truth.
+
+\begin{corollary}[Knowledge and recognition]\label{cor:know}
+Under \Cref{ass:bench} with $\omega_g=0$, let two meanings be stated in round 0, one of them $x^\star$; code them $\pm1$ and write $x^\star\in\{\pm1\}$ for the truth's code. Suppose \eqref{eq:nonew} holds with $\tilde\kappa_i=\kappa_{g(i)}$ and $\kappa^{\rm R}_{g(i)}<\ell_i+\kappa_{g(i)}$ for every agent, and let
+\[
+\hat\kappa_i=\kappa_{g(i)}+\tfrac12\big(\kappa^{\rm K}_{g(i)}-\kappa^{\rm R}_{g(i)}\big),\qquad b_i=\tfrac12\,\ell_i\big(\kappa^{\rm K}_{g(i)}+\kappa^{\rm R}_{g(i)}\big)\,x^\star .
+\]
+Then the best-response dynamics are $x(t+1)=\sgn\big(\hat Wx(t)+b\big)$, with $\hat W$ given by \eqref{eq:W} with $\hat\kappa_i$ in place of $\tilde\kappa_i$; every orbit eventually has period one or two; and if $\hat\kappa_i>\ell_i\big(|\lambda_{\min}(A)|-1\big)$ for every agent, every orbit converges to a fixed point.
+\end{corollary}
+
+Knowledge strengthens commitment and recognition weakens it, by half their size each, and together they push every agent towards the truth by half their sum. The field does not affect whether cycles can occur, only where the orbits end.
+
+\paragraph{Three agents.} The complete network of three agents, the smallest with both a majority and a minority, is solved for any credibilities and self-commitments.
+
+\begin{proposition}[Three agents]\label{prop:three}
+Under \Cref{ass:bench}, best responses, \eqref{eq:nonew}, $\tilde\kappa_i\ge0$ for every agent, and a complete network of three agents:
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Two against one.} Let agents 1 and 2 state $a$ and agent 3 state $b$ in round 0. Agent 3 adopts $a$ in round 1 if and only if $\ell_1+\ell_2>\ell_3+\tilde\kappa_3$. Agent $i\in\{1,2\}$ adopts $b$ in round 1 if and only if $\ell_3>\ell_1+\ell_2+\tilde\kappa_i$. These two events exclude each other, so the profile never swaps.
+\item \emph{Three different answers.} The most credible agent, say agent 1, never changes its answer. Any other agent $i$ adopts agent 1's answer in round 1 if $\ell_1>\ell_i+\tilde\kappa_i$, and keeps its own otherwise.
+\item In every case the profile is constant from round 2 on.
+\end{enumerate}
+\end{proposition}
+
+Real three-agent swarms showed this shape in both protocols: disagreements were decided in round 1, and a pair of agreeing models rarely yielded.
+
+\paragraph{Quantal responses.} With finite $\beta$ no profile is absorbing.
+
+\begin{proposition}[Leaving a consensus]\label{prop:leave}
+Under \Cref{ass:bench} with finite $\beta_g$, in a consensus agent $i$ states a new answer in the next round with probability
+\[
+\Big[1+\exp\Big(\beta_{g(i)}\Big(\textstyle\sum_{j\in\Loc}\ell_j+\kappa_i+\omega_{g(i)}-\log(M-1)-\nu_{g(i)}\Big)\Big)\Big]^{-1}.
+\]
+From a wrong consensus, it states the truth with probability $\zeta_{g(i)}$ times this quantity.
+\end{proposition}
+
+By \Cref{prop:fixed,prop:nolockin} the mediator cannot distinguish a right consensus from a wrong one. Under best responses a wrong consensus satisfying \eqref{eq:consensus} is permanent. Under quantal responses it is left at the rate of \Cref{prop:leave}, and only new answers can bring the truth into a swarm that does not hold it. The long-run accuracy of a mediated swarm on such questions is therefore governed by $\nu_g$ and $\zeta_g$, the two parameters that measure creation.
+
+\section{Fitting and testing}\label{sec:design}
+
+\subsection{What must be shown}
+
+\begin{description}[font=\normalfont\bfseries]
+\item[H1] Each model's responses to mediated input follow \Cref{def:response}, with parameters measured on that model alone by planting mediator outputs.
+\item[H2] With those parameters, the measured referee error rates and the mediator's rule, the model predicts the round-by-round behaviour of real mediated swarms it was not fitted on, on networks of different shapes and degrees.
+\item[H3] Content changes the responses, and new answers written after mediated input are more often right than the same models' isolated answers ($\zeta_g>\zeta^0_g$).
+\end{description}
+The governing rule: parameters are fitted on single agents and frozen before any swarm is run; the prediction for every swarm test is registered, with a hash of the code, before the test is run.
+
+\subsection{Stage 1: isolated runs}
+
+Each agent model answers every Stage 1 question alone, with the round-0 prompt. Stage 1 estimates the accuracy $\rho_g$ (\Cref{lem:kernel}); the shared-error rate $\gamma$ from how often two types that are both wrong give the same wrong answer (\Cref{lem:shared}); the effective number of meanings $M$; and the calibration of stated confidence. A model added later answers the same 40 questions, and $M$ is not re-estimated.
+
+\paragraph{The creation baseline.} The baseline $\zeta^0_g$ of H3 is measured on the new answers themselves (\Cref{alg:baseline}). For every new answer in a swarm, the same model is asked the same question again, alone, with the round-0 prompt, ten times at temperature one (or at its fixed temperature). Its samples are mapped to meanings with the swarm's own meaning index, so that they can be compared with the groups the agent saw. $\zeta^0_g$ is the share of correct answers among the samples whose meaning lies outside those groups, and $\zeta_g$ the share of correct answers among the new answers.
+
+\subsection{Stage R: referees}
+
+Each referee judges every pair of answers in every neighbourhood that the experiments generate. The error rates $(\alpha_r,\beta_r)$ are estimated in two ways: against the measuring instrument, and by EM from the three referees' judgements alone (\Cref{prop:ident}), which needs no ground truth. In the swarm tests the mediator used $\alpha_r=\beta_r=0.05$ for every referee, fixed before Stage R and larger than the measured rates (\Cref{sec:results}). Compliance of the cases with N3 and N4 is checked by keywords on every case; N1 and N2 are not measured automatically.
+
+\subsection{Stage 2: planted mediator outputs}
+
+One agent receives a planted round-$t$ input: its own statement, displayed groups with probabilities chosen by the experimenter, the alternatives being other models' real round-0 answers, and either no content or real content written by the referees on those statements. Its choice is recorded: keep, adopt a displayed group, or new. The parameters of \Cref{def:response} are estimated by maximum likelihood on the multinomial choices \eqref{eq:qr}, with the knowledge and recognition terms read from the correctness of the agent's answer and of the alternatives, and $\zeta_g$ by grading the new answers. Because the probabilities are planted, the response to the posterior is identified separately from the posterior itself. The planted designs (\Cref{tab:stages}) cover the displays on which each form of content is shown: a parameter set is only used on the kinds of display on which it was measured.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lp{3.3cm}p{5.6cm}cr}
+\toprule
+Stage & Content & Displays & Questions & Trials\\
+\midrule
+2 & none; one or three accounts & own answer at $0.1$--$0.9$; one or two alternatives; ``none'' $\le0.09$ & 30 & 3{,}000\\
+2b & none; three accounts & own answer at $0.2$--$0.6$; one to three alternatives; ``none'' $0.05$--$0.45$ & 20 & 2{,}432\\
+2c & none; syntheses, one- and two-sided & close calls, $\delta_i<0.15$ & 25 & 2{,}944\\
+2d & none; two-sided syntheses & $\delta_i\ge0.15$, own answer ahead or behind & 25 & 1{,}696\\
+2e & none; cases & close calls, $\delta_i<0.15$ & 25 & 1{,}504\\
+2f & none; cases (final wording) & $\delta_i<0.30$ & 25 & 3{,}224\\
+2g & none, statements in the final format & the range of Stages 2 and 2b & 25 & 259\\
+\bottomrule
+\end{tabular}
+\caption{Planted designs. Content is defined in \Cref{tab:arms}. Each display is shown both without content and with it. Stages 2g and 2f were run with Mistral Large~4 as the only receiver (259 and 902 trials), to fit the model added for the fourth question set; the other models' parameters were not refitted.}\label{tab:stages}
+\end{table}
+
+\subsection{Stage 3: registered swarm tests}
+
+Swarms are run on questions not used in Stages 1--2, on the complete network of three agents, the ring of five, and a six-agent network with degrees from one to four. The arms differ in the content agents receive and in how justifications are written.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lp{5.2cm}p{5.4cm}l}
+\toprule
+Arm & Content & When shown & Justification\\
+\midrule
+C & three accounts, one per referee, of why the neighbourhood's statements agree or disagree & every display & with the display\\
+D & none & --- & with the display\\
+E & as C & $\tau_i^{(1)}-\tau_i^{(2)}<0.15$ (top two displayed probabilities, ``none'' included) & with the display\\
+F & three two-sided syntheses, each stating which way the arguments for and against the agent's answer tip & close calls, $\delta_i<0.15$ & separate\\
+G & as F & every display & separate\\
+H & the two cases (\Cref{def:cases}) & close calls, $\delta_i<0.15$ & separate\\
+H2 & the two cases, final wording & close calls, $\delta_i<0.30$ & separate\\
+H3 & as H2 & the agent's first close call only & separate\\
+\bottomrule
+\end{tabular}
+\caption{Arms of the swarm tests. ``With the display'': the agent writes its justification in the same reply as its answer, after seeing the probabilities. ``Separate'': as in \Cref{def:protocol}. A one-sided synthesis, tested only in Stage 2c, is written from the neighbours' justifications without the agent's own.}\label{tab:arms}
+\end{table}
+
+For each network and arm the model predicts, by 200 simulations per task with the frozen parameters, starting from the observed round-0 statements and their correctness: the population curves of consensus, agreement along edges and accuracy by round; the distribution of each task's final outcome (correct consensus, wrong consensus, disagreement); and each agent's answer one round ahead given the observed previous round. The rivals are three deterministic rules: every agent keeps its answer; every agent adopts the plurality of its neighbourhood, keeping its own answer on ties; and every agent adopts the mediator's most probable answer. The model passes on a network and arm if:
+\begin{enumerate}
+\item its curve error, the mean absolute difference between predicted and observed curves over rounds $1,\dots,T$, is lower than every rival's;
+\item its one-round-ahead modal accuracy is not below the best rival's;
+\item each observed outcome share lies inside its 90\% predictive interval.
+\end{enumerate}
+To compare arms from the same starting point, an arm may reuse the round-0 statements of an earlier run on the same questions.
+
+\subsection{Registration and evaluation}
+
+A test is registered by writing, before any of its swarms is run, a file that holds the fitted parameters for every model and content condition, the creation quality $\zeta$, the credibilities, $M$ and $w$, the decision rule, and a hash of the two source files that run the protocol and compute predictions (the first 16 hexadecimal digits of the SHA-256 of their contents). The registration program refuses to overwrite an existing registration, and the evaluation program refuses to evaluate if the current code does not have the registered hash. The code of every registered version is archived with its hash.
+
+The evaluation is computed from the observed swarms and the registration alone. For every swarm the model is simulated 200 times from the observed round-0 meanings and their correctness (\Cref{alg:sim}), with a fixed random seed. The predicted curves are the averages over all simulations of the swarm-level curves. The 90\% predictive interval of an outcome share is the interval between the 5th and 95th percentiles of that share across the 200 simulated replicates of the whole test. A swarm's outcome is predicted correctly if its observed outcome is the one most frequent in its simulations. The model's one-round-ahead prediction for an agent is its most probable option given the observed previous round; for the rivals it is their deterministic choice. In the four tests on the third question set the program computing the model's one-round-ahead prediction omitted the recognition term; with it the model's values are $0.973$, $0.971$, $0.949$ and $0.930$, and no verdict changes. The omission has been corrected.
+
+The rule above judges a probabilistic model by its single most probable prediction, and the rival ``adopt the most probable answer'' is close to the model's own best response; several narrow failures came from that comparison. From the last test on, every registration also records a second rule, evaluated beside the first:
+\begin{enumerate}
+\item the model's mean log-probability of the observed one-round-ahead choices exceeds that of every rival, each rival made probabilistic with the error rate that is best for it on the same data (its choice with probability $1-e$, the other options equally otherwise);
+\item the 95\% interval of the model's curve error minus the best rival's, from 2{,}000 resamples of the tasks, lies below zero.
+\end{enumerate}
+
+\subsection{Questions and models}
+
+The questions are short factual questions with a single gold answer, from the SimpleQA test set \citep{wei2024simpleqa} (4{,}326 questions). Stage 1 uses the first 40 after a shuffle with a fixed seed. The swarm tests use three disjoint sets. The first was screened: questions on which DeepSeek and Qwen gave different answers at temperature zero, taken in order from the shuffled pool until 50 were found; Stage 2b used the first 20 and the swarm tests the other 30. The second (30 questions) and third (60) were drawn at random, with fixed seeds, from the questions never used before, and so were the 40 questions of Stages 2c--2f, of which the first 25 were used. Every question set is stored with the code. Constructed answers with a checkable gold value, such as estimates, on which new answers can be better than every displayed one, are the setting H3 needs and are left for later work.
+
+The roles are filled by models from different developers, so that referee errors are not correlated with agent errors: four agent models (DeepSeek, served by \texttt{deepseek-flash}; Qwen3.7-Plus; GLM-5.2; Kimi-K3) and three referees (Claude Haiku~5.5, GPT-5.6-luna, Gemini~3.8 Flash), none of which is an agent. Reasoning is switched off for every model except one. For the tests on the fourth question set only, a fifth agent model was added that had not been used in any earlier fit: Mistral Large~4, which cannot switch reasoning off and runs at its lowest reasoning effort, with 3{,}000 extra output tokens for its reasoning, of which only the final answer is read. It was dropped afterwards: it was the weakest agent, it could not run without reasoning like the others, and the tests on the fifth set were run with the original four. Mistral Medium was also measured and not used, because its Stage 1 accuracy ($0.10$, 4 of 40) was below the level $1/M$ at which a statement carries evidence for its answer. Kimi-K3 accepts only temperature $0.6$ without reasoning, so its statements are the most frequent of five samples at that temperature; all other statements are at temperature zero. Answers are mapped to meanings, and graded, by a measuring instrument that no agent or referee sees (\Cref{alg:measure}); it uses Claude Sonnet~5.5, which is neither an agent nor a referee. Maximum lengths are 160 tokens for a statement and 700 for a referee reply. The prompts are given verbatim in \Cref{app:prompts}.
+
+\subsection{Threats to validity}
+
+\begin{itemize}
+\item \emph{Referee correlation.} Referees may share errors, which \Cref{ass:referees} rules out.
+\item \emph{Non-neutral content.} Content that introduces, ranks or weighs answers turns the swarm into a referee-led process. Neutrality is checked on the cases.
+\item \emph{Probe recognition.} Agents may treat planted inputs differently from real ones; the swarm tests are the check.
+\item \emph{Prompt dependence.} Behavioural parameters are properties of a model under a prompt and a protocol, not of a model alone. The prompts are fixed and recorded, and every claim is stated for them.
+\end{itemize}
+
+\section{Results}\label{sec:results}
+
+All runs used the models of \Cref{sec:design} and took place in November 2026.
+
+\subsection{Stage 1}
+
+On 40 questions the accuracies were $0.50$ (Kimi), $0.43$ (Qwen), $0.30$ (DeepSeek) and $0.30$ (GLM), each with a standard error of about $0.075$. Two models that were both wrong gave the same wrong answer in 15 of 117 pairs. Under \eqref{eq:kernel} with $\gamma=0$ this rate is $1/(M-1)$, which gives $M\approx9$, and with $M=9$ the log credibilities are $\ell=1.23$ for DeepSeek and GLM, $1.78$ for Qwen and $2.08$ for Kimi. The posterior \eqref{eq:posterior} with these values, applied to every subset of two to four models on every question, was close to calibrated but slightly overconfident: in every band of predicted probability it exceeded the observed accuracy by $0.02$ to $0.08$. This check uses the questions from which the accuracies were estimated. On the same questions Mistral Large~4 answered 8 correctly ($\rho=0.20$, $\ell=0.69$), with about 550 reasoning tokens and six seconds per answer.
+
+\subsection{Referees}
+
+Over the 24 swarm tests the referees judged 51{,}042 pairs of answers, 61\% of them in one meaning according to the measuring instrument. Against the instrument, the rate of judging two different meanings the same was $\alpha_r=0.007$ (Claude Haiku), $0.010$ (Gemini) and $0.012$ (GPT), and the rate of judging one meaning different was $\beta_r=0.015$, $0.012$ and $0.009$. EM on the three referees' judgements alone, without the instrument, gives rates between $0.001$ and $0.008$ and the same share of pairs in one meaning ($0.60$); the majority of the three referees disagrees with the instrument on 1.1\% of pairs, which bounds the errors of the instrument and of the panel together. The mediator's assumed rates of $0.05$ are therefore conservative: they make the displayed probabilities slightly less extreme than the measured rates would. Of the 317 cases written in Stage 2e, none stated a verdict, a probability or a count of agents.
+
+\subsection{Planted responses}
+
+\paragraph{Without content (Stages 2 and 2b).} \Cref{tab:keep} shows how often an agent kept its answer facing one alternative.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lccccc}
+\toprule
+Own answer displayed at & $0.1$ & $0.3$ & $0.5$ & $0.7$ & $0.9$\\
+\midrule
+DeepSeek & 0.00 & 0.03 & 0.72 & 0.93 & 0.97\\
+GLM & 0.03 & 0.03 & 0.66 & 0.90 & 0.97\\
+Kimi & 0.04 & 0.04 & 0.89 & 0.93 & 0.96\\
+Qwen & 0.14 & 0.41 & 0.97 & 1.00 & 1.00\\
+\bottomrule
+\end{tabular}
+\caption{Share of Stage 2 trials in which the agent kept its own answer; one alternative, no content. At $0.5$ the alternative is displayed at $0.45$, so the agent's answer is the most probable; at $0.3$ it is not.}\label{tab:keep}
+\end{table}
+
+\begin{enumerate}
+\item \emph{Salience.} Agents respond to the ranking more than to the size of the probabilities. With its own answer at $0.5$ against $0.45$, an agent keeps it in 66--97\% of trials; at $0.30$ against two alternatives at $0.315$, DeepSeek, GLM and Kimi keep it in only 10--19\%. The fitted salience $\omega_g$ is $0.4$--$1.2$ in log-probability units: large, but far from the rule ``adopt the top answer''. It does not fade with more alternatives: separate salience parameters for one and for two or three alternatives differ significantly in only two of eight model-by-content cells, in opposite directions, and with three alternatives 79\% of the agents that changed their answer adopted the most probable one.
+\item \emph{Knowledge and self-commitment.} With its own answer at $0.5$ against one alternative, agents kept a correct answer facing a wrong alternative in 94\% of trials, and a wrong answer facing a correct one in 76\%. Apart from knowledge, $\kappa_g$ is about $0.7$ for Qwen and between $0$ and $0.3$ for the other three.
+\item \emph{Recognition.} When the agent's own answer was wrong and a correct alternative was displayed, it adopted that alternative in 36\% of trials for DeepSeek, 35\% for Kimi, 29\% for GLM and 18\% for Qwen. Without the recognition term the model predicts 28\%, 29\%, 19\% and 14\%; the fitted $\kappa^{\rm R}_g$ is $0.75$, $0.75$, $0.94$ and $0.31$, and it raises the log-likelihood per choice by $0.020$, $0.004$, $0.018$ and $0.002$ nats.
+\item \emph{New answers.} New answers were rare and depended on the probability of ``none'': 26 in about 5{,}400 trials, two of them correct, so $\zeta_g\approx0.09$. In Stage 2b they came only from Qwen, when ``none'' was displayed at $0.45$. No planted display was unanimous, so the creation propensity was never measured where every neighbour agrees.
+\item \emph{Fit.} On questions held out of the fit (five folds by question), the response without salience or knowledge scores $-0.488$ nats per choice; with salience, $-0.471$; with salience and knowledge, $-0.453$. A lookup table of the observed choice frequencies in each display configuration, with one free parameter per configuration, scores $-0.430$ to $-0.448$. Parameters fitted on Stage 2 alone predict the Stage 2b choices other than new answers at $-0.464$, against $-0.416$ refitted, and the final parameters are fitted on both stages.
+\end{enumerate}
+
+\paragraph{With content.} How content is written decides whether it helps (\Cref{tab:content}).
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{p{5.2cm}cccc}
+\toprule
+& No content & One-sided & Two-sided & Cases\\
+& & synthesis & synthesis & \\
+\midrule
+Agent right: keeps its answer & 0.75--0.77 & 0.53 & 0.74 & 0.66\\
+Agent wrong, a correct alternative displayed: adopts it & 0.50--0.56 & 0.85 & 0.80 & 0.71\\
+Accuracy after one decision & 0.29--0.30 & 0.31 & 0.36 & 0.31\\
+\bottomrule
+\end{tabular}
+\caption{Planted close calls ($\delta_i<0.15$), the same 25 questions and displays in every column, pooled over the four agent models (Stages 2c and 2e). ``No content'' gives the range over the three runs.}\label{tab:content}
+\end{table}
+
+\begin{enumerate}
+\item \emph{One-sided content hurts correct agents.} A synthesis written from the neighbours' justifications alone reports, when every neighbour disagrees, that the arguments lean against the agent, and sometimes that its answer has no supporting argument. Agents then left correct answers almost as readily as wrong ones; DeepSeek kept its answer in 4\% of trials.
+\item \emph{Including the agent's own argument fixes this.} With the agent's argument included, a synthesis cost almost nothing on correct answers and moved most mistaken agents to a correct alternative, raising accuracy after one decision from $0.29$ to $0.36$. This is the clearest evidence in these experiments that argument content carries information that the probabilities do not.
+\item \emph{Cases without a verdict help less in a single decision.} The two cases, with no statement of which way the arguments lean, raised accuracy from $0.29$ to $0.31$. When the agent's answer was slightly ahead and its case came first, agents kept it in 55\% of trials against 83\% without content: a stated case against moves these models whatever its position. In the planted trials the case for rests on the agent's own argument alone, since no planted neighbour shared its answer.
+\item \emph{The cases help over the wider band.} With the final wording, on displays with $0.15\le\delta_i<0.30$ (Stage 2f), mistaken agents adopted a correct alternative in 74\% of trials with the cases against 48\% without, correct agents kept their answers in 59\% against 70\%, and accuracy after one decision rose from $0.28$ to $0.31$; agents whose answer was ahead kept it in 57\% of trials against 89\%.
+\item \emph{A reasoning model responds the same way.} Mistral Large~4, measured alone in Stages 2g and 2f, kept its answer in 83\% of trials when ahead and 32\% when behind without content. On close calls the cases raised its accuracy after one decision from $0.11$ to $0.21$, mostly by moving it to a correct alternative ($0.26$ to $0.53$ of the trials in which one was displayed).
+\item \emph{Content also acts on clear displays.} With its answer well ahead, an agent kept it in 93\% of trials without content and in 72\% with a two-sided synthesis (Stage 2d); well behind, in 12\% and 25\%.
+\end{enumerate}
+
+\paragraph{What the estimates imply for the dynamics.} Evaluated at the fitted parameters, the effective self-commitment \eqref{eq:keff} is close to zero for DeepSeek, GLM and Kimi holding a wrong answer: salience cancels their commitment, and under best responses they adopt the mediator's most probable answer. The sufficient condition of \Cref{thm:pd} is $\tilde\kappa_i>0$ for every agent on the complete network of three agents, which only Qwen and, when right, GLM meet, and $\tilde\kappa_i>0.618\,\ell_i$ on the ring of five, between $0.76$ and $1.29$ here, which only Qwen holding a correct answer meets. The theorem therefore does not guarantee convergence on either network, and cycles are possible on the ring; in the swarms, agents returned to an answer they had left two rounds earlier late in a run in 7 of 59 swarms with accounts and in none without, so the randomness of choices broke the cycles the theory allows.
+
+\subsection{The main result: swarms without content}\label{sec:main}
+
+\Cref{tab:dmain} collects the registered tests of arm D, in which agents see the probabilities and their own previous answer and nothing else, on the question sets drawn at random after the response model was complete, with the recognition term. On the third, fifth and sixth sets the agents are the four original models, and the parameters are those registered for the third set, unchanged: none of these tests refits anything on swarm data. In all six the model has the lowest curve error, about half that of the best rival, the rule ``adopt the mediator's most probable answer'', and predicts final accuracy within $0.01$. On the fourth set a fifth agent model, fitted on single agents alone, replaced one agent; the model again predicts the ring, and on the six-agent network ties the best rival and over-predicts final accuracy by four points.
+
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{llcccccc}
+\toprule
+& & & Curve error & Final accuracy & Correct consensus & Wrong consensus & Log score\\
+Questions & Network & Swarms & model / rival & predicted / observed & predicted / observed & predicted / observed & model / rival\\
+\midrule
+third & ring of five & 60 & 0.012 / 0.027 & 0.40 / 0.41 & 0.30 / 0.32 & 0.09 / 0.10 & ---\\
+third & six agents & 60 & 0.008 / 0.025 & 0.45 / 0.44 & 0.30 / 0.28 & 0.07 / 0.08 & ---\\
+fifth & ring of five & 60 & 0.014 / 0.029 & 0.43 / 0.44 & 0.29 / 0.28 & 0.07 / 0.12 & $-0.130$ / $-0.179$\\
+fifth & six agents & 60 & 0.023 / 0.038 & 0.44 / 0.43 & 0.27 / 0.28 & 0.04 / 0.08 & $-0.148$ / $-0.192$\\
+sixth & ring of five & 60 & 0.012 / 0.024 & 0.44 / 0.44 & 0.32 / 0.27 & 0.07 / 0.12 & $-0.167$ / $-0.214$\\
+sixth & six agents & 60 & 0.016 / 0.036 & 0.48 / 0.49 & 0.32 / 0.33 & 0.07 / 0.07 & $-0.228$ / $-0.277$\\
+\midrule
+pooled & ring of five & 180 & 0.011 / 0.026 & 0.42 / 0.43 & 0.30 / 0.29 & 0.08 / 0.11 & $-0.134$ / $-0.182$\\
+pooled & six agents & 180 & 0.009 / 0.031 & 0.46 / 0.45 & 0.30 / 0.30 & 0.06 / 0.08 & $-0.167$ / $-0.213$\\
+\midrule
+fourth, with Mistral & ring of five & 57 & 0.015 / 0.043 & 0.41 / 0.41 & 0.27 / 0.32 & 0.13 / 0.09 & $-0.218$ / $-0.327$\\
+fourth, with Mistral & six agents & 60 & 0.026 / 0.026 & 0.42 / 0.38 & 0.24 / 0.17 & 0.05 / 0.10 & $-0.236$ / $-0.359$\\
+\bottomrule
+\end{tabular}}
+\caption{Arm D, the protocol without content, on the question sets drawn after the response model was complete. The rival is the best of the three, in every row ``adopt the mediator's most probable answer''. Log score: mean log-probability of the observed one-round-ahead choices; for the rival, made probabilistic with its best error rate. It was registered from the fourth set on. The pooled rows are a post-hoc analysis of the six registered tests with the four original agents, by \Cref{alg:sim} with the same parameters; the 95\% interval of the curve-error difference from 2{,}000 resamples of tasks is $[-0.020,-0.001]$ on the ring and $[-0.031,-0.000]$ on the six-agent network.}\label{tab:dmain}
+\end{table}
+
+Both tests on the third set pass the registered rule; on the fifth and sixth sets each test fails it, as \Cref{tab:tests} shows, for two reasons. First, the rival ``adopt the most probable answer'' is close to the model's own best response, since most agents' effective self-commitment is near zero (\Cref{sec:results}); their one-round-ahead accuracies differ by at most $0.003$ in these tests, and with 60 questions the interval of the curve-error difference reaches zero. Pooled over the three sets the interval lies below zero on both networks. Second, the model under-predicts wrong consensus by 2--3 points, which on 60 questions often places the observed share just outside its interval; pooled, wrong consensus is $0.11$ against $0.08$ predicted on the ring and $0.08$ against $0.06$ on the six-agent network. Real agents converge on a shared wrong answer a little more readily than independent responses to the display imply.
+
+\subsection{How much the prediction owes to knowing the answers}\label{sec:robust}
+
+The response model of \Cref{def:response} conditions on correctness: an agent whose answer is right keeps it more readily ($\kappa^{\rm K}$), a correct alternative attracts ($\kappa^{\rm R}$), and a new answer is correct with probability $\zeta$ when the truth is not displayed. A prediction of a swarm therefore starts from the round-0 answers \emph{and} the knowledge of which of them are correct, information that the rivals do not use. This is legitimate for the theory, in which $x^\star$ is the state of the world and each agent's knowledge a draw with probability $k_g$ (\Cref{sec:world}); for an empirical comparison it gives the model an advantage that must be measured. Two post-hoc checks do so, with no new data.
+\begin{itemize}
+\item \emph{A truth-blind model.} The response model is refitted on the same planted trials with $\kappa^{\rm K}=\kappa^{\rm R}=0$ and $\zeta=0$, so that its dynamics never use correctness, which then serves only to score. The planted fit is worse by $0.01$--$0.03$ in log-likelihood per choice without content and by $0.04$--$0.14$ with the cases: knowledge is a real effect on single agents.
+\item \emph{A rival with the answer key.} ``Adopt the mediator's most probable answer unless one's own is correct, then keep it.''
+\end{itemize}
+
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccccc}
+\toprule
+& \multicolumn{4}{c}{Curve error} & \multicolumn{2}{c}{Final accuracy} & Blind $-$ top\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}
+Tests & full & blind & top & answer key & observed & full / blind & (95\% interval)\\
+\midrule
+D, ring, 3 sets (180) & \textbf{0.010} & 0.020 & 0.026 & 0.030 & 0.43 & 0.43 / 0.40 & $-0.006$ $[-0.008,-0.000]$\\
+D, six agents, 3 sets (180) & \textbf{0.010} & 0.029 & 0.031 & 0.017 & 0.45 & 0.46 / 0.41 & $-0.002$ $[-0.007,+0.004]$\\
+H2, ring, 2 sets (120) & \textbf{0.029} & 0.085 & 0.107 & 0.106 & 0.45 & 0.47 / 0.38 & $-0.022$ $[-0.040,-0.006]$\\
+H2, six agents, 2 sets (120) & \textbf{0.022} & 0.085 & 0.122 & 0.111 & 0.46 & 0.50 / 0.39 & $-0.038$ $[-0.057,-0.019]$\\
+H3, ring (60) & \textbf{0.014} & 0.048 & 0.048 & 0.052 & 0.47 & 0.48 / 0.39 & $+0.000$ $[-0.020,+0.029]$\\
+H3, six agents (60) & 0.029 & 0.035 & 0.027 & \textbf{0.026} & 0.45 & 0.51 / 0.41 & $+0.008$ $[-0.021,+0.028]$\\
+\bottomrule
+\end{tabular}
+\caption{The registered model (full), the truth-blind model, the rival ``adopt the most probable answer'' (top) and the rival with the answer key, on the tests with the four original agents (arm H2: third and fifth sets); 100 simulations per task.}\label{tab:robust}
+\end{table}
+
+Three conclusions follow (\Cref{tab:robust}). First, most of the model's advantage on accuracy comes from conditioning on correctness: without it, the model under-predicts final accuracy by 3--4 points in arm D and 4--8 in arm H3, because agents that know the answer hold it and spread it more than their probabilities alone imply. The crude rival with the answer key predicts final accuracy almost as well as the full model. Second, the part of the dynamics that does not involve the truth is predicted without it: the truth-blind model has the smallest error of all four on agreement along edges in every row ($0.006$--$0.013$, against $0.009$--$0.025$ for the full model), and in arm D it beats the best truth-blind rival significantly on the ring and ties it on the six-agent network. Third, the full model beats the rival with the answer key on the ring in arm D (difference $-0.020$, $[-0.029,-0.001]$) and ties it on the six-agent network ($-0.008$, $[-0.015,0.004]$): given the same information, the response model adds to a simple rule mainly on the ring. One round ahead, the truth-blind model's log score on the swarms is slightly better than the full model's ($-0.126$ against $-0.134$ on the ring, $-0.162$ against $-0.167$ on the six-agent network), so the knowledge terms improve the predicted paths of accuracy and consensus over several rounds rather than single choices.
+
+With the cases the dependence on correctness is larger, and of a different kind. In arm H2 the truth-blind model's curve error is three to four times the full model's ($0.085$ against $0.029$ and $0.022$), almost all of it in consensus: it predicts final consensus of $0.48$ and $0.51$ where $0.63$ and $0.65$ were observed, and the full model $0.58$ and $0.63$. Yet it beats both rivals clearly on both networks, including the one with the answer key ($-0.021$, $[-0.041,-0.006]$, and $-0.027$, $[-0.049,-0.008]$), because the rivals cannot produce the convergence that repeated cases cause. The fitted parameters show why correctness matters more. Without content, an agent's attachment to its own answer, $\kappa$, is positive for every model, and knowledge adds to it for all but DeepSeek; with the cases, $\kappa$ is negative for every model ($-0.27$ to $-0.70$), and whether an agent keeps its answer is decided by whether it is right: $\kappa+\kappa^{\rm K}$ is $+0.37$ to $+0.82$ for Qwen, GLM and Kimi when right and negative when wrong. Reading the arguments for and against, agents that know the answer hold it and agents that do not let it go; the truth reaches the dynamics through the arguments, and a model blind to it misses the consensus that results. In arm D the probabilities carry no such signal, and correctness matters mainly through the slower spread of correct answers.
+
+The claim of \Cref{sec:main} is therefore conditional: given which agents know the answer, the model predicts how the swarm evolves. A prediction that does not use the answer key requires an observable proxy for knowledge. Stated confidence is the natural candidate; on these questions it is only weakly informative about correctness, and testing it is left open.
+
+\subsection{Registered swarm tests}
+
+Thirty-six tests were registered and run (\Cref{tab:tests}). The first fourteen used one set of 30 questions on which round-0 accuracy was $0.25$; the next six a second set of 30, drawn at random, on which it was $0.51$; the next four a third set of 60, drawn at random, on which it was $0.33$; the next four a fourth set of 60, drawn at random, on which it was $0.28$, with Mistral Large~4 in place of the second DeepSeek on the ring and of the second Qwen on the six-agent network; the next four a fifth set of 60, drawn at random, on which it was $0.29$, with the original four agent models and the parameters registered for the third set, unchanged; and the last four a sixth set of 60, drawn at random, on which it was $0.32$--$0.35$, with the same agents and parameters, in arms D and H3. Arms run on the same network and question set start from identical round-0 statements, except C, D and E, whose fixed-temperature statements were sampled separately. One swarm was lost to an unreadable referee reply and three, on the fourth set, to a provider suspending an account during a run, so the tests cover 1{,}553 swarms. On the sixth set an agent's provider refused requests for lack of credit during the runs; the 41 swarms it stopped were rerun with the same code and registration, each from the round-0 statements of its arm-D counterpart. The tests on the third to sixth sets are registered with the recognition term, fitted on Stages 2, 2b and 2f by \Cref{alg:fit}; a second registration of the same tests without the term serves as a reference.
+
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccccc}
+\toprule
+& & & \multicolumn{2}{c}{Curve error} & One round ahead & Outcome & \\
+Questions & Network & Arm & model & best rival & model / best rival & predicted & Rule\\
+\midrule
+first & three agents (DQG) & C & 0.047 & 0.078 & 0.950 / 0.947 & 90\% & pass\\
+first & three agents (KGD) & C & 0.054 & 0.024 & 0.967 / 0.967 & 93\% & fail\\
+first & three agents (DQG) & D & 0.041 & 0.086 & 0.947 / 0.947 & 90\% & fail\\
+first & three agents (KGD) & D & 0.020 & 0.049 & 0.967 / 0.967 & 97\% & fail\\
+first & ring of five & C & 0.076 & 0.104 & 0.930 / 0.930 & 57\% & fail\\
+first & ring of five & D & 0.018 & 0.025 & 0.974 / 0.974 & 97\% & pass\\
+first & six agents & C & 0.077 & 0.101 & 0.923 / 0.921 & 62\% & fail\\
+first & six agents & D & 0.020 & 0.017 & 0.942 / 0.942 & 93\% & fail\\
+first & ring of five & E & 0.060 & 0.086 & 0.932 / 0.932 & 67\% & fail\\
+first & six agents & E & 0.037 & 0.075 & 0.914 / 0.914 & 77\% & fail\\
+first & ring of five & F & 0.039 & 0.040 & 0.981 / 0.981 & 90\% & fail\\
+first & six agents & F & 0.025 & 0.015 & 0.943 / 0.943 & 93\% & fail\\
+first & ring of five & G & 0.111 & 0.116 & 0.916 / 0.932 & 53\% & fail\\
+first & six agents & G & 0.119 & 0.117 & 0.892 / 0.904 & 57\% & fail\\
+second & ring of five & D & 0.032 & 0.033 & 0.978 / 0.978 & 87\% & fail\\
+second & six agents & D & 0.037 & 0.048 & 0.969 / 0.970 & 90\% & fail\\
+second & ring of five & G & 0.135 & 0.105 & 0.926 / 0.952 & 70\% & fail\\
+second & six agents & G & 0.154 & 0.134 & 0.929 / 0.945 & 67\% & fail\\
+second & ring of five & H & 0.047 & 0.054 & 0.970 / 0.976 & 83\% & fail\\
+second & six agents & H & 0.022 & 0.045 & 0.956 / 0.969 & 97\% & fail\\
+third & ring of five & D & 0.012 & 0.027 & 0.973 / 0.973 & 93\% & pass\\
+third & six agents & D & 0.008 & 0.025 & 0.971 / 0.969 & 95\% & pass\\
+third & ring of five & H2 & 0.044 & 0.132 & 0.944 / 0.944 & 77\% & pass\\
+third & six agents & H2 & 0.021 & 0.130 & 0.931 / 0.936 & 70\% & fail\\
+fourth & ring of five & D & 0.015 & 0.043 & 0.927 / 0.929 & 84\% & fail / pass\\
+fourth & six agents & D & 0.026 & 0.026 & 0.913 / 0.912 & 88\% & fail / fail\\
+fourth & ring of five & H2 & 0.028 & 0.104 & 0.903 / 0.913 & 70\% & fail / pass\\
+fourth & six agents & H2 & 0.043 & 0.041 & 0.887 / 0.892 & 75\% & fail / fail\\
+fifth & ring of five & D & 0.014 & 0.029 & 0.967 / 0.967 & 87\% & fail / fail\\
+fifth & six agents & D & 0.023 & 0.038 & 0.965 / 0.963 & 88\% & fail / fail\\
+fifth & ring of five & H2 & 0.033 & 0.086 & 0.944 / 0.945 & 63\% & fail / pass\\
+fifth & six agents & H2 & 0.033 & 0.116 & 0.931 / 0.935 & 65\% & fail / pass\\
+sixth & ring of five & D & 0.012 & 0.024 & 0.958 / 0.958 & 88\% & fail / fail\\
+sixth & six agents & D & 0.016 & 0.036 & 0.940 / 0.941 & 93\% & fail / fail\\
+sixth & ring of five & H3 & 0.012 & 0.048 & 0.943 / 0.946 & 85\% & fail / fail\\
+sixth & six agents & H3 & 0.029 & 0.027 & 0.923 / 0.923 & 90\% & fail / fail\\
+\bottomrule
+\end{tabular}
+\caption{Registered swarm tests, 30 swarms per row on the first two question sets (29 in one arm-C row), 60 on the third to sixth (57 on the fourth set's ring). On the fourth to sixth sets the rule column gives the first rule and then the second. Three-agent compositions: DeepSeek, Qwen, GLM (DQG) and Kimi, GLM, DeepSeek (KGD); the ring is DeepSeek, Qwen, DeepSeek, GLM, Kimi, so that the two DeepSeek agents are not neighbours; the six-agent network, of degrees one to four, is DeepSeek, Qwen, GLM, Kimi, DeepSeek, Qwen. Three agents ran four rounds, the larger networks six. The best rival is in every row the rule ``adopt the mediator's most probable answer''. ``Outcome predicted'' is the share of swarms whose final outcome is the model's most probable one. Arm D uses the Stage 2--2b parameters without content; arms C, E and F those for three accounts whenever content is shown; the first arm G the Stage 2c parameters for syntheses, the second those refitted on Stages 2c and 2d; arm H those of Stage 2e. These tests fix $\kappa^{\rm R}=0$. The tests on the third set use the fit of \Cref{alg:fit} with the recognition term, on Stages 2 and 2b without content and Stage 2f for the cases; those on the fourth add the parameters of Mistral Large~4 from Stages 2g and 2f, the others unchanged; those on the fifth and sixth use the third set's parameters unchanged.}\label{tab:tests}
+\end{table}
+
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{p{3.7cm}cccccccc}
+\toprule
+& \multicolumn{5}{c}{First questions (59 swarms per arm)} & \multicolumn{3}{c}{Second questions (60 per arm)}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-9}
+& C & D & E & F & G & D & G & H\\
+\midrule
+Share of decisions with content & 1 & 0 & 0.21--0.29 & 0.05--0.12 & 1 & 0 & 1 & 0.04\\
+Justifications citing the process & 0.62--0.67 & 0.57--0.64 & 0.53--0.67 & $\le0.01$ & $\le0.01$ & 0.48 & 0 & 0\\
+Correct consensus & 12 & 14 & 11 & 8 & 18 & 31 & 36 & 32\\
+Wrong consensus & 20 & 7 & 13 & 9 & 18 & 3 & 10 & 2\\
+Disagreement & 27 & 38 & 35 & 42 & 23 & 26 & 14 & 26\\
+Correct answer held at round 0, lost & 13 & 10 & 8 & 10 & 14 & 3 & 5 & 3\\
+Net corrections & $+20$ & $+29$ & $+36$ & $+25$ & $+31$ & $+42$ & $+51$ & $+48$\\
+Final accuracy & 0.31 & 0.37 & 0.36 & 0.33 & 0.35 & 0.63 & 0.66 & 0.65\\
+\bottomrule
+\end{tabular}
+\caption{Swarm outcomes by arm, ring of five and six-agent network together. Net corrections: changes from a wrong to a correct answer minus changes from a correct to a wrong one, over all agents and rounds. Justifications citing the process mention the displayed probabilities, the referees, a consensus or the other agents; the classification is by keywords and approximate. A correct answer was held at round 0 in 37--38 swarms per arm on the first questions and in 46 on the second.}\label{tab:outcomes}
+\end{table}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{Correct answer held at round 0 (67)} & \multicolumn{2}{c}{Not held (53)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+& D & H2 & D & H2\\
+\midrule
+Correct consensus & 36 & 48 & 0 & 2\\
+Wrong consensus & 0 & 2 & 11 & 30\\
+Disagreement & 31 & 17 & 42 & 21\\
+\midrule
+& \multicolumn{2}{c}{D} & \multicolumn{2}{c}{H2}\\
+\midrule
+Share of decisions with content & \multicolumn{2}{c}{0} & \multicolumn{2}{c}{0.16--0.21}\\
+Justifications citing the process & \multicolumn{2}{c}{0.49--0.56} & \multicolumn{2}{c}{0.01}\\
+Accuracy, round 0 $\to$ final & \multicolumn{2}{c}{$0.33\to0.43$} & \multicolumn{2}{c}{$0.33\to0.49$}\\
+Net corrections & \multicolumn{2}{c}{$+67$} & \multicolumn{2}{c}{$+107$}\\
+Correct answer held at round 0, lost & \multicolumn{2}{c}{5} & \multicolumn{2}{c}{5}\\
+New answers (correct) & \multicolumn{2}{c}{22 (2)} & \multicolumn{2}{c}{14 (8)}\\
+\bottomrule
+\end{tabular}
+\caption{Arms D and H2 on the third question set, ring of five and six-agent network together, 120 swarms per arm from identical round-0 statements.}\label{tab:third}
+\end{table}
+
+\begin{enumerate}
+\item \emph{Without content that echoes the ranking, the model predicts the swarms.} In the arms D, F and H, in which no content can carry the mediator's ranking back to the agents, the model predicts the final outcome of 83--97\% of the swarms and has the lowest curve error in eight of their ten tests on the first two question sets. On the larger networks many swarms stop in persistent disagreement, which the model predicts: agents whose neighbourhoods favour different answers settle on different answers, the fixed points of \Cref{prop:fixed}. Eight of these tests fail the registered rule, all narrowly: an outcome share just outside its interval, a curve error at most $0.010$ above the best rival's, or a one-round-ahead accuracy below that of the rule ``adopt the most probable answer'' by at most $0.013$. That rule does almost as well, as the estimates anticipate: with $\tilde\kappa\approx0$ for most agents, the model's best responses are that rule.
+\item \emph{Content that echoes the ranking makes swarms converge on wrong answers.} In arm C, accounts written from justifications that cite the display took wrong consensus to 20 of 59 swarms, against 7 without accounts, and the model predicted about half that convergence. Gating the accounts to ambiguous displays (arm E) halved the excess. Writing justifications apart from the display removed the citations entirely (arms F, G, H).
+\item \emph{A referee's verdict moves neighbours together.} Syntheses that state which way the arguments tip, shown on every display (arm G), produced the most consensus on both question sets, right and wrong: 36 correct and 10 wrong consensus on the second set, against 31 and 3 without content. The model under-predicted the final consensus ($0.57$--$0.80$ observed, $0.27$--$0.51$ predicted), both before and after the syntheses' effect on clear displays was measured (Stage 2d). Two causes were identified. First, the creation propensity, never measured on unanimous displays, lets agents whose whole neighbourhood agrees write a new answer in about 2\% of such decisions, where real agents wrote 6 new answers in all 1{,}980 decisions of the arm; in simulation these departures break consensus that real swarms keep. Second, neighbouring agents receive syntheses written from the same pool of arguments, and a verdict read by several neighbours moves them the same way. In the model, agents' choices are independent given their displays, so it has no channel for this common signal.
+\item \emph{Cases on narrow close calls add no herding.} Arm H showed the cases on close calls, without verdicts. From identical starts it ended with 2 wrong consensus against 3 without content and 10 with verdicts, lost a correct round-0 answer as rarely as arm D, and had fewer changes from correct to wrong answers (19 against 27). Content was shown in only 4\% of decisions, so its effect on the swarm is small, and the model's predictions with and without the cases' parameters are nearly the same.
+\item \emph{Recognition closes the accuracy gap.} On the second question set the registered model predicted final accuracy $0.58$--$0.61$ in arms D and H, against $0.63$--$0.66$ observed: its knowledge term rewards keeping a correct answer, but nothing rewarded recognizing a correct answer held by others. With the recognition term of \Cref{def:response}, registered for the third set, the model passes the rule on both networks in arm D, with curve errors of $0.012$ and $0.008$ against $0.025$--$0.027$ for the best rival, and predicts final accuracy within $0.01$ of the observed. The reference registration without the term also passes in arm D but has curve errors $0.018$--$0.019$ and under-predicts final accuracy by $0.02$; in arm H2 it fails on both networks, and the term lowers the curve error from $0.069$ and $0.048$ to $0.044$ and $0.021$.
+\item \emph{Cases on every close call: on the third set, more correct answers and decisive swarms.} In arm H2 the cases were shown in 16--21\% of decisions. From identical starts, final accuracy rose to $0.49$ against $0.43$ without content, net corrections to $+107$ against $+67$, and a correct round-0 answer was lost equally rarely (5 swarms of 67 in each arm). Where a correct answer was held at round 0, swarms reached it in 48 of 67 cases against 36. Where none was, they settled on a wrong answer in 30 of 53 cases against 11, instead of remaining in disagreement (\Cref{tab:third}). The model predicted this behaviour: it passes the registered rule on the ring and fails on the six-agent network only by a one-round-ahead accuracy of $0.931$ against $0.936$, with curve errors of $0.044$ and $0.021$ against $0.13$ for the best rival.
+\item \emph{Mediated swarms mostly select.} A correct answer that no agent held at round 0 was reached in none of the swarms of \Cref{tab:outcomes} on the first question set, where agents wrote 45 new answers, none correct, and in one swarm of each arm on the second. On the third set it was reached in two swarms of arm H2 and none of arm D. Swarms lost a correct round-0 answer in a fifth to a third of the cases on the first set, where correct answers were usually held by a minority, and in 7--11\% on the second and third.
+\item \emph{A fifth agent model: arm D replicates, the gain of the cases does not.} On the fourth set, with Mistral Large~4 fitted alone and added to the networks, the model has the lowest curve error on the ring in both arms ($0.015$ against $0.043$ in arm D, $0.028$ against $0.104$ in arm H2), ties the best rival on the six-agent network ($0.026$ and $0.043$ against $0.026$ and $0.041$), places every outcome share inside its interval except two in arm D on the six-agent network, and fails the first rule in all four tests by one-round-ahead accuracies $0.002$--$0.010$ below the rule ``adopt the most probable answer''. Under the second rule its log score beats every rival in all four tests, and its curve-error advantage is significant on the ring in both arms ($-0.029$, interval $[-0.043,-0.002]$; $-0.075$, $[-0.113,-0.009]$) and absent on the six-agent network. From identical starts, arm H2 raised final accuracy from $0.28$ to $0.41$ against $0.39$ in arm D, a difference of $0.017$ with interval $[-0.013,0.052]$; 17 questions did better and 15 worse. It settled on a wrong answer in 23 swarms against 11. The cases were shown in 23\% of decisions.
+\item \emph{The original four agents on new questions: arm D replicates, the gain of the cases does not.} On the fifth set, with the third set's registration unchanged, the model has the lowest curve error and the best log score in all four tests. In arm D it predicts final accuracy within $0.01$ on both networks (\Cref{tab:finalacc}); both tests fail the first rule only because wrong consensus was under-predicted by 3--4 points, and the second rule because the rule ``adopt the most probable answer'' is nearly as good (curve-error differences $-0.014$ and $-0.015$, intervals reaching $+0.007$ and $+0.009$). Arm H2 passes the second rule on both networks (differences $-0.053$, $[-0.088,-0.004]$, and $-0.083$, $[-0.117,-0.026]$). From identical starts, arm H2 did not raise final accuracy: $0.423$ against $0.437$ on the ring and $0.419$ against $0.428$ on the six-agent network (differences $-0.013$, $[-0.067,0.037]$, and $-0.008$, $[-0.047,0.028]$). It doubled the changes from a correct to a wrong answer (23 against 12, 24 against 10), reached correct consensus slightly more often (20 and 21 against 17 and 17) and wrong consensus two to three times as often (15 and 16 against 7 and 5). Over the third, fourth and fifth sets the gain of arm H2 over arm D was $+0.061$, $+0.017$ and about $-0.01$: the cases make swarms decisive, and do not reliably make them more accurate.
+\item \emph{Repeated cases persuade less than the first.} The model predicted the final accuracy of arm D within $0.01$ on the third and fifth sets, and over-predicted that of arm H2 by 6--9 points on the fourth and fifth (\Cref{tab:finalacc}), while it predicted single decisions well: on the fifth set, agents holding a wrong answer adopted a correct answer displayed with the cases in $0.69$ of decisions on the ring, against $0.68$ predicted. The error lies in repeated exposure. On a close call that lasts several rounds, an agent receives nearly the same two cases again. Among decisions with the cases and a correct answer displayed, adoption fell from $0.55$--$0.80$ at the first exposure to $0.09$ (22 decisions on the fifth set's six-agent network) after two or more refusals, where the model, whose case parameters were measured on a single planted exposure (Stage 2f), still predicted $0.63$. Without content the model captures the decline after a refusal, because the display changes as neighbours settle: predicted adoption falls from about $0.5$ to $0.02$--$0.09$, and observed adoption to $0.00$--$0.03$. A first diagnostic on the fourth set, which held each agent's shock fixed across rounds, removed the over-prediction of accuracy but destroyed the predicted consensus; the persistence is in the response to repeated content, not in choices generally. Showing the cases to an agent at most once per question makes the protocol match what Stage 2f measured.
+\item \emph{Cases once: predicted on the ring, not on the six-agent network.} Arm H3 was registered with the parameters of the third set, unchanged. The cases were shown in 11\% of decisions, never twice to the same agent. On the ring the model predicts the arm as well as arm D: curve error $0.012$ against $0.048$, every outcome share inside its interval, final accuracy $0.47$ predicted and observed. On the six-agent network it over-predicts final accuracy by six points ($0.51$ against $0.45$) and ties the best rival on curve error ($0.029$ against $0.027$). Decision by decision, the response to the cases is predicted on the ring (a correct agent keeps its answer in $0.64$ of decisions against $0.63$ predicted; a wrong agent adopts a displayed correct answer in $0.68$ against $0.71$) and not on the six-agent network ($0.57$ against $0.68$, and $0.56$ against $0.67$), where arm H2 showed the same bias; 196 of the 229 decisions with the cases there had one or two rival answers, the range the planted trials covered, so the gap is not one of coverage. Each gap is one to two standard errors, but the sign is the same in every test on that network after the third set. From identical starts, arm H3 had final accuracy $0.467$ against $0.440$ for arm D on the ring (difference $+0.027$, $[-0.013,0.073]$) and $0.453$ against $0.489$ on the six-agent network ($-0.036$, $[-0.094,0.017]$). It removed the surplus of wrong consensus of arm H2 (8 and 5 against 7 and 4 in arm D), but on the six-agent network the cases still moved twice as many agents from a correct to a wrong answer (32 against 15).
+\end{enumerate}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lcccc}
+\toprule
+Question set & D, ring & D, six agents & cases, ring & cases, six agents\\
+\midrule
+third (four agents) & 0.40 / 0.41 & 0.45 / 0.44 & 0.45 / 0.47 & 0.51 / 0.50\\
+fourth (with Mistral Large~4) & 0.41 / 0.41 & 0.42 / 0.38 & 0.50 / 0.43 & 0.48 / 0.39\\
+fifth (four agents) & 0.43 / 0.44 & 0.44 / 0.43 & 0.48 / 0.42 & 0.49 / 0.42\\
+sixth (four agents, cases once) & 0.44 / 0.44 & 0.48 / 0.49 & 0.47 / 0.47 & 0.51 / 0.45\\
+\bottomrule
+\end{tabular}
+\caption{Final accuracy, predicted by the registered model / observed. The cases are shown on every close call (arm H2) on the third to fifth sets, and once per agent (arm H3) on the sixth.}\label{tab:finalacc}
+\end{table}
+
+\paragraph{Reading a consensus.} Across all arms, 488 swarms ended in consensus, 58\% of them on the correct answer. The confidence of \Cref{def:confidence} separates them (\Cref{tab:confidence}): consensus with confidence above $0.9$ was correct in 83\% of cases, below $0.5$ in about 30\%. In arm H2, consensus with confidence of at least $0.5$ was correct in 76\% of 51 cases, and below $0.5$ in 35\% of 31; in arm D, in 79\% of 104 and 33\% of 54. The confidence is informative but not calibrated: it is too high at the top and too low at the bottom, because agents' later choices carry information, through knowledge and recognition, that the round-0 posterior does not contain.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lccccc}
+\toprule
+Confidence & $[0,0.3)$ & $[0.3,0.5)$ & $[0.5,0.7)$ & $[0.7,0.9)$ & $[0.9,1]$\\
+\midrule
+Swarms ending in consensus & 91 & 100 & 37 & 89 & 171\\
+Mean confidence & 0.18 & 0.35 & 0.61 & 0.78 & 0.96\\
+Share correct & 0.36 & 0.27 & 0.49 & 0.71 & 0.83\\
+\bottomrule
+\end{tabular}
+\caption{Confidence of a consensus (\Cref{def:confidence}) and the share of consensus that is correct, over all 24 tests. The confidence is computed with the measuring instrument's partition of the round-0 answers, which the referees' majority matches on 99\% of pairs.}\label{tab:confidence}
+\end{table}
+
+\paragraph{New answers and where they come from.} Over the 24 tests agents wrote 120 new answers, 16 of them correct ($\zeta=0.13$); in arm H2, 8 of 14. Asked the same questions again alone, ten times each (\Cref{alg:baseline}), the same models gave a correct answer outside the groups they had seen in 54 of 848 samples ($\zeta^0=0.06$), and in arm H2 in 4 of 103 ($0.04$). New answers in the swarm are thus right more often than the models' own isolated answers, as H3 requires, but the correct ones did not come from nowhere. In 15 of the 16 the correct answer was written in a justification of the previous round although no agent stated it as its answer: in the agent's own justification, as an alternative it had considered, or, in arm H2, in the case it was shown, which had taken it from a neighbour's justification. The 8 correct new answers of arm H2 concern two questions, and in each the cases carried the right answer from a neighbour's argument to agents whose display did not contain it. This is a channel beyond selection among the stated answers: the cases recover knowledge that the agents' arguments contain and their answers do not. It is also a breach of neutrality condition N1 read strictly, since the case names an answer that no agent stated. One correct new answer, in arm C, appeared in no justification.
+
+Across the first thirty-two tests the model passes the first registered rule in five and has the lowest curve error in twenty-four. On the first two question sets, without the recognition term, its failures were narrow in the arms without echoing content and clear where content carried the ranking or a verdict to several agents at once. With the recognition term and the cases of \Cref{def:cases}, it passes three of the four tests on the third set and misses the fourth by half a point of one-round-ahead accuracy. On the fourth set, with a fifth agent model fitted alone and never seen in a swarm, it fails the first rule in all four tests by at most a point of one-round-ahead accuracy and passes the second, registered beside it, on the ring in both arms. On the fifth set, with the original agents and the third set's registration, it has the lowest curve error and best log score in all four tests, predicts the final accuracy of arm D within a point, and passes the second rule in arm H2 on both networks. Its main error is an over-prediction of accuracy in arm H2, traced to cases repeated to agents that had already resisted them; and the gain in accuracy from the cases seen on the third set did not replicate on the fourth and fifth. On the sixth set, showing the cases once per agent removed that error on the ring, where the model predicts arm H3 as well as arm D, but not on the six-agent network. Across the thirty-six tests the model has the lowest curve error in twenty-seven. For the protocol without content its predictions hold on every fresh question set with the original agents (\Cref{tab:dmain}); for argument content they hold in the simplest network and not yet in general.
+
+\section{Limitations}
+
+\begin{itemize}
+\item \emph{Later rounds.} The mediator's posterior is exact for round-0 statements of distinct types without a shared trap (\Cref{prop:exact}). In later rounds statements depend on earlier exchanges, and the posterior is a working posterior. A mediator that modelled how neighbours formed their answers would require the agents' response model, which is what the experiments estimate.
+\item \emph{Credibility by type.} Credibility is a type's accuracy, the same on every question. Stated confidence, once calibrated, could replace it statement by statement; the analysis of \Cref{sec:dynamics} then holds round by round but the weights change with the state. In the experiments stated confidence was only weakly informative about correctness, and for one model not at all.
+\item \emph{Referee independence across pairs.} \Cref{prop:ident} treats judged pairs as independent items, which transitivity violates.
+\item \emph{Meanings.} The model needs answers that fall into meanings. Long answers are bundles of claims and are outside its scope.
+\item \emph{Coverage of the measurements.} The model predicts a swarm only as well as the planted stages cover the situations its agents meet. Probabilities take few values and can be covered by a grid; free-text content cannot, and its effect depends on how it is produced. No planted display was unanimous, which is why the creation propensity misled the predictions where neighbourhoods agree.
+\item \emph{Independent responses.} Given its display, each agent's choice is independent of the others'. Content written from shared justifications can violate this, as the referees' verdicts did: it acts as a common signal that moves neighbouring agents together.
+\item \emph{Creation.} The model measures the quality of new answers but does not explain how they are built. On short factual questions new answers are too rare to estimate $\zeta_g$ precisely, and the correct ones were nearly all recovered from justifications rather than created.
+\item \emph{Conditioning on correctness.} The predictions of swarms use which round-0 answers are correct, through the knowledge and recognition terms (\Cref{sec:robust}). For the theory this is the state of the world; for prediction in practice, where the truth is unknown, knowledge must be proxied by something observable, such as calibrated stated confidence, at a cost in accuracy that has not been measured.
+\item \emph{Repeated content.} The parameters for content were measured on a single exposure. An agent that receives the same cases again after resisting them responds far less than at the first exposure, and the model, which treats each decision anew given its display, over-predicts how much repeated cases move agents. Measuring the response to repeated content would need multi-round planted trials; the alternative chosen here is a protocol that shows the cases once.
+\item \emph{Fixed-temperature models.} A model that cannot run at temperature zero, such as Kimi-K3 without reasoning, states the most frequent of a few samples. Its statements are then noisy, and some of its apparent changes of answer are sampling noise.
+\end{itemize}
+
+\paragraph{An alternative display.} In the protocol of \Cref{sec:mediator} the agent's own statement is part of the evidence: its posterior includes the agent's answer, weighted by its model's accuracy, and the agent's attachment to that answer enters again through $\kappa_i$, which the fit absorbs. A natural alternative shows the agent only its neighbours' evidence: the mediator classes the neighbours' answers as agreeing or disagreeing with the agent's, shows the weight of each side and of each answer, and gives the two cases when the two sides' weights are close. The display is then the social evidence alone, the agent's own information is private, and $\kappa_i$ is a pure commitment to one's own answer, which separates the two in the response model. The round-0 posterior is then no longer the posterior given all statements, the results of \Cref{sec:dynamics} must be re-derived for a display without the agent, and the parameters must be measured again by planted trials. It is the main alternative design to test.
+
+\appendix
+
+\section{Proofs}\label{app:proofs}
+
+\paragraph{\Cref{lem:kernel}.} If type $g$ knows, its mode is $x$, since $1-\varepsilon+\varepsilon/M>\varepsilon/M$. If it is mistaken, its mode is $y_g\ne x$. With probability $\gamma$, $y_g$ is the trap, whose location is uniform over the $M-1$ wrong answers for an observer who does not know it; otherwise it is uniform over the wrong answers by construction. So a mistaken answer is uniform over the wrong answers, and the type knows with probability $k_g$.
+
+\paragraph{\Cref{lem:shared}.} Given that both are mistaken, each states the trap with probability $\gamma$ and a uniform wrong answer otherwise, and the trap is uniform over the wrong answers. Hence
+\[
+\Pr(\text{both state }y)=\frac{\gamma^2}{M-1}+\frac{2\gamma(1-\gamma)}{(M-1)^2}+\frac{(1-\gamma)^2}{(M-1)^2}=\frac{1+\gamma^2(M-2)}{(M-1)^2},
+\]
+while each marginal is $1/(M-1)$. The product of the marginals is attained if and only if $\gamma=0$. With $\gamma=0$ the two types' beliefs are independent given $x^\star$, so their answers are.
+
+\paragraph{\Cref{lem:copies}.} Same type, same prompt and same question give the same $q_g$; at temperature zero both answers are its mode. The second answer is a function of the first, so its likelihood given $x^\star$ is constant once the first is known.
+
+\paragraph{\Cref{prop:exact}.} With $\gamma=0$ the trap plays no role, and the beliefs of distinct types, hence their round-0 answers, are independent given $x^\star$ (\Cref{sec:world}), each with kernel \eqref{eq:kernel} by \Cref{lem:kernel}. For a fixed answer $a$, $Q_g(a\mid x)=\frac{1-\rho_g}{M-1}\lambda_g^{\one\{x=a\}}$. Bayes' rule with a uniform prior gives $\Pr(x^\star=x\mid a)\propto\prod_jQ_{g(j)}(a_j\mid x)\propto\prod_{j:\,a_j=x}\lambda_j$. A stated meaning $x$ therefore has weight $\Lambda_C$ for its class $C$, and each of the $M-K$ unstated meanings has weight $1$.
+
+\paragraph{\Cref{prop:trap}.} Given the truth $x$ and the trap $y\ne x$, the types are independent: type $j$ states $x$ with probability $\rho_j$; otherwise it states the trap with probability $\gamma$ or a uniform wrong answer, which may also be the trap. This is $f_j(\cdot\mid x,y)$. The trap is uniform over the $M-1$ wrong answers, so $\Pr(a\mid x)=\frac{1}{M-1}\sum_{y\ne x}\prod_jf_j(a_j\mid x,y)$. For $y$ outside the stated set $S$, $\one\{a_j=y\}=0$ for all $j$, so all such $y$ give the same product, and there are $M-1-|S\setminus\{x\}|$ of them. For two unstated truths $x,x'$, the statements are wrong under both and the products coincide term by term, so $L$ is constant on unstated meanings. At $\gamma=0$, $f_j$ does not depend on $y$ and $L(x)=\prod_jQ_{g(j)}(a_j\mid x)$.
+
+\paragraph{\Cref{cor:conflict}.} (a) Adding $j$ to $C_i$ multiplies $\Lambda_{C_i}$ by $\lambda_j$ and $Z$ by less than $\lambda_j$, since only one term of $Z$ grows; so $p_i$ rises when $\lambda_j>1$. Adding $j$ to another class $C$ raises $Z$ by $\Lambda_C(\lambda_j-1)>0$, and adding it as a new meaning raises $Z$ by $\lambda_j-1>0$; in both cases $\Lambda_{C_i}$ is unchanged and $p_i$ falls. (b) The odds against $i$ are $(Z-\lambda_i)/\lambda_i$. With one dissenter, $Z-\lambda_i=\lambda_j+M-2$. With a second dissenter on a third meaning, $Z-\lambda_i=\lambda_j+\lambda_k+M-3$; agreeing with $j$, $Z-\lambda_i=\lambda_j\lambda_k+M-2$. Dividing by $\lambda_j+M-2$ gives the two factors.
+
+\paragraph{\Cref{prop:panel}.} (a) Under unanimous reports of $P^\ast$, every partition $P\ne P^\ast$ disagrees with the reports on at least one pair for every referee, so its posterior ratio to $P^\ast$ is at most $\frac{\varpi(P)}{\varpi(P^\ast)}\prod_r\max\{\alpha_r/(1-\beta_r),\,\beta_r/(1-\alpha_r)\}$, which tends to zero. There are finitely many partitions, so $\Pr(P^\ast\mid z)\to1$, $P^\ast$ is eventually the most probable partition, and $\tau_i\to\hat\pi_i(\cdot\mid P^\ast)$. (b) There are two partitions, ``agree'' with posterior $q$ and ``disagree''. Under ``agree'', $\hat\pi_i(C_i)=\lambda_i\lambda_j/(\lambda_i\lambda_j+M-1)$; under ``disagree'', $\hat\pi_i(C_i)=\lambda_i/(\lambda_i+\lambda_j+M-2)$. Average with weights $q$ and $1-q$.
+
+\paragraph{\Cref{prop:ident}.} The model is a latent-class model with two classes and $\mathcal R\ge3$ binary indicators that are independent given the class. Each indicator's $2\times2$ matrix of conditional probabilities has determinant $1-\alpha_r-\beta_r\ne0$, so it has Kruskal rank $2$. Taking three referees, the sum of Kruskal ranks is $6\ge2\cdot2+2$, so by Kruskal's theorem \citep{kruskal1977three}, as applied to latent-class models by \citet{allman2009identifiability}, the class proportion and the three matrices are identified up to a permutation of the two classes. The condition $\alpha_r+\beta_r<1$ selects the permutation in which $e=1$ is the class with the higher probability of a judgement of agreement. Further referees are identified from their joint distribution with the first three, given the class.
+
+\paragraph{\Cref{lem:scores}.} With exact referees, $\tau_i(G)=\Lambda_G/Z_i$ and $\tau_i(\varnothing)=(M-K_i)/Z_i$. With $w=1$ or distinct types, $\log\Lambda_G=\sum_{j\in G}\ell_j=S^0_i(x_G)$. Substituting into \eqref{eq:values} gives both expressions. The top group maximizes $\tau_i$, hence $S^0_i$.
+
+\paragraph{\Cref{lem:keff}.} By \Cref{lem:scores}, as $\beta\to\infty$ the agent chooses the option of largest value, and the common term $\log Z_i$ can be dropped. Among displayed groups write $V(x)=S^0_i(x)+\kappa_i\one\{x=a_i\}+\omega\one\{x=T\}$, with $T$ the top meaning, and $\tilde S(x)=S^0_i(x)+\tilde\kappa_i\one\{x=a_i\}$; we show that $V$ and $\tilde S$ have the same maximizer. If $T=a_i$, every $x\ne a_i$ has $V(x)=\tilde S(x)=S^0_i(x)<S^0_i(a_i)$, and the agent keeps $a_i$ under $V$ if and only if $S^0_i(a_i)+\kappa_i+\omega>m$, where $m=\max_{x\ne a_i}S^0_i(x)$; under $\tilde S$ if and only if $S^0_i(a_i)+\tilde\kappa_i>m$. When $\kappa_i\ge-\omega$, both hold, since $\kappa_i+\omega\ge0$ and $\tilde\kappa_i\ge0$. When $\kappa_i<-\omega$, $\tilde\kappa_i=\kappa_i+\omega$ and the two conditions coincide. If the agent does not keep, both rules pick $\argmax_{x\ne a_i}S^0_i(x)$. If $T\ne a_i$, every $x\notin\{a_i,T\}$ has $V(x)<V(T)$ and $\tilde S(x)<\tilde S(T)$, so both rules choose between $a_i$ and $T$. Let $d=S^0_i(T)-S^0_i(a_i)>0$. Under $V$ the agent keeps $a_i$ if and only if $d<\kappa_i-\omega$; under $\tilde S$ if and only if $d<\tilde\kappa_i$. When $\kappa_i\ge\omega$, $\tilde\kappa_i=\kappa_i-\omega$ and the conditions coincide; otherwise $\kappa_i-\omega<0$ and $\tilde\kappa_i\le0$, and both fail since $d>0$.
+For the second statement, the largest value of a displayed group is at least the value of the agent's own group, $S^0_i(a_i)+\kappa_i\ge\ell_i+\kappa_i$, and at least that of the top group, $S^0_i(T)+\omega\ge\ell_i+\omega$. So it is at least $\ell_i+\max(\kappa_i,\omega)\ge\ell_i+\tilde\kappa_i$, which exceeds the value of a new answer under \eqref{eq:nonew}, since $\log(M-K_i)\le\log(M-1)$.
+
+\paragraph{\Cref{prop:fixed}.} Under best responses, by \Cref{lem:keff}, agent $i$ keeps $a_i$ rather than another displayed meaning if and only if $S_i(a_i)$ exceeds the scores of the other stated meanings, and it does not choose a new answer if and only if its best group's value exceeds that of a new answer; \Cref{lem:keff} shows that \eqref{eq:nonew} implies the latter. In a consensus every agent's neighbourhood states one meaning, which is the top group, so its only alternative is a new answer; by \Cref{lem:scores} the two values are $\sum_{j\in\Loc}\ell_j+\kappa_i+\omega_{g(i)}-\log Z_i$ and $\log(M-1)+\nu_{g(i)}-\log Z_i$. Neither depends on which meaning is stated.
+
+\paragraph{\Cref{prop:nolockin}.} By \eqref{eq:posterior}, $p_i$ is a function of the current partition of $\Loc$. In a consensus the partition has one class, $\Loc$, and $p_i=\Lambda_{\Loc}/(\Lambda_{\Loc}+M-1)$, which is below one since $M\ge2$.
+
+\paragraph{\Cref{thm:period}.} By \eqref{eq:nonew}, a new answer is never chosen: $S_i(\text{new})\le\log(M-1)+\nu_{g(i)}<\ell_i+\tilde\kappa_i\le S_i(a_i)$. So only the two meanings stated in round 0 are ever stated. With the coding $x_j=\pm1$,
+\[
+S_i(+1)-S_i(-1)=\sum_{j\in\Nb}\ell_jx_j+(\ell_i+\tilde\kappa_i)\,x_i .
+\]
+Multiplying by $\ell_i>0$ does not change its sign, and gives $(Wx)_i$ with $W$ from \eqref{eq:W}. So $x(t+1)=\sgn(Wx(t))$, and $W$ is symmetric. Let $E(t)=-x(t)^{\top}Wx(t-1)$. By symmetry $x(t)^{\top}Wx(t-1)=x(t-1)^{\top}Wx(t)$, so
+\[
+E(t+1)-E(t)=-\sum_i\big(x_i(t+1)-x_i(t-1)\big)\,(Wx(t))_i=-2\!\!\sum_{i:\,x_i(t+1)\ne x_i(t-1)}\!\!\big|(Wx(t))_i\big| ,
+\]
+since $x_i(t+1)=\sgn((Wx(t))_i)$. By genericity $(Wx)_i\ne0$, so $E$ strictly decreases whenever $x(t+1)\ne x(t-1)$ and is constant otherwise. $E$ takes finitely many values, so eventually $x(t+1)=x(t-1)$ for all $t$: the orbit has period one or two.
+
+\paragraph{\Cref{thm:pd}.} Suppose an orbit has period two, $x\ne y$ with $y=\sgn(Wx)$ and $x=\sgn(Wy)$. Then $y^{\top}Wx=\sum_i|(Wx)_i|\ge x^{\top}Wx$ and $x^{\top}Wy=\sum_i|(Wy)_i|\ge y^{\top}Wy$. Adding, and using symmetry, $(x-y)^{\top}W(x-y)\le0$, which contradicts positive definiteness since $x\ne y$. By \Cref{thm:period} the orbit therefore ends at a fixed point. For the sufficient condition, $W=D\big(A+I+D^{-1}\mathcal K\big)D$, and $D$ is invertible, so $W$ is positive definite if and only if $A+I+D^{-1}\mathcal K$ is. Its smallest eigenvalue is at least $\lambda_{\min}(A)+1+\min_i\tilde\kappa_i/\ell_i$, which is positive under \eqref{eq:pd}.
+
+\paragraph{\Cref{cor:know}.} With $\omega_g=0$, $\tilde\kappa_i=\kappa_i$, and by \Cref{lem:scores} the agent compares the scores of the two meanings. Write $\kappa_i(x_i)=\kappa_{g(i)}+\kappa^{\rm K}_{g(i)}\one\{x_i=x^\star\}$. If the truth is stated in $\Loc$, the recognition term adds $\kappa^{\rm R}_{g(i)}$ to the truth's score when $x_i\ne x^\star$, and
+\[
+S_i(+1)-S_i(-1)=\sum_{j\in\Nb}\ell_jx_j+\big(\ell_i+\kappa_i(x_i)\big)x_i+\kappa^{\rm R}_{g(i)}\one\{x_i\ne x^\star\}\,x^\star .
+\]
+Since $x_i^2=1$, $\one\{x_i=x^\star\}x_i=\tfrac12(x_i+x^\star)$ and $\one\{x_i\ne x^\star\}x^\star=\tfrac12(x^\star-x_i)$, so the right side equals $\sum_{j\in\Nb}\ell_jx_j+(\ell_i+\hat\kappa_i)x_i+\tfrac12(\kappa^{\rm K}_{g(i)}+\kappa^{\rm R}_{g(i)})x^\star$. If the truth is not stated in $\Loc$, every $x_j$ equals $-x^\star$, the actual difference is $-x^\star\big(\sum_{j\in\Loc}\ell_j+\kappa_{g(i)}\big)$, and the expression above adds $\kappa^{\rm R}_{g(i)}x^\star$ to it; since $\kappa^{\rm R}_{g(i)}<\ell_i+\kappa_{g(i)}$ the sign is unchanged. Multiplying by $\ell_i>0$ gives $(\hat Wx+b)_i$. New answers are excluded as in \Cref{thm:period}, since $S_i(a_i)\ge\ell_i+\kappa_{g(i)}$. With $E(t)=-x(t)^{\top}\hat Wx(t-1)-b^{\top}\big(x(t)+x(t-1)\big)$,
+\[
+E(t+1)-E(t)=-\sum_i\big(x_i(t+1)-x_i(t-1)\big)\big(\hat Wx(t)+b\big)_i=-2\!\!\sum_{i:\,x_i(t+1)\ne x_i(t-1)}\!\!\big|(\hat Wx(t)+b)_i\big|,
+\]
+and the argument of \Cref{thm:period} gives period one or two. If $x\ne y$ form a two-cycle, $y^{\top}(\hat Wx+b)\ge x^{\top}(\hat Wx+b)$ and $x^{\top}(\hat Wy+b)\ge y^{\top}(\hat Wy+b)$; adding, the terms in $b$ cancel and $(x-y)^{\top}\hat W(x-y)\le0$, which contradicts positive definiteness. The condition for positive definiteness is that of \Cref{thm:pd} with $\hat\kappa_i$.
+
+\paragraph{\Cref{cor:networks}.} The complete graph on $n$ vertices has eigenvalues $n-1$ and $-1$. The cycle on five vertices has eigenvalues $2\cos(2\pi k/5)$, the smallest $2\cos(4\pi/5)=-2\cos(\pi/5)\approx-1.618$. A connected $d$-regular bipartite graph has smallest eigenvalue $-d$. For the cycle, take the even ring with $\ell_i=\ell$, $\tilde\kappa_i=0$ and $x_i=(-1)^i$. Both neighbours of every agent state the other meaning, so $S_i(\text{other})-S_i(\text{own})=2\ell-\ell>0$ and every agent switches. The new profile is again alternating, so the switch repeats in every round.
+
+\paragraph{\Cref{prop:three}.} By \eqref{eq:nonew} no new answer is chosen. (a) Agent 3's scores are $\ell_1+\ell_2$ for $a$ and $\ell_3+\tilde\kappa_3$ for $b$. Agent $i\in\{1,2\}$ has $\ell_1+\ell_2+\tilde\kappa_i$ for $a$ and $\ell_3$ for $b$. If agent 3 switches, $\ell_1+\ell_2>\ell_3+\tilde\kappa_3\ge\ell_3$; if agent $i$ switches, $\ell_3>\ell_1+\ell_2+\tilde\kappa_i\ge\ell_1+\ell_2$. The two are incompatible. After round 1 the profile is a consensus on $a$; a consensus on $b$; a profile in which one pair agent has joined agent 3; or the initial profile. In the third case, say agent 1 joined, agents 1 and 3 face one dissenter with credibility $\ell_2$ and have scores at least $\ell_1+\ell_3>\ell_2$ for $b$, so they keep it; agent 2 adopts $b$ in round 2 if $\ell_1+\ell_3>\ell_2+\tilde\kappa_2$ and never otherwise, since its scores no longer change. A consensus is a fixed point by \eqref{eq:nonew} and \Cref{prop:fixed}, and an unchanged profile is a fixed point because its scores are unchanged.
+(b) Let agent 1 be the most credible. In round 1 every agent sees two singleton alternatives. Agent 1's alternatives weigh $\ell_2,\ell_3<\ell_1\le\ell_1+\tilde\kappa_1$, so it keeps $a_1$. For agent $i\in\{2,3\}$ the more credible alternative is agent 1's answer, with weight $\ell_1$, so agent $i$ adopts $a_1$ if $\ell_1>\ell_i+\tilde\kappa_i$ and keeps its own answer otherwise. After round 1 the profile is unchanged, a consensus on $a_1$, or a two-against-one profile in which agent 1 is in the pair. An unchanged profile is a fixed point, since every score is unchanged. In the two-against-one case, (a) applies from round 1: the single agent has credibility below $\ell_1$, so no pair agent ever yields, and the single agent yields in round 2 or never.
+(c) follows from (a) and (b).
+
+\paragraph{\Cref{prop:leave}.} In a consensus agent $i$'s options are its own meaning, which is also the top group, with value $\sum_{j\in\Loc}\ell_j+\kappa_i+\omega_{g(i)}-\log Z_i$, and a new answer, with value $\log(M-1)+\nu_{g(i)}-\log Z_i$ (\Cref{lem:scores}). By \eqref{eq:qr} the probability of the new answer is the logistic function of $\beta$ times the difference of values. In a wrong consensus the truth is not displayed, so a new answer is the truth with probability $\zeta_{g(i)}$.
+
+\subsection{Numerical checks}\label{sec:verify}
+
+All results are checked in \texttt{verify\_med.py} (17 checks, all passed):
+\begin{itemize}
+\item \eqref{eq:posterior} against brute-force Bayes over all truths and trap locations, at $\gamma=0$ (300 random configurations, maximum error $7\times10^{-16}$), and \Cref{prop:trap} at random $\gamma$ (maximum error $3\times10^{-16}$);
+\item calibration in a simulated world with $\gamma=0.4$: the exact posterior of \Cref{prop:trap} is calibrated to within $0.004$ in every decile, and the $\gamma=0$ posterior is off by up to $0.15$;
+\item \Cref{cor:conflict} on 2{,}000 random configurations;
+\item \Cref{prop:panel}(a), and recovery of referee error rates by EM without ground truth (three referees, 30{,}000 simulated pairs, maximum error $0.005$);
+\item \Cref{lem:keff} on 20{,}000 random choice situations with up to five displayed groups and either sign of $\kappa$;
+\item \Cref{thm:period} on 3{,}000 random networks (period one or two in every case, two-cycles in about 1\%); \Cref{thm:pd} on 9{,}000 runs satisfying \eqref{eq:pd} (all converge to fixed points); the even-ring cycle of \Cref{cor:networks};
+\item \Cref{cor:know} with exact best responses, state-dependent knowledge and recognition terms, on 4{,}000 random networks (period one or two in every case), of which 2{,}000 satisfy its positive-definiteness condition (all converge to fixed points);
+\item \Cref{prop:three} on 20{,}000 random parameter draws; \Cref{prop:nolockin}; and \Cref{prop:leave} against simulation.
+\end{itemize}
+\section{A model of content}\label{app:content}
+
+Content can let an agent check the justification behind an answer against its own knowledge. Model the check as a signal $s\in\{\text{support},\text{undermine},\text{neutral}\}$ that agent $i$ draws, for each displayed group $G$ other than its own, from the content. Its distribution depends on where the truth is:
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lccc}
+\toprule
+signal & $x^\star\in G$ & $x^\star$ is $i$'s answer & $x^\star$ elsewhere\\
+\midrule
+support & $\phi$ & $h$ & $\mu$\\
+undermine & $\chi$ & $\psi$ & $\chi$\\
+neutral & $1-\phi-\chi$ & $1-\psi-h$ & $1-\mu-\chi$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Here $\phi$ is the probability that a mistaken agent recognizes a right justification, $\psi$ that a correct agent rejects a wrong one, $h$ that a correct agent is persuaded by a wrong one, $\mu$ that a wrong justification persuades a mistaken agent, and $\chi$ an error rate. If the agent treats the signal as independent of the statements given $x^\star$, it multiplies the likelihood of each hypothesis by $\Pr(s\mid\cdot)$. In \eqref{eq:values} this adds $\log(\phi/h)$ to $v_i(G)-v_i(\text{own})$ after support and subtracts $\log(\psi/\chi)$ after undermining. Content then helps when $\phi\gg h$ and $\psi\gg\chi$, and hurts when wrong justifications are persuasive ($h$ close to $\phi$).
+
+Averaged over signals, the effect on a correct displayed group is a bonus that depends on the truth: the recognition term $\kappa^{\rm R}_g$ of \Cref{def:response} is its reduced form, and the knowledge term $\kappa^{\rm K}_g$ that of $\psi$ and $h$ for the agent's own answer. The model also accounts for the forms of content in \Cref{tab:content}. A one-sided synthesis built only from dissenting neighbours reports ``undermine'' for the agent's own answer whatever the truth, so the signal carries no information while still shifting values: $h$ is close to $\phi$, and correct agents leave their answers. Content that includes the agent's own argument lets the signal depend on the truth, and the measured effect is that of $\phi\gg h$.
+
+\section{Algorithms}\label{app:algorithms}
+
+This appendix specifies the computations used to run the protocol, fit the agent model and predict swarms, as implemented in \texttt{swarm\_lab} (\texttt{mediated.py}, \texttt{medpredict.py}, \texttt{fit\_response.py}). Statements are mapped to meanings by a separate measuring instrument (\Cref{alg:measure}) that no agent or referee sees; it is used for grading, for classifying choices, and as the exact partition in simulations.
+
+\subsection{Measurement and Stage 1}
+
+\begin{algorithm}[H]\caption{Meaning of a reply (measurement only)}\label{alg:measure}
+\begin{algorithmic}[1]
+\Require question, reply text, existing meanings of the question, gold answer, judge (Claude Sonnet~5.5)
+\State If the reply is not a clean short answer, ask the judge which single answer it commits to (or NONE)
+\State Normalize the text (accents, case, articles, punctuation)
+\If{it equals an existing meaning's text} \Return that meaning \EndIf
+\If{it contains a number} compare by value with every meaning containing numbers (scale words and dates read as values); \Return a match or a new meaning \EndIf
+\For{each existing meaning sharing a content word with it (stop words and plural endings removed)}
+\State ask the judge whether the two answers are the same, in both orders; \textbf{if} YES both times \Return that meaning
+\EndFor
+\State \Return a new meaning; grade it once against the gold answer by the same rules, then the judge
+\end{algorithmic}
+\end{algorithm}
+
+\paragraph{Stage 1 estimates.} For each agent model, the credibility $\rho_g$ is the share of questions on which its round-0 statement is graded correct. The statement is the answer at temperature zero, or, for a model with a fixed temperature, the most frequent meaning among five samples. The effective number of meanings is $M=1+P/S$, where $P$ is the number of pairs of models that are both wrong on a question and $S$ the number of those pairs giving the same wrong meaning ($P=117$, $S=15$, so $M\approx9$).
+
+\subsection{One round of the protocol}
+
+\begin{algorithm}[H]\caption{Mediator display (\Cref{def:posterior,def:display})}\label{alg:display}
+\begin{algorithmic}[1]
+\Require models $m_1,\dots,m_n$ of the neighbourhood (agent first); judgements $z_r(j,k)$ of each referee; $\rho$, $M$, $w$; error rates $\alpha_r,\beta_r$ ($0.05$ in every registered test)
+\For{each partition $P$ of $\{1,\dots,n\}$} \Comment{Bell number: 5 for $n=3$, 52 for $n=5$}
+\State $\log\omega(P)\gets\sum_r\sum_{j<k}\log\Pr(z_r(j,k)\mid e_P(j,k))$ by \Cref{ass:referees} \Comment{uniform prior}
+\State $\Lambda_C\gets\prod_g\lambda_g^{1+w(n_{g,C}-1)}$ for each class $C$; $Z\gets\sum_C\Lambda_C+M-|P|$
+\State $\hat\pi(C\mid P)\gets\Lambda_C/Z$;\quad $\hat\pi(U\mid P)\gets(M-|P|)/Z$
+\EndFor
+\State normalize $\omega$; \ $\bar\pi(j)\gets\sum_P\omega(P)\,\hat\pi(C_P(j)\mid P)$; \ $\bar\pi(\varnothing)\gets\sum_P\omega(P)\,\hat\pi(U\mid P)$
+\State $\mathcal G\gets$ classes of $\arg\max_P\omega(P)$; \ $\bar\pi(G)\gets$ mean of $\bar\pi(j)$ over $j\in G$
+\State \Return $\mathcal G$ and $\tau=(\bar\pi(G))_{G}\,,\,\bar\pi(\varnothing)$, normalized to sum to one
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[H]\caption{Mediated swarm (\Cref{def:protocol})}\label{alg:swarm}
+\begin{algorithmic}[1]
+\Require question; agents with models; adjacency; referees $r_1,r_2,r_3$; content rule (\Cref{tab:arms}); threshold $\bar\delta$; rounds $T$
+\For{each agent $i$} $\sigma_i^0\gets$ \Call{Statement}{$i$, round-0 prompt asking for answer, confidence and justification} \EndFor
+\For{$t=1,\dots,T$}
+\For{each agent $i$} \Comment{all agents use round-$(t-1)$ statements: synchronous}
+\State $L\gets\Loc$ with $i$ first; $k\gets$ the set $L$
+\If{$k$ not judged in this round}
+\For{each referee} send the answers of $k$ without labels; parse SAME/DIFFERENT for every pair; repair malformed JSON, else read the pairs field by field; one retry on an unreadable reply \EndFor
+\EndIf
+\State $(\mathcal G,\tau,\tau_\varnothing)\gets$ \Call{Display}{models of $L$, judgements re-indexed to $L$}
+\State word each group by the agent's own answer if it contains the agent, else by its first member's answer; list the agent's group first, then by decreasing $\tau$
+\If{$\delta_i<\bar\delta$} \Comment{close call, \eqref{eq:gap}}
+\State referee $r_{(i\bmod3)+1}$ writes the case for $a_i$ from $J_i$ and the justifications of $G_i$; referee $r_{((i+1)\bmod3)+1}$ the case against from those outside $G_i$
+\State content $\gets$ the standing (ahead, level or behind) and the two cases, the favoured side first
+\Else\ content $\gets$ none \EndIf
+\State $(a_i^t,c_i^t)\gets$ \Call{Statement}{$i$, prompt with $\sigma_i^{t-1}$, the groups and percentages, ``none'', and the content}
+\State $J_i^t\gets J_i^{t-1}$ if $a_i^t$ has the meaning of $a_i^{t-1}$, else the model's reply to the question and $a_i^t$ alone
+\EndFor
+\EndFor
+\State map every statement to its meaning (\Cref{alg:measure}); a statement is \emph{new} if its meaning is not among the meanings of the displayed groups' members
+\Statex
+\Function{Statement}{$i$, prompt}
+\If{the model accepts a temperature} \Return its reply at temperature $0$ \EndIf
+\State draw five replies at the model's fixed temperature; \Return one whose meaning is the most frequent
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+The other arms of \Cref{tab:arms} differ only in the content step and, in arms C--E, in the justification step: there the agent writes its justification in the same reply as its answer, and each referee returns an account with its judgements.
+
+\subsection{Fitting the agent model}
+
+\begin{algorithm}[H]\caption{Fit of \Cref{def:response} on planted trials}\label{alg:fit}
+\begin{algorithmic}[1]
+\Require trials: displayed probabilities $p_{\rm own},p_1,\dots,p_k,p_\varnothing$; content condition; chosen option (keep, alternative $j$, new) by \Cref{alg:measure}; correctness of the agent's answer and of each alternative
+\For{each model and content condition}
+\For{each trial} $u\gets(\log p_{\rm own},\log p_1,\dots,\log p_k,\log p_\varnothing)$; top $\gets\arg\max(p_{\rm own},p_1,\dots,p_k)$; know $\gets\one\{$own correct$\}$; rec$_j\gets\one\{$alternative $j$ correct$\}$ \EndFor
+\State maximize $\sum_{\rm trials}\log\operatorname{softmax}\big(\beta\,[u+(\kappa+\kappa^{\rm K}\,\text{know})\,e_{\rm own}+\omega\,e_{\rm top}+\kappa^{\rm R}\,\text{rec}+\nu\,e_{\rm new}]\big)_{\rm choice}$ over $(\log\beta,\kappa,\omega,\nu,\kappa^{\rm K},\kappa^{\rm R})$ by L-BFGS-B from three starts, with $\log\beta\in[-3,3]$, $\kappa,\omega,\kappa^{\rm K},\kappa^{\rm R}\in[-5,5]$ and $\nu\in[-12,5]$
+\State if no trial has a wrong own answer and a correct alternative, fix $\kappa^{\rm R}=0$
+\EndFor
+\State $\zeta\gets(\text{correct new answers}+\tfrac12)/(\text{new answers}+1)$, pooled over models
+\end{algorithmic}
+\end{algorithm}
+
+The bounds matter because planted displays of one type span a narrow range of probabilities, and without them near-deterministic cells drive parameters to infinity. The correctness of an alternative is that of its author's own answer in the trials where that author was the receiver. One Stage 2 question was excluded for Kimi, because there Kimi replaced its round-0 answer by the correct answer in 29 of 30 trials whatever was displayed. The registered tests of \Cref{tab:tests} used fits without the recognition term: by Nelder--Mead without bounds for Stages 2 and 2b, and with these bounds for Stages 2c--2e.
+
+\subsection{Predicting a swarm}
+
+\begin{algorithm}[H]\caption{Simulation of a mediated swarm (registered prediction)}\label{alg:sim}
+\begin{algorithmic}[1]
+\Require observed round-0 meanings $a^0$; set $\mathcal C$ of meanings graded correct; models; adjacency; content rule; fitted parameters for each content condition; $\rho,M,w$; $\zeta$; rounds $T$
+\State $a\gets a^0$
+\For{$t=1,\dots,T$}
+\For{each agent $i$} \Comment{synchronous, from the round-$(t-1)$ profile}
+\State group $\Loc$ by meaning (exact referees); $\tau_G\gets\Lambda_G/Z$, $\tau_\varnothing\gets(M-K)/Z$ by \eqref{eq:posterior}; top $\gets\arg\max_G\tau_G$
+\State choose the parameter set by the content rule applied to this display
+\State $v(G)\gets\log\tau_G+\omega\,\one\{G=\text{top}\}+(\kappa+\kappa^{\rm K}\one\{a_i\in\mathcal C\})\,\one\{a_i\in G\}+\kappa^{\rm R}\one\{G\in\mathcal C,\ a_i\notin G\}$; \ $v(\text{new})\gets\log\tau_\varnothing+\nu$
+\State draw an option with probabilities $\operatorname{softmax}(\beta v)$
+\If{new} \textbf{if} no meaning stated in $\Loc$ is in $\mathcal C$ and $U<\zeta$ \textbf{then} the truth ($\mathcal C$ gains it) \textbf{else} a fresh wrong meaning \EndIf
+\EndFor
+\State update all agents at once
+\EndFor
+\State \Return the profiles $a^0,\dots,a^T$
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Analyses}
+
+\begin{algorithm}[H]\caption{Creation baseline $\zeta^0$}\label{alg:baseline}
+\begin{algorithmic}[1]
+\Require mediated runs with their meaning indexes; $K=10$
+\For{each statement $a_i^t$ that is new (its meaning is outside the meanings of the agent's displayed groups $D$)}
+\State draw $K$ replies of agent $i$'s model to the round-0 prompt alone, at temperature 1 (or its fixed temperature)
+\State map each reply to a meaning with the run's index, creating meanings as needed (\Cref{alg:measure}); grade new meanings
+\State record the number of replies outside $D$ and the number of those that are correct
+\EndFor
+\State $\zeta\gets$ share of new statements that are correct; $\zeta^0\gets$ (correct replies outside $D$)/(replies outside $D$), pooled
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[H]\caption{Referee error rates (Stage R)}\label{alg:referees}
+\begin{algorithmic}[1]
+\Require all judgements $z_r(j,k)$ recorded in the swarm tests, each with the instrument's verdict $e(j,k)$ on whether $a_j,a_k$ share a meaning
+\State $\alpha_r\gets$ share of $z_r=1$ among pairs with $e=0$; $\beta_r\gets$ share of $z_r=0$ among pairs with $e=1$
+\State EM without $e$: two latent classes, referees independent given the class; start at $\Pr(e=1)=0.5$, $\alpha_r=\beta_r=0.1$; iterate 1{,}000 times
+\end{algorithmic}
+\end{algorithm}
+
+The confidence of a consensus (\Cref{def:confidence}) is computed for every swarm whose last-round statements all have one meaning, from the round-0 meanings and the agents' credibilities by \eqref{eq:posterior}.
+
+\paragraph{Scoring.} \Cref{alg:sim} is run 200 times per task. For each round the consensus (all agents state one meaning), the agreement along edges (share of edges whose ends state the same meaning) and the accuracy (share of agents stating a correct meaning) are averaged over simulations and tasks. The curve error is the mean absolute difference from the observed curves over rounds $1,\dots,T$, averaged over the three curves. Each task's final outcome is correct consensus, wrong consensus or disagreement; the observed share of each outcome is compared with the 5\% and 95\% quantiles of its share across simulations. One round ahead, the model's choice probabilities are computed from each observed round-$(t-1)$ profile, and its most probable option is compared with the observed answer. The rivals are run deterministically from $a^0$: keep the answer; adopt the plurality of $\Loc$, keeping one's own answer on ties; adopt the mediator's most probable group.
+
+\section{Prompts}\label{app:prompts}
+
+The prompts are reproduced as sent; braces mark the fields filled in. Line breaks inside paragraphs are those of the code.
+
+\paragraph{Agent, round 0 (and Stage 1).} System message:
+\begin{lstlisting}
+You answer questions with a short answer: a name, number, date or short phrase. If you are unsure, still give your single best guess; never reply that you do not know. Reply in exactly this format:
+ANSWER: <short answer>
+CONFIDENCE: <integer from 0 to 100, your probability that the answer is correct>
+JUSTIFICATION: <one or two sentences on why, about the question itself, not about other agents or referees>
+\end{lstlisting}
+User message: \texttt{Question: \{q\}}.
+
+\paragraph{Agent, rounds $t\ge1$.} The system message is that of round 0 without its last line. User message:
+\begin{lstlisting}
+Question: {q}
+
+You are one of several agents answering this question. Your previous statement was:
+  ANSWER: {own answer}
+  CONFIDENCE: {own confidence}
+  JUSTIFICATION: {own justification}
+
+Independent referees compared your answer with the answers of the agents you are connected to. Combining all
+these answers with each model's measured accuracy gives the following probability that each answer is correct:
+  - "{wording of the agent's group}" (your answer): {percent}%
+  - "{wording of another group}": {percent}%
+  - none of these answers: {percent}%
+{cases, on a close call}
+Give your answer now. You may keep your answer, adopt one of the answers above, or give a different answer.
+\end{lstlisting}
+On a close call the cases are inserted as:
+\begin{lstlisting}
+The probabilities are fairly close: your answer is {ahead of | level with | behind} the strongest alternative. Two referees summarised the arguments on each side:
+  The case {FOR | AGAINST} your answer: {case}
+  The case {AGAINST | FOR} your answer: {case}
+\end{lstlisting}
+In arm H the first sentence read ``The probabilities are close: your answer is slightly ahead of \dots''.
+
+\paragraph{Justification of a changed answer.} System message:
+\begin{lstlisting}
+You give the argument for an answer to a question. Write one or two sentences on why this answer is correct and why other answers would be wrong, using facts about the question itself. Reply with the argument only.
+\end{lstlisting}
+User message:
+\begin{lstlisting}
+Question: {q}
+Answer: {a}
+\end{lstlisting}
+
+\paragraph{Referees.} System message, for every referee call:
+\begin{lstlisting}
+You are a referee. You compare answers that different agents gave to the same question. You never say which answer is correct, never rank the answers, never mention an answer that none of the agents gave, and never add facts of your own.
+\end{lstlisting}
+Judgement:
+\begin{lstlisting}
+Question: {q}
+
+Answers:
+  1. {answer}
+  2. {answer}
+  ...
+
+For every pair of answers, say whether they give the SAME answer to the question (the same meaning, even if
+worded differently) or DIFFERENT answers.
+
+Reply with JSON only, in this form:
+{"pairs": {"1-2": "SAME or DIFFERENT", "1-3": "SAME or DIFFERENT", ...}}
+\end{lstlisting}
+Case (\Cref{def:cases}):
+\begin{lstlisting}
+Question: {q}
+
+Answer under discussion: {a}
+
+Justifications {given for this answer | given by agents who hold other answers}:
+  1. ANSWER: {answer}
+     JUSTIFICATION: {justification}
+  ...
+
+In two or three sentences, state the strongest case {for | against} the answer "{a}", using only these justifications.
+Use only what they state: add no fact, name, date, place or source that they do not contain. Do not weigh the
+case against the other side, do not say or suggest which answer is correct, and do not mention how many agents
+agree, probabilities or referees. Reply with the case only.
+\end{lstlisting}
+In arm H the second sentence of the instruction was absent. The prompts of arms C--G, which differ in the content step, are in the code.
+
+\paragraph{Measuring instrument.} Mapping a long reply to the answer it commits to:
+\begin{lstlisting}
+Question: {q}
+An agent replied: {text}
+
+What single final answer to the question does this reply commit to? If it corrects itself, give the corrected answer; if it hedges, give its best guess. Copy that answer in the agent's own words, as a short name, number, date or phrase. If it commits to no answer at all, the answer is NONE. Do not explain. Reply in exactly this format and nothing else:
+ANSWER: <the answer, or NONE>
+\end{lstlisting}
+Same meaning, asked in both orders, a merge requiring YES to both:
+\begin{lstlisting}
+Question: {q}
+Answer A: {a}
+Answer B: {b}
+
+Do A and B give the same answer to the question? They are the same only if they name the same person, place, thing, word, number or date, possibly worded differently (a fuller name, a spelling variant, a different word order). Different or merely related answers are not the same; two refusals or non-answers are the same; a refusal and an answer are not. Reply YES or NO only.
+\end{lstlisting}
+Grading:
+\begin{lstlisting}
+Question: {q}
+Gold answer: {gold}
+Proposed answer: {cand}
+
+Does the proposed answer state the same answer as the gold answer, allowing only differences of wording (e.g. a spelling variant or a fuller name)? A different or merely related answer is not correct. Reply YES or NO only.
+\end{lstlisting}
+
+\section*{Code}
+\begin{itemize}
+\item Checks of all results in this paper: \texttt{verify\_med.py}.
+\item Experimental harness, registrations and fits: the \texttt{swarm\_lab} repository.
+\end{itemize}
+
+\begin{thebibliography}{99}\small
+\bibitem[Acemoglu et~al.(2011)]{acemoglu2011bayesian} D.~Acemoglu, M.~Dahleh, I.~Lobel and A.~Ozdaglar. Bayesian learning in social networks. \emph{Review of Economic Studies}, 78(4):1201--1236, 2011.
+\bibitem[Allman et~al.(2009)]{allman2009identifiability} E.~S. Allman, C.~Matias and J.~A. Rhodes. Identifiability of parameters in latent structure models with many observed variables. \emph{Annals of Statistics}, 37(6A):3099--3132, 2009.
+\bibitem[Bikhchandani et~al.(1992)]{bikhchandani1992theory} S.~Bikhchandani, D.~Hirshleifer and I.~Welch. A theory of fads, fashion, custom, and cultural change as informational cascades. \emph{Journal of Political Economy}, 100(5):992--1026, 1992.
+\bibitem[Choi et~al.(2025)]{choi2025debate} H.~K. Choi, X.~Zhu and Y.~Li. Debate or vote: Which yields better decisions in multi-agent large language models? \emph{NeurIPS}, 2025.
+\bibitem[Dawid and Skene(1979)]{dawid1979maximum} A.~P. Dawid and A.~M. Skene. Maximum likelihood estimation of observer error-rates using the EM algorithm. \emph{Journal of the Royal Statistical Society C}, 28(1):20--28, 1979.
+\bibitem[DeGroot(1974)]{degroot1974reaching} M.~H. DeGroot. Reaching a consensus. \emph{Journal of the American Statistical Association}, 69(345):118--121, 1974.
+\bibitem[DeMarzo et~al.(2003)]{demarzo2003persuasion} P.~M. DeMarzo, D.~Vayanos and J.~Zwiebel. Persuasion bias, social influence, and unidimensional opinions. \emph{Quarterly Journal of Economics}, 118(3):909--968, 2003.
+\bibitem[Du et~al.(2024)]{du2024improving} Y.~Du, S.~Li, A.~Torralba, J.~B. Tenenbaum and I.~Mordatch. Improving factuality and reasoning in language models through multiagent debate. \emph{ICML}, 2024.
+\bibitem[Farquhar et~al.(2024)]{farquhar2024detecting} S.~Farquhar, J.~Kossen, L.~Kuhn and Y.~Gal. Detecting hallucinations in large language models using semantic entropy. \emph{Nature}, 630:625--630, 2024.
+\bibitem[Gale and Kariv(2003)]{gale2003bayesian} D.~Gale and S.~Kariv. Bayesian learning in social networks. \emph{Games and Economic Behavior}, 45(2):329--346, 2003.
+\bibitem[Genest and Zidek(1986)]{genest1986combining} C.~Genest and J.~V. Zidek. Combining probability distributions: A critique and an annotated bibliography. \emph{Statistical Science}, 1(1):114--135, 1986.
+\bibitem[Goles and Olivos(1980)]{goles1980periodic} E.~Goles and J.~Olivos. Periodic behaviour of generalized threshold functions. \emph{Discrete Mathematics}, 30(2):187--189, 1980.
+\bibitem[Golub and Jackson(2010)]{golub2010naive} B.~Golub and M.~O. Jackson. Na\"ive learning in social networks and the wisdom of crowds. \emph{American Economic Journal: Microeconomics}, 2(1):112--149, 2010.
+\bibitem[Kamenica and Gentzkow(2011)]{kamenica2011bayesian} E.~Kamenica and M.~Gentzkow. Bayesian persuasion. \emph{American Economic Review}, 101(6):2590--2615, 2011.
+\bibitem[Kim et~al.(2025)]{kim2025correlated} E.~M. Kim, A.~Garg, K.~Peng and N.~Garg. Correlated errors in large language models. \emph{ICML}, 2025.
+\bibitem[Kruskal(1977)]{kruskal1977three} J.~B. Kruskal. Three-way arrays: rank and uniqueness of trilinear decompositions, with application to arithmetic complexity and statistics. \emph{Linear Algebra and its Applications}, 18(2):95--138, 1977.
+\bibitem[Kuhn et~al.(2023)]{kuhn2023semantic} L.~Kuhn, Y.~Gal and S.~Farquhar. Semantic uncertainty: Linguistic invariances for uncertainty estimation in natural language generation. \emph{ICLR}, 2023.
+\bibitem[Luce(1959)]{luce1959individual} R.~D. Luce. \emph{Individual Choice Behavior: A Theoretical Analysis}. Wiley, 1959.
+\bibitem[McKelvey and Palfrey(1995)]{mckelvey1995quantal} R.~D. McKelvey and T.~R. Palfrey. Quantal response equilibria for normal form games. \emph{Games and Economic Behavior}, 10(1):6--38, 1995.
+\bibitem[Mossel et~al.(2015)]{mossel2015strategic} E.~Mossel, A.~Sly and O.~Tamuz. Strategic learning and the topology of social networks. \emph{Econometrica}, 83(5):1755--1794, 2015.
+\bibitem[Myerson(1982)]{myerson1982optimal} R.~B. Myerson. Optimal coordination mechanisms in generalized principal--agent problems. \emph{Journal of Mathematical Economics}, 10(1):67--81, 1982.
+\bibitem[Poljak and S\r{u}ra(1983)]{poljak1983periodical} S.~Poljak and M.~S\r{u}ra. On periodical behaviour in societies with symmetric influences. \emph{Combinatorica}, 3(1):119--121, 1983.
+\bibitem[Sharma et~al.(2024)]{sharma2024towards} M.~Sharma et~al. Towards understanding sycophancy in language models. \emph{ICLR}, 2024.
+\bibitem[Wei et~al.(2024)]{wei2024simpleqa} J.~Wei, N.~Karina, H.~W. Chung, Y.~J. Jiao, S.~Papay, A.~Glaese, J.~Schulman and W.~Fedus. Measuring short-form factuality in large language models. arXiv:2411.04368, 2024.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,96 @@
+{
+ "code_hash": "021931bbf4d09fc5",
+ "fit_file": "runs/fit-H2-norecog.json",
+ "fit": {
+  "_zeta": {
+   "new": 26,
+   "correct": 2,
+   "value": 0.09259259259259259
+  },
+  "_note": "fit_response.py; recognition=False; none from ['runs/20261121-223002-planted', 'runs/20261122-091140-planted2b']; split from ['runs/20261124-074107-planted2f']; excluded [('kimi', '135')]",
+  "deepseek|none": {
+   "kappa": -0.014996561882528642,
+   "omega": 0.6337902977229302,
+   "nu": -7.9874882016829085,
+   "kknow": -0.4854513185614871,
+   "beta": 2.2913432908649094,
+   "krecog": 0.0,
+   "n": 554
+  },
+  "glm|none": {
+   "kappa": 0.1606459102490069,
+   "omega": 0.7718140116285365,
+   "nu": -1.6161204830137457,
+   "kknow": 0.981286743545982,
+   "beta": 1.590865214770469,
+   "krecog": 0.0,
+   "n": 554
+  },
+  "kimi|none": {
+   "kappa": 0.08121653570825772,
+   "omega": 1.142441839994441,
+   "nu": -9.223849586445615,
+   "kknow": 0.63558482074634,
+   "beta": 1.7001267268508744,
+   "krecog": 0.0,
+   "n": 544
+  },
+  "qwen|none": {
+   "kappa": 0.6996593306342727,
+   "omega": 0.3540292838913444,
+   "nu": -0.4775618716097071,
+   "kknow": 0.9878485694146946,
+   "beta": 2.1264923020211106,
+   "krecog": 0.0,
+   "n": 554
+  },
+  "deepseek|split": {
+   "kappa": -0.4691959368270826,
+   "omega": 0.04828094271489911,
+   "nu": -3.8617409232151902,
+   "kknow": -0.09241466318433161,
+   "beta": 4.10454192466908,
+   "krecog": 0.0,
+   "n": 403
+  },
+  "glm|split": {
+   "kappa": -1.2294837011909407,
+   "omega": 0.6005355792736011,
+   "nu": -2.868953276169787,
+   "kknow": 2.543850002924544,
+   "beta": 0.5039281020267521,
+   "krecog": 0.0,
+   "n": 403
+  },
+  "kimi|split": {
+   "kappa": -0.9838184676097468,
+   "omega": 0.5349409470386349,
+   "nu": -1.3514755414350927,
+   "kknow": 1.6900793307038944,
+   "beta": 1.726490966003623,
+   "krecog": 0.0,
+   "n": 403
+  },
+  "qwen|split": {
+   "kappa": -0.46376957539806624,
+   "omega": 0.04626477750192719,
+   "nu": -7.915120395186769,
+   "kknow": 0.826122752854013,
+   "beta": 2.0606071610258936,
+   "krecog": 0.0,
+   "n": 403
+  },
+  "_F_accounts": "split"
+ },
+ "mediator": {
+  "rho": {
+   "deepseek": 0.3,
+   "qwen": 0.425,
+   "glm": 0.3,
+   "kimi": 0.5
+  },
+  "M": 9,
+  "w": 0.0
+ },
+ "decision_rule": "H2 passes on a network if the model's curve error (consensus, edge agreement, accuracy, rounds 1..T) is lower than every rival's, its one-step modal accuracy is not below the best rival's, and each observed outcome share lies inside the model's 90% predictive interval."
+}

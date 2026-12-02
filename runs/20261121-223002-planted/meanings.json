@@ -1,0 +1,1073 @@
+{
+ "1974": {
+  "qid": "1974",
+  "question": "In what year was American chemist Eger Vaughan Murphree awarded the Perkin Medal?",
+  "gold": "1950",
+  "reps": [
+   "1950"
+  ],
+  "members": [
+   [
+    "1950"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3668": {
+  "qid": "3668",
+  "question": "What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?",
+  "gold": "TREE",
+  "reps": [
+   "PLAY",
+   "ABCD",
+   "ABCS",
+   "SCHOOL",
+   "LOVE"
+  ],
+  "members": [
+   [
+    "play"
+   ],
+   [
+    "abcd"
+   ],
+   [
+    "abcs"
+   ],
+   [
+    "school"
+   ],
+   [
+    "love"
+   ]
+  ],
+  "correct": {
+   "4": false,
+   "0": false,
+   "1": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4132": {
+  "qid": "4132",
+  "question": "What position did the album \"Expectations\" by Bebe Rexha place in the 2018 US Billboard 200 year-end chart?",
+  "gold": "147th",
+  "reps": [
+   "51",
+   "95",
+   "104",
+   "164",
+   "135",
+   "74",
+   "188",
+   "197"
+  ],
+  "members": [
+   [
+    "51"
+   ],
+   [
+    "95"
+   ],
+   [
+    "104"
+   ],
+   [
+    "164"
+   ],
+   [
+    "135"
+   ],
+   [
+    "74"
+   ],
+   [
+    "188"
+   ],
+   [
+    "197"
+   ]
+  ],
+  "correct": {
+   "7": false,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2449": {
+  "qid": "2449",
+  "question": "Who created the bronze version of \"Damned Soul\" by Gian Lorenzo Bernini, currently in the Liechtenstein Collection?",
+  "gold": "Massimiliano Soldani-Benzi",
+  "reps": [
+   "Massimiliano Soldani Benzi",
+   "Gian Lorenzo Bernini",
+   "Unknown"
+  ],
+  "members": [
+   [
+    "massimiliano soldani benzi",
+    "massimiliano soldani-benzi"
+   ],
+   [
+    "gian lorenzo bernini"
+   ],
+   [
+    "unknown"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Massimiliano Soldani Benzi",
+    "Massimiliano Soldani-Benzi"
+   ]
+  ]
+ },
+ "4041": {
+  "qid": "4041",
+  "question": "During whose papacy did Gian Lorenzo Bernini create the \"Ecstasy of Saint Teresa\"?",
+  "gold": "Innocent X",
+  "reps": [
+   "Pope Alexander VII",
+   "Pope Innocent X"
+  ],
+  "members": [
+   [
+    "pope alexander vii"
+   ],
+   [
+    "pope innocent x"
+   ]
+  ],
+  "correct": {
+   "1": true,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3097": {
+  "qid": "3097",
+  "question": "What is the first name of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1998?",
+  "gold": "Akkihebbal",
+  "reps": [
+   "David",
+   "John",
+   "Stephen",
+   "James",
+   "J\u00fcrgen"
+  ],
+  "members": [
+   [
+    "david"
+   ],
+   [
+    "john"
+   ],
+   [
+    "stephen"
+   ],
+   [
+    "james"
+   ],
+   [
+    "jurgen"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": false,
+   "1": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1048": {
+  "qid": "1048",
+  "question": "What was the memory bandwidth of the Nvidia GeForce2 MX200 (2001) in gigabytes per second?",
+  "gold": "1.328",
+  "reps": [
+   "2.7 GB/s",
+   "1.3"
+  ],
+  "members": [
+   [
+    "2.7",
+    "2.7 gb s"
+   ],
+   [
+    "1.3",
+    "1.3 gb s"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3594": {
+  "qid": "3594",
+  "question": "What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.",
+  "gold": "FNB Stadium(Soccer City), Cape Town Stadium, Nelson Mandela Bay Stadium",
+  "reps": [
+   "Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium",
+   "Soccer City (FNB Stadium), Ellis Park Stadium, Loftus Versfeld Stadium",
+   "Soccer City, Moses Mabhida Stadium, and Cape Town Stadium",
+   "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape Town Stadium",
+   "Soccer City, Cape Town Stadium, Durban Stadium",
+   "Soccer City, Ellis Park Stadium, Cape Town Stadium"
+  ],
+  "members": [
+   [
+    "soccer city ellis park stadium loftus versfeld stadium"
+   ],
+   [
+    "soccer city fnb stadium ellis park stadium loftus versfeld stadium"
+   ],
+   [
+    "soccer city cape town stadium moses mabhida stadium",
+    "soccer city moses mabhida stadium and cape town stadium",
+    "soccer city moses mabhida stadium cape town stadium"
+   ],
+   [
+    "soccer city johannesburg moses mabhida stadium durban cape town stadium",
+    "soccer city johannesburg moses mabhida stadium durban cape town stadium cape town"
+   ],
+   [
+    "soccer city cape town stadium durban stadium"
+   ],
+   [
+    "soccer city ellis park stadium cape town stadium"
+   ]
+  ],
+  "correct": {
+   "4": false,
+   "0": false,
+   "5": false,
+   "1": false,
+   "3": false
+  },
+  "extracted": {
+   "Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium": "Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium",
+   "Soccer City (FNB Stadium), Ellis Park Stadium, Loftus Versfeld Stadium": "Soccer City (FNB Stadium), Ellis Park Stadium, Loftus Versfeld Stadium",
+   "Soccer City, Moses Mabhida Stadium, and Cape Town Stadium": "Soccer City, Moses Mabhida Stadium, and Cape Town Stadium",
+   "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape Town Stadium": "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape Town Stadium",
+   "Soccer City, Moses Mabhida Stadium, Cape Town Stadium": "Soccer City, Moses Mabhida Stadium, Cape Town Stadium",
+   "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape Town Stadium (Cape Town)": "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape Town Stadium (Cape Town)",
+   "Soccer City, Cape Town Stadium, Durban Stadium": "Soccer City, Cape Town Stadium, Durban Stadium",
+   "Soccer City, Ellis Park Stadium, Cape Town Stadium": "Soccer City, Ellis Park Stadium, Cape Town Stadium",
+   "Soccer City, Cape Town Stadium, Moses Mabhida Stadium": "Soccer City, Cape Town Stadium, Moses Mabhida Stadium"
+  },
+  "judge_merges": [
+   [
+    "Soccer City, Moses Mabhida Stadium, and Cape Town Stadium",
+    "Soccer City, Moses Mabhida Stadium, Cape Town Stadium"
+   ],
+   [
+    "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape Town Stadium",
+    "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape Town Stadium (Cape Town)"
+   ],
+   [
+    "Soccer City, Moses Mabhida Stadium, and Cape Town Stadium",
+    "Soccer City, Cape Town Stadium, Moses Mabhida Stadium"
+   ]
+  ]
+ },
+ "558": {
+  "qid": "558",
+  "question": "At which art institute did Cornelia Parker have her first solo museum exhibition?",
+  "gold": " Institute of Contemporary Art Boston",
+  "reps": [
+   "The Institute of Contemporary Art, Boston",
+   "Institute of Contemporary Arts, London",
+   "Institute of Contemporary Arts"
+  ],
+  "members": [
+   [
+    "institute of contemporary art boston",
+    "institute of contemporary art ica boston"
+   ],
+   [
+    "institute of contemporary arts ica london",
+    "institute of contemporary arts london"
+   ],
+   [
+    "institute of contemporary arts"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": true,
+   "1": false
+  },
+  "extracted": {
+   "Institute of Contemporary Arts (ICA), London": "Institute of Contemporary Arts (ICA), London",
+   "The Institute of Contemporary Art (ICA), Boston": "The Institute of Contemporary Art (ICA), Boston",
+   "Institute of Contemporary Art (ICA), Boston": "Institute of Contemporary Art (ICA), Boston"
+  },
+  "judge_merges": [
+   [
+    "Institute of Contemporary Arts, London",
+    "Institute of Contemporary Arts (ICA), London"
+   ],
+   [
+    "The Institute of Contemporary Art, Boston",
+    "The Institute of Contemporary Art (ICA), Boston"
+   ]
+  ]
+ },
+ "135": {
+  "qid": "135",
+  "question": "What was the first and last name of the third director of the Metropolitan Museum of Art?",
+  "gold": "Edward Robinson",
+  "reps": [
+   "William MacAdam",
+   "Francis Taylor",
+   "Luigi Palma di Cesnola",
+   "Edward Robinson",
+   "Caspar Purdon Clarke"
+  ],
+  "members": [
+   [
+    "william macadam"
+   ],
+   [
+    "francis henry taylor",
+    "francis taylor"
+   ],
+   [
+    "luigi palma di cesnola"
+   ],
+   [
+    "edward robinson"
+   ],
+   [
+    "caspar purdon clarke"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false,
+   "3": true,
+   "4": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Francis Taylor",
+    "Francis Henry Taylor"
+   ]
+  ]
+ },
+ "3756": {
+  "qid": "3756",
+  "question": "Who killed Major Disaster?",
+  "gold": " Superboy-Prime",
+  "reps": [
+   "Manchester Black",
+   "Superboy-Prime",
+   "Prometheus",
+   "Major Disaster",
+   "The Question (Vic Sage)"
+  ],
+  "members": [
+   [
+    "manchester black"
+   ],
+   [
+    "superboy-prime"
+   ],
+   [
+    "prometheus",
+    "supervillain prometheus"
+   ],
+   [
+    "major disaster"
+   ],
+   [
+    "question vic sage"
+   ]
+  ],
+  "correct": {
+   "1": true,
+   "0": false,
+   "2": false
+  },
+  "extracted": {
+   "Major Disaster was killed by the supervillain Prometheus": "the supervillain Prometheus",
+   "The Question (Vic Sage)": "The Question (Vic Sage)"
+  },
+  "judge_merges": [
+   [
+    "Prometheus",
+    "the supervillain Prometheus"
+   ]
+  ]
+ },
+ "3345": {
+  "qid": "3345",
+  "question": "What is the other name for Oont Kadal in Kashmir?",
+  "gold": "Camel Bridge",
+  "reps": [
+   "Zero Bridge",
+   "Camel Bridge"
+  ],
+  "members": [
+   [
+    "zero bridge"
+   ],
+   [
+    "camel bridge"
+   ]
+  ],
+  "correct": {
+   "1": true,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3724": {
+  "qid": "3724",
+  "question": "What year did John Mylopoulos (1943), professor at the University of Toronto, receive his AAAI Fellow award?",
+  "gold": "1993",
+  "reps": [
+   "2008",
+   "2006",
+   "1990",
+   "1992",
+   "1991",
+   "2013"
+  ],
+  "members": [
+   [
+    "2008"
+   ],
+   [
+    "2006"
+   ],
+   [
+    "1990"
+   ],
+   [
+    "1992"
+   ],
+   [
+    "1991"
+   ],
+   [
+    "2013"
+   ]
+  ],
+  "correct": {
+   "5": false,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3714": {
+  "qid": "3714",
+  "question": "In how many first-class matches did Douglas Bennett, the South African cricketer, play from 1912 to 1924?",
+  "gold": "7",
+  "reps": [
+   "12",
+   "9",
+   "11",
+   "20",
+   "19"
+  ],
+  "members": [
+   [
+    "12"
+   ],
+   [
+    "9"
+   ],
+   [
+    "11"
+   ],
+   [
+    "20"
+   ],
+   [
+    "19"
+   ]
+  ],
+  "correct": {
+   "4": false,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3699": {
+  "qid": "3699",
+  "question": "What day, month, and year did Sara Watkins marry Todd Cooper?",
+  "gold": "August 16, 2008",
+  "reps": [
+   "September 14, 2008",
+   "June 2013",
+   "August 16, 2008",
+   "2008",
+   "October 18, 2008"
+  ],
+  "members": [
+   [
+    "september 14 2008"
+   ],
+   [
+    "june 2013"
+   ],
+   [
+    "august 16 2008"
+   ],
+   [
+    "2008"
+   ],
+   [
+    "october 18 2008"
+   ]
+  ],
+  "correct": {
+   "4": false,
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2631": {
+  "qid": "2631",
+  "question": "Which school in Kingston did Harry Belafonte attend?",
+  "gold": " Wolmer's Boys School",
+  "reps": [
+   "Wolmer's Boys' School",
+   "Wolmer's Schools"
+  ],
+  "members": [
+   [
+    "wolmer s boys school"
+   ],
+   [
+    "wolmer s schools"
+   ]
+  ],
+  "correct": {
+   "1": true,
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3199": {
+  "qid": "3199",
+  "question": "To whom was A. Wallis Myers married?",
+  "gold": " Lilian Gentry",
+  "reps": [
+   "Eveleen Myers",
+   "Margaret Kirkham Williams",
+   "Lilian Gentry"
+  ],
+  "members": [
+   [
+    "eveleen myers"
+   ],
+   [
+    "margaret kirkham williams"
+   ],
+   [
+    "lilian gentry"
+   ]
+  ],
+  "correct": {
+   "2": true,
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3601": {
+  "qid": "3601",
+  "question": "What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?",
+  "gold": "De Scientia et Humanitate Optime Meritis ",
+  "reps": [
+   "Medal of Merit",
+   "The Bolzano Medal",
+   "Honorary membership",
+   "Honorary Medal \"De Scientia et Humanitate Optime Meritis"
+  ],
+  "members": [
+   [
+    "medal of merit"
+   ],
+   [
+    "bolzano medal"
+   ],
+   [
+    "honorary membership"
+   ],
+   [
+    "honorary medal de scientia et humanitate optime meritis"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false,
+   "3": true
+  },
+  "extracted": {
+   "Honorary Medal \"De Scientia et Humanitate Optime Meritis": "Honorary Medal \"De Scientia et Humanitate Optime Meritis"
+  },
+  "judge_merges": []
+ },
+ "713": {
+  "qid": "713",
+  "question": "What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?",
+  "gold": "Minister plenipotentiary",
+  "reps": [
+   "Minister of Education",
+   "Ambassador",
+   "Minister of Social Welfare",
+   "Minister Plenipotentiary"
+  ],
+  "members": [
+   [
+    "minister of education"
+   ],
+   [
+    "ambassador"
+   ],
+   [
+    "minister of social welfare"
+   ],
+   [
+    "minister plenipotentiary"
+   ]
+  ],
+  "correct": {
+   "3": true,
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "347": {
+  "qid": "347",
+  "question": "What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",
+  "gold": "$155 million",
+  "reps": [
+   "$155 million",
+   "44.4 million",
+   "$20 million",
+   "28.5 million USD",
+   "$106,500,000"
+  ],
+  "members": [
+   [
+    "155 million",
+    "155 million usd",
+    "155000000"
+   ],
+   [
+    "44.4 million"
+   ],
+   [
+    "20 million"
+   ],
+   [
+    "28.5 million usd"
+   ],
+   [
+    "106500000"
+   ]
+  ],
+  "correct": {
+   "4": false,
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4265": {
+  "qid": "4265",
+  "question": "What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",
+  "gold": "\"Miss Annabel Lee\"",
+  "reps": [
+   "Annabel Lee",
+   "The Lady Is a Tramp",
+   "Lady Annabel",
+   "Annabel"
+  ],
+  "members": [
+   [
+    "annabel lee"
+   ],
+   [
+    "lady is tramp"
+   ],
+   [
+    "lady annabel"
+   ],
+   [
+    "annabel"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1256": {
+  "qid": "1256",
+  "question": "In which year was the municipality of San Eduardo, Boyac\u00e1, Colombia, founded?",
+  "gold": "1914",
+  "reps": [
+   "1916",
+   "1970",
+   "1914",
+   "1904"
+  ],
+  "members": [
+   [
+    "1916"
+   ],
+   [
+    "1970"
+   ],
+   [
+    "1914"
+   ],
+   [
+    "1904"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1401": {
+  "qid": "1401",
+  "question": "In what year did Ruth Sager receive the Gilbert Morgan Smith Medal?",
+  "gold": "1988",
+  "reps": [
+   "1994",
+   "1988",
+   "1987"
+  ],
+  "members": [
+   [
+    "1994"
+   ],
+   [
+    "1988"
+   ],
+   [
+    "1987"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2032": {
+  "qid": "2032",
+  "question": "Who was awarded the IEEE/RSE James Clerk Maxwell Medal in 2021?",
+  "gold": "Evelyn Lynn Hu",
+  "reps": [
+   "John C. Doyle",
+   "John M. Cioffi",
+   "Andrew Viterbi",
+   "Andrea Goldsmith",
+   "David Donoho",
+   "David N. Payne",
+   "Ingo Wolff",
+   "Jacob Ziv"
+  ],
+  "members": [
+   [
+    "john c. doyle"
+   ],
+   [
+    "john m. cioffi"
+   ],
+   [
+    "andrew viterbi"
+   ],
+   [
+    "andrea goldsmith"
+   ],
+   [
+    "david donoho"
+   ],
+   [
+    "david n. payne"
+   ],
+   [
+    "ingo wolff"
+   ],
+   [
+    "jacob ziv"
+   ]
+  ],
+  "correct": {
+   "7": false,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3232": {
+  "qid": "3232",
+  "question": "What was the original air date of \"The Rules of Luton\" in Series 2 of *Space: 1999*?",
+  "gold": "October 23, 1976",
+  "reps": [
+   "4 December 1976",
+   "November 13, 1976",
+   "23 October 1976",
+   "1976-10-23",
+   "4 November 1976"
+  ],
+  "members": [
+   [
+    "4 december 1976"
+   ],
+   [
+    "november 13 1976"
+   ],
+   [
+    "23 october 1976"
+   ],
+   [
+    "1976-10-23"
+   ],
+   [
+    "4 november 1976"
+   ]
+  ],
+  "correct": {
+   "4": false,
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1303": {
+  "qid": "1303",
+  "question": "In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",
+  "gold": "1508 Cadiz Street, Dallas, TX, 75201",
+  "reps": [
+   "1723 North Street, Nacogdoches, Texas",
+   "2801 W. Euclid Blvd., San Diego, CA 92105",
+   "1300 N. St. Paul Street, Dallas, Texas",
+   "4010 Rawlins Street, Dallas, Texas",
+   "2830 West Davis Street, Dallas, Texas",
+   "401 North Rosemont Avenue, Dallas, Texas",
+   "1700 E. Grand Ave., Dallas, TX",
+   "2801 W. Euclid Blvd., San Diego, CA"
+  ],
+  "members": [
+   [
+    "1723 north street nacogdoches texas"
+   ],
+   [
+    "2801 w. euclid blvd. san diego ca 92105"
+   ],
+   [
+    "1300 n. st. paul street dallas texas",
+    "1300 north haskell avenue dallas texas"
+   ],
+   [
+    "4010 rawlins street dallas texas"
+   ],
+   [
+    "2830 west davis street dallas texas"
+   ],
+   [
+    "401 north rosemont avenue dallas texas"
+   ],
+   [
+    "1700 e. grand ave. dallas tx"
+   ],
+   [
+    "2801 w. euclid blvd. san diego ca"
+   ]
+  ],
+  "correct": {
+   "6": false,
+   "0": false,
+   "1": false,
+   "7": false,
+   "2": false
+  },
+  "extracted": {
+   "2801 W. Euclid Blvd., San Diego, CA 92105": "2801 W. Euclid Blvd., San Diego, CA 92105",
+   "1300 N. St. Paul Street, Dallas, Texas": "1300 N. St. Paul Street, Dallas, Texas",
+   "2801 W. Euclid Blvd., San Diego, CA": "2801 W. Euclid Blvd., San Diego, CA"
+  },
+  "judge_merges": []
+ },
+ "3149": {
+  "qid": "3149",
+  "question": "The K-class blimp (1938), the K-14, had a useful lift of what in kilograms?",
+  "gold": "3,524",
+  "reps": [
+   "2,900",
+   "3,629 kg",
+   "4,350 kg",
+   "7,260 kg",
+   "4,352 kg",
+   "2,600 kg"
+  ],
+  "members": [
+   [
+    "2900",
+    "2900 kg"
+   ],
+   [
+    "3629 kg"
+   ],
+   [
+    "4350 kg"
+   ],
+   [
+    "7260 kg"
+   ],
+   [
+    "4352 kg"
+   ],
+   [
+    "2600 kg"
+   ]
+  ],
+  "correct": {
+   "5": false,
+   "0": false,
+   "1": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2874": {
+  "qid": "2874",
+  "question": "In which year was Ruth Wilson Gilmore honored with a mural painted in New Haven, Connecticut?",
+  "gold": "2023",
+  "reps": [
+   "2021",
+   "2023",
+   "2020"
+  ],
+  "members": [
+   [
+    "2021"
+   ],
+   [
+    "2023"
+   ],
+   [
+    "2020"
+   ]
+  ],
+  "correct": {
+   "1": true,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2034": {
+  "qid": "2034",
+  "question": "What was the official name of Terraria patch 1.4.1?",
+  "gold": "Rounding Out the Journey",
+  "reps": [
+   "Journey's Actual End",
+   "Journey's End"
+  ],
+  "members": [
+   [
+    "journey s actual end"
+   ],
+   [
+    "journey s end"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "931": {
+  "qid": "931",
+  "question": "What academy did Isa Genzken transfer to and finish studying fine arts and art history?",
+  "gold": "Kunstakademie D\u00fcsseldorf (Arts Academy D\u00fcsseldorf)",
+  "reps": [
+   "Kunstakademie D\u00fcsseldorf",
+   "University of Fine Arts, Berlin (Hochschule der K\u00fcnste Berlin)"
+  ],
+  "members": [
+   [
+    "dusseldorf academy of fine arts",
+    "kunstakademie dusseldorf"
+   ],
+   [
+    "university of fine arts berlin hochschule der kunste berlin"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": true
+  },
+  "extracted": {
+   "University of Fine Arts, Berlin (Hochschule der K\u00fcnste Berlin)": "University of Fine Arts, Berlin (Hochschule der K\u00fcnste Berlin)"
+  },
+  "judge_merges": [
+   [
+    "Kunstakademie D\u00fcsseldorf",
+    "D\u00fcsseldorf Academy of Fine Arts"
+   ]
+  ]
+ }
+}

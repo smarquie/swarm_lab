@@ -1,0 +1,142 @@
+{
+ "3398": {
+  "qid": "3398",
+  "reps": [
+   "Ferozepur Nallah",
+   "Chenab River",
+   "Ravi River (Ravi)",
+   "Tirthan River? No, the answer I can't verify; the Chinamarg-Nurpur area is not",
+   "Hangrang Nala",
+   "Chandra River? No, that's not correct here; the stream is the Chandra (Chandrabhaga)",
+   "Bhutan? No \u2014 the stream is the Chenab? I am not certain of this geographic detail",
+   "Chenab? No \u2014 the stream flowing between Chinamarg and Nurpur is not well documented; I c",
+   "Chenab River? No \u2014 the stream between Chinamarg and Nurpur region is not a well-documented fact"
+  ],
+  "members": [
+   [
+    "ferozepur nallah"
+   ],
+   [
+    "chenab river",
+    "chenab river no stream between chinamarg and nurpur pass in kashmir"
+   ],
+   [
+    "ravi river",
+    "ravi river ravi"
+   ],
+   [
+    "tirthan river no answer i can t verify chinamarg-nurpur area is not",
+    "tirthan river... wait i m not confident. chinamarg and nurpur are not well-docum"
+   ],
+   [
+    "hangrang nala"
+   ],
+   [
+    "chandra river",
+    "chandra river chandra bhaga chenab headwaters",
+    "chandra river no correction stream flowing between chinamarg and nurpur pass is",
+    "chandra river no stream between chinamarg and nurpur pass in kashmir",
+    "chandra river no stream between chinamarg and nurpur pass is unclear to me",
+    "chandra river no that s not correct here stream is chandra chandrabhaga"
+   ],
+   [
+    "bhutan no stream is chenab i am not certain of this geographic detail"
+   ],
+   [
+    "chenab no stream flowing between chinamarg and nurpur is not well documented i c"
+   ],
+   [
+    "chenab river no stream between chinamarg and nurpur region is not well-documented fact"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "3": false
+  }
+ },
+ "615": {
+  "qid": "615",
+  "reps": [
+   "Bonnie Berger",
+   "Burkhard Rost",
+   "Ruth Nussinov",
+   "Gunnar R\u00e4tsch",
+   "Dennis Vitkup"
+  ],
+  "members": [
+   [
+    "bonnie berger"
+   ],
+   [
+    "burkhard rost"
+   ],
+   [
+    "ruth nussinov"
+   ],
+   [
+    "gunnar ratsch"
+   ],
+   [
+    "dennis vitkup"
+   ]
+  ],
+  "correct": {
+   "0": true
+  }
+ },
+ "2781": {
+  "qid": "2781",
+  "reps": [
+   "Don Mat\u00edas Jaramillo",
+   "Don Mat\u00edas G\u00f3mez (Mat\u00edas G\u00f3mez, a local landowner/benefactor)",
+   "Don Mat\u00edas Tob\u00f3n",
+   "Don Mat\u00edas P\u00e9rez Ortiz? Not certain; the commonly cited origin is Mat\u00edas Rest",
+   "Juan Donato Mat\u00edas Ochoa (Donmat\u00edas is named after Juan Donato Mat\u00edas, a",
+   "Don Mat\u00edas (Mat\u00edas V\u00e1squez / a local figure named Mat\u00edas; the name is commonly attributed to"
+  ],
+  "members": [
+   [
+    "don matias jaramillo",
+    "don matias jimenez matias jimenez local landowner founder",
+    "don matias mejia matias mejia local landowner founder figure",
+    "juan donmatias juan de matias spanish-born... actually municipality is"
+   ],
+   [
+    "don matias gomez bernal matias gomez",
+    "don matias gomez carvajal matias gomez",
+    "don matias gomez cortes local landowner founder",
+    "don matias gomez donmatias is named after matias gomez i m not certain",
+    "don matias gomez donmatias is named after matias gomez local spanish landow",
+    "don matias gomez local landowner figure donmatias is named after matias gomez",
+    "don matias gomez local landowner founder sometimes given as matias gomez",
+    "don matias gomez local landowner settler",
+    "don matias gomez local landowner settler matias gomez",
+    "don matias gomez martinez colombian landowner and early settler matias gomez",
+    "don matias gomez matias gomez local landowner benefactor",
+    "don matias gomez matias gomez local landowner founder figure",
+    "don matias gomez matias gomez quiros local landowner",
+    "don matias gomez spanish-born local landowner benefactor matias gomez",
+    "don matias matias gomez jaramillo local landowner founder",
+    "don matias matias gomez matias de mejia uncertain generally attribut",
+    "don matias matias gomez named after matias gomez uncertain see note below"
+   ],
+   [
+    "don matias tobon"
+   ],
+   [
+    "don matias perez ortiz not certain commonly cited origin is matias rest"
+   ],
+   [
+    "juan donato matias ochoa donmatias is named after juan donato matias",
+    "juan donato matias sanchez de vallejo spanish-born colonial-era land"
+   ],
+   [
+    "don matias matias vasquez local figure named matias name is commonly attributed to"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  }
+ }
+}

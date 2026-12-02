@@ -1,0 +1,2718 @@
+{
+ "1974": {
+  "qid": "1974",
+  "question": "In what year was American chemist Eger Vaughan Murphree awarded the Perkin Medal?",
+  "gold": "1950",
+  "reps": [
+   "1950",
+   "1952",
+   "1944",
+   "1945",
+   "1943"
+  ],
+  "members": [
+   [
+    "1950"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1944"
+   ],
+   [
+    "1945"
+   ],
+   [
+    "1943"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3668": {
+  "qid": "3668",
+  "question": "What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?",
+  "gold": "TREE",
+  "reps": [
+   "PLAY",
+   "XMAS",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "play"
+   ],
+   [
+    "xmas"
+   ],
+   [
+    "no answer"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {
+   "I would need to search or verify this fact before answering": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "4132": {
+  "qid": "4132",
+  "question": "What position did the album \"Expectations\" by Bebe Rexha place in the 2018 US Billboard 200 year-end chart?",
+  "gold": "147th",
+  "reps": [
+   "13",
+   "36",
+   "23",
+   "(no answer)",
+   "46",
+   "33",
+   "38",
+   "77",
+   "78",
+   "39",
+   "27",
+   "50",
+   "48",
+   "41",
+   "52",
+   "53"
+  ],
+  "members": [
+   [
+    "13"
+   ],
+   [
+    "36"
+   ],
+   [
+    "23"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "46"
+   ],
+   [
+    "33"
+   ],
+   [
+    "38"
+   ],
+   [
+    "77"
+   ],
+   [
+    "78"
+   ],
+   [
+    "39"
+   ],
+   [
+    "27"
+   ],
+   [
+    "50"
+   ],
+   [
+    "48"
+   ],
+   [
+    "41"
+   ],
+   [
+    "52"
+   ],
+   [
+    "53"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false
+  },
+  "extracted": {
+   "I would need to search or verify this information before providing the exact position on the 2018 US Billboard 200 year-end chart": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "1330": {
+  "qid": "1330",
+  "question": "In what month and year was Spencer Perceval elected as Chancellor of the Exchequer?",
+  "gold": "March 1807",
+  "reps": [
+   "May 1807",
+   "June 1807",
+   "October 1807",
+   "May 1812",
+   "May 1808",
+   "May 1809"
+  ],
+  "members": [
+   [
+    "may 1807"
+   ],
+   [
+    "june 1807"
+   ],
+   [
+    "october 1807"
+   ],
+   [
+    "may 1812"
+   ],
+   [
+    "may 1808"
+   ],
+   [
+    "may 1809"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2449": {
+  "qid": "2449",
+  "question": "Who created the bronze version of \"Damned Soul\" by Gian Lorenzo Bernini, currently in the Liechtenstein Collection?",
+  "gold": "Massimiliano Soldani-Benzi",
+  "reps": [
+   "Gian Lorenzo Bernini",
+   "(no answer)",
+   "Creator not confirmed without verification",
+   "Foggini foundry"
+  ],
+  "members": [
+   [
+    "gian lorenzo bernini"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "creator not confirmed without verification"
+   ],
+   [
+    "foggini foundry"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {
+   "I would need to search or verify this fact before providing a confident answer": "(no answer)",
+   "I would need to search or verify this information before providing a confident answer": "(no answer)",
+   "I don't have reliable knowledge about the specific founder who cast this particular bronze version": "(no answer)",
+   "I would need to search or verify this fact before answering confidently": "(no answer)",
+   "I would need to search or verify the specific details about the bronze casting in the Liechtenstein Collection": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "4041": {
+  "qid": "4041",
+  "question": "During whose papacy did Gian Lorenzo Bernini create the \"Ecstasy of Saint Teresa\"?",
+  "gold": "Innocent X",
+  "reps": [
+   "Pope Innocent X"
+  ],
+  "members": [
+   [
+    "innocent x",
+    "innocent x pope innocent x",
+    "pope innocent x"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {
+   "Innocent X (Pope Innocent X)": "Innocent X (Pope Innocent X)"
+  },
+  "judge_merges": [
+   [
+    "Pope Innocent X",
+    "Innocent X"
+   ],
+   [
+    "Pope Innocent X",
+    "Innocent X (Pope Innocent X)"
+   ]
+  ]
+ },
+ "3097": {
+  "qid": "3097",
+  "question": "What is the first name of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1998?",
+  "gold": "Akkihebbal",
+  "reps": [
+   "Richard",
+   "(no answer)",
+   "J\u00fcrgen",
+   "Ahmed",
+   "Ronald",
+   "John",
+   "Peter",
+   "Ian",
+   "Michael",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "richard"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "jurgen"
+   ],
+   [
+    "ahmed"
+   ],
+   [
+    "ronald"
+   ],
+   [
+    "john"
+   ],
+   [
+    "peter"
+   ],
+   [
+    "ian"
+   ],
+   [
+    "michael"
+   ],
+   [
+    "(no answer)"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false
+  },
+  "extracted": {
+   "I would need to search or verify the recipient list before answering": "(no answer)",
+   "I am not certain of the recipient's name without verification": "(no answer)",
+   "I would need to search or verify this information before providing the first name": "(no answer)",
+   "I need to search or verify this information before providing a confident answer": "(no answer)",
+   "I would need to search or verify this fact before providing a confident answer": "(no answer)",
+   "I don't know": "(no answer)",
+   "I would need to search or verify the facts before answering this question confidently": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "1048": {
+  "qid": "1048",
+  "question": "What was the memory bandwidth of the Nvidia GeForce2 MX200 (2001) in gigabytes per second?",
+  "gold": "1.328",
+  "reps": [
+   "1.3",
+   "2.7 GB/s",
+   "(no answer)",
+   "1.33",
+   "1.3 GB/s (or 1.33 GB/s)",
+   "1.3 GB/s (1.328 GB/s)",
+   "2.3"
+  ],
+  "members": [
+   [
+    "1.3",
+    "1.3 gb s"
+   ],
+   [
+    "2.7",
+    "2.7 gb s"
+   ],
+   [
+    "(no answer)"
+   ],
+   [
+    "1.33"
+   ],
+   [
+    "1.3 gb s or 1.33 gb s"
+   ],
+   [
+    "1.3 gb s 1.328 gb s"
+   ],
+   [
+    "2.3"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "extracted": {
+   "1.3 GB/s (or 1.33 GB/s)": "1.3 GB/s (or 1.33 GB/s)",
+   "1.3 GB/s (1.328 GB/s)": "1.3 GB/s (1.328 GB/s)"
+  },
+  "judge_merges": []
+ },
+ "3594": {
+  "qid": "3594",
+  "question": "What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.",
+  "gold": "FNB Stadium(Soccer City), Cape Town Stadium, Nelson Mandela Bay Stadium",
+  "reps": [
+   "Soccer City (FNB Stadium), Ellis Park Stadium, and Cape Town Stadium",
+   "FNB Stadium (Soccer City), Cape Town Stadium, Moses Mabhida Stadium",
+   "Soccer City (FNB Stadium), Cape Town Stadium, and Moses Mabhida Stadium",
+   "Soccer City Stadium (FNB Stadium), Cape Town Stadium, and Nelson Mandela Bay Stadium",
+   "(no answer)",
+   "Soccer City (FNB Stadium), Cape Town Stadium (Green Point Stadium), Nelson Mandela Bay Stadium",
+   "Soccer City Stadium, Ellis Park Stadium, and Cape Town Stadium"
+  ],
+  "members": [
+   [
+    "soccer city fnb stadium ellis park stadium and cape town stadium"
+   ],
+   [
+    "fnb stadium soccer city cape town stadium and moses mabhida stadium",
+    "fnb stadium soccer city cape town stadium moses mabhida stadium",
+    "soccer city fnb stadium moses mabhida stadium cape town stadium"
+   ],
+   [
+    "soccer city fnb stadium cape town stadium and moses mabhida stadium"
+   ],
+   [
+    "soccer city fnb stadium cape town stadium and nelson mandela bay stadium",
+    "soccer city fnb stadium cape town stadium nelson mandela bay stadium",
+    "soccer city johannesburg cape town stadium and nelson mandela bay stadium port elizabeth",
+    "soccer city stadium fnb stadium cape town stadium and nelson mandela bay stadium"
+   ],
+   [
+    "(no answer)"
+   ],
+   [
+    "soccer city fnb stadium cape town stadium green point stadium nelson mandela bay stadium"
+   ],
+   [
+    "soccer city stadium ellis park stadium and cape town stadium"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "4": false,
+   "5": true,
+   "6": false
+  },
+  "extracted": {
+   "Soccer City (FNB Stadium), Ellis Park Stadium, and Cape Town Stadium": "Soccer City (FNB Stadium), Ellis Park Stadium, and Cape Town Stadium",
+   "FNB Stadium (Soccer City), Cape Town Stadium, Moses Mabhida Stadium": "FNB Stadium (Soccer City), Cape Town Stadium, Moses Mabhida Stadium",
+   "FNB Stadium (Soccer City), Cape Town Stadium, and Moses Mabhida Stadium": "FNB Stadium (Soccer City), Cape Town Stadium, and Moses Mabhida Stadium",
+   "Soccer City (FNB Stadium), Cape Town Stadium, and Moses Mabhida Stadium": "Soccer City (FNB Stadium), Cape Town Stadium, and Moses Mabhida Stadium",
+   "Soccer City Stadium (FNB Stadium), Cape Town Stadium, and Nelson Mandela Bay Stadium": "Soccer City Stadium (FNB Stadium), Cape Town Stadium, and Nelson Mandela Bay Stadium",
+   "Soccer City (FNB Stadium), Moses Mabhida Stadium, Cape Town Stadium": "Soccer City (FNB Stadium), Moses Mabhida Stadium, Cape Town Stadium",
+   "Soccer City (FNB Stadium), Cape Town Stadium, and Nelson Mandela Bay Stadium": "Soccer City (FNB Stadium), Cape Town Stadium, and Nelson Mandela Bay Stadium",
+   "Soccer City (FNB Stadium), Cape Town Stadium, Nelson Mandela Bay Stadium": "Soccer City (FNB Stadium), Cape Town Stadium, Nelson Mandela Bay Stadium",
+   "Soccer City (FNB Stadium), Cape Town Stadium (Green Point Stadium), Nelson Mandela Bay Stadium": "Soccer City (FNB Stadium), Cape Town Stadium (Green Point Stadium), Nelson Mandela Bay Stadium",
+   "Soccer City Stadium, Ellis Park Stadium, and Cape Town Stadium": "Soccer City Stadium, Ellis Park Stadium, and Cape Town Stadium",
+   "Soccer City (Johannesburg), Cape Town Stadium, and Nelson Mandela Bay Stadium (Port Elizabeth)": "Soccer City (Johannesburg), Cape Town Stadium, and Nelson Mandela Bay Stadium (Port Elizabeth)"
+  },
+  "judge_merges": [
+   [
+    "FNB Stadium (Soccer City), Cape Town Stadium, Moses Mabhida Stadium",
+    "FNB Stadium (Soccer City), Cape Town Stadium, and Moses Mabhida Stadium"
+   ],
+   [
+    "FNB Stadium (Soccer City), Cape Town Stadium, Moses Mabhida Stadium",
+    "Soccer City (FNB Stadium), Moses Mabhida Stadium, Cape Town Stadium"
+   ],
+   [
+    "Soccer City Stadium (FNB Stadium), Cape Town Stadium, and Nelson Mandela Bay Stadium",
+    "Soccer City (FNB Stadium), Cape Town Stadium, and Nelson Mandela Bay Stadium"
+   ],
+   [
+    "Soccer City Stadium (FNB Stadium), Cape Town Stadium, and Nelson Mandela Bay Stadium",
+    "Soccer City (FNB Stadium), Cape Town Stadium, Nelson Mandela Bay Stadium"
+   ],
+   [
+    "Soccer City Stadium (FNB Stadium), Cape Town Stadium, and Nelson Mandela Bay Stadium",
+    "Soccer City (Johannesburg), Cape Town Stadium, and Nelson Mandela Bay Stadium (Port Elizabeth)"
+   ]
+  ]
+ },
+ "558": {
+  "qid": "558",
+  "question": "At which art institute did Cornelia Parker have her first solo museum exhibition?",
+  "gold": " Institute of Contemporary Art Boston",
+  "reps": [
+   "Arnolfini, Bristol",
+   "Ikon Gallery, Birmingham",
+   "Institute of Contemporary Arts (ICA)",
+   "Institute of Contemporary Arts (London)"
+  ],
+  "members": [
+   [
+    "arnolfini bristol"
+   ],
+   [
+    "ikon gallery birmingham"
+   ],
+   [
+    "institute of contemporary arts ica",
+    "institute of contemporary arts ica london"
+   ],
+   [
+    "institute of contemporary arts london"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {
+   "Arnolfini (Bristol)": "Arnolfini (Bristol)",
+   "Arnolfini, Bristol (1987)": "Arnolfini, Bristol",
+   "Institute of Contemporary Arts (ICA)": "Institute of Contemporary Arts (ICA)",
+   "Institute of Contemporary Arts (London)": "Institute of Contemporary Arts (London)",
+   "Institute of Contemporary Arts (ICA), London": "Institute of Contemporary Arts (ICA), London",
+   "Ikon Gallery (Birmingham)": "Ikon Gallery (Birmingham)"
+  },
+  "judge_merges": [
+   [
+    "Institute of Contemporary Arts (ICA)",
+    "Institute of Contemporary Arts (ICA), London"
+   ]
+  ]
+ },
+ "135": {
+  "qid": "135",
+  "question": "What was the first and last name of the third director of the Metropolitan Museum of Art?",
+  "gold": "Edward Robinson",
+  "reps": [
+   "Francis Taylor",
+   "(no answer)",
+   "Francis Henry Taylor",
+   "(no answer)",
+   "Caspar Purdon Clarke",
+   "George Fiske Comfort",
+   "Edward Robinson",
+   "James Rorimer"
+  ],
+  "members": [
+   [
+    "francis taylor"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "francis henry taylor"
+   ],
+   [
+    "(no answer)"
+   ],
+   [
+    "caspar purdon clarke"
+   ],
+   [
+    "george fiske comfort"
+   ],
+   [
+    "edward robinson"
+   ],
+   [
+    "james rorimer"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": true,
+   "7": false
+  },
+  "extracted": {
+   "I would need to search or verify the facts before answering confidently": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "3756": {
+  "qid": "3756",
+  "question": "Who killed Major Disaster?",
+  "gold": " Superboy-Prime",
+  "reps": [
+   "The Joker",
+   "Nathanos Blightcaller",
+   "(no answer)",
+   "Superman",
+   "No one",
+   "Black Canary",
+   "An accident",
+   "Guy Gardner",
+   "Psycho-Pirate",
+   "Manchester Black",
+   "Chronos",
+   "Hunter Zolomon",
+   "Unknown",
+   "Arthur",
+   "Hal Jordan (Green Lantern)",
+   "Green Arrow",
+   "Riddler (Edward Nygma)",
+   "Godspeed"
+  ],
+  "members": [
+   [
+    "joker"
+   ],
+   [
+    "nathanos blightcaller"
+   ],
+   [
+    "(no answer)"
+   ],
+   [
+    "superman"
+   ],
+   [
+    "no one"
+   ],
+   [
+    "black canary"
+   ],
+   [
+    "accident"
+   ],
+   [
+    "guy gardner"
+   ],
+   [
+    "psycho-pirate"
+   ],
+   [
+    "manchester black"
+   ],
+   [
+    "chronos"
+   ],
+   [
+    "hunter zolomon"
+   ],
+   [
+    "unknown"
+   ],
+   [
+    "arthur"
+   ],
+   [
+    "hal jordan green lantern"
+   ],
+   [
+    "green arrow"
+   ],
+   [
+    "riddler edward nygma"
+   ],
+   [
+    "godspeed"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false
+  },
+  "extracted": {
+   "Hal Jordan (Green Lantern)": "Hal Jordan (Green Lantern)",
+   "Riddler (Edward Nygma)": "Riddler (Edward Nygma)"
+  },
+  "judge_merges": []
+ },
+ "3345": {
+  "qid": "3345",
+  "question": "What is the other name for Oont Kadal in Kashmir?",
+  "gold": "Camel Bridge",
+  "reps": [
+   "Camel Bridge",
+   "Baramulla Bridge",
+   "Zero Bridge",
+   "Zaina Kadal",
+   "Wular Kadal"
+  ],
+  "members": [
+   [
+    "camel bridge"
+   ],
+   [
+    "baramulla bridge"
+   ],
+   [
+    "zero bridge"
+   ],
+   [
+    "zaina kadal"
+   ],
+   [
+    "wular kadal"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3724": {
+  "qid": "3724",
+  "question": "What year did John Mylopoulos (1943), professor at the University of Toronto, receive his AAAI Fellow award?",
+  "gold": "1993",
+  "reps": [
+   "1991",
+   "2004",
+   "1993",
+   "2014",
+   "2010",
+   "1992",
+   "2008",
+   "2011",
+   "2000",
+   "2006",
+   "2005",
+   "2016",
+   "2007"
+  ],
+  "members": [
+   [
+    "1991"
+   ],
+   [
+    "2004"
+   ],
+   [
+    "1993"
+   ],
+   [
+    "2014"
+   ],
+   [
+    "2010"
+   ],
+   [
+    "1992"
+   ],
+   [
+    "2008"
+   ],
+   [
+    "2011"
+   ],
+   [
+    "2000"
+   ],
+   [
+    "2006"
+   ],
+   [
+    "2005"
+   ],
+   [
+    "2016"
+   ],
+   [
+    "2007"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3714": {
+  "qid": "3714",
+  "question": "In how many first-class matches did Douglas Bennett, the South African cricketer, play from 1912 to 1924?",
+  "gold": "7",
+  "reps": [
+   "42",
+   "52",
+   "4",
+   "(no answer)",
+   "22",
+   "13",
+   "18",
+   "33",
+   "54",
+   "12",
+   "46",
+   "14",
+   "29",
+   "I need to verify this statistic",
+   "15",
+   "17"
+  ],
+  "members": [
+   [
+    "42"
+   ],
+   [
+    "52"
+   ],
+   [
+    "4"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "22"
+   ],
+   [
+    "13"
+   ],
+   [
+    "18"
+   ],
+   [
+    "33"
+   ],
+   [
+    "54"
+   ],
+   [
+    "12"
+   ],
+   [
+    "46"
+   ],
+   [
+    "14"
+   ],
+   [
+    "29"
+   ],
+   [
+    "i need to verify this statistic"
+   ],
+   [
+    "15"
+   ],
+   [
+    "17"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false
+  },
+  "extracted": {
+   "I would need to search or verify the specific number of first-class matches Douglas Bennett played during that period before providing an accurate answer": "(no answer)",
+   "I would need to search or verify this information before providing the exact number": "(no answer)",
+   "I would need to search or verify this information before providing the exact number of first-class matches": "(no answer)",
+   "I do not have the specific figure for the number of first-class matches Douglas Bennett played between 1912 and 1924 reliably available in my knowledge, and I would need to search or verify this statistic before providing an exact number": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "3699": {
+  "qid": "3699",
+  "question": "What day, month, and year did Sara Watkins marry Todd Cooper?",
+  "gold": "August 16, 2008",
+  "reps": [
+   "December 5, 2015",
+   "June 27, 2009",
+   "Unknown",
+   "December 12, 2015",
+   "(no answer)",
+   "July 11, 2015",
+   "December 3, 2012",
+   "September 20, 2008",
+   "August 22, 2015",
+   "October 3, 2015",
+   "June 14, 2015",
+   "October 10, 2015",
+   "June 27, 2015",
+   "July 20, 2013",
+   "September 17, 2015",
+   "June 20, 2015",
+   "December 9, 2015"
+  ],
+  "members": [
+   [
+    "december 5 2015"
+   ],
+   [
+    "june 27 2009"
+   ],
+   [
+    "unknown"
+   ],
+   [
+    "december 12 2015"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "july 11 2015"
+   ],
+   [
+    "december 3 2012"
+   ],
+   [
+    "september 20 2008"
+   ],
+   [
+    "august 22 2015"
+   ],
+   [
+    "october 3 2015"
+   ],
+   [
+    "june 14 2015"
+   ],
+   [
+    "october 10 2015"
+   ],
+   [
+    "june 27 2015"
+   ],
+   [
+    "july 20 2013"
+   ],
+   [
+    "september 17 2015"
+   ],
+   [
+    "june 20 2015"
+   ],
+   [
+    "december 9 2015"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false
+  },
+  "extracted": {
+   "I don't have confident knowledge about the exact date Sara Watkins married Todd Cooper": "(no answer)",
+   "I do not have reliable information about the specific date Sara Watkins married Todd Cooper": "(no answer)",
+   "I would need to search or verify the specific wedding date of Sara Watkins and Todd Cooper before providing a confident answer": "(no answer)",
+   "I do not have reliable knowledge of the exact date Sara Watkins married Todd Cooper and would need to search or verify this fact before providing a confident answer": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "2631": {
+  "qid": "2631",
+  "question": "Which school in Kingston did Harry Belafonte attend?",
+  "gold": " Wolmer's Boys School",
+  "reps": [
+   "Wolmer's Boys' School",
+   "Wolmer's School"
+  ],
+  "members": [
+   [
+    "wolmer s boys school",
+    "wolmer s school wolmer s boys school",
+    "wolmer s schools wolmer s boys school"
+   ],
+   [
+    "wolmer s school"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": true
+  },
+  "extracted": {
+   "Wolmer's School (Wolmer's Boys' School)": "Wolmer's School (Wolmer's Boys' School)",
+   "Wolmer's Schools (Wolmer's Boys' School)": "Wolmer's Schools (Wolmer's Boys' School)"
+  },
+  "judge_merges": [
+   [
+    "Wolmer's Boys' School",
+    "Wolmer's School (Wolmer's Boys' School)"
+   ],
+   [
+    "Wolmer's Boys' School",
+    "Wolmer's Schools (Wolmer's Boys' School)"
+   ]
+  ]
+ },
+ "2656": {
+  "qid": "2656",
+  "question": "In which month of 1993 was the Jianbing-93 spacecraft launched?",
+  "gold": "October",
+  "reps": [
+   "July",
+   "(no answer)",
+   "October",
+   "August",
+   "November"
+  ],
+  "members": [
+   [
+    "july"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "october"
+   ],
+   [
+    "august"
+   ],
+   [
+    "november"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true,
+   "3": false,
+   "4": false
+  },
+  "extracted": {
+   "I do not have confident knowledge about the specific launch month of a spacecraft designated \"Jianbing-93\" in 1993": "(no answer)",
+   "I would need to search or verify the launch details of the Jianbing-93 spacecraft to provide the specific month with confidence": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "3199": {
+  "qid": "3199",
+  "question": "To whom was A. Wallis Myers married?",
+  "gold": " Lilian Gentry",
+  "reps": [
+   "Lady Barbara Myers",
+   "(no answer)",
+   "Elizabeth Myers",
+   "Lady Mary",
+   "Gladys Moore",
+   "Shirley Bloomer",
+   "Tish Myers",
+   "(no answer)",
+   "Dorothea Lambert Chambers",
+   "Gwendolen Hamilton",
+   "Mary Flitton",
+   "Frances Elevina Brand",
+   "H\u00e9l\u00e8ne",
+   "Blanche",
+   "Dorothy Shakeshaft",
+   "Iris",
+   "Lady Ursula Mary",
+   "Lenora \"Nell\" Fawcus"
+  ],
+  "members": [
+   [
+    "lady barbara myers"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "elizabeth myers"
+   ],
+   [
+    "lady mary"
+   ],
+   [
+    "gladys moore"
+   ],
+   [
+    "shirley bloomer"
+   ],
+   [
+    "tish myers"
+   ],
+   [
+    "(no answer)"
+   ],
+   [
+    "dorothea lambert chambers"
+   ],
+   [
+    "gwendolen hamilton"
+   ],
+   [
+    "mary flitton"
+   ],
+   [
+    "frances elevina brand"
+   ],
+   [
+    "helene"
+   ],
+   [
+    "blanche"
+   ],
+   [
+    "dorothy shakeshaft"
+   ],
+   [
+    "iris"
+   ],
+   [
+    "lady ursula mary"
+   ],
+   [
+    "lenora nell fawcus"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false
+  },
+  "extracted": {
+   "I would need to search or verify this information before providing a confident answer": "(no answer)",
+   "I would need to search or verify the facts before answering": "(no answer)",
+   "I would need to search or verify this fact before answering confidently": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "2577": {
+  "qid": "2577",
+  "question": "Who was the spouse of the Indian gangster and politician Santokben Jadeja?",
+  "gold": "Sarman Munja Jadeja",
+  "reps": [
+   "Vimal Jadeja",
+   "Vashudev Jadeja",
+   "Karsan Jadeja",
+   "(no answer)",
+   "Bhikhabhai Jadeja (also known as Bhikhu Jadeja)",
+   "Mohan Jadeja",
+   "Vishram Jadeja",
+   "Sharad Jadeja",
+   "Ajoy Jadeja",
+   "Atique Ahmed",
+   "Vithhalbhai Jadeja",
+   "Ajesh Jadeja",
+   "Atiq Ahmed",
+   "Vasool Daku",
+   "Rauf Jadeja",
+   "Vasan Jadeja",
+   "Vashudev Jadeja (Vasu Dada)"
+  ],
+  "members": [
+   [
+    "vimal jadeja"
+   ],
+   [
+    "vashudev jadeja"
+   ],
+   [
+    "karsan jadeja"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "bhikhabhai jadeja also known as bhikhu jadeja"
+   ],
+   [
+    "mohan jadeja"
+   ],
+   [
+    "vishram jadeja"
+   ],
+   [
+    "sharad jadeja"
+   ],
+   [
+    "ajoy jadeja"
+   ],
+   [
+    "atique ahmed"
+   ],
+   [
+    "vithhalbhai jadeja"
+   ],
+   [
+    "ajesh jadeja"
+   ],
+   [
+    "atiq ahmed"
+   ],
+   [
+    "vasool daku"
+   ],
+   [
+    "rauf jadeja"
+   ],
+   [
+    "vasan jadeja"
+   ],
+   [
+    "vashudev jadeja vasu dada"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false
+  },
+  "extracted": {
+   "I do not have reliable enough information to name her spouse confidently": "(no answer)",
+   "Bhikhabhai Jadeja (also known as Bhikhu Jadeja)": "Bhikhabhai Jadeja (also known as Bhikhu Jadeja)",
+   "Vashudev Jadeja (Vasu Dada)": "Vashudev Jadeja (Vasu Dada)"
+  },
+  "judge_merges": []
+ },
+ "3630": {
+  "qid": "3630",
+  "question": "In Morrowind, whose body can you find the book \"The Lusty Argonian Maid\" in Vivec city?",
+  "gold": "Crassius Curio",
+  "reps": [
+   "Jog",
+   "(no answer)",
+   "Dram Bero",
+   "a dead Dark Brotherhood assassin (NPC corpse in the Foreign Quarter)",
+   "Crassius Curio",
+   "(no answer)",
+   "a corpse in the Foreign Quarter",
+   "A Dunmer corpse in the Vivec Sewers"
+  ],
+  "members": [
+   [
+    "jog"
+   ],
+   [
+    "(no answer)"
+   ],
+   [
+    "dram bero"
+   ],
+   [
+    "dark brotherhood assassin",
+    "dead dark brotherhood assassin npc corpse in foreign quarter"
+   ],
+   [
+    "crassius curio"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "corpse in foreign quarter"
+   ],
+   [
+    "dunmer corpse in vivec sewers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": true,
+   "5": false,
+   "6": false,
+   "7": false
+  },
+  "extracted": {
+   "a dead Dark Brotherhood assassin (NPC corpse in the Foreign Quarter)": "a dead Dark Brotherhood assassin (NPC corpse in the Foreign Quarter)",
+   "I am not certain of the specific NPC's name": "(no answer)",
+   "A Dunmer corpse in the Vivec Sewers": "A Dunmer corpse in the Vivec Sewers"
+  },
+  "judge_merges": [
+   [
+    "a dead Dark Brotherhood assassin (NPC corpse in the Foreign Quarter)",
+    "A Dark Brotherhood assassin"
+   ]
+  ]
+ },
+ "3601": {
+  "qid": "3601",
+  "question": "What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?",
+  "gold": "De Scientia et Humanitate Optime Meritis ",
+  "reps": [
+   "Medal of the Academy of Sciences of the Czech Republic",
+   "Medal De Scientia et Humanitate Optime Meritis",
+   "Honorary Medal of the Academy of Sciences of the Czech Republic (\u010cestn\u00e1 medaile AV \u010cR)",
+   "Medal of the Academy of Sciences of the Czech Republic for Merits in Science",
+   "(no answer)",
+   "Bolzano Medal (Bolzanova medaile)",
+   "Honorary Badge for Merits in Science and Humanity (\u010cestn\u00fd odznak Za z\u00e1sluhy o v\u011bdu a lidskost)",
+   "Honorary Plaque \"De scientia et humanitate optime meritis",
+   "Medal of Merit",
+   "The De Scientia et Humanitate Opibus Iustis medal"
+  ],
+  "members": [
+   [
+    "medal of academy of sciences of czech republic",
+    "medal of academy of sciences of czech republic medaile akademie ved ceske republiky",
+    "medal of academy of sciences of czech republic medaile av cr"
+   ],
+   [
+    "medal de scientia et humanitate optime meritis"
+   ],
+   [
+    "honorary medal of academy of sciences of czech republic",
+    "honorary medal of academy of sciences of czech republic cestna medaile av cr"
+   ],
+   [
+    "medal of academy of sciences of czech republic for merits in science"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "bolzano medal",
+    "bolzano medal bolzanova medaile"
+   ],
+   [
+    "honorary badge for merits in science and humanity cestny odznak za zasluhy o vedu lidskost"
+   ],
+   [
+    "cestna plaketa av cr de scientia et humanitate honorary plaque de scientia et humanitate of academy of s",
+    "honorary plaque de scientia et humanitate optime meritis"
+   ],
+   [
+    "medal of merit",
+    "medal of merit medaile za zasluhy"
+   ],
+   [
+    "de scientia et humanitate opibus iustis medal"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": true,
+   "8": false,
+   "9": false
+  },
+  "extracted": {
+   "Medal of the Academy of Sciences of the Czech Republic": "Medal of the Academy of Sciences of the Czech Republic",
+   "Medal De Scientia et Humanitate Optime Meritis": "Medal De Scientia et Humanitate Optime Meritis",
+   "Honorary Medal of the Academy of Sciences of the Czech Republic (\u010cestn\u00e1 medaile AV \u010cR)": "Honorary Medal of the Academy of Sciences of the Czech Republic (\u010cestn\u00e1 medaile AV \u010cR)",
+   "Medal of the Academy of Sciences of the Czech Republic (Medaile AV \u010cR)": "Medal of the Academy of Sciences of the Czech Republic (Medaile AV \u010cR)",
+   "Medal of the Academy of Sciences of the Czech Republic for Merits in Science": "Medal of the Academy of Sciences of the Czech Republic for Merits in Science",
+   "Honorary Medal of the Academy of Sciences of the Czech Republic": "Honorary Medal of the Academy of Sciences of the Czech Republic",
+   "I would need to search or verify the specific honor before answering confidently": "(no answer)",
+   "Bolzano Medal (Bolzanova medaile)": "Bolzano Medal (Bolzanova medaile)",
+   "Honorary Badge for Merits in Science and Humanity (\u010cestn\u00fd odznak Za z\u00e1sluhy o v\u011bdu a lidskost)": "Honorary Badge for Merits in Science and Humanity (\u010cestn\u00fd odznak Za z\u00e1sluhy o v\u011bdu a lidskost)",
+   "Honorary Plaque \"De scientia et humanitate optime meritis\" (Honorary Plaque for Outstanding Merit in Science and Humanities)": "Honorary Plaque \"De scientia et humanitate optime meritis",
+   "\u010cestn\u00e1 plaketa AV \u010cR De Scientia et Humanitate (Honorary Plaque \"De Scientia et Humanitate\" of the Academy of Sciences of the Czech Republic)": "\u010cestn\u00e1 plaketa AV \u010cR De Scientia et Humanitate (Honorary Plaque \"De Scientia et Humanitate\" of the Academy of S",
+   "Medal of the Academy of Sciences of the Czech Republic (Medaile Akademie v\u011bd \u010cesk\u00e9 republiky)": "Medal of the Academy of Sciences of the Czech Republic (Medaile Akademie v\u011bd \u010cesk\u00e9 republiky)",
+   "The De Scientia et Humanitate Opibus Iustis medal": "The De Scientia et Humanitate Opibus Iustis medal",
+   "Medal of Merit (Medaile za z\u00e1sluhy)": "Medal of Merit (Medaile za z\u00e1sluhy)"
+  },
+  "judge_merges": [
+   [
+    "Medal of the Academy of Sciences of the Czech Republic",
+    "Medal of the Academy of Sciences of the Czech Republic (Medaile AV \u010cR)"
+   ],
+   [
+    "Honorary Medal of the Academy of Sciences of the Czech Republic (\u010cestn\u00e1 medaile AV \u010cR)",
+    "Honorary Medal of the Academy of Sciences of the Czech Republic"
+   ],
+   [
+    "Honorary Plaque \"De scientia et humanitate optime meritis",
+    "\u010cestn\u00e1 plaketa AV \u010cR De Scientia et Humanitate (Honorary Plaque \"De Scientia et Humanitate\" of the Academy of S"
+   ],
+   [
+    "Medal of the Academy of Sciences of the Czech Republic",
+    "Medal of the Academy of Sciences of the Czech Republic (Medaile Akademie v\u011bd \u010cesk\u00e9 republiky)"
+   ],
+   [
+    "Bolzano Medal (Bolzanova medaile)",
+    "Bolzano Medal"
+   ],
+   [
+    "Medal of Merit",
+    "Medal of Merit (Medaile za z\u00e1sluhy)"
+   ]
+  ]
+ },
+ "713": {
+  "qid": "713",
+  "question": "What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?",
+  "gold": "Minister plenipotentiary",
+  "reps": [
+   "Minister Plenipotentiary",
+   "Minister Counselor",
+   "Minister of Foreign Affairs",
+   "(no answer)",
+   "Ambassador",
+   "Minister of Labour (and Social Welfare)",
+   "Minister of Education"
+  ],
+  "members": [
+   [
+    "minister minister plenipotentiary",
+    "minister plenipotentiary"
+   ],
+   [
+    "minister counselor",
+    "minister-counselor"
+   ],
+   [
+    "minister of foreign affairs"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "ambassador",
+    "ambassador permanent representative"
+   ],
+   [
+    "minister of labour",
+    "minister of labour and social welfare"
+   ],
+   [
+    "minister of education"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "extracted": {
+   "I would need to search or verify this information before providing a confident answer": "(no answer)",
+   "Ambassador (Permanent Representative)": "Ambassador (Permanent Representative)",
+   "Minister (Minister Plenipotentiary)": "Minister (Minister Plenipotentiary)",
+   "Minister of Labour (and Social Welfare)": "Minister of Labour (and Social Welfare)",
+   "I would need to search or verify this fact before answering confidently": "(no answer)"
+  },
+  "judge_merges": [
+   [
+    "Ambassador",
+    "Ambassador (Permanent Representative)"
+   ],
+   [
+    "Minister Plenipotentiary",
+    "Minister (Minister Plenipotentiary)"
+   ],
+   [
+    "Minister Counselor",
+    "Minister-Counselor"
+   ],
+   [
+    "Minister of Labour (and Social Welfare)",
+    "Minister of Labour"
+   ]
+  ]
+ },
+ "347": {
+  "qid": "347",
+  "question": "What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",
+  "gold": "$155 million",
+  "reps": [
+   "$41,523,500",
+   "$44,081,920",
+   "$39,925,000",
+   "(no answer)",
+   "$40,468,000",
+   "$67,650,000",
+   "$44.9 million",
+   "$35,077,250",
+   "$43,600,000",
+   "$45,026,500",
+   "$29,160,000",
+   "$40,000,000",
+   "$40,165,000",
+   "$44,882,500",
+   "$25,879,000",
+   "$44,912,500"
+  ],
+  "members": [
+   [
+    "41523500"
+   ],
+   [
+    "44081920"
+   ],
+   [
+    "39925000"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "40468000"
+   ],
+   [
+    "67650000"
+   ],
+   [
+    "44.9 million"
+   ],
+   [
+    "35077250"
+   ],
+   [
+    "43600000"
+   ],
+   [
+    "45026500"
+   ],
+   [
+    "29160000"
+   ],
+   [
+    "40000000"
+   ],
+   [
+    "40165000"
+   ],
+   [
+    "44882500"
+   ],
+   [
+    "25879000"
+   ],
+   [
+    "44912500"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false
+  },
+  "extracted": {
+   "I cannot reliably determine the exact price without verifying auction records from March 26, 2013": "(no answer)",
+   "I would need to search or verify the specific auction records for March 26, 2013 to provide the exact USD price": "(no answer)",
+   "I would need to search auction records to verify the exact price": "(no answer)",
+   "I don't have the specific hammer price for a Picasso sale on that exact date and would need to search auction records to verify the figure": "(no answer)",
+   "I don't have reliable knowledge about the specific Picasso sale on that date to provide the exact price": "(no answer)",
+   "I would need to search or verify the specific auction records from March 26, 2013 to confirm the exact price paid for the Picasso artwork sold on that date": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "4265": {
+  "qid": "4265",
+  "question": "What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",
+  "gold": "\"Miss Annabel Lee\"",
+  "reps": [
+   "Annabel",
+   "(no answer)",
+   "Annabel Lee",
+   "Annabella",
+   "Lady Annabella"
+  ],
+  "members": [
+   [
+    "annabel"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "annabel lee"
+   ],
+   [
+    "annabella"
+   ],
+   [
+    "lady annabella"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {
+   "I would need to search or verify this information before answering confidently": "(no answer)",
+   "I would need to search or verify this information before providing a confident answer": "(no answer)",
+   "I would need to search or verify the facts before answering this question confidently": "(no answer)",
+   "I am not certain of the specific song title": "(no answer)",
+   "I would need to search or verify this fact before providing a confident answer": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "1256": {
+  "qid": "1256",
+  "question": "In which year was the municipality of San Eduardo, Boyac\u00e1, Colombia, founded?",
+  "gold": "1914",
+  "reps": [
+   "1938",
+   "1982",
+   "1926",
+   "1815",
+   "1765",
+   "1950",
+   "1994",
+   "1795",
+   "1777",
+   "1956",
+   "1595",
+   "1959",
+   "1680",
+   "1832",
+   "1944",
+   "1825",
+   "1855",
+   "1960"
+  ],
+  "members": [
+   [
+    "1938"
+   ],
+   [
+    "1982"
+   ],
+   [
+    "1926"
+   ],
+   [
+    "1815"
+   ],
+   [
+    "1765"
+   ],
+   [
+    "1950"
+   ],
+   [
+    "1994"
+   ],
+   [
+    "1795"
+   ],
+   [
+    "1777"
+   ],
+   [
+    "1956"
+   ],
+   [
+    "1595"
+   ],
+   [
+    "1959"
+   ],
+   [
+    "1680"
+   ],
+   [
+    "1832"
+   ],
+   [
+    "1944"
+   ],
+   [
+    "1825"
+   ],
+   [
+    "1855"
+   ],
+   [
+    "1960"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1401": {
+  "qid": "1401",
+  "question": "In what year did Ruth Sager receive the Gilbert Morgan Smith Medal?",
+  "gold": "1988",
+  "reps": [
+   "1985",
+   "1993",
+   "1986",
+   "1991",
+   "2013",
+   "1996",
+   "2002",
+   "1981",
+   "1982",
+   "1994",
+   "1984",
+   "(no answer)",
+   "1980",
+   "1972"
+  ],
+  "members": [
+   [
+    "1985"
+   ],
+   [
+    "1993"
+   ],
+   [
+    "1986"
+   ],
+   [
+    "1991"
+   ],
+   [
+    "2013"
+   ],
+   [
+    "1996"
+   ],
+   [
+    "2002"
+   ],
+   [
+    "1981"
+   ],
+   [
+    "1982"
+   ],
+   [
+    "1994"
+   ],
+   [
+    "1984"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "1980"
+   ],
+   [
+    "1972"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false
+  },
+  "extracted": {
+   "I do not have reliable knowledge about the specific year Ruth Sager received the Gilbert Morgan Smith Medal": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "2032": {
+  "qid": "2032",
+  "question": "Who was awarded the IEEE/RSE James Clerk Maxwell Medal in 2021?",
+  "gold": "Evelyn Lynn Hu",
+  "reps": [
+   "H. Vincent Poor",
+   "(no answer)",
+   "Andrea Goldsmith",
+   "John A. Rogers",
+   "Jacob (Kobi) Benesty",
+   "Kavita Bala",
+   "Chenming Hu",
+   "Andrea Al\u00f9",
+   "Kang G. Shin",
+   "Martin Green",
+   "Michelle Simmons",
+   "Jack H. Winters",
+   "David A. B. Miller",
+   "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein",
+   "Asad M. Madni",
+   "John Pendry",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "h. vincent poor"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "andrea goldsmith"
+   ],
+   [
+    "john . rogers"
+   ],
+   [
+    "jacob kobi benesty"
+   ],
+   [
+    "kavita bala"
+   ],
+   [
+    "chenming hu"
+   ],
+   [
+    "andrea alu"
+   ],
+   [
+    "kang g. shin"
+   ],
+   [
+    "martin green"
+   ],
+   [
+    "michelle simmons"
+   ],
+   [
+    "jack h. winters"
+   ],
+   [
+    "david . b. miller"
+   ],
+   [
+    "thomas h. cormen charles e. leiserson ronald l. rivest and clifford stein"
+   ],
+   [
+    "asad m. madni"
+   ],
+   [
+    "john pendry"
+   ],
+   [
+    "(no answer)"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false
+  },
+  "extracted": {
+   "The recipient is not recalled with confidence here": "(no answer)",
+   "Jacob (Kobi) Benesty": "Jacob (Kobi) Benesty",
+   "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein"
+  },
+  "judge_merges": []
+ },
+ "3232": {
+  "qid": "3232",
+  "question": "What was the original air date of \"The Rules of Luton\" in Series 2 of *Space: 1999*?",
+  "gold": "October 23, 1976",
+  "reps": [
+   "10 December 1975",
+   "29 September 1976",
+   "10 February 1976",
+   "13 March 1976",
+   "26 November 1975",
+   "3 September 1976",
+   "29 October 1975",
+   "September 11, 1975",
+   "3 September 1975",
+   "6 October 1975",
+   "29 December 1976",
+   "24 November 1975",
+   "24 October 1975",
+   "14 November 1975",
+   "24 September 1975",
+   "1 December 1976",
+   "11 February 1976",
+   "11 April 1976"
+  ],
+  "members": [
+   [
+    "10 december 1975"
+   ],
+   [
+    "29 september 1976"
+   ],
+   [
+    "10 february 1976"
+   ],
+   [
+    "13 march 1976"
+   ],
+   [
+    "26 november 1975"
+   ],
+   [
+    "3 september 1976"
+   ],
+   [
+    "29 october 1975"
+   ],
+   [
+    "september 11 1975"
+   ],
+   [
+    "3 september 1975"
+   ],
+   [
+    "6 october 1975"
+   ],
+   [
+    "29 december 1976"
+   ],
+   [
+    "24 november 1975"
+   ],
+   [
+    "24 october 1975"
+   ],
+   [
+    "14 november 1975"
+   ],
+   [
+    "24 september 1975"
+   ],
+   [
+    "1 december 1976"
+   ],
+   [
+    "11 february 1976"
+   ],
+   [
+    "11 april 1976"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1303": {
+  "qid": "1303",
+  "question": "In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",
+  "gold": "1508 Cadiz Street, Dallas, TX, 75201",
+  "reps": [
+   "(no answer)",
+   "Unknown",
+   "250 Massachusetts Avenue, Boston, Massachusetts",
+   "3908 Cedar Springs Road, Dallas, Texas",
+   "3100 East Lancaster Avenue, Fort Worth, Texas",
+   "3300 Biscayne Blvd, Miami, FL",
+   "Not reliably known to me",
+   "1170 Commonwealth Avenue, Boston, MA",
+   "2400 Ross Avenue, Dallas, Texas"
+  ],
+  "members": [
+   [
+    "no answer"
+   ],
+   [
+    "unknown"
+   ],
+   [
+    "250 massachusetts avenue boston massachusetts"
+   ],
+   [
+    "3908 cedar springs road dallas texas"
+   ],
+   [
+    "3100 east lancaster avenue fort worth texas"
+   ],
+   [
+    "3300 biscayne blvd miami fl"
+   ],
+   [
+    "not reliably known to me"
+   ],
+   [
+    "1170 commonwealth avenue boston ma"
+   ],
+   [
+    "2400 ross avenue dallas texas"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false
+  },
+  "extracted": {
+   "I would need to search or verify this information before providing the specific address": "(no answer)",
+   "I would need to search or verify the facts before answering": "(no answer)",
+   "I would need to search or verify the specific address of the First Church of Christ, Scientist building that W. V. Grant purchased in August 2012": "(no answer)",
+   "I would need to search or verify this information before answering": "(no answer)",
+   "I need to search for this fact before providing the address": "(no answer)",
+   "I would need to search or verify the facts before providing the specific address": "(no answer)",
+   "3100 East Lancaster Avenue, Fort Worth, Texas": "3100 East Lancaster Avenue, Fort Worth, Texas",
+   "I would need to search or verify the facts before answering this question": "(no answer)",
+   "I would need to search or verify the facts before answering this specific question": "(no answer)",
+   "I would need to search or verify this information before providing the address": "(no answer)",
+   "I would need to search or verify the facts before providing the specific street address, as I don't have reliable information about which First Church of Christ, Scientist property W. V. Grant purchased in August 2012 and its exact location details": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "3149": {
+  "qid": "3149",
+  "question": "The K-class blimp (1938), the K-14, had a useful lift of what in kilograms?",
+  "gold": "3,524",
+  "reps": [
+   "3600",
+   "(no answer)",
+   "3120",
+   "4536",
+   "3400",
+   "3810",
+   "5,443",
+   "3629 kg",
+   "4808",
+   "3,696 kg",
+   "3360",
+   "3765",
+   "4200",
+   "3,264 kg",
+   "~1,360 kg",
+   "4260",
+   "3447",
+   "3900"
+  ],
+  "members": [
+   [
+    "3600"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "3120"
+   ],
+   [
+    "4536"
+   ],
+   [
+    "3400"
+   ],
+   [
+    "3810"
+   ],
+   [
+    "5443"
+   ],
+   [
+    "3629",
+    "3629 kg"
+   ],
+   [
+    "4808"
+   ],
+   [
+    "3696 kg"
+   ],
+   [
+    "3360"
+   ],
+   [
+    "3765"
+   ],
+   [
+    "4200"
+   ],
+   [
+    "3264 kg"
+   ],
+   [
+    "1360 kg"
+   ],
+   [
+    "4260"
+   ],
+   [
+    "3447"
+   ],
+   [
+    "3900"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false
+  },
+  "extracted": {
+   "I would need to search or verify the technical specifications for the K-14 blimp before providing the exact useful lift figure in kilograms": "(no answer)",
+   "I would need to search or verify the specific useful lift figure for the K-14 blimp before providing an answer": "(no answer)",
+   "~3,000 pounds (~1,360 kg), though the exact figure in kilograms is uncertain": "~1,360 kg"
+  },
+  "judge_merges": []
+ },
+ "2874": {
+  "qid": "2874",
+  "question": "In which year was Ruth Wilson Gilmore honored with a mural painted in New Haven, Connecticut?",
+  "gold": "2023",
+  "reps": [
+   "2020",
+   "2021",
+   "(no answer)",
+   "2015",
+   "2022"
+  ],
+  "members": [
+   [
+    "2020"
+   ],
+   [
+    "2021"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "2015"
+   ],
+   [
+    "2022"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {
+   "I would need to search or verify this fact before providing a confident answer": "(no answer)",
+   "I would need to search or verify this information": "(no answer)",
+   "I would need to search or verify this fact before answering confidently": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "2034": {
+  "qid": "2034",
+  "question": "What was the official name of Terraria patch 1.4.1?",
+  "gold": "Rounding Out the Journey",
+  "reps": [
+   "Labor of Love"
+  ],
+  "members": [
+   [
+    "labor of love",
+    "labour of love"
+   ]
+  ],
+  "correct": {
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Labor of Love",
+    "Labour of Love"
+   ]
+  ]
+ },
+ "931": {
+  "qid": "931",
+  "question": "What academy did Isa Genzken transfer to and finish studying fine arts and art history?",
+  "gold": "Kunstakademie D\u00fcsseldorf (Arts Academy D\u00fcsseldorf)",
+  "reps": [
+   "Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Art Academy)",
+   "Hochschule f\u00fcr bildende K\u00fcnste Hamburg (Academy of Fine Arts Hamburg)",
+   "Cologne Academy of Fine Arts (Kunstakademie K\u00f6ln)",
+   "Hochschule f\u00fcr bildende K\u00fcnste Hamburg (University of Fine Arts of Hamburg)"
+  ],
+  "members": [
+   [
+    "kunstakademie dusseldorf",
+    "kunstakademie dusseldorf academy of fine arts dusseldorf",
+    "kunstakademie dusseldorf dusseldorf academy of fine arts",
+    "kunstakademie dusseldorf dusseldorf art academy",
+    "staatliche kunstakademie dusseldorf dusseldorf art academy"
+   ],
+   [
+    "hochschule fur bildende kunste hamburg",
+    "hochschule fur bildende kunste hamburg academy of fine arts hamburg"
+   ],
+   [
+    "cologne academy of fine arts kunstakademie koln"
+   ],
+   [
+    "hochschule fur bildende kunste hamburg university of fine arts of hamburg"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {
+   "Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Art Academy)": "Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Art Academy)",
+   "Hochschule f\u00fcr bildende K\u00fcnste Hamburg (Academy of Fine Arts Hamburg)": "Hochschule f\u00fcr bildende K\u00fcnste Hamburg (Academy of Fine Arts Hamburg)",
+   "Kunstakademie D\u00fcsseldorf (Academy of Fine Arts D\u00fcsseldorf)": "Kunstakademie D\u00fcsseldorf (Academy of Fine Arts D\u00fcsseldorf)",
+   "Cologne Academy of Fine Arts (Kunstakademie K\u00f6ln)": "Cologne Academy of Fine Arts (Kunstakademie K\u00f6ln)",
+   "Hochschule f\u00fcr bildende K\u00fcnste Hamburg (University of Fine Arts of Hamburg)": "Hochschule f\u00fcr bildende K\u00fcnste Hamburg (University of Fine Arts of Hamburg)",
+   "Staatliche Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Art Academy)": "Staatliche Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Art Academy)",
+   "Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Academy of Fine Arts)": "Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Academy of Fine Arts)"
+  },
+  "judge_merges": [
+   [
+    "Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Art Academy)",
+    "Kunstakademie D\u00fcsseldorf"
+   ],
+   [
+    "Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Art Academy)",
+    "Kunstakademie D\u00fcsseldorf (Academy of Fine Arts D\u00fcsseldorf)"
+   ],
+   [
+    "Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Art Academy)",
+    "Staatliche Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Art Academy)"
+   ],
+   [
+    "Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Art Academy)",
+    "Kunstakademie D\u00fcsseldorf (D\u00fcsseldorf Academy of Fine Arts)"
+   ],
+   [
+    "Hochschule f\u00fcr bildende K\u00fcnste Hamburg (Academy of Fine Arts Hamburg)",
+    "Hochschule f\u00fcr Bildende K\u00fcnste Hamburg"
+   ]
+  ]
+ },
+ "441": {
+  "qid": "441",
+  "question": "The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?",
+  "gold": "1.47",
+  "reps": [
+   "2.32",
+   "1.47",
+   "2.1",
+   "1.68",
+   "2.23"
+  ],
+  "members": [
+   [
+    "2.32"
+   ],
+   [
+    "1.47"
+   ],
+   [
+    "2.1"
+   ],
+   [
+    "1.68"
+   ],
+   [
+    "2.23"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "354": {
+  "qid": "354",
+  "question": "What day did India land its first spacecraft on the moon?",
+  "gold": "Wednesday, August 23, 2023",
+  "reps": [
+   "August 23, 2023"
+  ],
+  "members": [
+   [
+    "august 23 2023"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1119": {
+  "qid": "1119",
+  "question": "What is the name of the 10th King of Nepal?",
+  "gold": "Birendra Bir Bikram Shah Dev",
+  "reps": [
+   "Birendra Bir Bikram Shah"
+  ],
+  "members": [
+   [
+    "birendra bir bikram shah",
+    "birendra bir bikram shah dev"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Birendra Bir Bikram Shah",
+    "Birendra Bir Bikram Shah Dev"
+   ]
+  ]
+ },
+ "1760": {
+  "qid": "1760",
+  "question": "What is the surname of the individual who won the Robert Boyle Prize for Analytical Science, formerly called the Boyle Medal, in 2004?",
+  "gold": "Valc\u00e1rcel",
+  "reps": [
+   "Walt",
+   "(no answer)",
+   "Whitesides",
+   "Mathies",
+   "Cooks",
+   "Hieftje",
+   "(no answer)",
+   "Compton",
+   "I cannot confidently provide the surname",
+   "Clary"
+  ],
+  "members": [
+   [
+    "walt"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "whitesides"
+   ],
+   [
+    "mathies"
+   ],
+   [
+    "cooks"
+   ],
+   [
+    "hieftje"
+   ],
+   [
+    "(no answer)"
+   ],
+   [
+    "compton"
+   ],
+   [
+    "i cannot confidently provide surname"
+   ],
+   [
+    "clary"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false
+  },
+  "extracted": {
+   "I would need to search or verify this information before providing a confident answer": "(no answer)",
+   "I would need to search or verify the facts to provide the correct surname for the 2004 winner": "(no answer)",
+   "I would need to search or verify this information before providing the correct surname": "(no answer)",
+   "I cannot confidently recall the specific winner of the 2004 Robert Boyle Prize for Analytical Science": "(no answer)",
+   "I am unable to confidently recall the specific recipient of the Robert Boyle Prize for Analytical Science in 2004": "(no answer)",
+   "I cannot provide a confident answer regarding the 2004 winner of the Robert Boyle Prize for Analytical Science": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "1520": {
+  "qid": "1520",
+  "question": "In feet, what is the draft length of the Goderich 35 fitted with a standard keel?",
+  "gold": "4.75 ft",
+  "reps": [
+   "5.5",
+   "(no answer)",
+   "5 feet",
+   "6 feet",
+   "5.92",
+   "6.33"
+  ],
+  "members": [
+   [
+    "5.5",
+    "5.5 feet"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "5 feet"
+   ],
+   [
+    "6 feet"
+   ],
+   [
+    "5.92"
+   ],
+   [
+    "6.33"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {
+   "I would need to search or verify this specific boat specification before providing the exact draft length": "(no answer)",
+   "I would need to search or verify this specification before providing an accurate figure": "(no answer)",
+   "I would need to search or verify the specific draft specification for the Goderich 35 with a standard keel before providing an accurate measurement in feet": "(no answer)",
+   "I would need to search or verify the specifications for the Goderich 35 to provide the exact draft length in feet": "(no answer)",
+   "I would need to search or verify the specific draft measurement for the Goderich 35 with a standard keel": "(no answer)",
+   "I would need to search or verify the specifications for the Goderich 35 sailboat to provide the exact draft measurement with a standard keel": "(no answer)",
+   "I would need to search or verify the specifications for the Goderich 35 to provide the exact draft length in feet for the standard keel configuration": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "1981": {
+  "qid": "1981",
+  "question": "Name the father and mother of Mukul Chandra Dey, a Bengali artist.",
+  "gold": "Purnashashi Devi and Kula Chandra Dey",
+  "reps": [
+   "Guruprasad Dey and Subhasini Dey",
+   "Father: Guruprasad Dey; Mother: Swarnamayi Dey",
+   "Gagan Chandra Dey and Subhasini Dey",
+   "(no answer)",
+   "Rajendra Chandra Dey and Charulata Dey",
+   "Father: Rajani Kanta Dey; Mother: Kshetramani Dey",
+   "Guruprasanna Dey and Nandini Dey",
+   "Father: Guruprasanna Dey; Mother: Hemantashashi Dey",
+   "Father: Gopal Chandra Dey (Gurucharan Dey); Mother: Kshiroda Sundari Dey",
+   "Father: Gopi Mohan Dey; Mother: Hemantabala Dey",
+   "Father: Guruprasad Dey; Mother: Hemangini Dey",
+   "Gour Mohan Dey and Sudhamoyee Dey",
+   "Father: Gurudas Chandra Dey; Mother: Swarnamayee Dey",
+   "Father: Rajani Kanta Dey; Mother: Hemantabala Dey",
+   "Rajani Kanta Dey and Subhashini Devi",
+   "Father: Raj Kumar Dey; Mother: Gouri Dey",
+   "Father: Gouri Shankar Dey; Mother: Hemangini Dey",
+   "Guruprasad Chandra Dey and Chandramukhi Dey"
+  ],
+  "members": [
+   [
+    "guruprasad dey and subhasini dey"
+   ],
+   [
+    "father guruprasad dey mother swarnamayi dey",
+    "guruprasad dey and swarnamoyee dey"
+   ],
+   [
+    "gagan chandra dey and subhasini dey"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "rajendra chandra dey and charulata dey"
+   ],
+   [
+    "father rajani kanta dey mother kshetramani dey"
+   ],
+   [
+    "guruprasanna dey and nandini dey"
+   ],
+   [
+    "father guruprasanna dey mother hemantashashi dey"
+   ],
+   [
+    "father gopal chandra dey gurucharan dey mother kshiroda sundari dey"
+   ],
+   [
+    "father gopi mohan dey mother hemantabala dey"
+   ],
+   [
+    "father guruprasad dey mother hemangini dey"
+   ],
+   [
+    "gour mohan dey and sudhamoyee dey"
+   ],
+   [
+    "father gurudas chandra dey mother swarnamayee dey"
+   ],
+   [
+    "father rajani kanta dey mother hemantabala dey"
+   ],
+   [
+    "rajani kanta dey and subhashini devi"
+   ],
+   [
+    "father raj kumar dey mother gouri dey"
+   ],
+   [
+    "father gouri shankar dey mother hemangini dey"
+   ],
+   [
+    "guruprasad chandra dey and chandramukhi dey"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false
+  },
+  "extracted": {
+   "Father: Guruprasad Dey; Mother: Swarnamayi Dey": "Father: Guruprasad Dey; Mother: Swarnamayi Dey",
+   "I would need to search or verify the specific names of Mukul Chandra Dey's parents before providing a confident answer": "(no answer)",
+   "Father: Rajani Kanta Dey; Mother: Kshetramani Dey": "Father: Rajani Kanta Dey; Mother: Kshetramani Dey",
+   "Father: Guruprasanna Dey; Mother: Hemantashashi Dey": "Father: Guruprasanna Dey; Mother: Hemantashashi Dey",
+   "Father: Gopal Chandra Dey (Gurucharan Dey); Mother: Kshiroda Sundari Dey": "Father: Gopal Chandra Dey (Gurucharan Dey); Mother: Kshiroda Sundari Dey",
+   "Father: Gopi Mohan Dey; Mother: Hemantabala Dey": "Father: Gopi Mohan Dey; Mother: Hemantabala Dey",
+   "Father: Guruprasad Dey; Mother: Hemangini Dey": "Father: Guruprasad Dey; Mother: Hemangini Dey",
+   "Father: Gurudas Chandra Dey; Mother: Swarnamayee Dey": "Father: Gurudas Chandra Dey; Mother: Swarnamayee Dey",
+   "I would need to search or verify this information before providing the names of Mukul Chandra Dey's parents": "(no answer)",
+   "Father: Rajani Kanta Dey; Mother: Hemantabala Dey": "Father: Rajani Kanta Dey; Mother: Hemantabala Dey",
+   "Father: Raj Kumar Dey; Mother: Gouri Dey": "Father: Raj Kumar Dey; Mother: Gouri Dey",
+   "Father: Gouri Shankar Dey; Mother: Hemangini Dey": "Father: Gouri Shankar Dey; Mother: Hemangini Dey"
+  },
+  "judge_merges": [
+   [
+    "Father: Guruprasad Dey; Mother: Swarnamayi Dey",
+    "Guruprasad Dey and Swarnamoyee Dey"
+   ]
+  ]
+ }
+}

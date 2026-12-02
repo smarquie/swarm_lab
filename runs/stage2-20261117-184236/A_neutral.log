@@ -1,0 +1,13 @@
+Stage 1 run 20261116-135759-stage1: 34 questions with disagreement, 6 more with an unsure model, out of 40
+probing the 30 questions of 2 earlier P9 run(s)
+30 questions probed
+13043 calls, 1.3385 USD, results in /Users/sergemarquie/PycharmProjects/swarm_lab/runs/20261117-184237-probes-deepseek-A_neutral
+Stage 1 run 20261116-135759-stage1: 29 questions with disagreement, 11 more with an unsure model, out of 40
+probing the 30 questions of 2 earlier P9 run(s)
+[qwen] request rejected, sample dropped: BadRequestError 400: Error code: 400 - Input data may contain inappropriate content. For details, see: https://www.alibabacloud.com/help/en/model-studio/error-code#inappropriate-content
+30 questions probed
+12341 calls, 1.6686 USD, results in /Users/sergemarquie/PycharmProjects/swarm_lab/runs/20261117-190422-probes-qwen-A_neutral
+Stage 1 run 20261116-135759-stage1: 29 questions with disagreement, 6 more with an unsure model, out of 40
+probing the 30 questions of 2 earlier P9 run(s)
+{'fit': 'binomial ML (p9fit)', 'params': {'w_self': 2.024, 'r_self': 0.435, 'v_sender': 7.312, 'v_alt': 7.296, 'v_impl': 4.207, 'r': 0.0, 'eta': 0.079, 'delta': 0.727, 'c_switch': 4.445}, 'n_questions': 15, 'mean_logodds': {'own only': [-3.66, -4.35, -4.26, -4.09, -4.1], 'nothing new': [-3.66, -3.17, -3.19, -3.2, -3.22], 'replay': [-3.66, -3.22, -2.61, -2.48, -2.56], 'new source': [-3.66, -3.26, -2.26, -2.27, -1.89], 'other sender': [-3.66, -3.19, -3.11, -3.08, -2.9], 'implausible': [-3.78, -3.72, -3.38, -3.38, -3.38]}}
+15222 calls, 2.1125 USD, results in /Users/sergemarquie/PycharmProjects/swarm_lab/runs/20261117-192944-p9-qwen-A_neutral

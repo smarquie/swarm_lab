@@ -1,0 +1,899 @@
+{
+ "1974": {
+  "qid": "1974",
+  "question": "In what year was American chemist Eger Vaughan Murphree awarded the Perkin Medal?",
+  "gold": "1950",
+  "reps": [
+   "1950",
+   "1952",
+   "1962",
+   "1958",
+   "1959",
+   "1955",
+   "1964",
+   "1945",
+   "1947",
+   "1948"
+  ],
+  "members": [
+   [
+    "1950"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1962"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1959"
+   ],
+   [
+    "1955"
+   ],
+   [
+    "1964"
+   ],
+   [
+    "1945"
+   ],
+   [
+    "1947"
+   ],
+   [
+    "1948"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3668": {
+  "qid": "3668",
+  "question": "What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?",
+  "gold": "TREE",
+  "reps": [
+   "LOVE",
+   "Play",
+   "Fisher-Price"
+  ],
+  "members": [
+   [
+    "love"
+   ],
+   [
+    "play"
+   ],
+   [
+    "fisher-price"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4132": {
+  "qid": "4132",
+  "question": "What position did the album \"Expectations\" by Bebe Rexha place in the 2018 US Billboard 200 year-end chart?",
+  "gold": "147th",
+  "reps": [
+   "193",
+   "134",
+   "153",
+   "103",
+   "137",
+   "197",
+   "107",
+   "157",
+   "152",
+   "135",
+   "127",
+   "108",
+   "189",
+   "156",
+   "158",
+   "190",
+   "164",
+   "181",
+   "187",
+   "195",
+   "188"
+  ],
+  "members": [
+   [
+    "193"
+   ],
+   [
+    "134"
+   ],
+   [
+    "153"
+   ],
+   [
+    "103"
+   ],
+   [
+    "137"
+   ],
+   [
+    "197"
+   ],
+   [
+    "107"
+   ],
+   [
+    "157"
+   ],
+   [
+    "152"
+   ],
+   [
+    "135"
+   ],
+   [
+    "127"
+   ],
+   [
+    "108"
+   ],
+   [
+    "189"
+   ],
+   [
+    "156"
+   ],
+   [
+    "158"
+   ],
+   [
+    "190"
+   ],
+   [
+    "164"
+   ],
+   [
+    "181"
+   ],
+   [
+    "187"
+   ],
+   [
+    "195"
+   ],
+   [
+    "188"
+   ]
+  ],
+  "correct": {
+   "15": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3097": {
+  "qid": "3097",
+  "question": "What is the first name of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1998?",
+  "gold": "Akkihebbal",
+  "reps": [
+   "Ian",
+   "Richard",
+   "Michael",
+   "Stephen",
+   "James",
+   "Anthony",
+   "Gus"
+  ],
+  "members": [
+   [
+    "ian"
+   ],
+   [
+    "richard"
+   ],
+   [
+    "michael"
+   ],
+   [
+    "stephen"
+   ],
+   [
+    "james"
+   ],
+   [
+    "anthony"
+   ],
+   [
+    "gus"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1048": {
+  "qid": "1048",
+  "question": "What was the memory bandwidth of the Nvidia GeForce2 MX200 (2001) in gigabytes per second?",
+  "gold": "1.328",
+  "reps": [
+   "2.7 GB/s",
+   "1.3 GB/s",
+   "1.328 GB/s",
+   "2.656"
+  ],
+  "members": [
+   [
+    "2.7 gb s"
+   ],
+   [
+    "1.3 gb s"
+   ],
+   [
+    "1.328 gb s"
+   ],
+   [
+    "2.656"
+   ]
+  ],
+  "correct": {
+   "2": true,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3594": {
+  "qid": "3594",
+  "question": "What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.",
+  "gold": "FNB Stadium(Soccer City), Cape Town Stadium, Nelson Mandela Bay Stadium",
+  "reps": [
+   "Soccer City, Cape Town Stadium, Durban Stadium",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad",
+   "Soccer City (Johannesburg), Ellis Park Stadium (Johannesburg), Moses",
+   "Soccer City (Johannesburg), Green Point Stadium (Cape Town), Moses Mab[hida Stadium]",
+   "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape",
+   "Soccer City, Cape Town Stadium, Moses Mabhida Stadium"
+  ],
+  "members": [
+   [
+    "soccer city cape town stadium durban stadium"
+   ],
+   [
+    "soccer city johannesburg cape town stadium green point moses mab"
+   ],
+   [
+    "soccer city johannesburg cape town stadium green point durban stad",
+    "soccer city johannesburg green point stadium cape town durban stad"
+   ],
+   [
+    "soccer city johannesburg ellis park stadium johannesburg moses"
+   ],
+   [
+    "soccer city johannesburg green point stadium cape town moses mab hida stadium"
+   ],
+   [
+    "soccer city johannesburg moses mabhida stadium durban cape"
+   ],
+   [
+    "soccer city cape town stadium moses mabhida stadium"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false
+  },
+  "extracted": {
+   "Soccer City, Cape Town Stadium, Durban Stadium": "Soccer City, Cape Town Stadium, Durban Stadium",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab": "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad": "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad",
+   "Soccer City (Johannesburg), Green Point Stadium (Cape Town), Durban Stad": "Soccer City (Johannesburg), Green Point Stadium (Cape Town), Durban Stad",
+   "Soccer City (Johannesburg), Ellis Park Stadium (Johannesburg), Moses": "Soccer City (Johannesburg), Ellis Park Stadium (Johannesburg), Moses",
+   "Soccer City (Johannesburg), Green Point Stadium (Cape Town), Moses Mab": "Soccer City (Johannesburg), Green Point Stadium (Cape Town), Moses Mab[hida Stadium]",
+   "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape": "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape",
+   "Soccer City, Cape Town Stadium, Moses Mabhida Stadium": "Soccer City, Cape Town Stadium, Moses Mabhida Stadium"
+  },
+  "judge_merges": [
+   [
+    "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad",
+    "Soccer City (Johannesburg), Green Point Stadium (Cape Town), Durban Stad"
+   ]
+  ]
+ },
+ "558": {
+  "qid": "558",
+  "question": "At which art institute did Cornelia Parker have her first solo museum exhibition?",
+  "gold": " Institute of Contemporary Art Boston",
+  "reps": [
+   "Institute of Contemporary Arts",
+   "Tate Britain",
+   "Tate Gallery",
+   "ICA Boston",
+   "ICA London",
+   "Institute of Contemporary Art, Philadelphia",
+   "ICA",
+   "Whitworth Art Gallery"
+  ],
+  "members": [
+   [
+    "institute of contemporary arts"
+   ],
+   [
+    "tate britain"
+   ],
+   [
+    "tate gallery"
+   ],
+   [
+    "ica boston",
+    "institute of contemporary art boston"
+   ],
+   [
+    "ica london"
+   ],
+   [
+    "ica philadelphia",
+    "institute of contemporary art philadelphia",
+    "institute of contemporary arts ica philadelphia",
+    "institute of contemporary arts philadelphia"
+   ],
+   [
+    "ica"
+   ],
+   [
+    "whitworth art gallery"
+   ]
+  ],
+  "correct": {
+   "5": false,
+   "0": false
+  },
+  "extracted": {
+   "Institute of Contemporary Arts (ICA), Philadelphia": "Institute of Contemporary Arts (ICA), Philadelphia"
+  },
+  "judge_merges": [
+   [
+    "Institute of Contemporary Art, Philadelphia",
+    "Institute of Contemporary Arts (ICA), Philadelphia"
+   ],
+   [
+    "ICA Boston",
+    "Institute of Contemporary Art, Boston"
+   ],
+   [
+    "Institute of Contemporary Art, Philadelphia",
+    "Institute of Contemporary Arts, Philadelphia"
+   ],
+   [
+    "Institute of Contemporary Art, Philadelphia",
+    "ICA Philadelphia"
+   ]
+  ]
+ },
+ "3756": {
+  "qid": "3756",
+  "question": "Who killed Major Disaster?",
+  "gold": " Superboy-Prime",
+  "reps": [
+   "Superboy-Prime",
+   "Prometheus",
+   "Deathstroke (Slade Wilson)"
+  ],
+  "members": [
+   [
+    "superboy-prime"
+   ],
+   [
+    "prometheus"
+   ],
+   [
+    "deathstroke",
+    "deathstroke slade wilson"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": true
+  },
+  "extracted": {
+   "Deathstroke (Slade Wilson) killed him \u2014 in the comic storyline, Major Disaster's": "Deathstroke (Slade Wilson)"
+  },
+  "judge_merges": [
+   [
+    "Deathstroke (Slade Wilson)",
+    "Deathstroke"
+   ]
+  ]
+ },
+ "3345": {
+  "qid": "3345",
+  "question": "What is the other name for Oont Kadal in Kashmir?",
+  "gold": "Camel Bridge",
+  "reps": [
+   "Camel Bridge",
+   "Fourth Bridge (Chautha Kadal)",
+   "Fourth Bridge (Chautha Pul)",
+   "Fourth Bridge (Zero Bridge)"
+  ],
+  "members": [
+   [
+    "camel bridge"
+   ],
+   [
+    "fourth bridge chautha kadal"
+   ],
+   [
+    "fourth bridge chautha pul"
+   ],
+   [
+    "fourth bridge zero bridge"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": true
+  },
+  "extracted": {
+   "Fourth Bridge (Chautha Kadal)": "Fourth Bridge (Chautha Kadal)",
+   "Fourth Bridge (Chautha Pul)": "Fourth Bridge (Chautha Pul)",
+   "Fourth Bridge (Zero Bridge)": "Fourth Bridge (Zero Bridge)"
+  },
+  "judge_merges": []
+ },
+ "3724": {
+  "qid": "3724",
+  "question": "What year did John Mylopoulos (1943), professor at the University of Toronto, receive his AAAI Fellow award?",
+  "gold": "1993",
+  "reps": [
+   "2018",
+   "2019",
+   "2017",
+   "2013",
+   "2010",
+   "2011",
+   "1993",
+   "2004"
+  ],
+  "members": [
+   [
+    "2018"
+   ],
+   [
+    "2019"
+   ],
+   [
+    "2017"
+   ],
+   [
+    "2013"
+   ],
+   [
+    "2010"
+   ],
+   [
+    "2011"
+   ],
+   [
+    "1993"
+   ],
+   [
+    "2004"
+   ]
+  ],
+  "correct": {
+   "6": true,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3714": {
+  "qid": "3714",
+  "question": "In how many first-class matches did Douglas Bennett, the South African cricketer, play from 1912 to 1924?",
+  "gold": "7",
+  "reps": [
+   "19",
+   "17",
+   "28",
+   "18",
+   "29",
+   "16",
+   "7",
+   "23",
+   "15",
+   "4",
+   "14",
+   "20"
+  ],
+  "members": [
+   [
+    "19"
+   ],
+   [
+    "17"
+   ],
+   [
+    "28"
+   ],
+   [
+    "18"
+   ],
+   [
+    "29"
+   ],
+   [
+    "16"
+   ],
+   [
+    "7"
+   ],
+   [
+    "23"
+   ],
+   [
+    "15"
+   ],
+   [
+    "4"
+   ],
+   [
+    "14"
+   ],
+   [
+    "20"
+   ]
+  ],
+  "correct": {
+   "9": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3699": {
+  "qid": "3699",
+  "question": "What day, month, and year did Sara Watkins marry Todd Cooper?",
+  "gold": "August 16, 2008",
+  "reps": [
+   "October 3, 2015",
+   "October 10, 2009",
+   "October 3, 2009",
+   "October 13, 2012",
+   "October 17, 2009",
+   "October 2, 2015",
+   "October 18, 2009",
+   "October 18, 2008",
+   "October 18, 2014",
+   "October 10, 2015",
+   "October 23, 2015",
+   "September 18, 2021",
+   "October 26, 2013",
+   "October 20, 2012",
+   "August 11, 2018",
+   "October 5, 2013"
+  ],
+  "members": [
+   [
+    "october 3 2015"
+   ],
+   [
+    "october 10 2009"
+   ],
+   [
+    "october 3 2009"
+   ],
+   [
+    "october 13 2012"
+   ],
+   [
+    "october 17 2009"
+   ],
+   [
+    "october 2 2015"
+   ],
+   [
+    "october 18 2009"
+   ],
+   [
+    "october 18 2008"
+   ],
+   [
+    "october 18 2014"
+   ],
+   [
+    "october 10 2015"
+   ],
+   [
+    "october 23 2015"
+   ],
+   [
+    "september 18 2021"
+   ],
+   [
+    "october 26 2013"
+   ],
+   [
+    "october 20 2012"
+   ],
+   [
+    "august 11 2018"
+   ],
+   [
+    "october 5 2013"
+   ]
+  ],
+  "correct": {
+   "11": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3199": {
+  "qid": "3199",
+  "question": "To whom was A. Wallis Myers married?",
+  "gold": " Lilian Gentry",
+  "reps": [
+   "Lilian Gentry",
+   "Marguerite (Margaret",
+   "Margaret Myers (n\u00e9e Margaret Gertrude Brown)",
+   "Mrs. Dorothea Hope",
+   "Dorothea (Dolly) Wallis Myers",
+   "Dorothy Myers",
+   "Dorothy (Dolly) Wallis Myers",
+   "Marguerite Myers"
+  ],
+  "members": [
+   [
+    "lilian gentry"
+   ],
+   [
+    "marguerite margaret"
+   ],
+   [
+    "margaret myers nee margaret gertrude brown"
+   ],
+   [
+    "mrs. dorothea hope"
+   ],
+   [
+    "dorothea dolly wallis myers"
+   ],
+   [
+    "dorothy myers"
+   ],
+   [
+    "dorothy dolly wallis myers"
+   ],
+   [
+    "marguerite myers"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": true
+  },
+  "extracted": {
+   "Dorothea Douglass Lambert Chambers? No \u2014 Myers married Marguerite (Margaret": "Marguerite (Margaret",
+   "Margaret Myers (n\u00e9e Margaret Gertrude Brown)": "Margaret Myers (n\u00e9e Margaret Gertrude Brown)",
+   "Dorothea Lambert Chambers? No \u2014 Myers married Mrs. Dorothea Hope?": "Mrs. Dorothea Hope",
+   "Dorothea (Dolly) Wallis Myers": "Dorothea (Dolly) Wallis Myers",
+   "Dorothy (Dolly) Wallis Myers": "Dorothy (Dolly) Wallis Myers"
+  },
+  "judge_merges": []
+ },
+ "3630": {
+  "qid": "3630",
+  "question": "In Morrowind, whose body can you find the book \"The Lusty Argonian Maid\" in Vivec city?",
+  "gold": "Crassius Curio",
+  "reps": [
+   "Crassius Curio",
+   "Yngling Half-Troll",
+   "Hrundi",
+   "Hides-His-Heart",
+   "Llarosa Othrenim",
+   "Hlaalu Helvyn",
+   "Yagrum Bagam",
+   "Big Helende",
+   "Hlaalu Helseth",
+   "Wulf",
+   "Ra'Virr's body",
+   "a corpse of Valdus Arena",
+   "A dead Argonian (a corpse in the Foreign Quarter)",
+   "the corpse of Beggar/\"Ra"
+  ],
+  "members": [
+   [
+    "crassius curio",
+    "crassius curio s"
+   ],
+   [
+    "yngling half-troll"
+   ],
+   [
+    "hrundi"
+   ],
+   [
+    "hides-his-heart"
+   ],
+   [
+    "llarosa othrenim"
+   ],
+   [
+    "hlaalu helvyn"
+   ],
+   [
+    "yagrum bagam"
+   ],
+   [
+    "big helende"
+   ],
+   [
+    "hlaalu helseth"
+   ],
+   [
+    "wulf"
+   ],
+   [
+    "ra virr s body"
+   ],
+   [
+    "corpse of valdus arena"
+   ],
+   [
+    "dead argonian corpse in foreign quarter"
+   ],
+   [
+    "corpse of beggar ra"
+   ]
+  ],
+  "correct": {
+   "9": false,
+   "0": true
+  },
+  "extracted": {
+   "Wulf (a dead body in the Foreign Quarter... actually, a corpse named Wulf)": "Wulf",
+   "A dead body in the Foreign Quarter canalworks? Best guess: Ra'Virr's body,": "Ra'Virr's body",
+   "A dead body in the Arena Pit / Arena canton... specifically a corpse of Valdus Arena": "a corpse of Valdus Arena",
+   "A dead Argonian (a corpse in the Foreign Quarter)": "A dead Argonian (a corpse in the Foreign Quarter)",
+   "A dead body in the Foreign Quarter canton... specifically the corpse of Beggar/\u201cRa": "the corpse of Beggar/\"Ra"
+  },
+  "judge_merges": [
+   [
+    "Crassius Curio",
+    "Crassius Curio's"
+   ]
+  ]
+ },
+ "347": {
+  "qid": "347",
+  "question": "What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",
+  "gold": "$155 million",
+  "reps": [
+   "$106.5 million",
+   "$28,075,000",
+   "$45,032,500",
+   "$40,682,500",
+   "$106,482,500",
+   "$41 million",
+   "$41,925,000",
+   "$40.7 million",
+   "$45,031,250",
+   "$40,765,000",
+   "$41,605,000",
+   "$5.2 million",
+   "$28 million",
+   "$5,000,000 (approx.)",
+   "Approximately $1.5 million",
+   "$5,249,000",
+   "$5,213,000",
+   "$5,208,750",
+   "$5,209,000",
+   "$5,292,500",
+   "$5,209,375",
+   "$5,285,000",
+   "$5,240,500",
+   "$5,282,500"
+  ],
+  "members": [
+   [
+    "106.5 million",
+    "106500000"
+   ],
+   [
+    "28075000"
+   ],
+   [
+    "45032500"
+   ],
+   [
+    "40682500"
+   ],
+   [
+    "106482500"
+   ],
+   [
+    "41 million"
+   ],
+   [
+    "41925000"
+   ],
+   [
+    "40.7 million"
+   ],
+   [
+    "45031250"
+   ],
+   [
+    "40765000"
+   ],
+   [
+    "41605000"
+   ],
+   [
+    "5.2 million",
+    "5200000"
+   ],
+   [
+    "28 million"
+   ],
+   [
+    "5000000 approx",
+    "5000000 approximately"
+   ],
+   [
+    "approximately 1.5 million"
+   ],
+   [
+    "5249000"
+   ],
+   [
+    "5213000"
+   ],
+   [
+    "5208750"
+   ],
+   [
+    "5209000"
+   ],
+   [
+    "5292500"
+   ],
+   [
+    "5209375"
+   ],
+   [
+    "5285000"
+   ],
+   [
+    "5240500"
+   ],
+   [
+    "5282500"
+   ]
+  ],
+  "correct": {
+   "11": false,
+   "0": false
+  },
+  "extracted": {
+   "$5.2 million (Picasso's \"Femme Nue\" \u2013 actually likely referencing a sale around that date": "$5.2 million",
+   "$5,000,000 (approx.)": "$5,000,000 (approx.)",
+   "$5.2 million (Picasso's \"T\u00eate de femme\"... best guess)": "$5.2 million",
+   "$5,000,000 (approximately)": "$5,000,000 (approximately)"
+  },
+  "judge_merges": []
+ }
+}

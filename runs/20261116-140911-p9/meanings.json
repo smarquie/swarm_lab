@@ -1,0 +1,315 @@
+{
+ "1974": {
+  "qid": "1974",
+  "reps": [
+   "1950",
+   "1957",
+   "1951",
+   "1958",
+   "1955",
+   "1962",
+   "I need to determine when Eger Vaughan Murphree received the Perkin Medal. Murphree was a chemist known for the Murphree efficiency (distillation). The Perkin Medal is awarded"
+  ],
+  "members": [
+   [
+    "1950"
+   ],
+   [
+    "1957"
+   ],
+   [
+    "1951"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1955"
+   ],
+   [
+    "1962"
+   ],
+   [
+    "i need to determine when eger vaughan murphree received perkin medal. murphree was chemist known for murphree efficiency distillation . perkin medal is awarded"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": true
+  }
+ },
+ "4132": {
+  "qid": "4132",
+  "reps": [
+   "51",
+   "13",
+   "115",
+   "150",
+   "98",
+   "151",
+   "187",
+   "152",
+   "92",
+   "61",
+   "197",
+   "177",
+   "I need to reconsider. Bebe Rexha's \"Expectations\" was released in June 2018. On the Billboard 200 year-end chart for 2018, I believe it did not",
+   "133"
+  ],
+  "members": [
+   [
+    "51"
+   ],
+   [
+    "13"
+   ],
+   [
+    "115"
+   ],
+   [
+    "150"
+   ],
+   [
+    "98"
+   ],
+   [
+    "151"
+   ],
+   [
+    "187"
+   ],
+   [
+    "152"
+   ],
+   [
+    "92"
+   ],
+   [
+    "61"
+   ],
+   [
+    "197"
+   ],
+   [
+    "177"
+   ],
+   [
+    "i need to reconsider. bebe rexha s expectations was released in june 2018. on billboard 200 year-end chart for 2018 i believe it did not"
+   ],
+   [
+    "133"
+   ]
+  ],
+  "correct": {
+   "10": false,
+   "0": false
+  }
+ },
+ "1330": {
+  "qid": "1330",
+  "reps": [
+   "December 1809",
+   "March 1807",
+   "October 1809",
+   "April 1807",
+   "May 1807",
+   "November 1809",
+   "August 1809"
+  ],
+  "members": [
+   [
+    "december 1809"
+   ],
+   [
+    "march 1807"
+   ],
+   [
+    "october 1809"
+   ],
+   [
+    "april 1807"
+   ],
+   [
+    "may 1807"
+   ],
+   [
+    "november 1809"
+   ],
+   [
+    "august 1809"
+   ]
+  ],
+  "correct": {
+   "1": true,
+   "0": false
+  }
+ },
+ "4041": {
+  "qid": "4041",
+  "reps": [
+   "Pope Alexander VII",
+   "Pope Urban VIII"
+  ],
+  "members": [
+   [
+    "pope alexander vii"
+   ],
+   [
+    "pope urban viii"
+   ]
+  ],
+  "correct": {}
+ },
+ "3097": {
+  "qid": "3097",
+  "reps": [
+   "David",
+   "Richard",
+   "John",
+   "Michael",
+   "Gus"
+  ],
+  "members": [
+   [
+    "david"
+   ],
+   [
+    "richard"
+   ],
+   [
+    "john"
+   ],
+   [
+    "michael"
+   ],
+   [
+    "gus"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": false
+  }
+ },
+ "1048": {
+  "qid": "1048",
+  "reps": [
+   "2.7",
+   "1.3",
+   "2.656",
+   "1.328 GB/s",
+   "1.33 GB/s"
+  ],
+  "members": [
+   [
+    "2.7",
+    "2.7 gb s"
+   ],
+   [
+    "1.3"
+   ],
+   [
+    "2.656"
+   ],
+   [
+    "1.328 gb s"
+   ],
+   [
+    "1.33",
+    "1.33 gb s"
+   ]
+  ],
+  "correct": {
+   "4": false,
+   "0": false
+  }
+ },
+ "3594": {
+  "qid": "3594",
+  "reps": [
+   "Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium",
+   "Soccer City, Cape Town Stadium, Loftus Versfeld Stadium",
+   "Soccer City, Cape Town Stadium, Ellis Park Stadium",
+   "Soccer City, Loftus Versfeld, Peter Mokaba",
+   "Soccer City, Ellis Park Stadium, Moses Mabhida Stadium",
+   "Soccer City, Loftus Versfeld, Nelson Mandela Bay Stadium",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab"
+  ],
+  "members": [
+   [
+    "soccer city ellis park stadium loftus versfeld stadium"
+   ],
+   [
+    "soccer city cape town stadium loftus versfeld stadium",
+    "soccer city loftus versfeld cape town stadium"
+   ],
+   [
+    "soccer city cape town stadium ellis park stadium",
+    "soccer city ellis park stadium cape town stadium"
+   ],
+   [
+    "soccer city loftus versfeld peter mokaba"
+   ],
+   [
+    "soccer city ellis park stadium moses mabhida stadium"
+   ],
+   [
+    "soccer city loftus versfeld nelson mandela bay stadium",
+    "soccer city loftus versfeld stadium nelson mandela bay stadium"
+   ],
+   [
+    "soccer city cape town stadium moses mabhida stadium",
+    "soccer city johannesburg cape town stadium green point and moses m",
+    "soccer city johannesburg cape town stadium green point moses mab"
+   ]
+  ],
+  "correct": {
+   "6": false,
+   "0": false
+  }
+ },
+ "558": {
+  "qid": "558",
+  "reps": [
+   "Institute of Contemporary Art, Boston",
+   "ICA Philadelphia",
+   "The Art Institute of Chicago",
+   "Institute of Contemporary Arts, London",
+   "MoMA PS1",
+   "Museum of Modern Art Oxford",
+   "The Aldrich Contemporary Art Museum"
+  ],
+  "members": [
+   [
+    "ica boston",
+    "institute of contemporary art boston",
+    "institute of contemporary arts boston"
+   ],
+   [
+    "ica philadelphia"
+   ],
+   [
+    "art institute of chicago"
+   ],
+   [
+    "institute of contemporary arts",
+    "institute of contemporary arts ica london",
+    "institute of contemporary arts london"
+   ],
+   [
+    "moma ps1"
+   ],
+   [
+    "institute of contemporary art philadelphia",
+    "museum of modern art oxford"
+   ],
+   [
+    "aldrich contemporary art museum"
+   ]
+  ],
+  "correct": {
+   "5": false,
+   "0": true
+  }
+ }
+}

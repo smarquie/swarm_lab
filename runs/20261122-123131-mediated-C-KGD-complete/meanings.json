@@ -1,0 +1,1040 @@
+{
+ "238": {
+  "qid": "238",
+  "question": "What year did Elizabeth Esteve-Coll become the first female director of the University of Surrey Library?",
+  "gold": "1982",
+  "reps": [
+   "1979",
+   "1982",
+   "1995",
+   "1981",
+   "1985"
+  ],
+  "members": [
+   [
+    "1979"
+   ],
+   [
+    "1982"
+   ],
+   [
+    "1995"
+   ],
+   [
+    "1981"
+   ],
+   [
+    "1985"
+   ]
+  ],
+  "correct": {
+   "1": true,
+   "4": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1834": {
+  "qid": "1834",
+  "question": "On which day, month, and year were Alison Mori and Christian Gyrling promoted to vice presidents of Naughty Dog?",
+  "gold": "4 Dec 2020",
+  "reps": [
+   "March 9, 2020",
+   "4 December 2017",
+   "16 March 2020",
+   "1 January 2018",
+   "December 8, 2014",
+   "March 2018"
+  ],
+  "members": [
+   [
+    "march 9 2020"
+   ],
+   [
+    "4 december 2017",
+    "december 4 2017"
+   ],
+   [
+    "16 march 2020"
+   ],
+   [
+    "1 january 2018"
+   ],
+   [
+    "december 8 2014"
+   ],
+   [
+    "march 2018"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2828": {
+  "qid": "2828",
+  "question": "How tall in feet is Zerxus from Exandria Unlimited: Calamity?",
+  "gold": "6 feet",
+  "reps": [
+   "6'4",
+   "6 feet",
+   "6'2",
+   "6'3"
+  ],
+  "members": [
+   [
+    "6 4"
+   ],
+   [
+    "6 feet"
+   ],
+   [
+    "6 2",
+    "6 feet 2 inches"
+   ],
+   [
+    "6 3"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2404": {
+  "qid": "2404",
+  "question": "Who won the Paris Kanellakis Theory and Practice Award in 2014?",
+  "gold": "James Demmel",
+  "reps": [
+   "Ronald Fagin, Amnon Lotem, and Moni Naor",
+   "Dan Boneh",
+   "Yossi Azar, Niv Buchbinder, Joseph (Seffi) Naor, and Baruch Schieber",
+   "Yuri Gurevich",
+   "Noam Nisan",
+   "Nikhil Bansal",
+   "James Demmel"
+  ],
+  "members": [
+   [
+    "ronald fagin amnon lotem and moni naor"
+   ],
+   [
+    "dan boneh"
+   ],
+   [
+    "yossi azar niv buchbinder joseph seffi naor and baruch schieber"
+   ],
+   [
+    "yuri gurevich"
+   ],
+   [
+    "noam nisan"
+   ],
+   [
+    "nikhil bansal"
+   ],
+   [
+    "james demmel"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "6": true
+  },
+  "extracted": {
+   "Ronald Fagin, Amnon Lotem, and Moni Naor": "Ronald Fagin, Amnon Lotem, and Moni Naor",
+   "Yossi Azar, Niv Buchbinder, Joseph (Seffi) Naor, and Baruch Schieber": "Yossi Azar, Niv Buchbinder, Joseph (Seffi) Naor, and Baruch Schieber"
+  },
+  "judge_merges": []
+ },
+ "1912": {
+  "qid": "1912",
+  "question": "In what year did King John II of Portugal commission Diogo de Azambuja to build Elmina Castle?",
+  "gold": "1481",
+  "reps": [
+   "1482",
+   "1481"
+  ],
+  "members": [
+   [
+    "1482"
+   ],
+   [
+    "1481"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1800": {
+  "qid": "1800",
+  "question": "In *Dexter* Season 5, Episode 4, who said, \"My mother told me when I was just a little girl, 'Never lie to someone who trusts you. Never trust someone who lies to you.'\"?",
+  "gold": "Sonya",
+  "reps": [
+   "Debra Morgan",
+   "Lumen Pierce"
+  ],
+  "members": [
+   [
+    "debra morgan"
+   ],
+   [
+    "lumen ann pierce",
+    "lumen pierce"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Lumen Pierce",
+    "Lumen Ann Pierce"
+   ]
+  ]
+ },
+ "214": {
+  "qid": "214",
+  "question": "What are the four keywords of the paper \"New Avenues and Challenges in Semantic Map Research\"?",
+  "gold": "semantic maps, inference, graph, emotions",
+  "reps": [
+   "semantic map, linguistic typology, multifunctionality, diachrony",
+   "semantic maps, linguistic typology, polysemy, semantic change",
+   "Cognitive semantics; semantic maps; typology; lexical semantics",
+   "semantic map; typology; lexical semantics; grammaticalization",
+   "semantic maps, linguistic typology, lexical semantics, polysemy",
+   "Semantic map, map representation, spatial cognition, robotics",
+   "semantic map, typology, diachrony, methodology"
+  ],
+  "members": [
+   [
+    "semantic map linguistic typology multifunctionality diachrony"
+   ],
+   [
+    "semantic maps linguistic typology polysemy semantic change"
+   ],
+   [
+    "cognitive semantics semantic maps typology lexical semantics"
+   ],
+   [
+    "semantic map typology lexical semantics grammaticalization"
+   ],
+   [
+    "semantic maps linguistic typology lexical semantics polysemy"
+   ],
+   [
+    "semantic map map representation spatial cognition robotics"
+   ],
+   [
+    "semantic map typology diachrony methodology"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "6": false
+  },
+  "extracted": {
+   "semantic maps, linguistic typology, polysemy, semantic change": "semantic maps, linguistic typology, polysemy, semantic change",
+   "Cognitive semantics; semantic maps; typology; lexical semantics": "Cognitive semantics; semantic maps; typology; lexical semantics",
+   "semantic map; typology; lexical semantics; grammaticalization": "semantic map; typology; lexical semantics; grammaticalization",
+   "semantic maps, linguistic typology, lexical semantics, polysemy": "semantic maps, linguistic typology, lexical semantics, polysemy",
+   "Semantic map, map representation, spatial cognition, robotics": "Semantic map, map representation, spatial cognition, robotics"
+  },
+  "judge_merges": []
+ },
+ "3391": {
+  "qid": "3391",
+  "question": "What is the PubChem CID of Rimegepant?",
+  "gold": "51049968",
+  "reps": [
+   "129962569",
+   "159497",
+   "12093253",
+   "169932145",
+   "51026892",
+   "54740004",
+   "51049968"
+  ],
+  "members": [
+   [
+    "129962569"
+   ],
+   [
+    "159497"
+   ],
+   [
+    "12093253"
+   ],
+   [
+    "169932145"
+   ],
+   [
+    "51026892"
+   ],
+   [
+    "54740004"
+   ],
+   [
+    "51049968"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "6": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1528": {
+  "qid": "1528",
+  "question": "In 1955, what university published Kato's notes \"Quadratic Forms in Hilbert Spaces and Asymptotic Perturbation Series\"?",
+  "gold": "The Department of Mathematics of the University of California, Berkeley",
+  "reps": [
+   "University of California, Berkeley"
+  ],
+  "members": [
+   [
+    "university of california berkeley"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3255": {
+  "qid": "3255",
+  "question": "Which version of Mozilla Firefox was released with this patch note: \"Smooth pinch-zooming using a touchpad is now supported on Linux\"?",
+  "gold": "88.0",
+  "reps": [
+   "Firefox 83",
+   "Firefox 109"
+  ],
+  "members": [
+   [
+    "83",
+    "firefox 83"
+   ],
+   [
+    "firefox 109"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1756": {
+  "qid": "1756",
+  "question": "What was the gun time to the hour, minute, and second that Justin Kemboi Chesire finished in the Old Mutual 56km Ultra Two Oceans Marathon in 2019?",
+  "gold": "03:11:22",
+  "reps": [
+   "3:09:22",
+   "3:09:21",
+   "03:09:18",
+   "3:08:36"
+  ],
+  "members": [
+   [
+    "03 09 22",
+    "3 09 22"
+   ],
+   [
+    "3 09 21"
+   ],
+   [
+    "03 09 18"
+   ],
+   [
+    "3 08 36"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1116": {
+  "qid": "1116",
+  "question": "What year was the municipality of San Pedro de Urab\u00e1, Antioquia, Colombia, founded?",
+  "gold": "1956",
+  "reps": [
+   "1786",
+   "1883",
+   "1796",
+   "1873",
+   "1978",
+   "1956"
+  ],
+  "members": [
+   [
+    "1786"
+   ],
+   [
+    "1883"
+   ],
+   [
+    "1796"
+   ],
+   [
+    "1873"
+   ],
+   [
+    "1978"
+   ],
+   [
+    "1956"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "4": false,
+   "5": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3512": {
+  "qid": "3512",
+  "question": "The sportsperson who suffered from cardiac arrest on January 3, 2021, was from which sports background in India?",
+  "gold": "Cricket",
+  "reps": [
+   "Football (Soccer)",
+   "Cricket",
+   "Football",
+   "Badminton",
+   "Boxing",
+   "Kabaddi"
+  ],
+  "members": [
+   [
+    "football soccer"
+   ],
+   [
+    "cricket"
+   ],
+   [
+    "football"
+   ],
+   [
+    "badminton"
+   ],
+   [
+    "boxing"
+   ],
+   [
+    "kabaddi"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {
+   "Football (Soccer)": "Football (Soccer)",
+   "Football (soccer)": "Football (soccer)"
+  },
+  "judge_merges": []
+ },
+ "1808": {
+  "qid": "1808",
+  "question": "What were the year and month when the Contract Law of the People's Republic of China was abolished?",
+  "gold": "January 2021",
+  "reps": [
+   "January 2021",
+   "2021\u5e741\u6708",
+   "October 2020"
+  ],
+  "members": [
+   [
+    "january 2021"
+   ],
+   [
+    "20211"
+   ],
+   [
+    "october 2020"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4323": {
+  "qid": "4323",
+  "question": "What month and year was Miranda Lambert's album \"Revolution\" certified platinum by the RIAA?",
+  "gold": "October 2010",
+  "reps": [
+   "March 2010",
+   "November 2009",
+   "July 2010",
+   "April 2010",
+   "June 2010",
+   "September 2010"
+  ],
+  "members": [
+   [
+    "march 2010"
+   ],
+   [
+    "november 2009"
+   ],
+   [
+    "july 2010"
+   ],
+   [
+    "april 2010"
+   ],
+   [
+    "june 2010"
+   ],
+   [
+    "september 2010"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3745": {
+  "qid": "3745",
+  "question": "What day, month, and year was Franco Bassanini, the Italian lawyer, politician, and minister, born?",
+  "gold": "9 May 1940",
+  "reps": [
+   "9 May 1940",
+   "24 May 1940",
+   "9 October 1940"
+  ],
+  "members": [
+   [
+    "9 may 1940"
+   ],
+   [
+    "24 may 1940"
+   ],
+   [
+    "9 october 1940"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1576": {
+  "qid": "1576",
+  "question": "Who won the Kalinga Prize for the Popularization of Science in 1987?",
+  "gold": "Marcel Roche",
+  "reps": [
+   "Dr. Marcel Roche",
+   "David Attenborough",
+   "Dennis Flanagan",
+   "Yash Pal"
+  ],
+  "members": [
+   [
+    "dr. marcel roche",
+    "marcel roche"
+   ],
+   [
+    "david attenborough"
+   ],
+   [
+    "dennis flanagan"
+   ],
+   [
+    "yash pal"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Dr. Marcel Roche",
+    "Marcel Roche"
+   ]
+  ]
+ },
+ "626": {
+  "qid": "626",
+  "question": "What year was the municipality of Chiscas, Boyac\u00e1, Colombia, founded?",
+  "gold": "1777",
+  "reps": [
+   "1777",
+   "1620"
+  ],
+  "members": [
+   [
+    "1777"
+   ],
+   [
+    "1620"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3773": {
+  "qid": "3773",
+  "question": "What was the original settlement name of the village of Addison, Michigan?",
+  "gold": "Manetue",
+  "reps": [
+   "Addison",
+   "Bean Creek",
+   "Georgetown"
+  ],
+  "members": [
+   [
+    "addison"
+   ],
+   [
+    "bean creek"
+   ],
+   [
+    "georgetown"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3678": {
+  "qid": "3678",
+  "question": "How many hours of community service was W.V. Grant ordered to perform?",
+  "gold": "100 hours.",
+  "reps": [
+   "1,000 hours",
+   "500",
+   "100 hours",
+   "160"
+  ],
+  "members": [
+   [
+    "1000 hours"
+   ],
+   [
+    "500"
+   ],
+   [
+    "100 hours"
+   ],
+   [
+    "160"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "707": {
+  "qid": "707",
+  "question": "What year was the municipality of El Cocuy, Boyac\u00e1, Colombia, founded?",
+  "gold": "1541",
+  "reps": [
+   "1541",
+   "1540",
+   "1755"
+  ],
+  "members": [
+   [
+    "1541"
+   ],
+   [
+    "1540"
+   ],
+   [
+    "1755"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3032": {
+  "qid": "3032",
+  "question": "\"The Little Village that Grew,\" a local history published in 1987 and contributed to by the Northside Community Association, is about which Alberta village?",
+  "gold": "North Red Deer.",
+  "reps": [
+   "Killam",
+   "Northside",
+   "North Cooking Lake",
+   "Thorsby",
+   "Norglenwold"
+  ],
+  "members": [
+   [
+    "killam"
+   ],
+   [
+    "northside"
+   ],
+   [
+    "north cooking lake"
+   ],
+   [
+    "thorsby"
+   ],
+   [
+    "norglenwold"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {
+   "Northside (likely a historic area, but based on Alberta village history, this is most likely **North Cooking Lake** or **Northside**; however, given the specific title and contributor, the best guess is **North Cooking Lake**)": "North Cooking Lake"
+  },
+  "judge_merges": []
+ },
+ "2745": {
+  "qid": "2745",
+  "question": "Who is the voice actor for Tsubomi in all three seasons of Mob Psycho 100's German dub?",
+  "gold": "Patricia Strasburger",
+  "reps": [
+   "Julia F\u00f6lster",
+   "Daniela Molina",
+   "Anja Rybiczka",
+   "Julia Bautz",
+   "Jana Dunja Gries",
+   "Shandra Schadt",
+   "Julia Meynen"
+  ],
+  "members": [
+   [
+    "julia folster"
+   ],
+   [
+    "daniela molina"
+   ],
+   [
+    "anja rybiczka"
+   ],
+   [
+    "julia bautz"
+   ],
+   [
+    "jana dunja gries"
+   ],
+   [
+    "shandra schadt"
+   ],
+   [
+    "julia meynen"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "6": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2327": {
+  "qid": "2327",
+  "question": "What was the engine size, in cc, of the Grillot engine that was placed in the 1935 Amilcar P\u00e9gase?",
+  "gold": "2490 cc",
+  "reps": [
+   "250",
+   "2496 cc",
+   "2500",
+   "2495",
+   "2438 cc",
+   "2490"
+  ],
+  "members": [
+   [
+    "250"
+   ],
+   [
+    "2496",
+    "2496 cc"
+   ],
+   [
+    "2500"
+   ],
+   [
+    "2495"
+   ],
+   [
+    "2438 cc"
+   ],
+   [
+    "2490"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "4": false,
+   "5": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2877": {
+  "qid": "2877",
+  "question": "What number is the painting \"The Meeting at K\u0159\u00ed\u017eky\" in The Slav Epic?",
+  "gold": "9",
+  "reps": [
+   "13",
+   "8",
+   "9",
+   "14"
+  ],
+  "members": [
+   [
+    "13"
+   ],
+   [
+    "8"
+   ],
+   [
+    "9"
+   ],
+   [
+    "14"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": true,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2172": {
+  "qid": "2172",
+  "question": "On what day, month, and year was St. Jude's Church, Birmingham consecrated?",
+  "gold": "26 July 1851",
+  "reps": [
+   "26 July 1851",
+   "14 June 1842",
+   "23 October 1849"
+  ],
+  "members": [
+   [
+    "26 july 1851"
+   ],
+   [
+    "14 june 1842"
+   ],
+   [
+    "23 october 1849"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "143": {
+  "qid": "143",
+  "question": "What was the name of the other collection released by Undercover in 2016 alongside 'The Greatest'?",
+  "gold": "Instant Calm",
+  "reps": [
+   "Undercover",
+   "Instant Calm",
+   "Psycho Color",
+   "U",
+   "Undercoverism",
+   "The Greatest"
+  ],
+  "members": [
+   [
+    "undercover"
+   ],
+   [
+    "instant calm"
+   ],
+   [
+    "psycho color"
+   ],
+   [
+    "u"
+   ],
+   [
+    "undercoverism"
+   ],
+   [
+    "greatest"
+   ]
+  ],
+  "correct": {
+   "1": true,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3958": {
+  "qid": "3958",
+  "question": "What is the dry weight, in pounds, of the Honda RC143 (1960)?",
+  "gold": "205",
+  "reps": [
+   "187",
+   "176",
+   "243 pounds"
+  ],
+  "members": [
+   [
+    "187",
+    "187 pounds"
+   ],
+   [
+    "176"
+   ],
+   [
+    "243 pounds"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3844": {
+  "qid": "3844",
+  "question": "What was the title of the first recorded Cape slang (local Afrikaans dialect) hip-hop song in 1990 by Prophets of Da City?",
+  "gold": "Dala Flat",
+  "reps": [
+   "Never Again",
+   "Dallah Flat",
+   "Stop the Violence",
+   "Understand Where I'm Coming From",
+   "The Cape Flats"
+  ],
+  "members": [
+   [
+    "never again"
+   ],
+   [
+    "dallah flat",
+    "dallah flet"
+   ],
+   [
+    "stop violence"
+   ],
+   [
+    "understand where i m coming from"
+   ],
+   [
+    "cape flats"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "1": true,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Dallah Flat",
+    "Dallah Fl\u00eat"
+   ]
+  ]
+ },
+ "994": {
+  "qid": "994",
+  "question": "Who won the 2017 Kalpana Chawla Award for courage and daring enterprise?",
+  "gold": "Preethi Srinivasan",
+  "reps": [
+   "Preethi Srinivasan",
+   "M. S. Dhoni",
+   "Priya Jhingan",
+   "B. Sai Praneeth",
+   "K. Sreeja",
+   "(no answer)"
+  ],
+  "members": [
+   [
+    "preethi srinivasan"
+   ],
+   [
+    "m. s. dhoni"
+   ],
+   [
+    "priya jhingan"
+   ],
+   [
+    "b. sai praneeth"
+   ],
+   [
+    "k. sreeja"
+   ],
+   [
+    "no answer"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {
+   "R. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S. S": "(no answer)"
+  },
+  "judge_merges": []
+ }
+}

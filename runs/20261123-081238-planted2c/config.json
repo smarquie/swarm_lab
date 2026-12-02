@@ -1,0 +1,228 @@
+{
+ "run_dir": "runs",
+ "budget": {
+  "max_usd": 25.0,
+  "warn_usd": 20.0
+ },
+ "models": {
+  "claude": {
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-5",
+   "label": "Claude",
+   "api_key_env": "ANTHROPIC_API_KEY",
+   "price_in": 2.0,
+   "price_out": 10.0,
+   "max_workers": 4,
+   "logprobs": false,
+   "extra_body": {
+    "thinking": {
+     "type": "between_tools"
+    }
+   },
+   "temperature_control": false
+  },
+  "deepseek": {
+   "provider": "openai_compatible",
+   "base_url": "https://api.deepseek.com",
+   "model": "deepseek-chat",
+   "label": "DeepSeek",
+   "api_key_env": "DEEPSEEK_API_KEY",
+   "price_in": 0.27,
+   "price_out": 1.1,
+   "max_workers": 4,
+   "logprobs": true
+  },
+  "qwen": {
+   "provider": "openai_compatible",
+   "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+   "model": "qwen3.7-plus",
+   "label": "Qwen",
+   "api_key_env": "DASHSCOPE_API_KEY",
+   "price_in": 0.4,
+   "price_out": 1.6,
+   "max_workers": 4,
+   "rpm": 3000,
+   "random_seed": true,
+   "logprobs": false,
+   "extra_body": {
+    "enable_thinking": false
+   }
+  },
+  "glm": {
+   "provider": "openai_compatible",
+   "base_url": "https://api.z.ai/api/paas/v4",
+   "model": "glm-5.2",
+   "label": "GLM",
+   "api_key_env": "ZAI_API_KEY",
+   "price_in": 1.1,
+   "price_out": 3.9,
+   "max_workers": 4,
+   "extra_body": {
+    "thinking": {
+     "type": "disabled"
+    }
+   }
+  },
+  "kimi": {
+   "provider": "openai_compatible",
+   "base_url": "https://api.moonshot.ai/v1",
+   "model": "kimi-k3",
+   "label": "Kimi",
+   "api_key_env": "MOONSHOT_API_KEY",
+   "price_in": 3.0,
+   "price_out": 15.0,
+   "max_workers": 4,
+   "extra_body": {
+    "thinking": {
+     "type": "disabled"
+    }
+   },
+   "temperature_control": false,
+   "fixed_temperature": 0.6
+  },
+  "claude_haiku": {
+   "provider": "anthropic",
+   "model": "claude-haiku-5-5",
+   "label": "Claude Haiku",
+   "api_key_env": "ANTHROPIC_API_KEY",
+   "price_in": 1.0,
+   "price_out": 5.0,
+   "max_workers": 4,
+   "extra_body": {
+    "thinking": {
+     "type": "disabled"
+    }
+   },
+   "temperature_control": false
+  },
+  "gpt": {
+   "provider": "openai_compatible",
+   "base_url": "https://api.openai.com/v1",
+   "model": "gpt-5.6-luna",
+   "label": "GPT",
+   "api_key_env": "OPENAI_API_KEY",
+   "price_in": 0.2,
+   "price_out": 1.2,
+   "max_workers": 4,
+   "max_tokens_param": "max_completion_tokens",
+   "extra_body": {
+    "reasoning_effort": "none"
+   }
+  },
+  "gemini": {
+   "provider": "openai_compatible",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+   "model": "gemini-3.8-flash",
+   "label": "Gemini",
+   "api_key_env": "GEMINI_API_KEY",
+   "price_in": 0.75,
+   "price_out": 3.75,
+   "max_workers": 4,
+   "extra_body": {
+    "reasoning_effort": "none"
+   }
+  }
+ },
+ "mediated": {
+  "agents": [
+   "deepseek",
+   "qwen",
+   "glm",
+   "kimi"
+  ],
+  "referees": [
+   "claude_haiku",
+   "gpt",
+   "gemini"
+  ],
+  "rho": {
+   "deepseek": 0.3,
+   "qwen": 0.425,
+   "glm": 0.3,
+   "kimi": 0.5
+  },
+  "M": 9,
+  "w": 0.0,
+  "alpha": {
+   "claude_haiku": 0.05,
+   "gpt": 0.05,
+   "gemini": 0.05
+  },
+  "beta": {
+   "claude_haiku": 0.05,
+   "gpt": 0.05,
+   "gemini": 0.05
+  },
+  "statement_max_tokens": 160,
+  "referee_max_tokens": 700
+ },
+ "prompt": {
+  "show_confidence": false,
+  "show_own_answer": true
+ },
+ "prompt_conditions": {
+  "A_neutral": {
+   "framing": "neutral"
+  },
+  "B_open": {
+   "framing": "open"
+  },
+  "C_independent": {
+   "framing": "independent"
+  },
+  "D_no_own": {
+   "framing": "neutral",
+   "show_own_answer": false
+  },
+  "E_turns": {
+   "framing": "neutral",
+   "own_as_turns": true
+  }
+ },
+ "judge": {
+  "model": "claude",
+  "temperature": 0.0
+ },
+ "answers": {
+  "max_tokens": 40,
+  "temperature_answer": 0.0,
+  "temperature_belief": 1.0,
+  "belief_samples": 20,
+  "mode_samples": 5
+ },
+ "questions": {
+  "file": "data/questions.csv",
+  "stage1_n": 40,
+  "swarm_n": 30,
+  "seed": 7
+ },
+ "p9": {
+  "turns": 4,
+  "receiver": "deepseek",
+  "sender": "claude",
+  "new_source_models": [
+   "claude"
+  ],
+  "alt_sender": "qwen",
+  "n_questions": 15,
+  "belief_samples": 40,
+  "max_top_share": 0.9
+ },
+ "swarm": {
+  "name": "AAB",
+  "agents": [
+   "qwen",
+   "qwen",
+   "claude"
+  ],
+  "adjacency": "complete",
+  "rounds": 5,
+  "belief_readout_rounds": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ]
+ }
+}

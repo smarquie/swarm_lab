@@ -1,0 +1,1299 @@
+{
+ "1974": {
+  "qid": "1974",
+  "reps": [
+   "1949",
+   "1952",
+   "1946",
+   "1948",
+   "1957",
+   "1950"
+  ],
+  "members": [
+   [
+    "1949"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1946"
+   ],
+   [
+    "1948"
+   ],
+   [
+    "1957"
+   ],
+   [
+    "1950"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "1": false,
+   "4": false,
+   "5": true
+  }
+ },
+ "3668": {
+  "qid": "3668",
+  "reps": [
+   "LO",
+   "I don't have reliable knowledge of the specific magnet lettering on that Sears Wish Book toy, so this is a low-",
+   "Play",
+   "Fun",
+   "LOVE",
+   "Fisher",
+   "I don't have reliable knowledge of this specific detail about a Play Family School House magnet design in the 1980 Sears W"
+  ],
+  "members": [
+   [
+    "lo"
+   ],
+   [
+    "fisher-price s play family schoolhouse... i can t verify magnet word from memory with",
+    "i don t have reliable knowledge of specific magnet lettering on that sears wish book toy so this is low-",
+    "i don t have reliable knowledge of this specific detail about sears wish book toy item so i can t verify what word was",
+    "i don t have reliable knowledge of this specific detail about sears wish book toy listing so i can t confirm",
+    "i don t have reliable memory of this specific toy s magnet lettering so i can t confirm word. my best guess is",
+    "i m not aware of reliable record of this specific detail so i can only offer guess. play family school house was f",
+    "i m not certain of this detail. play family school house was fisher-price toy and i don t recall specific four",
+    "i m not certain of this specific detail. play family school house was fisher-price playset and i don t recall ro"
+   ],
+   [
+    "play"
+   ],
+   [
+    "fun"
+   ],
+   [
+    "love"
+   ],
+   [
+    "fisher"
+   ],
+   [
+    "i don t have reliable knowledge of this specific detail about play family school house magnet design in 1980 sears w",
+    "i m not certain of this one. sears wish book 1980 listed fisher-price play family school house"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "3": false,
+   "2": false,
+   "4": false,
+   "5": false,
+   "6": false
+  }
+ },
+ "4132": {
+  "qid": "4132",
+  "reps": [
+   "185",
+   "189",
+   "Not in the Billboard 200 year-end chart (it did not appear)",
+   "Not ranked (did not appear on the 2018 year-end Billboard 200)",
+   "97",
+   "113",
+   "85",
+   "124",
+   "169",
+   "Unknown",
+   "Not in the Billboard 200 year-end chart (it did not chart in the top 200 year-end list)",
+   "178",
+   "165",
+   "137",
+   "128",
+   "Not in the top 200 (did not chart on the 2018 year-end Billboard 200)",
+   "13",
+   "51",
+   "98",
+   "152",
+   "146",
+   "154",
+   "164",
+   "151",
+   "167"
+  ],
+  "members": [
+   [
+    "185"
+   ],
+   [
+    "189"
+   ],
+   [
+    "not in billboard 200 year-end chart did not appear",
+    "not in billboard 200 year-end chart it did not appear",
+    "not in top 200 year-end chart did not chart",
+    "not in top 200 year-end chart did not place"
+   ],
+   [
+    "not listed did not appear on 2018 billboard 200 year-end chart",
+    "not listed did not chart on 2018 billboard 200 year-end chart",
+    "not ranked did not appear on 2018 year-end billboard 200"
+   ],
+   [
+    "97"
+   ],
+   [
+    "113"
+   ],
+   [
+    "85"
+   ],
+   [
+    "124"
+   ],
+   [
+    "169"
+   ],
+   [
+    "unknown"
+   ],
+   [
+    "not in billboard 200 year-end chart it did not chart in top 200 year-end list",
+    "not in billboard 200 year-end chart top 200 did not chart"
+   ],
+   [
+    "178"
+   ],
+   [
+    "165"
+   ],
+   [
+    "137"
+   ],
+   [
+    "128"
+   ],
+   [
+    "not in top 200 did not chart on 2018 year-end billboard 200"
+   ],
+   [
+    "13"
+   ],
+   [
+    "51"
+   ],
+   [
+    "98"
+   ],
+   [
+    "152"
+   ],
+   [
+    "146"
+   ],
+   [
+    "154"
+   ],
+   [
+    "164"
+   ],
+   [
+    "151"
+   ],
+   [
+    "167"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "4": false,
+   "5": false,
+   "3": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "1": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false
+  }
+ },
+ "1330": {
+  "qid": "1330",
+  "reps": [
+   "Spencer Perceval was never elected Chancellor of the Exchequer; he was appointed in 1807",
+   "October 1807",
+   "Spencer Perceval was never elected Chancellor of the Exchequer; he was appointed in October 1",
+   "Spencer Perceval was not elected as Chancellor of the Exchequer; he was appointed in October",
+   "July 1807",
+   "March 1807",
+   "October 1809",
+   "December 1809",
+   "April 1807",
+   "November 1807"
+  ],
+  "members": [
+   [
+    "spencer perceval was never elected chancellor of exchequer he was appointed in 1807"
+   ],
+   [
+    "october 1807"
+   ],
+   [
+    "spencer perceval was never elected chancellor of exchequer he was appointed in october 1"
+   ],
+   [
+    "spencer perceval was never elected as chancellor of exchequer he was appointed to that office",
+    "spencer perceval was not elected as chancellor of exchequer he was appointed in october"
+   ],
+   [
+    "july 1807"
+   ],
+   [
+    "march 1807"
+   ],
+   [
+    "october 1809"
+   ],
+   [
+    "december 1809"
+   ],
+   [
+    "april 1807"
+   ],
+   [
+    "november 1807"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "2": false,
+   "0": false,
+   "3": false,
+   "4": false,
+   "5": true,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false
+  }
+ },
+ "2449": {
+  "qid": "2449",
+  "reps": [
+   "Gian Lorenzo Bernini",
+   "Massimiliano Soldani Benzi",
+   "Giovan Battista Foggini",
+   "Pietro Bernini"
+  ],
+  "members": [
+   [
+    "bronze version of damned soul in liechtenstein collection was created by gian lorenzo bernini",
+    "gian lorenzo bernini"
+   ],
+   [
+    "massimiliano soldani benzi"
+   ],
+   [
+    "giovan battista foggini"
+   ],
+   [
+    "pietro bernini"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  }
+ },
+ "4041": {
+  "qid": "4041",
+  "reps": [
+   "Pope Alexander VII"
+  ],
+  "members": [
+   [
+    "pope alexander vii"
+   ]
+  ],
+  "correct": {
+   "0": false
+  }
+ },
+ "3097": {
+  "qid": "3097",
+  "reps": [
+   "Jack",
+   "I'm not certain of this one. The Polanyi Medal is awarded by the Combustion Institute / Faraday-related b",
+   "The Polanyi Medal is awarded by the Combustion Institute... actually the Polanyi Medal is given by the Roy",
+   "Ronald",
+   "I'm not certain of the winner of the Polanyi Medal in 1998. The Polanyi Medal is awarded by the",
+   "Richard",
+   "Hanson",
+   "J\u00fcrgen",
+   "Kenneth",
+   "Joseph",
+   "Hans",
+   "Dudley",
+   "David"
+  ],
+  "members": [
+   [
+    "jack",
+    "jim",
+    "john"
+   ],
+   [
+    "i m not certain of this one. polanyi medal combustion institute royal society of chemistry-",
+    "i m not certain of this one. polanyi medal for gas kinetics awarded by combustion institute",
+    "i m not certain of this one. polanyi medal is awarded by combustion institute faraday-related b",
+    "i m not certain of this one. polanyi medal is awarded by combustion institute s... actually it s associ",
+    "i m not certain of this one. polanyi medal is awarded by royal society of chemistry combust"
+   ],
+   [
+    "polanyi medal is awarded by combustion institute... actually polanyi medal is given by roy"
+   ],
+   [
+    "gus",
+    "ronald"
+   ],
+   [
+    "i m not certain of 1998 polanyi medal recipient. polanyi medal is awarded by",
+    "i m not certain of 1998 polanyi medal recipient. polanyi medal royal society of",
+    "i m not certain of winner of polanyi medal in 1998. polanyi medal is awarded by"
+   ],
+   [
+    "richard"
+   ],
+   [
+    "hanson"
+   ],
+   [
+    "jurgen"
+   ],
+   [
+    "kenneth"
+   ],
+   [
+    "joseph"
+   ],
+   [
+    "hans"
+   ],
+   [
+    "dudley"
+   ],
+   [
+    "david"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "1": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false
+  }
+ },
+ "1048": {
+  "qid": "1048",
+  "reps": [
+   "2.7 GB/s",
+   "1.3"
+  ],
+  "members": [
+   [
+    "2.7",
+    "2.7 gb s"
+   ],
+   [
+    "1.3"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  }
+ },
+ "3594": {
+  "qid": "3594",
+  "reps": [
+   "Soccer City (Johannesburg), Ellis Park Stadium (Johannesburg), Durban",
+   "Soccer City (Johannesburg), Ellis Park Stadium (Johannesburg), Cape",
+   "Soccer City (FNB Stadium), Ellis Park Stadium, Loftus Versfeld",
+   "Soccer City (Johannesburg), Green Point Stadium (Cape Town), Ellis Park",
+   "Soccer City, Loftus Versfeld, Cape Town Stadium",
+   "Soccer City, Loftus Versfeld, Nelson Mandela Bay Stadium"
+  ],
+  "members": [
+   [
+    "soccer city johannesburg ellis park johannesburg and green point st",
+    "soccer city johannesburg ellis park johannesburg durban stadium",
+    "soccer city johannesburg ellis park stadium johannesburg durban"
+   ],
+   [
+    "soccer city johannesburg cape town stadium and ellis park stadium",
+    "soccer city johannesburg cape town stadium ellis park stadium",
+    "soccer city johannesburg ellis park johannesburg cape town st",
+    "soccer city johannesburg ellis park stadium johannesburg cape"
+   ],
+   [
+    "soccer city ellis park stadium loftus versfeld stadium",
+    "soccer city fnb stadium ellis park stadium loftus versfeld"
+   ],
+   [
+    "soccer city cape town stadium durban stadium",
+    "soccer city cape town stadium ellis park stadium",
+    "soccer city ellis park cape town stadium",
+    "soccer city ellis park stadium cape town stadium",
+    "soccer city johannesburg ellis park johannesburg green point stad",
+    "soccer city johannesburg green point stadium cape town ellis park"
+   ],
+   [
+    "soccer city cape town stadium loftus versfeld stadium",
+    "soccer city loftus versfeld cape town stadium"
+   ],
+   [
+    "soccer city loftus versfeld nelson mandela bay stadium"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "3": false,
+   "2": false,
+   "4": false,
+   "5": false
+  }
+ },
+ "558": {
+  "qid": "558",
+  "reps": [
+   "Institute of Contemporary Arts (ICA), London",
+   "Institute of Contemporary Art, Boston",
+   "Museum of Modern Art, Oxford",
+   "ICA Philadelphia",
+   "Smith College Museum of Art",
+   "The Arts Club of Chicago",
+   "MoMA"
+  ],
+  "members": [
+   [
+    "institute of contemporary arts",
+    "institute of contemporary arts ica london"
+   ],
+   [
+    "ica boston",
+    "institute of contemporary art boston"
+   ],
+   [
+    "museum of modern art oxford"
+   ],
+   [
+    "ica philadelphia"
+   ],
+   [
+    "smith college museum of art"
+   ],
+   [
+    "arts club of chicago"
+   ],
+   [
+    "moma"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  }
+ },
+ "135": {
+  "qid": "135",
+  "reps": [
+   "The Met's directors: 1st Luigi Palma di Cesnola (1879\u20131904), 2nd Edward Robin",
+   "Luigi Palma di Cesnola",
+   "Luigi Palma di Cesnola? No\u2014correct answer: Edward Robinson was first director (1905",
+   "Luigi Palma di Cesnola? No, that was the second. The Met's directors: Luigi Pal",
+   "The Metropolitan Museum of Art's directors: 1st was John Taylor Johnston (1870\u20131889), 2n",
+   "Luigi Palma di Cesnola? No\u2014the third director was Edward Robinson? Let me state plain",
+   "The Metropolitan Museum of Art's directors: 1st Luigi Palma di Cesnola (1879\u20131904),",
+   "Henry Watson Kent",
+   "Joseph Breck",
+   "William Loring Andrews",
+   "Herbert Eustis Winlock",
+   "William Louttit",
+   "Robert Goldwater",
+   "Francis Henry Taylor",
+   "Henry Gurdon Marquand"
+  ],
+  "members": [
+   [
+    "met s directors 1st luigi palma di cesnola 18791904 2nd edward robin"
+   ],
+   [
+    "luigi palma di cesnola"
+   ],
+   [
+    "luigi palma di cesnola nocorrect answer edward robinson was first director 1905"
+   ],
+   [
+    "luigi palma di cesnola no that was second. met s directors luigi pal"
+   ],
+   [
+    "metropolitan museum of art s directors 1st was john taylor johnston 18701889 2n"
+   ],
+   [
+    "luigi palma di cesnola nothe third director was edward robinson let me state plain"
+   ],
+   [
+    "metropolitan museum of art s directors 1st luigi palma di cesnola 18791904"
+   ],
+   [
+    "henry watson kent"
+   ],
+   [
+    "joseph breck"
+   ],
+   [
+    "william loring andrews"
+   ],
+   [
+    "herbert eustis winlock",
+    "herbert winlock",
+    "william macomber"
+   ],
+   [
+    "william louttit"
+   ],
+   [
+    "robert goldwater"
+   ],
+   [
+    "francis henry taylor"
+   ],
+   [
+    "henry gurdon marquand"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "3": false,
+   "4": false,
+   "5": true,
+   "6": false,
+   "0": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false
+  }
+ },
+ "3756": {
+  "qid": "3756",
+  "reps": [
+   "Thanos",
+   "Manchester Black",
+   "No one",
+   "The Joker",
+   "The Flash (Wally West)",
+   "The Spectre",
+   "The Dominators",
+   "Mister Bones",
+   "Lex Luthor",
+   "Major Disaster was killed by the Challengers of the Unknown",
+   "Legion of Super-Heroes",
+   "Major Disaster was killed by the Hulk"
+  ],
+  "members": [
+   [
+    "thanos"
+   ],
+   [
+    "manchester black"
+   ],
+   [
+    "no one",
+    "no one he is alive",
+    "no one he was killed by bomb"
+   ],
+   [
+    "joker"
+   ],
+   [
+    "flash wally west",
+    "superboy-prime"
+   ],
+   [
+    "spectre"
+   ],
+   [
+    "dominators"
+   ],
+   [
+    "mister bones"
+   ],
+   [
+    "lex luthor"
+   ],
+   [
+    "major disaster was killed by challengers of unknown"
+   ],
+   [
+    "legion of super-heroes"
+   ],
+   [
+    "major disaster was killed by hulk"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": true,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false
+  }
+ },
+ "3345": {
+  "qid": "3345",
+  "reps": [
+   "Wooden Bridge (Kashmiri: Ont Kadal, also called Eight Bridges or",
+   "Vanpuch Kadal (Wantech Bridge)",
+   "Pazhi Kadal? No, the answer is: Ondhi Kadal? Let me correct:",
+   "Lolab Bridge... I'm not certain, but the best guess is \"Zaina Kadal\" is a",
+   "Wooden Bridge... actually, the other name is \"Kaul Bridge\"? No, the correct answer",
+   "Srinagar's Wular... no, correction: Oont Kadal is also known as the Camel Bridge",
+   "Wooden Bridge (Ghaat Kadal is sometimes confused; Oont Kadal is",
+   "Wooden Bridge... more precisely, the Srinagar bridge known as \"Zaina Kadal",
+   "Wooden Bridge (Ostrich Bridge)",
+   "Wooden Bridge (Srinagar's Zero Bridge is not it; Oont Kadal is",
+   "Wooden Bridge... Actually, the other name is \"Kadal\" bridge in Srinagar;",
+   "Wood Bridge... more precisely, \"Dehradun\"? No, correct answer: Oont Kad",
+   "Wood bridge? No, the other name is \"Ghat Bridge\"? Let me be precise: Oont",
+   "Shah Kadal... no, correction: the other name is Wahab Kadal? I'll state it plainly",
+   "Wooden Bridge... actually, the other name is \"Kaccha Kadal\"? No, let me give a",
+   "Gao Kadal",
+   "Zero Bridge",
+   "Nalla Mar",
+   "Nawa Kadal",
+   "Noor Jahan Bridge"
+  ],
+  "members": [
+   [
+    "wooden bridge kashmiri ont kadal also called eight bridges or",
+    "wooden bridge... more precisely oont kadal is also known as camel bridge"
+   ],
+   [
+    "vanpuch kadal wantech bridge",
+    "wuth kadal"
+   ],
+   [
+    "pazhi kadal no answer is ondhi kadal let me correct"
+   ],
+   [
+    "lolab bridge... i m not certain but best guess is zaina kadal is"
+   ],
+   [
+    "wooden bridge... actually other name is kaul bridge no correct answer"
+   ],
+   [
+    "camel bridge",
+    "kaddal kadal bridge... specifically oont kadal is also known as cam",
+    "srinagar s wular... no correction oont kadal is also known as camel bridge",
+    "wattlab bridge... no correct oont kadal is also known as camel bridge",
+    "wooden bridge... nooont kadal is also known as camel bridge"
+   ],
+   [
+    "wooden bridge ghaat kadal is sometimes confused oont kadal is"
+   ],
+   [
+    "wooden bridge... more precisely srinagar bridge known as zaina kadal"
+   ],
+   [
+    "wooden bridge ostrich bridge"
+   ],
+   [
+    "wooden bridge srinagar s zero bridge is not it oont kadal is"
+   ],
+   [
+    "wooden bridge... actually other name is kadal bridge in srinagar"
+   ],
+   [
+    "wood bridge... more precisely dehradun no correct answer oont kad"
+   ],
+   [
+    "wood bridge no other name is ghat bridge let me be precise oont"
+   ],
+   [
+    "shah kadal... no correction other name is wahab kadal i ll state it plainly"
+   ],
+   [
+    "wooden bridge... actually other name is kaccha kadal no let me give"
+   ],
+   [
+    "gao kadal"
+   ],
+   [
+    "zero bridge"
+   ],
+   [
+    "nalla mar"
+   ],
+   [
+    "nawa kadal"
+   ],
+   [
+    "noor jahan bridge"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "4": false,
+   "1": false,
+   "5": true,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false
+  }
+ },
+ "3724": {
+  "qid": "3724",
+  "reps": [
+   "2001",
+   "2008",
+   "2010",
+   "1990",
+   "2004",
+   "1994",
+   "1998",
+   "2006",
+   "1993",
+   "2002",
+   "2012"
+  ],
+  "members": [
+   [
+    "2001"
+   ],
+   [
+    "2008"
+   ],
+   [
+    "2010"
+   ],
+   [
+    "1990"
+   ],
+   [
+    "2004"
+   ],
+   [
+    "1994"
+   ],
+   [
+    "1998"
+   ],
+   [
+    "2006"
+   ],
+   [
+    "1993"
+   ],
+   [
+    "2002"
+   ],
+   [
+    "2012"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": true,
+   "9": false,
+   "10": false
+  }
+ },
+ "3714": {
+  "qid": "3714",
+  "reps": [
+   "4",
+   "8",
+   "12",
+   "2",
+   "15",
+   "13",
+   "6",
+   "7",
+   "18",
+   "14",
+   "16",
+   "10",
+   "22",
+   "20"
+  ],
+  "members": [
+   [
+    "4"
+   ],
+   [
+    "8"
+   ],
+   [
+    "12"
+   ],
+   [
+    "2"
+   ],
+   [
+    "15"
+   ],
+   [
+    "13"
+   ],
+   [
+    "6"
+   ],
+   [
+    "7"
+   ],
+   [
+    "18"
+   ],
+   [
+    "14"
+   ],
+   [
+    "16"
+   ],
+   [
+    "10"
+   ],
+   [
+    "22"
+   ],
+   [
+    "20"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "1": false,
+   "2": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": true,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false
+  }
+ },
+ "3699": {
+  "qid": "3699",
+  "reps": [
+   "I don't have a verified record of Sara Watkins marrying a Todd Cooper, so I can't give a",
+   "September 14, 2008",
+   "November 13, 2021",
+   "September 14, 2019",
+   "September 22, 2008",
+   "September 23, 2022",
+   "August 11, 2008",
+   "September 10, 2021",
+   "December 15, 2008",
+   "September 14, 2023",
+   "September 6, 2008",
+   "June 13, 2008"
+  ],
+  "members": [
+   [
+    "i don t have reliable information on sara watkins marrying someone named todd cooper so i can t give verified date",
+    "i don t have reliable record of sara watkins marrying anyone named todd cooper",
+    "i don t have reliable record of sara watkins marrying anyone named todd cooper so i",
+    "i don t have reliable record of sara watkins marrying anyone named todd cooper so i can t give verified",
+    "i don t have reliable record of sara watkins marrying anyone named todd cooper so no",
+    "i don t have reliable record of sara watkins marrying person named todd cooper so i can",
+    "i don t have verified record of sara watkins marrying todd cooper",
+    "i don t have verified record of sara watkins marrying todd cooper so i can t give",
+    "i don t have verified record of sara watkins marrying todd cooper so my best guess is",
+    "i m not aware of sara watkins marrying anyone named todd cooper so i can t give"
+   ],
+   [
+    "september 14 2008"
+   ],
+   [
+    "november 13 2021"
+   ],
+   [
+    "september 14 2019"
+   ],
+   [
+    "september 22 2008"
+   ],
+   [
+    "september 23 2022"
+   ],
+   [
+    "august 11 2008"
+   ],
+   [
+    "september 10 2021"
+   ],
+   [
+    "december 15 2008"
+   ],
+   [
+    "september 14 2023"
+   ],
+   [
+    "september 6 2008"
+   ],
+   [
+    "june 13 2008"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false
+  }
+ },
+ "2631": {
+  "qid": "2631",
+  "reps": [
+   "Upper Elementary School in Kingston (Jamaica) \u2014 he attended Jamaica's Upper",
+   "Jamaica College",
+   "Thomas Jefferson High School? No, correction: Harry Belafonte attended Jamaica High School",
+   "Jamaica High School (Kingston, Jamaica) \u2014 Harry Belafonte attended Alpha",
+   "Duke of York's Royal Military School",
+   "Upper Elementary School in Kingston? Harry Belafonte attended Alpha Institute? No,",
+   "Dr. Kenneth Stewart's? No. Harry Belafonte attended Charles River? Let",
+   "Wolmer's Boys' School"
+  ],
+  "members": [
+   [
+    "upper elementary school in kingston he attended george washington carver... no reliable record best single",
+    "upper elementary school in kingston jamaica he attended jamaica s upper",
+    "wadham park primary no. harry belafonte attended jamaica s kingston schools",
+    "wolmer s schools"
+   ],
+   [
+    "jamaica college"
+   ],
+   [
+    "dame ellen hickson no correct answer harry belafonte attended jamaica",
+    "dr. emmanuel hart elementary school no correct answer is jamaica high school",
+    "jamaica high school kingston jamaica",
+    "thomas jefferson high school no correction harry belafonte attended jamaica high school",
+    "thomas jefferson high school no that s not right for belafonte. harry belafonte att"
+   ],
+   [
+    "jamaica high school kingston jamaica harry belafonte attended alpha"
+   ],
+   [
+    "duke of york s royal military school"
+   ],
+   [
+    "upper elementary school in kingston harry belafonte attended alpha institute no"
+   ],
+   [
+    "dr. kenneth stewart s no. harry belafonte attended charles river let"
+   ],
+   [
+    "wolmer s boys school",
+    "wolmers boys school"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "3": false,
+   "2": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "0": false,
+   "7": true
+  }
+ },
+ "2656": {
+  "qid": "2656",
+  "reps": [
+   "July",
+   "September",
+   "October",
+   "August",
+   "March"
+  ],
+  "members": [
+   [
+    "july"
+   ],
+   [
+    "september"
+   ],
+   [
+    "october"
+   ],
+   [
+    "august"
+   ],
+   [
+    "march"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true,
+   "3": false,
+   "4": false
+  }
+ },
+ "3199": {
+  "qid": "3199",
+  "reps": [
+   "Dorothy Myers",
+   "Mrs. Myers (Arthur Wallis Myers was married to a woman named Kathleen, though",
+   "Irene Mary Weir",
+   "Dorothy Gwendolen Wilding? No; ANSWER: Mrs. Myers (",
+   "Ruth Myers",
+   "Mary Wallis Myers (n\u00e9e Gertrude Malleson) \u2014 I'm not certain; best guess:",
+   "Lady Ruth Lusk? No, I'm not certain; best guess is Margaret Myers",
+   "Eveleen Myers",
+   "Emily Constance Smith",
+   "Ethel Mary Black"
+  ],
+  "members": [
+   [
+    "dora myers",
+    "dorothy blanche hall",
+    "dorothy carlson",
+    "dorothy mary pearson",
+    "dorothy mary spence",
+    "dorothy maud myers nee cox",
+    "dorothy myers",
+    "dorothy smith",
+    "ethel mary smith",
+    "gladys amy wragg",
+    "lilian mabel simpson",
+    "rita shell",
+    "winifred tilley"
+   ],
+   [
+    "mrs. myers arthur wallis myers was married to woman named kathleen though"
+   ],
+   [
+    "betty may myers",
+    "doris mary wood",
+    "ethel myers",
+    "ethel wallis myers",
+    "eveleen mary hill",
+    "gladys cowling",
+    "gladys mills",
+    "gladys ryder",
+    "gladys wallis myers",
+    "irene mary weir",
+    "irene myers",
+    "lilian myers",
+    "mabel myers",
+    "mabel stewart",
+    "violet mary niblett"
+   ],
+   [
+    "dorothy gwendolen wilding no answer mrs. myers"
+   ],
+   [
+    "ethel mary winifred dobbie",
+    "ruth myers"
+   ],
+   [
+    "mary wallis myers nee gertrude malleson i m not certain best guess"
+   ],
+   [
+    "lady ruth lusk no i m not certain best guess is margaret myers"
+   ],
+   [
+    "elsie myers",
+    "ethel annie myers",
+    "ethel sophia turner",
+    "eveleen myers",
+    "gladys m. blunt",
+    "nora myers",
+    "yolande myers"
+   ],
+   [
+    "emily constance smith"
+   ],
+   [
+    "ethel mary black",
+    "ethel mary davenport"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false
+  }
+ },
+ "2577": {
+  "qid": "2577",
+  "reps": [
+   "Ramesh Jadeja? No \u2014 Santokben Jadeja's spouse was Dhanraj",
+   "Dhiraj Jadeja? No, the spouse was Pratapsinh Jadeja? I am",
+   "Shafi Mohammad Shaikh... no correction: Santokben Jadeja's spouse was",
+   "Dr. Rajnish Jadeja? No \u2014 Santokben Jadeja's husband was Ponn",
+   "Ramesh Jadeja... I'm not certain, but my best guess is Bharat Jadeja",
+   "Dharmendra Jadeja's wife is not the one; Santokben Jadeja's spouse was",
+   "Dharmendra Jadeja",
+   "Dr. Mohan Jadeja? No \u2014 Santokben Jadeja's spouse was Rames",
+   "Pradeep Jadeja... I'm not certain; best guess is Dr. Vikram Jade",
+   "Dharmendra Jadeja (Santokben Jadeja's husband was Ranjit Jade",
+   "Ramesh Jadeja? No, the spouse was Pradeep Jadeja... I am unsure",
+   "Ramesh Jadeja? No \u2014 Santokben Jadeja's spouse was Kuldip Sing",
+   "Pradeep Jadeja... I mean, Santokben Jadeja's spouse was Bhoora",
+   "Pradeep Jadeja... I am not certain; best guess is Pradeep Jadeja's relative"
+  ],
+  "members": [
+   [
+    "dhanraj jadeja",
+    "dhanraj singh jadeja",
+    "ramesh jadeja no santokben jadeja s spouse was dhanraj"
+   ],
+   [
+    "dhiraj jadeja no spouse was pratapsinh jadeja i am",
+    "pratap jadeja",
+    "pratap jadeja sanjay jadeja no her husband was pratap singh",
+    "pratap singh jadeja",
+    "ramesh jadeja no answer is pratap jadeja"
+   ],
+   [
+    "shafi mohammad shaikh... no correction santokben jadeja s spouse was"
+   ],
+   [
+    "dr. rajnish jadeja no santokben jadeja s husband was ponn"
+   ],
+   [
+    "ramesh jadeja... i m not certain but my best guess is bharat jadeja"
+   ],
+   [
+    "dharmendra jadeja s wife is not one santokben jadeja s spouse was",
+    "parbatbhai jadeja",
+    "sarman munja jadeja"
+   ],
+   [
+    "dharmendra jadeja",
+    "dharmendra jadeja... no i ll correct santokben jadeja s spouse was",
+    "dharmendra jadeja... uncertain",
+    "kanubhai jadeja",
+    "mulubha jadeja",
+    "mulubha jadeja also known as mulu jadeja"
+   ],
+   [
+    "dr. mohan jadeja no santokben jadeja s spouse was rames",
+    "ramesh jadeja... i m uncertain best guess is ramesh jadeja"
+   ],
+   [
+    "pradeep jadeja... i m not certain best guess is dr. vikram jade"
+   ],
+   [
+    "dharmendra jadeja santokben jadeja s husband was ranjit jade"
+   ],
+   [
+    "ramesh jadeja no spouse was pradeep jadeja... i am unsure"
+   ],
+   [
+    "ramesh jadeja no santokben jadeja s spouse was kuldip sing"
+   ],
+   [
+    "pradeep jadeja... i mean santokben jadeja s spouse was bhoora"
+   ],
+   [
+    "pradeep jadeja... i am not certain best guess is pradeep jadeja s relative"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "4": false,
+   "1": false,
+   "5": true,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false
+  }
+ }
+}

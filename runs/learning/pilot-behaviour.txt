@@ -1,0 +1,42 @@
+== pilot-mixed6-full-m1
+   accuracy r0..12 [0.02, 0.02, 0.06, 0.12, 0.19, 0.3, 0.4, 0.49, 0.49, 0.47, 0.47, 0.48, 0.48]
+   informed r0..12 [0.0, 0.0, 0.02, 0.09, 0.11, 0.16, 0.23, 0.3, 0.33, 0.33, 0.33, 0.33, 0.33]
+   share of agent-rounds holding a lacking clue, r1..10+ [0.41, 0.48, 0.42, 0.4, 0.36, 0.33, 0.28, 0.24, 0.23, 0.23]
+   final all correct                                    0.27 (n=15)
+   ever informed (all agents) by end                    0.33 (n=15)
+   r0 agreement                                         0.53 (n=15)
+   slot used                                            0.54 (n=1080)
+   slot: own clue                                       0.31 (n=578)
+   slot: news to some neighbour                         0.25 (n=578)
+   slot: same clue as last round                        0.38 (n=578)
+   holding a lacking clue: passes one on                0.41 (n=347)
+   holding a lacking clue: restates a known clue instead 0.17 (n=347)
+   holding a lacking clue: cites nothing                0.41 (n=347)
+== pilot-ring5-full-m1
+   accuracy r0..12 [0.03, 0.01, 0.07, 0.15, 0.24, 0.37, 0.56, 0.71, 0.72, 0.73, 0.75, 0.76, 0.75]
+   informed r0..12 [0.0, 0.0, 0.03, 0.12, 0.17, 0.27, 0.41, 0.52, 0.56, 0.56, 0.57, 0.57, 0.6]
+   share of agent-rounds holding a lacking clue, r1..10+ [0.44, 0.85, 0.84, 0.79, 0.75, 0.63, 0.47, 0.35, 0.36, 0.32]
+   final all correct                                    0.40 (n=15)
+   ever informed (all agents) by end                    0.60 (n=15)
+   r0 agreement                                         0.48 (n=15)
+   slot used                                            0.54 (n=900)
+   slot: own clue                                       0.25 (n=487)
+   slot: news to some neighbour                         0.41 (n=487)
+   slot: same clue as last round                        0.39 (n=487)
+   holding a lacking clue: passes one on                0.42 (n=481)
+   holding a lacking clue: restates a known clue instead 0.14 (n=481)
+   holding a lacking clue: cites nothing                0.44 (n=481)
+== pilot-star5-full-m1
+   accuracy r0..12 [0.03, 0.01, 0.01, 0.11, 0.25, 0.4, 0.48, 0.49, 0.49, 0.51, 0.51, 0.52, 0.52]
+   informed r0..12 [0.0, 0.0, 0.0, 0.05, 0.16, 0.23, 0.24, 0.24, 0.24, 0.25, 0.29, 0.29, 0.29]
+   share of agent-rounds holding a lacking clue, r1..10+ [0.53, 0.51, 0.37, 0.28, 0.21, 0.21, 0.21, 0.21, 0.21, 0.2]
+   final all correct                                    0.20 (n=15)
+   ever informed (all agents) by end                    0.29 (n=15)
+   r0 agreement                                         0.62 (n=15)
+   slot used                                            0.55 (n=900)
+   slot: own clue                                       0.38 (n=496)
+   slot: news to some neighbour                         0.22 (n=496)
+   slot: same clue as last round                        0.45 (n=496)
+   holding a lacking clue: passes one on                0.43 (n=252)
+   holding a lacking clue: restates a known clue instead 0.20 (n=252)
+   holding a lacking clue: cites nothing                0.37 (n=252)

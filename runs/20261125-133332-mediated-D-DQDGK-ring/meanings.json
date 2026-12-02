@@ -1,0 +1,2123 @@
+{
+ "3716": {
+  "qid": "3716",
+  "question": "What was the prize money, in British pounds, awarded to the loser of the chess match featuring Wilhelm Steinitz and Adolf Anderssen in 1866?",
+  "gold": "\u00a320",
+  "reps": [
+   "\u00a320",
+   "\u00a3100",
+   "\u00a30"
+  ],
+  "members": [
+   [
+    "20"
+   ],
+   [
+    "100"
+   ],
+   [
+    "0"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3546": {
+  "qid": "3546",
+  "question": "Who is the sole recipient of the Padma Bhushan award in the medicine category for the year 2014 from Srinagar, Kashmir?",
+  "gold": "Dr. Neelam Kler",
+  "reps": [
+   "Dr. S. K. Sopory",
+   "Dr. G.M. Rather",
+   "Dr. K. L. Chowdhury",
+   "Dr. (Prof.) Ghulam Nabi Qazi",
+   "Dr. Ambrish Mithal",
+   "Dr. Mohammad Shafi Khan",
+   "Dr. Mohammad Sultan Khuroo",
+   "Dr. (Prof.) G. Q. Allaqaband"
+  ],
+  "members": [
+   [
+    "dr. s. k. sopory"
+   ],
+   [
+    "dr. g.m. rather"
+   ],
+   [
+    "dr. k. l. chowdhury"
+   ],
+   [
+    "dr. prof. ghulam nabi qazi"
+   ],
+   [
+    "dr. ambrish mithal"
+   ],
+   [
+    "dr. mohammad shafi khan"
+   ],
+   [
+    "dr. mohammad sultan khuroo"
+   ],
+   [
+    "dr. prof. g. q. allaqaband"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {
+   "Dr. (Prof.) Ghulam Nabi Qazi": "Dr. (Prof.) Ghulam Nabi Qazi",
+   "Dr. (Prof.) G. Q. Allaqaband": "Dr. (Prof.) G. Q. Allaqaband"
+  },
+  "judge_merges": []
+ },
+ "3526": {
+  "qid": "3526",
+  "question": "Which interstate is located near Ramby Avenue, where the KTCZ-FM transmitter on the KMSP Tower is located?",
+  "gold": "Interstate 694",
+  "reps": [
+   "Interstate 94",
+   "Interstate 35W",
+   "Interstate 494",
+   "Interstate 694"
+  ],
+  "members": [
+   [
+    "interstate 94"
+   ],
+   [
+    "interstate 35w"
+   ],
+   [
+    "interstate 494"
+   ],
+   [
+    "interstate 694"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2043": {
+  "qid": "2043",
+  "question": "In which year was the Melody Queen of Kashmir awarded the Padma Shri?",
+  "gold": "2002",
+  "reps": [
+   "1992",
+   "1976",
+   "2022",
+   "2025",
+   "1974",
+   "2021",
+   "2023",
+   "2002"
+  ],
+  "members": [
+   [
+    "1992"
+   ],
+   [
+    "1976"
+   ],
+   [
+    "2022"
+   ],
+   [
+    "2025"
+   ],
+   [
+    "1974"
+   ],
+   [
+    "2021"
+   ],
+   [
+    "2023"
+   ],
+   [
+    "2002"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "7": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4039": {
+  "qid": "4039",
+  "question": "Which two villages in Mauritius were separate villages until they became a single administrative unit in 1963?",
+  "gold": "Vacoas and Phoenix",
+  "reps": [
+   "Vacoas and Phoenix",
+   "Curepipe and Rose Hill",
+   "Belle Mare and Palmar",
+   "Quatre Bornes and La Louise",
+   "Beau Bassin and Rose Hill"
+  ],
+  "members": [
+   [
+    "vacoas and phoenix"
+   ],
+   [
+    "curepipe and rose hill"
+   ],
+   [
+    "belle mare and palmar"
+   ],
+   [
+    "quatre bornes and la louise"
+   ],
+   [
+    "beau bassin and rose hill"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "101": {
+  "qid": "101",
+  "question": "What drag family was Mon\u00e9t X Change originally a member of before starting her own?",
+  "gold": "Davenport.",
+  "reps": [
+   "The Haus of X Change",
+   "The House of Xtravaganza",
+   "Haus of Edwards",
+   "The Haus of Davenport",
+   "The House of Davenport",
+   "The House of Latex"
+  ],
+  "members": [
+   [
+    "haus of x change"
+   ],
+   [
+    "haus of xtravaganza",
+    "house of xtravaganza"
+   ],
+   [
+    "haus of edwards"
+   ],
+   [
+    "haus of davenport"
+   ],
+   [
+    "house of davenport"
+   ],
+   [
+    "house of latex"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": true,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "The House of Xtravaganza",
+    "The Haus of Xtravaganza"
+   ]
+  ]
+ },
+ "4225": {
+  "qid": "4225",
+  "question": "In 1999, who presented Susan Lucci with an Emmy?",
+  "gold": "Shemar Moore",
+  "reps": [
+   "Shemar Moore",
+   "Oprah Winfrey"
+  ],
+  "members": [
+   [
+    "shemar moore"
+   ],
+   [
+    "oprah winfrey"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4246": {
+  "qid": "4246",
+  "question": "What is Frida Kahlo's largest painting called in English?",
+  "gold": "The Two Fridas.",
+  "reps": [
+   "The Two Fridas",
+   "The Love Embrace of the Universe, the Earth (Mexico), Myself, Diego, and Se\u00f1or Xolotl"
+  ],
+  "members": [
+   [
+    "two fridas"
+   ],
+   [
+    "love embrace of universe earth mexico myself diego and senor xolotl"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {
+   "The Love Embrace of the Universe, the Earth (Mexico), Myself, Diego, and Se\u00f1or Xolotl": "The Love Embrace of the Universe, the Earth (Mexico), Myself, Diego, and Se\u00f1or Xolotl"
+  },
+  "judge_merges": []
+ },
+ "3534": {
+  "qid": "3534",
+  "question": "Whose painting was purchased by Peter Arrell Browne Widener in 1911 for just over half a million USD?",
+  "gold": "Rembrandt",
+  "reps": [
+   "Rembrandt's \"The Mill",
+   "Raphael",
+   "Leonardo da Vinci",
+   "Rembrandt"
+  ],
+  "members": [
+   [
+    "rembrandt s mill"
+   ],
+   [
+    "raphael"
+   ],
+   [
+    "leonardo da vinci"
+   ],
+   [
+    "rembrandt"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3233": {
+  "qid": "3233",
+  "question": "Conservation work on Lord Limerick\u2019s Follies at Tollymore Park, Newcastle, Co. Down, began in May 2010, in memory of which conservation architect who died in 2008?",
+  "gold": "Dick Oram",
+  "reps": [
+   "David Johnson",
+   "Sam Scott",
+   "Dawson Stelfox",
+   "Richard Oram",
+   "Peter Rankin",
+   "Hugh Dixon"
+  ],
+  "members": [
+   [
+    "david johnson"
+   ],
+   [
+    "sam scott"
+   ],
+   [
+    "dawson stelfox"
+   ],
+   [
+    "richard oram"
+   ],
+   [
+    "peter rankin"
+   ],
+   [
+    "hugh dixon"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1616": {
+  "qid": "1616",
+  "question": "In what creature were Gabriel's memories stored during Good Omens Season 2?",
+  "gold": "fly",
+  "reps": [
+   "A fly",
+   "A cockroach",
+   "A fly (specifically, the fly named Beelzebub's, contained in a matchbox)"
+  ],
+  "members": [
+   [
+    "fly"
+   ],
+   [
+    "cockroach"
+   ],
+   [
+    "fly specifically fly named beelzebub s contained in matchbox"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {
+   "A fly (specifically, the fly named Beelzebub's, contained in a matchbox)": "A fly (specifically, the fly named Beelzebub's, contained in a matchbox)"
+  },
+  "judge_merges": []
+ },
+ "1737": {
+  "qid": "1737",
+  "question": "Which IIT (Indian Institute of Technology) in India installed the first supercomputer?",
+  "gold": "IIT (BHU)",
+  "reps": [
+   "IIT Kanpur",
+   "IIT Bombay",
+   "IIT Delhi"
+  ],
+  "members": [
+   [
+    "iit kanpur"
+   ],
+   [
+    "iit bombay"
+   ],
+   [
+    "iit delhi"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3150": {
+  "qid": "3150",
+  "question": "Who was the second president of the International Society for Soil Mechanics and Geotechnical Engineering?",
+  "gold": "A. W. Skempton",
+  "reps": [
+   "Arthur Casagrande",
+   "Alec Skempton",
+   "Karl Terzaghi",
+   "Terzaghi"
+  ],
+  "members": [
+   [
+    "arthur casagrande"
+   ],
+   [
+    "alec skempton"
+   ],
+   [
+    "karl terzaghi"
+   ],
+   [
+    "terzaghi"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1499": {
+  "qid": "1499",
+  "question": "What is the effective total pixel count of my Sigma DP1 Quattro?",
+  "gold": "29MP",
+  "reps": [
+   "19.6 million pixels",
+   "29 megapixels",
+   "39 megapixels",
+   "29.3 megapixels",
+   "29.6 megapixels"
+  ],
+  "members": [
+   [
+    "19.6 million pixels"
+   ],
+   [
+    "29 megapixels",
+    "29 mp",
+    "29mp"
+   ],
+   [
+    "39 megapixels"
+   ],
+   [
+    "29.3 megapixels"
+   ],
+   [
+    "29.6 megapixels"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "327": {
+  "qid": "327",
+  "question": "From what year to what year was Mary Ann Willson, an American folk artist, active?",
+  "gold": " 1810 to 1825",
+  "reps": [
+   "1810\u20131830",
+   "1810\u20131825",
+   "1810 to 1825"
+  ],
+  "members": [
+   [
+    "18101830"
+   ],
+   [
+    "18101825"
+   ],
+   [
+    "1810 to 1825",
+    "1810-1825"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1542": {
+  "qid": "1542",
+  "question": "What is the third ionization energy of molybdenum in kilojoules per mole?",
+  "gold": "2618",
+  "reps": [
+   "2620",
+   "2632 kJ/mol",
+   "2613 kJ/mol",
+   "2618 kJ/mol",
+   "2621"
+  ],
+  "members": [
+   [
+    "2620",
+    "2620 kj mol"
+   ],
+   [
+    "2632 kj mol"
+   ],
+   [
+    "2613 kj mol"
+   ],
+   [
+    "2618 kj mol"
+   ],
+   [
+    "2621"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3952": {
+  "qid": "3952",
+  "question": "Who opened the first gender clinic in Canada at the Grey Nuns Community Hospital in 1996?",
+  "gold": " Dr. Lorne Warneke",
+  "reps": [
+   "Dr. Lorne Warneke",
+   "Dr. Norman Barwin",
+   "Dr. Lorne Brown"
+  ],
+  "members": [
+   [
+    "dr. lorne warneke"
+   ],
+   [
+    "dr. norman barwin"
+   ],
+   [
+    "dr. lorne brown"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2196": {
+  "qid": "2196",
+  "question": "How is the virus that killed Dolly the sheep abbreviated?",
+  "gold": "JSRV",
+  "reps": [
+   "JSRV"
+  ],
+  "members": [
+   [
+    "jsrv"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1556": {
+  "qid": "1556",
+  "question": "Undercover's first Paris runway show was named what?",
+  "gold": "Scab",
+  "reps": [
+   "Undercoverism",
+   "SCAB",
+   "L'\u00c9t\u00e9",
+   "Undercover"
+  ],
+  "members": [
+   [
+    "undercoverism"
+   ],
+   [
+    "scab"
+   ],
+   [
+    "l ete"
+   ],
+   [
+    "undercover"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1927": {
+  "qid": "1927",
+  "question": "In which year was the municipality of Murind\u00f3, Antioquia, Colombia, founded?",
+  "gold": "1835",
+  "reps": [
+   "1835",
+   "1984"
+  ],
+  "members": [
+   [
+    "1835"
+   ],
+   [
+    "1984"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2797": {
+  "qid": "2797",
+  "question": "In what year was the Belgian mathematician Jacques Neveu awarded his doctorate for his thesis \"Etude des semi-groupes de Markoff\"?",
+  "gold": "1955",
+  "reps": [
+   "1955"
+  ],
+  "members": [
+   [
+    "1955"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4074": {
+  "qid": "4074",
+  "question": "What is the surname of the individual who won the Melvin Mooney Distinguished Technology Award in 1999?",
+  "gold": "Isayev",
+  "reps": [
+   "DeSimone",
+   "Wang",
+   "Sullivan",
+   "Giacomin",
+   "Robertson",
+   "Kramer",
+   "Medalia",
+   "Rader",
+   "Burak Erman"
+  ],
+  "members": [
+   [
+    "desimone"
+   ],
+   [
+    "wang"
+   ],
+   [
+    "sullivan"
+   ],
+   [
+    "giacomin"
+   ],
+   [
+    "robertson"
+   ],
+   [
+    "kramer"
+   ],
+   [
+    "medalia"
+   ],
+   [
+    "rader"
+   ],
+   [
+    "burak erman"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3338": {
+  "qid": "3338",
+  "question": "Where did Kiyoshi Oka work as a professor from 1949 to 1964?",
+  "gold": "Nara Women's University",
+  "reps": [
+   "Nara Women's University",
+   "Kyoto University",
+   "Osaka University"
+  ],
+  "members": [
+   [
+    "nara women s university"
+   ],
+   [
+    "kyoto university"
+   ],
+   [
+    "osaka university"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2040": {
+  "qid": "2040",
+  "question": "In which year was \"Mithila Makhana\" awarded the Geographical Indication (GI) tag?",
+  "gold": "2022",
+  "reps": [
+   "2022"
+  ],
+  "members": [
+   [
+    "2022"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3339": {
+  "qid": "3339",
+  "question": "Who won the International Photography Awards' Discovery of the Year Award in 2013?",
+  "gold": "Carlotta Cardana",
+  "reps": [
+   "Bence Bakonyi",
+   "David Burdeny",
+   "Zsolt Sz\u00e9kely",
+   "Sarah Elliott",
+   "Sebastian Liste",
+   "Evgeny Kolesnikov",
+   "Sebastian Copeland"
+  ],
+  "members": [
+   [
+    "bence bakonyi"
+   ],
+   [
+    "david burdeny"
+   ],
+   [
+    "zsolt szekely"
+   ],
+   [
+    "sarah elliott"
+   ],
+   [
+    "sebastian liste"
+   ],
+   [
+    "evgeny kolesnikov"
+   ],
+   [
+    "sebastian copeland"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2340": {
+  "qid": "2340",
+  "question": "At the time of his birth, what was the name of the town in which the former Prime Minister of Poland Kazimierz W\u0142adys\u0142aw Bartel was born?",
+  "gold": "Lemberg.",
+  "reps": [
+   "Lw\u00f3w",
+   "Lemberg"
+  ],
+  "members": [
+   [
+    "lwow"
+   ],
+   [
+    "lemberg"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "699": {
+  "qid": "699",
+  "question": "What advanced reservoir simulation technology did Aramco unveil in 2010?",
+  "gold": " GigaPOWERS",
+  "reps": [
+   "GigaPOWERS"
+  ],
+  "members": [
+   [
+    "gigapowers"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "821": {
+  "qid": "821",
+  "question": "What is the full name of the Indian politician who is quoted comparing Kashmir's Martyrs' Day with the Jallianwala Bagh Massacre?",
+  "gold": "Sheikh Mohammad Abdullah",
+  "reps": [
+   "Mehbooba Mufti",
+   "Omar Abdullah",
+   "Mani Shankar Aiyar",
+   "Farooq Abdullah",
+   "Ghulam Nabi Azad"
+  ],
+  "members": [
+   [
+    "mehbooba mufti"
+   ],
+   [
+    "omar abdullah"
+   ],
+   [
+    "mani shankar aiyar"
+   ],
+   [
+    "farooq abdullah"
+   ],
+   [
+    "ghulam nabi azad"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4094": {
+  "qid": "4094",
+  "question": "Who won the Margaret Oakley Dayhoff Award in 2005?",
+  "gold": "Sarah Keller",
+  "reps": [
+   "Sarah A. Woodson",
+   "Dorothee Kern",
+   "Bonnie Ann Berger",
+   "Carol A. Gross",
+   "Dr. Barbara Honig",
+   "Anna Marie Pyle",
+   "Ruth Nussinov",
+   "Dr. Susan Lindquist"
+  ],
+  "members": [
+   [
+    "sarah . woodson"
+   ],
+   [
+    "dorothee kern"
+   ],
+   [
+    "bonnie ann berger"
+   ],
+   [
+    "carol . gross"
+   ],
+   [
+    "dr. barbara honig"
+   ],
+   [
+    "anna marie pyle"
+   ],
+   [
+    "ruth nussinov"
+   ],
+   [
+    "dr. susan lindquist"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "789": {
+  "qid": "789",
+  "question": "Which of the three Olympic fencing weapons was the last one to transition to using electrical equipment?",
+  "gold": "Sabre",
+  "reps": [
+   "Foil",
+   "Sabre"
+  ],
+  "members": [
+   [
+    "foil"
+   ],
+   [
+    "sabre"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "276": {
+  "qid": "276",
+  "question": "How many of his early oil portraits did English sculptor Robert Adams exhibit in the Northampton Public Library in April 1946?",
+  "gold": "14",
+  "reps": [
+   "12",
+   "6"
+  ],
+  "members": [
+   [
+    "12"
+   ],
+   [
+    "6"
+   ]
+  ],
+  "correct": {
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2878": {
+  "qid": "2878",
+  "question": "According to \"A Survey of London; Reprinted From the Text of 1603,\" in 1206, 1220, 1224, and 1243, Crown pleas were heard in the Tower of London, with William of York, Richard Passelew, Henry Bathe, and which other justice presiding?",
+  "gold": "Jerome of Saxton.",
+  "reps": [
+   "Robert de Lexington",
+   "Henry de Bath",
+   "William of York",
+   "William de Ralegh",
+   "Roger of Thirkleby",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "robert de lexington"
+   ],
+   [
+    "henry de bath"
+   ],
+   [
+    "william of york"
+   ],
+   [
+    "william de ralegh"
+   ],
+   [
+    "roger de thirkleby",
+    "roger de thurkelby",
+    "roger of thirkleby"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Roger of Thirkleby",
+    "Roger de Thirkleby"
+   ],
+   [
+    "Roger of Thirkleby",
+    "Roger de Thurkelby"
+   ]
+  ]
+ },
+ "3865": {
+  "qid": "3865",
+  "question": "Who did Joe Gqabi become co-chairman of in the clandestine ANC organization in Johannesburg, known as the Main Machinery?",
+  "gold": "Martin Ramokgadi",
+  "reps": [
+   "Walter Sisulu",
+   "Martin Ramokgadi",
+   "Joe Modise",
+   "Joe Slovo",
+   "the Main Machinery",
+   "Mac Maharaj",
+   "Jacob Zuma"
+  ],
+  "members": [
+   [
+    "walter sisulu"
+   ],
+   [
+    "martin ramokgadi"
+   ],
+   [
+    "joe modise"
+   ],
+   [
+    "joe slovo"
+   ],
+   [
+    "main machinery"
+   ],
+   [
+    "mac maharaj"
+   ],
+   [
+    "jacob zuma"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "4": false
+  },
+  "extracted": {
+   "Joe Gqabi became co-chairman of the Main Machinery alongside **Mac Maharaj**": "Mac Maharaj",
+   "Joe Gqabi became co-chairman of the Main Machinery alongside **Jacob Zuma**": "Jacob Zuma"
+  },
+  "judge_merges": []
+ },
+ "1814": {
+  "qid": "1814",
+  "question": "What language is represented in Figure 4 of the text 'Generating Semantic Maps through Multidimensional Scaling: Linguistic Applications and Theory'?",
+  "gold": "Romanian",
+  "reps": [
+   "Dutch",
+   "Russian",
+   "Italian",
+   "Mandarin Chinese",
+   "Greek",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "dutch"
+   ],
+   [
+    "russian"
+   ],
+   [
+    "italian"
+   ],
+   [
+    "mandarin chinese"
+   ],
+   [
+    "greek"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2481": {
+  "qid": "2481",
+  "question": "What is the surname of the individual who won the Bioinorganic Chemistry Award in 2011?",
+  "gold": "Cowan",
+  "reps": [
+   "Sadler",
+   "Lippard",
+   "Kr\u00e4mer",
+   "Holm"
+  ],
+  "members": [
+   [
+    "sadler"
+   ],
+   [
+    "lippard"
+   ],
+   [
+    "kramer"
+   ],
+   [
+    "holm"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1033": {
+  "qid": "1033",
+  "question": "What is the duo name of the singers that Clint Ballard Jr. discovered in 1957 and became their manager?",
+  "gold": "Kalin Twins",
+  "reps": [
+   "The Crickets",
+   "The Kalin Twins",
+   "The Keller Sisters"
+  ],
+  "members": [
+   [
+    "crickets"
+   ],
+   [
+    "kalin twins"
+   ],
+   [
+    "keller sisters"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2239": {
+  "qid": "2239",
+  "question": "What day, month, and year did Terraria version 1.4.2.1 release?",
+  "gold": "March 31st 2021",
+  "reps": [
+   "August 13, 2020",
+   "October 14, 2020",
+   "September 29, 2021",
+   "April 21, 2021",
+   "March 31, 2021"
+  ],
+  "members": [
+   [
+    "august 13 2020"
+   ],
+   [
+    "october 14 2020"
+   ],
+   [
+    "september 29 2021"
+   ],
+   [
+    "april 21 2021"
+   ],
+   [
+    "march 31 2021"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4213": {
+  "qid": "4213",
+  "question": "Under what name did FontSite release a digital version of Sabon?",
+  "gold": "Savoy",
+  "reps": [
+   "Sabon FS",
+   "Sabon Next",
+   "Sabon Fontsite",
+   "Savoy"
+  ],
+  "members": [
+   [
+    "sabon fs"
+   ],
+   [
+    "sabon next"
+   ],
+   [
+    "sabon fontsite"
+   ],
+   [
+    "savoy"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3402": {
+  "qid": "3402",
+  "question": "Give the name of the Kashmiri dish in which mutton intestines are flavored with a spice mixture containing dried fenugreek (methi) leaves.",
+  "gold": "Methi Maaz.",
+  "reps": [
+   "Chok wangan",
+   "Pakhala",
+   "Doada",
+   "Mache Methi Maaz",
+   "Chak",
+   "Chaman Qaliya",
+   "Mutton Tsarvan (or Churma)",
+   "Rogan Josh",
+   "Chakhwali",
+   "Methi Maaz"
+  ],
+  "members": [
+   [
+    "chok wangan"
+   ],
+   [
+    "pakhala"
+   ],
+   [
+    "doada"
+   ],
+   [
+    "mache methi maaz"
+   ],
+   [
+    "chak"
+   ],
+   [
+    "chaman qaliya"
+   ],
+   [
+    "mutton tsarvan or churma"
+   ],
+   [
+    "rogan josh"
+   ],
+   [
+    "chakhwali"
+   ],
+   [
+    "methi maaz"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "9": true
+  },
+  "extracted": {
+   "Mutton Tsarvan (or Churma)": "Mutton Tsarvan (or Churma)"
+  },
+  "judge_merges": []
+ },
+ "2059": {
+  "qid": "2059",
+  "question": "Who was the Scotsman that formed Clyde Pinelands Football Club in Cape Town in 1898?",
+  "gold": "Daddy McCloud",
+  "reps": [
+   "William McPherson",
+   "Unknown",
+   "William \"Bill\" Taylor",
+   "John William \"Jack\" Rattray",
+   "James \"Jimmy\" McGill",
+   "William McGregor",
+   "James R. Couper",
+   "James Logan",
+   "John C. McIntyre"
+  ],
+  "members": [
+   [
+    "william mcpherson"
+   ],
+   [
+    "unknown"
+   ],
+   [
+    "william bill taylor"
+   ],
+   [
+    "john william jack rattray"
+   ],
+   [
+    "james jimmy mcgill"
+   ],
+   [
+    "william mcgregor"
+   ],
+   [
+    "james r. couper"
+   ],
+   [
+    "james logan"
+   ],
+   [
+    "john c. mcintyre"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {
+   "David \"Daddy\" G. D. D. (David) H. M. (David) \u2014 I cannot verify; best guess: William McGregor": "William McGregor"
+  },
+  "judge_merges": []
+ },
+ "3618": {
+  "qid": "3618",
+  "question": "On what day, month, and year did William Blake become a student at the Royal Academy?",
+  "gold": "8 October 1779",
+  "reps": [
+   "8 October 1779"
+  ],
+  "members": [
+   [
+    "8 october 1779",
+    "october 8 1779"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4285": {
+  "qid": "4285",
+  "question": "In what year was James Levine inducted into the Classical Music Hall of Fame?",
+  "gold": "2003.",
+  "reps": [
+   "2003",
+   "2006",
+   "1997",
+   "2012",
+   "2010",
+   "2014"
+  ],
+  "members": [
+   [
+    "2003"
+   ],
+   [
+    "2006"
+   ],
+   [
+    "1997"
+   ],
+   [
+    "2012"
+   ],
+   [
+    "2010"
+   ],
+   [
+    "2014"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "553": {
+  "qid": "553",
+  "question": "Which foreign merchant was issued the right to transact slaves on Spain's behalf and ordered regulations on trade with Cuba?",
+  "gold": "Asiento de Negros",
+  "reps": [
+   "John Hawkins",
+   "Pedro de Reinoso",
+   "Pedro G\u00f3mez Reinal",
+   "Ambrosio de Fuentes",
+   "Ambrosio de C\u00e9spedes",
+   "Ambrosio de Salamanca",
+   "Philip V of Spain",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "john hawkins"
+   ],
+   [
+    "pedro de reinoso"
+   ],
+   [
+    "pedro gomez reinal"
+   ],
+   [
+    "ambrosio de fuentes"
+   ],
+   [
+    "ambrosio de cespedes"
+   ],
+   [
+    "ambrosio de salamanca"
+   ],
+   [
+    "philip v of spain"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "6": false,
+   "7": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1840": {
+  "qid": "1840",
+  "question": "With how many points did Romania finish the 2022 Rugby Europe Championship?",
+  "gold": "14",
+  "reps": [
+   "10",
+   "19",
+   "5",
+   "14"
+  ],
+  "members": [
+   [
+    "10"
+   ],
+   [
+    "19"
+   ],
+   [
+    "5"
+   ],
+   [
+    "14"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3950": {
+  "qid": "3950",
+  "question": "At what event in 2004 did David Hanson present K-Bot?",
+  "gold": "American Association for the Advancement of Science (AAAS) conference.",
+  "reps": [
+   "AAAI 2004",
+   "AAAS Annual Meeting",
+   "Wired's NextFest"
+  ],
+  "members": [
+   [
+    "2004 aaai mobile robot competition and exhibition",
+    "2004 american association for artificial intelligence aaai conference",
+    "aaai 2004"
+   ],
+   [
+    "aaas annual meeting",
+    "american association for advancement of science aaas annual meeting"
+   ],
+   [
+    "wired nextfest",
+    "wired s nextfest"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {
+   "The 2004 AAAI Mobile Robot Competition and Exhibition": "The 2004 AAAI Mobile Robot Competition and Exhibition",
+   "American Association for the Advancement of Science (AAAS) annual meeting": "American Association for the Advancement of Science (AAAS) annual meeting",
+   "The 2004 American Association for Artificial Intelligence (AAAI) Conference": "The 2004 American Association for Artificial Intelligence (AAAI) Conference",
+   "American Association for the Advancement of Science (AAAS) Annual Meeting": "American Association for the Advancement of Science (AAAS) Annual Meeting"
+  },
+  "judge_merges": [
+   [
+    "AAAS Annual Meeting",
+    "American Association for the Advancement of Science (AAAS) annual meeting"
+   ],
+   [
+    "Wired's NextFest",
+    "Wired NextFest"
+   ]
+  ]
+ },
+ "462": {
+  "qid": "462",
+  "question": "What is the height of Vickerman Hill in New York in feet?",
+  "gold": "1,142 feet",
+  "reps": [
+   "1,940 feet",
+   "1,083 feet",
+   "1,580 feet",
+   "1,949 feet",
+   "1,120 feet",
+   "2064",
+   "1,680",
+   "2,160 feet"
+  ],
+  "members": [
+   [
+    "1940 feet"
+   ],
+   [
+    "1083 feet"
+   ],
+   [
+    "1580 feet"
+   ],
+   [
+    "1949 feet"
+   ],
+   [
+    "1120 feet"
+   ],
+   [
+    "2064"
+   ],
+   [
+    "1680"
+   ],
+   [
+    "2160 feet"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2952": {
+  "qid": "2952",
+  "question": "Who was Carlos Menem's first Minister of Social Assistance and Public Health?",
+  "gold": "Julio Corzo",
+  "reps": [
+   "Julio Corzo",
+   "Antonio Erman Gonz\u00e1lez",
+   "Julio C\u00e9sar Araoz",
+   "Alberto Kohan",
+   "Eduardo Bauz\u00e1"
+  ],
+  "members": [
+   [
+    "julio corzo"
+   ],
+   [
+    "antonio erman gonzalez"
+   ],
+   [
+    "julio cesar araoz"
+   ],
+   [
+    "alberto kohan"
+   ],
+   [
+    "eduardo bauza"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2246": {
+  "qid": "2246",
+  "question": "In what month and year did Starlink become the largest-ever satellite constellation?",
+  "gold": "January 2020",
+  "reps": [
+   "January 2021",
+   "May 2021",
+   "January 2020",
+   "October 2019",
+   "May 2023",
+   "November 2021"
+  ],
+  "members": [
+   [
+    "january 2021"
+   ],
+   [
+    "may 2021"
+   ],
+   [
+    "january 2020"
+   ],
+   [
+    "october 2019"
+   ],
+   [
+    "may 2023"
+   ],
+   [
+    "november 2021"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2584": {
+  "qid": "2584",
+  "question": "Who invited Isadora Duncan to tour with them in 1902?",
+  "gold": "It was Loie Fuller who invited Isadora Duncan to tour with her.",
+  "reps": [
+   "Loie Fuller"
+  ],
+  "members": [
+   [
+    "loie fuller"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1625": {
+  "qid": "1625",
+  "question": "What is the surname of the individual who won the Bader Award for Organic Chemistry in 2000?",
+  "gold": "Gilchrist",
+  "reps": [
+   "Ley",
+   "Paterson",
+   "Motherwell",
+   "Schreiber"
+  ],
+  "members": [
+   [
+    "ley"
+   ],
+   [
+    "paterson"
+   ],
+   [
+    "motherwell"
+   ],
+   [
+    "schreiber"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3706": {
+  "qid": "3706",
+  "question": "In which year was the Indian politician Munu Adhi appointed as the Speaker of the Tamil Nadu Legislative Assembly?",
+  "gold": "1977",
+  "reps": [
+   "2021",
+   "1977",
+   "1967",
+   "1980"
+  ],
+  "members": [
+   [
+    "2021"
+   ],
+   [
+    "1977"
+   ],
+   [
+    "1967"
+   ],
+   [
+    "1980"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2579": {
+  "qid": "2579",
+  "question": "What was the last thing Father Martin said before he was burned alive in the 2013 video game \"Outlast\"?",
+  "gold": "Now, my son",
+  "reps": [
+   "God, forgive them",
+   "Behold the instrument of your salvation!",
+   "God, give me strength.",
+   "Forgive them, Father, for they know not what they do.",
+   "God, give me the strength to forgive them.",
+   "God rest his soul.",
+   "Grant us the strength to take the gift. Amen.",
+   "I have a theory... you are no longer a hostage."
+  ],
+  "members": [
+   [
+    "god forgive them"
+   ],
+   [
+    "behold instrument of your salvation"
+   ],
+   [
+    "god give me strength"
+   ],
+   [
+    "forgive them father for they know not what they do"
+   ],
+   [
+    "god give me strength to forgive them"
+   ],
+   [
+    "god rest his soul"
+   ],
+   [
+    "grant us strength to take gift. amen"
+   ],
+   [
+    "i have theory... you are no longer hostage"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {
+   "Forgive them, Father, for they know not what they do.": "Forgive them, Father, for they know not what they do.",
+   "God, give me the strength to forgive them.": "God, give me the strength to forgive them.",
+   "Grant us the strength to take the gift. Amen.": "Grant us the strength to take the gift. Amen.",
+   "I have a theory... you are no longer a hostage.": "I have a theory... you are no longer a hostage.",
+   "Forgive them, Father, for they know not what they do": "Forgive them, Father, for they know not what they do"
+  },
+  "judge_merges": []
+ },
+ "2401": {
+  "qid": "2401",
+  "question": "What production did the Winnipeg Daily Free Press claim was \u201ctoo spicy \u2013 at least for this town\u201d in June 1880?",
+  "gold": "James Albery's Pink Dominoes",
+  "reps": [
+   "The Mikado",
+   "The Black Crook",
+   "H.M.S. Pinafore",
+   "The comic opera \"The Spicy Girl",
+   "La Fille de Madame Angot"
+  ],
+  "members": [
+   [
+    "mikado"
+   ],
+   [
+    "black crook"
+   ],
+   [
+    "h.m.s. pinafore"
+   ],
+   [
+    "comic opera spicy girl"
+   ],
+   [
+    "la fille de madame angot",
+    "opera la fille de madame angot"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {
+   "The opera \"La Fille de Madame Angot": "La Fille de Madame Angot",
+   "The opera \"La fille de Madame Angot": "The opera \"La fille de Madame Angot"
+  },
+  "judge_merges": [
+   [
+    "La Fille de Madame Angot",
+    "The opera \"La fille de Madame Angot"
+   ]
+  ]
+ },
+ "1229": {
+  "qid": "1229",
+  "question": "At what time to the nearest second did Tijmen Eising end the race, ranking in the first position, in the 2009 UCI Cyclo-cross World Championships \u2013 Men's junior race?",
+  "gold": "40:06",
+  "reps": [
+   "43:01",
+   "41:02",
+   "40:23",
+   "41:34",
+   "40:07",
+   "40:06"
+  ],
+  "members": [
+   [
+    "43 01"
+   ],
+   [
+    "41 02"
+   ],
+   [
+    "40 23"
+   ],
+   [
+    "41 34"
+   ],
+   [
+    "40 07"
+   ],
+   [
+    "40 06"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1232": {
+  "qid": "1232",
+  "question": "What was the population of Konaruiyeh, a village in Esfandaqeh Rural District, in the Central District of Jiroft County, Kerman Province, Iran, at the 2006 census?",
+  "gold": "219",
+  "reps": [
+   "1,012",
+   "1,058",
+   "531",
+   "19",
+   "1,247",
+   "1,206",
+   "2,379"
+  ],
+  "members": [
+   [
+    "1012"
+   ],
+   [
+    "1058"
+   ],
+   [
+    "531"
+   ],
+   [
+    "19"
+   ],
+   [
+    "1247"
+   ],
+   [
+    "1206"
+   ],
+   [
+    "2379"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "613": {
+  "qid": "613",
+  "question": "On what day, month, and year did Mira Sintra-Mele\u00e7as railway station open for revenue service?",
+  "gold": "29 November 2004",
+  "reps": [
+   "2 April 1887",
+   "29 May 2017",
+   "October 2, 1887",
+   "2 July 1887",
+   "21 May 2011",
+   "25 May 1996",
+   "1 June 1887",
+   "25 May 2013"
+  ],
+  "members": [
+   [
+    "2 april 1887"
+   ],
+   [
+    "29 may 2017"
+   ],
+   [
+    "october 2 1887"
+   ],
+   [
+    "2 july 1887"
+   ],
+   [
+    "21 may 2011"
+   ],
+   [
+    "25 may 1996"
+   ],
+   [
+    "1 june 1887"
+   ],
+   [
+    "25 may 2013"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "157": {
+  "qid": "157",
+  "question": "In which episode and season of South Park is Mr. Mackey's first appearance? Please give me the number and title.",
+  "gold": "Season 1, Episode 9: Mr. Hankey, the Christmas Poo",
+  "reps": [
+   "Season 1, Episode 1, \"Cartman Gets an Anal Probe",
+   "Season 1, Episode 2: \"Volcano",
+   "Season 1, Episode 2, \"Weight Gain 4000"
+  ],
+  "members": [
+   [
+    "season 1 episode 1 - cartman gets anal probe",
+    "season 1 episode 1 cartman gets anal probe"
+   ],
+   [
+    "season 1 episode 2 volcano"
+   ],
+   [
+    "season 1 episode 2 - weight gain 4000",
+    "season 1 episode 2 weight gain 4000"
+   ]
+  ],
+  "correct": {},
+  "extracted": {
+   "Season 1, Episode 1, \"Cartman Gets an Anal Probe": "Season 1, Episode 1, \"Cartman Gets an Anal Probe",
+   "Season 1, Episode 1 \u2013 \"Cartman Gets an Anal Probe": "Season 1, Episode 1 \u2013 \"Cartman Gets an Anal Probe",
+   "Season 1, Episode 1 - \"Cartman Gets an Anal Probe": "Season 1, Episode 1 - \"Cartman Gets an Anal Probe",
+   "Season 1, Episode 2, \"Weight Gain 4000": "Season 1, Episode 2, \"Weight Gain 4000",
+   "Season 1, Episode 2 - \"Weight Gain 4000": "Season 1, Episode 2 - \"Weight Gain 4000"
+  },
+  "judge_merges": []
+ },
+ "494": {
+  "qid": "494",
+  "question": "Which is the largest saltwater lake in India?",
+  "gold": "Chilika Lake",
+  "reps": [
+   "Sambhar Lake",
+   "Chilika Lake"
+  ],
+  "members": [
+   [
+    "sambhar lake"
+   ],
+   [
+    "chilika lake"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "164": {
+  "qid": "164",
+  "question": "In the crest of the Agnew clan, what animal is depicted \"issuant and regardant Proper\"?",
+  "gold": "Eagle",
+  "reps": [
+   "A stag",
+   "Lizard",
+   "An eagle"
+  ],
+  "members": [
+   [
+    "stag"
+   ],
+   [
+    "lizard"
+   ],
+   [
+    "eagle"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3285": {
+  "qid": "3285",
+  "question": "Which year was Audrey McLaughlin sworn in as a member of the Queen's Privy Council for Canada?",
+  "gold": "1991",
+  "reps": [
+   "1987",
+   "1991",
+   "1992"
+  ],
+  "members": [
+   [
+    "1987"
+   ],
+   [
+    "1991"
+   ],
+   [
+    "1992"
+   ]
+  ],
+  "correct": {},
+  "extracted": {},
+  "judge_merges": []
+ }
+}

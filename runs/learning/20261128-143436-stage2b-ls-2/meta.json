@@ -1,0 +1,1 @@
+{"stage": "2b", "types": ["deepseek", "qwen", "glm", "kimi"], "simulate": false, "prompt_version": "ls-2", "temperature": 0.7, "design": "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning/stage2b"}

@@ -1,0 +1,170 @@
+# swarm_lab configuration. Edit freely; API keys go in .env, never here.
+
+run_dir: runs                      # every run writes a timestamped folder here
+
+budget:
+  max_usd: 25.0                    # hard stop: the run aborts before a call that would exceed this
+  warn_usd: 20.0
+
+# Model types. "label" is what other agents see ("an agent running <label>").
+# Prices are USD per million tokens. VERIFY THEM on each provider's pricing page before a real run.
+models:
+  claude:
+    provider: anthropic
+    model: claude-sonnet-5-5       # Haiku 5.5 scored 0/20 on SimpleQA: too little knowledge to be a useful type
+    label: Claude
+    api_key_env: ANTHROPIC_API_KEY
+    price_in: 2.0
+    price_out: 10.0
+    max_workers: 4
+    logprobs: false                # Anthropic does not expose log-probabilities: beliefs are read by sampling
+    extra_body: {thinking: {type: between_tools}}   # no up-front thinking (Sonnet 5.5 rejects type: disabled)
+    temperature_control: false     # current Claude API rejects sampling parameters: always temperature 1.0;
+                                   # its answer at "temperature 0" is the mode of answers.mode_samples samples
+  deepseek:
+    provider: openai_compatible
+    base_url: https://api.deepseek.com
+    model: deepseek-chat           # non-thinking mode; since Nov 2026 served by deepseek-flash (recorded per call)
+    label: DeepSeek
+    api_key_env: DEEPSEEK_API_KEY
+    price_in: 0.27
+    price_out: 1.10
+    max_workers: 4
+    logprobs: true
+  qwen:
+    provider: openai_compatible
+    base_url: https://dashscope-intl.aliyuncs.com/compatible-mode/v1   # Singapore; US: https://dashscope-us.aliyuncs.com/compatible-mode/v1
+    model: qwen3.7-plus            # was qwen-plus (a December 2025 snapshot)
+    label: Qwen
+    api_key_env: DASHSCOPE_API_KEY
+    price_in: 0.40
+    price_out: 1.60
+    max_workers: 4
+    rpm: 3000                      # requests per minute (Model Studio lists 30,000 for qwen3.7-plus); shared by parallel runs
+    random_seed: true              # DashScope otherwise uses seed 1234 and returns the same sample every time
+    logprobs: false                # set true if the smoke test shows logprobs are returned
+    extra_body: {enable_thinking: false}   # Qwen3.7-Plus thinks by default
+
+  glm:
+    provider: openai_compatible
+    base_url: https://api.z.ai/api/paas/v4
+    model: glm-5.2                 # glm-5.3 cannot switch thinking off; 5.2 can, with full temperature control
+    label: GLM
+    api_key_env: ZAI_API_KEY
+    price_in: 1.1                  # VERIFY on Z.ai's pricing page
+    price_out: 3.9
+    max_workers: 4
+    extra_body: {thinking: {type: disabled}}
+  kimi:
+    provider: openai_compatible
+    base_url: https://api.moonshot.ai/v1
+    model: kimi-k3
+    label: Kimi
+    api_key_env: MOONSHOT_API_KEY
+    price_in: 3.0                  # VERIFY on platform.kimi.ai
+    price_out: 15.0
+    max_workers: 4
+    extra_body: {thinking: {type: disabled}}
+    temperature_control: false     # with thinking off Kimi K3 accepts only temperature 0.6
+    fixed_temperature: 0.6         # so its statements are the mode of answers.mode_samples samples at 0.6
+  mistral:                         # candidate agent (not yet measured); model id confirmed by scripts/provider_check.py
+    provider: openai_compatible
+    base_url: https://api.mistral.ai/v1
+    model: mistral-large-latest
+    label: Mistral
+    api_key_env: MISTRAL_API_KEY
+    price_in: 0.70                 # VERIFY: Mistral Large 4 list price, Nov 2026
+    price_out: 2.10
+    max_workers: 4
+  # referees (never agents)
+  claude_haiku:
+    provider: anthropic
+    model: claude-haiku-5-5
+    label: Claude Haiku
+    api_key_env: ANTHROPIC_API_KEY
+    price_in: 1.0                  # VERIFY
+    price_out: 5.0
+    max_workers: 4
+    extra_body: {thinking: {type: disabled}}
+    temperature_control: false
+  gpt:
+    provider: openai_compatible
+    base_url: https://api.openai.com/v1
+    model: gpt-5.6-luna
+    label: GPT
+    api_key_env: OPENAI_API_KEY
+    price_in: 0.20                 # VERIFY
+    price_out: 1.20
+    max_workers: 4
+    max_tokens_param: max_completion_tokens
+    extra_body: {reasoning_effort: none}   # temperature is accepted only with reasoning off
+  gemini:
+    provider: openai_compatible
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+    model: gemini-3.8-flash
+    label: Gemini
+    api_key_env: GEMINI_API_KEY
+    price_in: 0.75                 # introductory price through 2026-12-31, then 1.50 / 7.50
+    price_out: 3.75
+    max_workers: 4
+    extra_body: {reasoning_effort: none}
+
+mediated:                          # the mediated protocol (paper, Sections 3-4)
+  agents: [deepseek, qwen, glm, kimi]
+  referees: [claude_haiku, gpt, gemini]   # arm B uses the first only
+  rho:                             # credibility = Stage 1 accuracy (run 20261121-163901-stage1, 40 questions, s.e. about 0.075)
+    deepseek: 0.300
+    qwen: 0.425
+    glm: 0.300
+    kimi: 0.500
+  M: 9                             # 1 + 1/(rate at which two wrong models give the same wrong answer): 15 of 117 pairs
+  w: 0.0                           # same-model statements of one meaning count once
+  alpha: {claude_haiku: 0.05, gpt: 0.05, gemini: 0.05}   # referee false-SAME rates: PLACEHOLDERS until Stage R
+  beta: {claude_haiku: 0.05, gpt: 0.05, gemini: 0.05}    # referee false-DIFFERENT rates
+  statement_max_tokens: 160
+  referee_max_tokens: 700
+
+prompt:
+  show_confidence: false           # the model's messages carry an answer only: other agents' confidences are hidden
+  show_own_answer: true            # agents see their own earlier answers (P9's "own only" arm measures the anchoring)
+
+prompt_conditions:                 # prompt-sensitivity study: python scripts/run_p9.py --prompt <name>
+  A_neutral: {framing: neutral}                       # the first pilot's prompt
+  B_open: {framing: open}                             # "your answer may be wrong; weigh theirs seriously"
+  C_independent: {framing: independent}               # "they may be wrong; change only if convinced"
+  D_no_own: {framing: neutral, show_own_answer: false}  # the agent's own earlier answers are hidden
+  E_turns: {framing: neutral, own_as_turns: true}     # own earlier answers as its own chat turns
+
+judge:                             # used to group answers by meaning and to grade them against the gold answer
+  model: claude                    # DeepSeek merged clearly different names ("Keith" = "Glennon") in the first audit
+  temperature: 0.0                 # ignored for Claude (its API takes no sampling parameters)
+
+answers:
+  max_tokens: 40                   # short answers only
+  temperature_answer: 0.0          # the answer an agent sends to its neighbours (tau = 0: its mode)
+  temperature_belief: 1.0          # sampling used to read a belief
+  belief_samples: 20               # samples per belief readout (cost driver)
+  mode_samples: 5                  # samples used to find the mode for models without temperature control
+
+questions:
+  file: data/questions.csv         # columns: id, question, answer
+  stage1_n: 40                     # questions for Stage 1 in the pilot
+  swarm_n: 30                      # disjoint questions for the swarm in the pilot
+  seed: 7
+
+p9:
+  turns: 4
+  receiver: deepseek               # model whose update is probed (its samples vary most)
+  sender: claude                   # model whose message is planted
+  new_source_models: [claude]      # types of the new agents in the new-source arm (same as the sender: only novelty varies)
+  alt_sender: qwen                 # "other sender" arm: the same message once from this type (sender-type weight)
+  n_questions: 15
+  belief_samples: 40               # more samples than elsewhere: P9 measures log-odds, which need precision
+  max_top_share: 0.9               # skip questions where the receiver already gives one answer >90% of the time
+
+swarm:
+  name: AAB
+  agents: [qwen, qwen, claude]     # A, A, B
+  adjacency: complete              # complete | ring | line | prism | path to a CSV adjacency matrix
+  rounds: 5
+  belief_readout_rounds: [0, 1, 2, 3, 5]   # rounds at which beliefs are sampled (expensive)

@@ -1,0 +1,35 @@
+{
+ "swarm": {
+  "accuracy_by_round": [
+   0.2,
+   0.2,
+   0.2,
+   0.2,
+   0.2,
+   0.2
+  ],
+  "consensus_by_round": [
+   0.0,
+   0.2,
+   0.6,
+   0.6,
+   0.6,
+   0.6
+  ],
+  "tasks": 5,
+  "final": {
+   "correct consensus": 0.2,
+   "wrong consensus": 0.4,
+   "disagreement": 0.4
+  },
+  "consensus_round_among_initial_disagreements": {
+   "n": 3,
+   "mean": 1.6666666666666667,
+   "distribution": [
+    0,
+    1,
+    2
+   ]
+  }
+ }
+}

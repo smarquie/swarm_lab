@@ -1,0 +1,86 @@
+{
+ "swarm found truth": [
+  0.9875,
+  0.9944444444444445,
+  240,
+  1440
+ ],
+ "truth stated at round 0": [
+  0.2,
+  0.2298611111111111,
+  240,
+  1440
+ ],
+ "round 0: distinct answers per swarm": [
+  2.6333333333333333,
+  2.8270833333333334,
+  240,
+  1440
+ ],
+ "round 0: agent states its own Bayesian top": [
+  0.756969696969697,
+  0.7995959595959596,
+  1650,
+  9900
+ ],
+ "round 0: agent states the truth": [
+  0.03515151515151515,
+  0.03777777777777778,
+  1650,
+  9900
+ ],
+ "round of first statement": [
+  2.4936708860759493,
+  2.172486033519553,
+  237,
+  1432
+ ],
+ "discoverer: rivals still open": [
+  1.3470790378006874,
+  2.5286028602860284,
+  291,
+  1818
+ ],
+ "discoverer: logically forced (0 open)": [
+  0.35051546391752575,
+  0.2156215621562156,
+  291,
+  1818
+ ],
+ "discoverer: informed": [
+  0.35051546391752575,
+  0.2156215621562156,
+  291,
+  1818
+ ],
+ "discoverer: neighbour said it last round": [
+  0.0,
+  0.0,
+  291,
+  1818
+ ],
+ "later adopter: rivals still open": [
+  1.3089887640449438,
+  1.1706666666666667,
+  1068,
+  5625
+ ],
+ "later adopter: logically forced (0 open)": [
+  0.26779026217228463,
+  0.3912888888888889,
+  1068,
+  5625
+ ],
+ "later adopter: informed": [
+  0.26779026217228463,
+  0.3912888888888889,
+  1068,
+  5625
+ ],
+ "later adopter: neighbour said it last round": [
+  0.9147940074906367,
+  0.8224,
+  1068,
+  5625
+ ]
+}

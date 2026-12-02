@@ -1,0 +1,163 @@
+{
+ "registered_at": "2026-11-18 17:09 PST",
+ "code_sha256_16": "f51b50b424251649",
+ "design": {
+  "questions": "data/stage3_questions.json (the 50 Stage 3 questions; parameters were never fitted on any swarm, so reuse does not leak)",
+  "network": "ring of 5: agent i is linked to i-1 and i+1 (mod 5); each agent has exactly two neighbours",
+  "swarms": [
+   {
+    "agents": [
+     "deepseek",
+     "qwen",
+     "deepseek",
+     "qwen",
+     "deepseek"
+    ],
+    "prompt": "A_neutral"
+   },
+   {
+    "agents": [
+     "deepseek",
+     "qwen",
+     "deepseek",
+     "qwen",
+     "deepseek"
+    ],
+    "prompt": "B_open"
+   },
+   {
+    "agents": [
+     "deepseek",
+     "deepseek",
+     "deepseek",
+     "qwen",
+     "qwen"
+    ],
+    "prompt": "A_neutral"
+   },
+   {
+    "agents": [
+     "deepseek",
+     "deepseek",
+     "deepseek",
+     "qwen",
+     "qwen"
+    ],
+    "prompt": "B_open"
+   }
+  ],
+  "rounds": 8,
+  "belief_readouts": [
+   0,
+   1,
+   2,
+   4,
+   8
+  ]
+ },
+ "predictor": "swarm_lab/stage3.py registered(): jointly fitted single-agent update per model and prompt (swarm_lab/jointfit.py on the Stage 2 probes and P9), applied from round-0 answers and beliefs only",
+ "rivals": [
+  "stubborn",
+  "plurality",
+  "copying",
+  "degroot"
+ ],
+ "theory_predictions": [
+  "T1 An agent changes its answer only when both of its neighbours give the same other answer; a single dissenting neighbour moves only agents with a very small prior margin (own-answer weight about 0.85-0.9 of a message under the neutral prompt, 0.65-0.7 under the open prompt).",
+  "T2 Hence the ring freezes into stable domains of agreement: final disagreement is much more frequent than in the triangle, and consensus needs a cascade of such two-against-one steps.",
+  "T3 The open prompt gives faster and more frequent consensus, but accuracy changes little.",
+  "T4 Almost all changes happen in rounds 1-2; little changes after round 3."
+ ],
+ "scoring": {
+  "evolution": "curves over rounds 1-8, pooled over tasks: share of tasks in consensus, share of network edges whose two agents agree, accuracy; error = mean absolute difference between predicted and observed curve, averaged over the three curves",
+  "agents": "share of agent-rounds whose answer is predicted (whole run simulated from round 0)",
+  "also_reported": "task outcomes, settling round (last round any answer changes) predicted vs observed, per-swarm results",
+  "decision": "Pooled over the four swarms, the model passes if (1) its evolution-curve error is lower than every rival, and (2) its agent-round match is at least that of every rival."
+ },
+ "fits": {
+  "deepseek|A_neutral": {
+   "params": {
+    "w_self": 13.0556472070585,
+    "r_self": 0.037861508126610266,
+    "v_S": 15.431024825562172,
+    "v_alt": 15.193320160066492,
+    "v_same": 15.431974064617393,
+    "v_impl": 15.593917781987324,
+    "eta": 0.1582382998667801,
+    "kappa": 0.6648160875662171,
+    "r": 0.04660847235108842,
+    "delta": 0.6750807987398821,
+    "omega": 0.5040871090297221,
+    "pi_fix": 0.09760724616368485
+   },
+   "kappa0": 1.261867215209062,
+   "mu": -2.927822615388712,
+   "sigma": 2.0389503488912104,
+   "n_probe_questions": 58,
+   "n_p9_questions": 57
+  },
+  "deepseek|B_open": {
+   "params": {
+    "w_self": 6.130635277339624,
+    "r_self": 0.019053207695372547,
+    "v_S": 9.623806983457376,
+    "v_alt": 9.137518859905098,
+    "v_same": 9.352169293124467,
+    "v_impl": 9.76892562903019,
+    "eta": 0.2495993604270411,
+    "kappa": 0.5185047855917163,
+    "r": 0.06382350727534884,
+    "delta": 0.8740790151296738,
+    "omega": 0.7173495749545159,
+    "pi_fix": 0.10149672809767099
+   },
+   "kappa0": 1.1686429974260273,
+   "mu": -2.820708286467036,
+   "sigma": 1.6605225908535564,
+   "n_probe_questions": 58,
+   "n_p9_questions": 57
+  },
+  "qwen|B_open": {
+   "params": {
+    "w_self": 5.766928721759753,
+    "r_self": 0.06956352043273765,
+    "v_S": 7.895369118248268,
+    "v_alt": 8.22505599005667,
+    "v_same": 7.681473414740375,
+    "v_impl": 8.485941626703246,
+    "eta": 0.4047478270071691,
+    "kappa": 0.46230851717365684,
+    "r": 0.06887990927885851,
+    "delta": 0.9505182619389663,
+    "omega": 0.5600954795834396,
+    "pi_fix": 0.2801196484146329
+   },
+   "kappa0": 1.479780218848474,
+   "mu": -4.505265475894169,
+   "sigma": 2.382500848108592,
+   "n_probe_questions": 59,
+   "n_p9_questions": 28
+  },
+  "qwen|A_neutral": {
+   "params": {
+    "w_self": 11.722619358352562,
+    "r_self": 0.06639059248415942,
+    "v_S": 12.90005634621197,
+    "v_alt": 13.388956052080289,
+    "v_same": 12.793727401081496,
+    "v_impl": 13.654938353845386,
+    "eta": 0.16215651023178215,
+    "kappa": 0.5373175537663006,
+    "r": 0.006662939333636853,
+    "delta": 0.8888574712959318,
+    "omega": 0.7170224902841422,
+    "pi_fix": 0.3508448063096426
+   },
+   "kappa0": 1.5273357878119627,
+   "mu": -4.854208600840733,
+   "sigma": 2.280607590160003,
+   "n_probe_questions": 59,
+   "n_p9_questions": 28
+  }
+ }
+}

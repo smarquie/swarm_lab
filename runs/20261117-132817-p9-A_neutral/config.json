@@ -1,0 +1,123 @@
+{
+ "run_dir": "runs",
+ "budget": {
+  "max_usd": 25.0,
+  "warn_usd": 20.0
+ },
+ "models": {
+  "claude": {
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-5",
+   "label": "Claude",
+   "api_key_env": "ANTHROPIC_API_KEY",
+   "price_in": 2.0,
+   "price_out": 10.0,
+   "max_workers": 4,
+   "logprobs": false,
+   "extra_body": {
+    "thinking": {
+     "type": "between_tools"
+    }
+   },
+   "temperature_control": false
+  },
+  "deepseek": {
+   "provider": "openai_compatible",
+   "base_url": "https://api.deepseek.com",
+   "model": "deepseek-chat",
+   "label": "DeepSeek",
+   "api_key_env": "DEEPSEEK_API_KEY",
+   "price_in": 0.27,
+   "price_out": 1.1,
+   "max_workers": 4,
+   "logprobs": true
+  },
+  "qwen": {
+   "provider": "openai_compatible",
+   "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+   "model": "qwen3.7-plus",
+   "label": "Qwen",
+   "api_key_env": "DASHSCOPE_API_KEY",
+   "price_in": 0.4,
+   "price_out": 1.6,
+   "max_workers": 4,
+   "rpm": 300,
+   "random_seed": true,
+   "logprobs": false,
+   "extra_body": {
+    "enable_thinking": false
+   }
+  }
+ },
+ "prompt": {
+  "show_confidence": false,
+  "show_own_answer": true,
+  "framing": "neutral"
+ },
+ "prompt_conditions": {
+  "A_neutral": {
+   "framing": "neutral"
+  },
+  "B_open": {
+   "framing": "open"
+  },
+  "C_independent": {
+   "framing": "independent"
+  },
+  "D_no_own": {
+   "framing": "neutral",
+   "show_own_answer": false
+  },
+  "E_turns": {
+   "framing": "neutral",
+   "own_as_turns": true
+  }
+ },
+ "judge": {
+  "model": "claude",
+  "temperature": 0.0
+ },
+ "answers": {
+  "max_tokens": 40,
+  "temperature_answer": 0.0,
+  "temperature_belief": 1.0,
+  "belief_samples": 20,
+  "mode_samples": 5
+ },
+ "questions": {
+  "file": "data/questions.csv",
+  "stage1_n": 40,
+  "swarm_n": 30,
+  "seed": 7
+ },
+ "p9": {
+  "turns": 4,
+  "receiver": "deepseek",
+  "sender": "claude",
+  "new_source_models": [
+   "claude"
+  ],
+  "alt_sender": "qwen",
+  "n_questions": 15,
+  "belief_samples": 40,
+  "max_top_share": 0.9
+ },
+ "swarm": {
+  "name": "AAB",
+  "agents": [
+   "qwen",
+   "qwen",
+   "claude"
+  ],
+  "adjacency": "complete",
+  "rounds": 5,
+  "belief_readout_rounds": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ]
+ },
+ "prompt_name": "A_neutral"
+}

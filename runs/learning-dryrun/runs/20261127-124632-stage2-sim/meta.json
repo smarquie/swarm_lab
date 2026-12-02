@@ -1,0 +1,1 @@
+{"stage": 2, "types": ["deepseek", "qwen", "glm", "kimi"], "simulate": true, "prompt_version": "ls-1", "temperature": 0.7, "design": "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning-dryrun/data/stage2"}

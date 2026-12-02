@@ -1,0 +1,2193 @@
+{
+ "1041": {
+  "qid": "1041",
+  "question": "Which theory of emotion proposes the idea of the fight-or-flight response?",
+  "gold": "Cannon-Bard",
+  "reps": [
+   "Cannon-Bard theory"
+  ],
+  "members": [
+   [
+    "cannon-bard theory"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3205": {
+  "qid": "3205",
+  "question": "Richard Serra created his work 'Thirty-Five Feet of Lead Rolled Up' while living in which city?",
+  "gold": "New York City",
+  "reps": [
+   "New York"
+  ],
+  "members": [
+   [
+    "new york",
+    "new york city"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "New York",
+    "New York City"
+   ]
+  ]
+ },
+ "3317": {
+  "qid": "3317",
+  "question": "In which country was the 4th edition of the ASEAN-India Grassroots Innovation Forum (AIGIF) launched?",
+  "gold": "Malaysia",
+  "reps": [
+   "Malaysia",
+   "Indonesia",
+   "Cambodia"
+  ],
+  "members": [
+   [
+    "malaysia"
+   ],
+   [
+    "indonesia"
+   ],
+   [
+    "cambodia"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2440": {
+  "qid": "2440",
+  "question": "What's the DOI of the paper 'Assessing theory with practice: an evaluation of two aspectual-semantic classification models of gerundive nominalizations' by Lauren Fonteyn?",
+  "gold": "https://doi.org/10.1515/cllt-2017-0057",
+  "reps": [
+   "10.3366/cor.2018.0154",
+   "10.1515/ling-2018-0036",
+   "10.1075/cal.20.06fon",
+   "10.1075/cf.00015.fon",
+   "10.1515/cllt-2019-0021",
+   "10.1075/cal.00008.fon",
+   "10.1075/cal.00016.fon",
+   "10.1017/S1360674319000021",
+   "10.3366/cor.2018.0156"
+  ],
+  "members": [
+   [
+    "10.3366 cor.2018.0154"
+   ],
+   [
+    "10.1515 ling-2018-0036"
+   ],
+   [
+    "10.1075 cal.20.06fon"
+   ],
+   [
+    "10.1075 cf.00015.fon"
+   ],
+   [
+    "10.1515 cllt-2019-0021"
+   ],
+   [
+    "10.1075 cal.00008.fon"
+   ],
+   [
+    "10.1075 cal.00016.fon"
+   ],
+   [
+    "10.1017 s1360674319000021"
+   ],
+   [
+    "10.3366 cor.2018.0156"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "8": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2665": {
+  "qid": "2665",
+  "question": "Within plus or minus one minute, when did Costacurta receive a yellow card in the Champions League semi-final match between Barcelona and Milan on April 27, 2006?",
+  "gold": "44th minute",
+  "reps": [
+   "69th minute",
+   "76th minute",
+   "53rd minute",
+   "35th minute",
+   "41st minute"
+  ],
+  "members": [
+   [
+    "69th minute"
+   ],
+   [
+    "76th minute"
+   ],
+   [
+    "53rd minute"
+   ],
+   [
+    "35th minute"
+   ],
+   [
+    "41st minute"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2482": {
+  "qid": "2482",
+  "question": "In what year was the Mudi recognized as a breed by the American Kennel Club?",
+  "gold": "2022",
+  "reps": [
+   "2022"
+  ],
+  "members": [
+   [
+    "2022"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "525": {
+  "qid": "525",
+  "question": "What were the day, month, and year when Meta services suffered their worst outage since 2008, bringing down Instagram, Facebook, and WhatsApp?",
+  "gold": "4 October 2021",
+  "reps": [
+   "October 4, 2021"
+  ],
+  "members": [
+   [
+    "4 october 2021",
+    "october 4 2021"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2633": {
+  "qid": "2633",
+  "question": "Who were the two runners-up on Season 4 of RPDR?",
+  "gold": "Chad Michaels, Phi Phi O'Hara",
+  "reps": [
+   "Adore Delano and Courtney Act",
+   "Chad Michaels and Phi Phi O'Hara",
+   "Raven and Jujubee",
+   "Phi Phi O'Hara and Sharon Needles",
+   "Courtney Act and Adore Delano"
+  ],
+  "members": [
+   [
+    "adore delano and courtney act"
+   ],
+   [
+    "chad michaels and phi phi o hara",
+    "phi phi o hara and chad michaels"
+   ],
+   [
+    "raven and jujubee"
+   ],
+   [
+    "phi phi o hara and sharon needles"
+   ],
+   [
+    "courtney act and adore delano"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Chad Michaels and Phi Phi O'Hara",
+    "Phi Phi O'Hara and Chad Michaels"
+   ]
+  ]
+ },
+ "4253": {
+  "qid": "4253",
+  "question": "Who was the 2007 torch lighter for the Special Olympics World Summer Games in Shanghai, China?",
+  "gold": "Liu Xiang",
+  "reps": [
+   "Qiao Anshan",
+   "Liu Xiang",
+   "Yao Ming"
+  ],
+  "members": [
+   [
+    "qiao anshan"
+   ],
+   [
+    "liu xiang"
+   ],
+   [
+    "yao ming"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3189": {
+  "qid": "3189",
+  "question": "What was the name of the maid who committed suicide by setting herself on fire on May 21, 2007, because the former MLA Ashok Veer Vikram Singh exploited her physically, while his wife, a sitting MLA from Bijawar, used to beat her and keep her without salary?",
+  "gold": "Tijjibai",
+  "reps": [
+   "Rekha",
+   "Tijji Bai",
+   "Sheela",
+   "Bhanwari Devi",
+   "Sheelu",
+   "Rachna",
+   "Suman",
+   "Kanchan Srivastava"
+  ],
+  "members": [
+   [
+    "rekha"
+   ],
+   [
+    "tijji bai"
+   ],
+   [
+    "sheela"
+   ],
+   [
+    "bhanwari devi"
+   ],
+   [
+    "sheelu"
+   ],
+   [
+    "rachna"
+   ],
+   [
+    "suman"
+   ],
+   [
+    "kanchan srivastava"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "7": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3945": {
+  "qid": "3945",
+  "question": "On what month, day, and year did Runaway Tram at Morey's Piers open?",
+  "gold": "August 9, 2019.",
+  "reps": [
+   "May 26, 2018",
+   "July 2, 2019",
+   "May 25, 2017",
+   "June 10, 2019",
+   "June 18, 2019",
+   "June 8, 2019"
+  ],
+  "members": [
+   [
+    "may 26 2018"
+   ],
+   [
+    "july 2 2019"
+   ],
+   [
+    "may 25 2017"
+   ],
+   [
+    "june 10 2019"
+   ],
+   [
+    "june 18 2019"
+   ],
+   [
+    "june 8 2019"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1154": {
+  "qid": "1154",
+  "question": "In which season and episode of Breaking Bad does Jesse go to the go-karts?",
+  "gold": "Season 4, Episode 3",
+  "reps": [
+   "Season 2, Episode 5 (\"Breakage\")",
+   "Season 2, Episode 10",
+   "Season 4, Episode 7 (\"Problem Dog\")",
+   "Season 4, Episode 3 (\"Open House\")",
+   "Season 4, Episode 2 (\"Thirty-Eight Snub\")",
+   "Season 2, Episode 6 (\"Peekaboo\")"
+  ],
+  "members": [
+   [
+    "season 2 episode 5 breakage"
+   ],
+   [
+    "season 2 episode 10"
+   ],
+   [
+    "season 4 episode 7 problem dog"
+   ],
+   [
+    "season 4 episode 3 open house"
+   ],
+   [
+    "season 4 episode 2 thirty-eight snub"
+   ],
+   [
+    "season 2 episode 6 peekaboo"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "5": false
+  },
+  "extracted": {
+   "Season 2, Episode 5 (\"Breakage\")": "Season 2, Episode 5 (\"Breakage\")",
+   "Season 4, Episode 7 (\"Problem Dog\")": "Season 4, Episode 7 (\"Problem Dog\")",
+   "Season 4, Episode 3 (\"Open House\")": "Season 4, Episode 3 (\"Open House\")",
+   "Season 4, Episode 2 (\"Thirty-Eight Snub\")": "Season 4, Episode 2 (\"Thirty-Eight Snub\")",
+   "Season 2, Episode 6 (\"Peekaboo\")": "Season 2, Episode 6 (\"Peekaboo\")"
+  },
+  "judge_merges": []
+ },
+ "3428": {
+  "qid": "3428",
+  "question": "From 1855 to 1859, James Luke Prendergast (1800-1895) served as Liberal MHA for what Canadian town?",
+  "gold": "Harbour Grace",
+  "reps": [
+   "St. John's",
+   "Harbour Grace",
+   "Carbonear"
+  ],
+  "members": [
+   [
+    "st. john s"
+   ],
+   [
+    "harbour grace"
+   ],
+   [
+    "carbonear"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3533": {
+  "qid": "3533",
+  "question": "During which year was NASA's Vehicle Assembly Building designated as a National Historic Civil Engineering Landmark by the American Society of Civil Engineers?",
+  "gold": "2020",
+  "reps": [
+   "2020"
+  ],
+  "members": [
+   [
+    "2020"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4055": {
+  "qid": "4055",
+  "question": "In August 1974, the Cary High School band performed at which Switzerland event?",
+  "gold": "F\u00eates de Gen\u00e8ve",
+  "reps": [
+   "Montreux Jazz Festival",
+   "F\u00eate des Vignerons"
+  ],
+  "members": [
+   [
+    "montreux jazz festival"
+   ],
+   [
+    "fete des vignerons"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3841": {
+  "qid": "3841",
+  "question": "Who was the first President of the Supreme Court of Bolivia?",
+  "gold": "Manuel Mar\u00eda Urcullo.",
+  "reps": [
+   "Manuel Mar\u00eda Urcullo",
+   "Jos\u00e9 Mar\u00eda Serrano",
+   "Jos\u00e9 Casimiro Ulloa",
+   "Casimiro Ola\u00f1eta",
+   "Jos\u00e9 Mariano Serrano",
+   "Manuel Jos\u00e9 de la Riva",
+   "Jos\u00e9 Miguel de Velasco"
+  ],
+  "members": [
+   [
+    "manuel maria urcullo"
+   ],
+   [
+    "jose maria serrano"
+   ],
+   [
+    "jose casimiro ulloa"
+   ],
+   [
+    "casimiro olaneta"
+   ],
+   [
+    "jose mariano serrano"
+   ],
+   [
+    "manuel jose de la riva"
+   ],
+   [
+    "jose miguel de velasco"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2731": {
+  "qid": "2731",
+  "question": "What was the name of the magazine in which American music producer George Avakian had his first professional writing assignment?",
+  "gold": "Tempo.",
+  "reps": [
+   "The New Yorker",
+   "DownBeat",
+   "Mademoiselle",
+   "Jazz Information"
+  ],
+  "members": [
+   [
+    "new yorker"
+   ],
+   [
+    "downbeat"
+   ],
+   [
+    "mademoiselle"
+   ],
+   [
+    "jazz information"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1080": {
+  "qid": "1080",
+  "question": "Which release of the software 7-Zip included the patch note, \"7-Zip now can unpack DMG archives that use LZFSE compression method.\" with its release?",
+  "gold": "18.01",
+  "reps": [
+   "19.00",
+   "18.05",
+   "7-Zip 19.00",
+   "21.01 alpha",
+   "7-Zip 21.07",
+   "7-Zip 18.06",
+   "18.00",
+   "21.07"
+  ],
+  "members": [
+   [
+    "19.00"
+   ],
+   [
+    "18.05"
+   ],
+   [
+    "7-zip 19.00"
+   ],
+   [
+    "21.01 alpha"
+   ],
+   [
+    "7-zip 21.07"
+   ],
+   [
+    "7-zip 18.06"
+   ],
+   [
+    "18.00"
+   ],
+   [
+    "21.07"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": false,
+   "6": false,
+   "7": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2738": {
+  "qid": "2738",
+  "question": "What place did Starr Andrews come in at the novice level at the 2016 U.S. Championships?",
+  "gold": "Sixth",
+  "reps": [
+   "6th",
+   "4th",
+   "1st place",
+   "2nd"
+  ],
+  "members": [
+   [
+    "6th"
+   ],
+   [
+    "4th"
+   ],
+   [
+    "1st",
+    "1st place"
+   ],
+   [
+    "2nd",
+    "2nd place"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2385": {
+  "qid": "2385",
+  "question": "On what day, month, and year did Bruno Kreisky (an Austrian social democratic politician) marry Vera F\u00fcrth?",
+  "gold": "April 23, 1942",
+  "reps": [
+   "23 April 1942",
+   "1942",
+   "October 25, 1947",
+   "23 March 1942",
+   "23 January 1942"
+  ],
+  "members": [
+   [
+    "23 april 1942"
+   ],
+   [
+    "1942"
+   ],
+   [
+    "october 25 1947"
+   ],
+   [
+    "23 march 1942"
+   ],
+   [
+    "23 january 1942"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "251": {
+  "qid": "251",
+  "question": "On what day, month, and year did Frank Schreider, an American explorer, die?",
+  "gold": "January 21, 1994",
+  "reps": [
+   "March 7, 1994",
+   "January 21, 1994",
+   "September 25, 1981"
+  ],
+  "members": [
+   [
+    "march 7 1994"
+   ],
+   [
+    "january 21 1994"
+   ],
+   [
+    "september 25 1981"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "277": {
+  "qid": "277",
+  "question": "In which city was the first International Association for Engineering Geology and the Environment congress held?",
+  "gold": "Paris",
+  "reps": [
+   "Prague",
+   "Paris",
+   "New Delhi"
+  ],
+  "members": [
+   [
+    "prague"
+   ],
+   [
+    "paris"
+   ],
+   [
+    "new delhi"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3609": {
+  "qid": "3609",
+  "question": "What was the total number of homeless individuals counted in Downey, California, by the Los Angeles Homeless Services Authority's Greater Los Angeles Homeless Count in 2022?",
+  "gold": "218",
+  "reps": [
+   "327",
+   "258",
+   "70",
+   "251",
+   "719",
+   "364",
+   "463",
+   "328",
+   "218",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "327"
+   ],
+   [
+    "258"
+   ],
+   [
+    "70"
+   ],
+   [
+    "251"
+   ],
+   [
+    "719"
+   ],
+   [
+    "364"
+   ],
+   [
+    "463"
+   ],
+   [
+    "328"
+   ],
+   [
+    "218"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "8": true,
+   "9": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4234": {
+  "qid": "4234",
+  "question": "Who gifted \"Charing Cross Bridge\" by Claude Monet to Churchill after WWII?",
+  "gold": "Emery Reeves",
+  "reps": [
+   "Averell Harriman",
+   "The French Government",
+   "Sir Alfred Munnings",
+   "Emery Reves",
+   "Lady Churchill (Clementine Churchill)",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "averell harriman"
+   ],
+   [
+    "french government"
+   ],
+   [
+    "sir alfred munnings"
+   ],
+   [
+    "emery reves"
+   ],
+   [
+    "lady churchill clementine churchill"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "5": false
+  },
+  "extracted": {
+   "Lady Churchill (Clementine Churchill)": "Lady Churchill (Clementine Churchill)"
+  },
+  "judge_merges": []
+ },
+ "3180": {
+  "qid": "3180",
+  "question": "On what day, month, and year was Kristin Glosimot Kjelsberg, a Norwegian handball player who played 112 matches and scored 371 goals for the Norwegian national team between 1978 and 1983, born?",
+  "gold": " 7 November 1959",
+  "reps": [
+   "22 September 1958",
+   "7 November 1959",
+   "1 July 1960",
+   "7 October 1959",
+   "1 September 1959",
+   "6 January 1959",
+   "22 June 1959"
+  ],
+  "members": [
+   [
+    "22 september 1958"
+   ],
+   [
+    "7 november 1959"
+   ],
+   [
+    "1 july 1960"
+   ],
+   [
+    "7 october 1959"
+   ],
+   [
+    "1 september 1959"
+   ],
+   [
+    "6 january 1959"
+   ],
+   [
+    "22 june 1959"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3765": {
+  "qid": "3765",
+  "question": "On what day, month, and year did Alexander Ratushnyak break the record by becoming second with PAQ8HP12, compressing enwik8 to 16,481,655 bytes and winning 1732 euros?",
+  "gold": "May 14, 2007 ",
+  "reps": [
+   "August 15, 2007",
+   "14 May 2009",
+   "October 31, 2006",
+   "21 August 2006",
+   "21 May 2007",
+   "August 20, 2006",
+   "August 22, 2007",
+   "14 September 2006",
+   "12 September 2006"
+  ],
+  "members": [
+   [
+    "august 15 2007"
+   ],
+   [
+    "14 may 2009"
+   ],
+   [
+    "october 31 2006"
+   ],
+   [
+    "21 august 2006",
+    "august 21 2006"
+   ],
+   [
+    "21 may 2007"
+   ],
+   [
+    "august 20 2006"
+   ],
+   [
+    "august 22 2007"
+   ],
+   [
+    "14 september 2006"
+   ],
+   [
+    "12 september 2006"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "6": false,
+   "7": false,
+   "8": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4025": {
+  "qid": "4025",
+  "question": "What year was the Hellschreiber invented?",
+  "gold": "1925",
+  "reps": [
+   "1929"
+  ],
+  "members": [
+   [
+    "1929"
+   ]
+  ],
+  "correct": {
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3515": {
+  "qid": "3515",
+  "question": "What did George Brown (1818-1880) refuse in 1875?",
+  "gold": "The lieutenant governorship of Ontario",
+  "reps": [
+   "A seat in the Senate",
+   "Knighthood"
+  ],
+  "members": [
+   [
+    "seat in senate"
+   ],
+   [
+    "knighthood"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1989": {
+  "qid": "1989",
+  "question": "How many days was school out after the fire in 1961 at Tomball High School in Harris County, Texas?",
+  "gold": "four days",
+  "reps": [
+   "3 days",
+   "4 days",
+   "5 days",
+   "7",
+   "0 days"
+  ],
+  "members": [
+   [
+    "3 days"
+   ],
+   [
+    "4 days"
+   ],
+   [
+    "5 days"
+   ],
+   [
+    "7"
+   ],
+   [
+    "0 days"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4189": {
+  "qid": "4189",
+  "question": "What was the name of the Crayola color with hexadecimal #E58E73?",
+  "gold": "Middle Red",
+  "reps": [
+   "Burnt Sienna",
+   "Apricot",
+   "Middle Yellow Red",
+   "Antique Brass",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "burnt sienna"
+   ],
+   [
+    "apricot"
+   ],
+   [
+    "middle yellow red"
+   ],
+   [
+    "antique brass"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1839": {
+  "qid": "1839",
+  "question": "In which year was Monir Shahroudy Farmanfarmaian (an Iranian artist) awarded the Venice Biennale?",
+  "gold": "1958",
+  "reps": [
+   "1958"
+  ],
+  "members": [
+   [
+    "1958"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2526": {
+  "qid": "2526",
+  "question": "What is the forest cover area of Gujarat as reported in 2019 in square kilometers, according to the interpretation of IRS Resourcesat-2 LISS III satellite data from 2017?",
+  "gold": "14,857.33",
+  "reps": [
+   "14,940",
+   "19,756 sq km",
+   "14,866 sq km",
+   "14,926",
+   "14,857",
+   "19,876 sq km"
+  ],
+  "members": [
+   [
+    "14940"
+   ],
+   [
+    "19756 sq km"
+   ],
+   [
+    "14866 sq km"
+   ],
+   [
+    "14926"
+   ],
+   [
+    "14857"
+   ],
+   [
+    "19876 sq km"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3380": {
+  "qid": "3380",
+  "question": "What year was the municipality of C\u00f3mbita, Boyac\u00e1, Colombia, founded?",
+  "gold": "1586",
+  "reps": [
+   "1777",
+   "1586"
+  ],
+  "members": [
+   [
+    "1777"
+   ],
+   [
+    "1586"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3319": {
+  "qid": "3319",
+  "question": "As of the 2011 India census, what was the population of Sopore, a town in Baramulla district in Kashmir?",
+  "gold": " 71,292",
+  "reps": [
+   "66,176",
+   "71,292",
+   "118,372",
+   "118,608",
+   "66,963"
+  ],
+  "members": [
+   [
+    "66176"
+   ],
+   [
+    "71292"
+   ],
+   [
+    "118372"
+   ],
+   [
+    "118608"
+   ],
+   [
+    "66963"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1022": {
+  "qid": "1022",
+  "question": "Who designed the San Mart\u00edn Palace?",
+  "gold": "The San Mart\u00edn Palace was designed by the architect Alejandro Christophersen.",
+  "reps": [
+   "Norbert Maillart",
+   "Alejandro Christophersen",
+   "Carlos Besne",
+   "Alfredo Mass\u00fce"
+  ],
+  "members": [
+   [
+    "norbert maillart"
+   ],
+   [
+    "alejandro christophersen"
+   ],
+   [
+    "carlos besne"
+   ],
+   [
+    "alfredo massue"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "993": {
+  "qid": "993",
+  "question": "Who was the Deputy Speaker of the Tamil Nadu Legislative Assembly when Munu Adhi was the Speaker of the Tamil Nadu Legislative Assembly from 1977 to 1980?",
+  "gold": "Su. Thirunavukkarasar ",
+  "reps": [
+   "S. Thirunavukkarasu",
+   "K. Rajaram",
+   "S. Ramachandran",
+   "P. H. Pandian"
+  ],
+  "members": [
+   [
+    "s. thirunavukkarasu"
+   ],
+   [
+    "k. rajaram"
+   ],
+   [
+    "s. ramachandran"
+   ],
+   [
+    "p. h. pandian"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "89": {
+  "qid": "89",
+  "question": "What version of Dota 2 was The International 2016 played on?",
+  "gold": "6.88b",
+  "reps": [
+   "6.88"
+  ],
+  "members": [
+   [
+    "6.88",
+    "6.88b",
+    "6.88f"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1633": {
+  "qid": "1633",
+  "question": "Odisha\u2019s longest road bridge, \u201cNetaji Subhas Chandra Bose Setu,\u201d has been built over which tributary of the Mahanadi River?",
+  "gold": "Kathajodi ",
+  "reps": [
+   "Kathajodi River"
+  ],
+  "members": [
+   [
+    "kathajodi river"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3321": {
+  "qid": "3321",
+  "question": "What day, month, and year was the municipality of Taraz\u00e1, Antioquia, Colombia, founded?",
+  "gold": "February 24th, 1953",
+  "reps": [
+   "4 August 1953",
+   "13 June 1953",
+   "July 1, 1979",
+   "1 January 1911",
+   "12 November 1853",
+   "7 September 1910",
+   "22 October 1822",
+   "1953",
+   "20 July 1960"
+  ],
+  "members": [
+   [
+    "4 august 1953"
+   ],
+   [
+    "13 june 1953"
+   ],
+   [
+    "july 1 1979"
+   ],
+   [
+    "1 january 1911"
+   ],
+   [
+    "12 november 1853"
+   ],
+   [
+    "7 september 1910"
+   ],
+   [
+    "22 october 1822"
+   ],
+   [
+    "1953"
+   ],
+   [
+    "20 july 1960"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "7": false,
+   "8": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "957": {
+  "qid": "957",
+  "question": "What is the cost of Full Moon Grass sold by Patches in Demon's Souls (2009)?",
+  "gold": "1000 souls",
+  "reps": [
+   "300 souls",
+   "30,000 Souls",
+   "10,000 souls",
+   "1,000 souls",
+   "500 souls",
+   "800 souls"
+  ],
+  "members": [
+   [
+    "300 souls"
+   ],
+   [
+    "30000 souls"
+   ],
+   [
+    "10000 souls"
+   ],
+   [
+    "1000 souls"
+   ],
+   [
+    "500 souls"
+   ],
+   [
+    "800 souls"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3329": {
+  "qid": "3329",
+  "question": "Who won the gold medal in the women's foil event at the first European Fencing Championships?",
+  "gold": "Anna Rita Sparaciari",
+  "reps": [
+   "Cornelia Hanisch",
+   "Zita-Eva Funkenhauser",
+   "Helga H\u00f6sl",
+   "Ilona Elek",
+   "Ellen M\u00fcller-Preis",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "cornelia hanisch"
+   ],
+   [
+    "zita-eva funkenhauser"
+   ],
+   [
+    "helga hosl"
+   ],
+   [
+    "ilona elek"
+   ],
+   [
+    "ellen muller-preis"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3281": {
+  "qid": "3281",
+  "question": "What was the acronym created to refer to Prince Rogers Nelson following his contract dispute with Warner Bros.?",
+  "gold": "TAFKAP",
+  "reps": [
+   "TAFKAP"
+  ],
+  "members": [
+   [
+    "tafkap"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1390": {
+  "qid": "1390",
+  "question": "In what year was Elliott Fitch Shepard nominated for United States Attorney for the Southern District of New York by President Rutherford B. Hayes?",
+  "gold": "1881",
+  "reps": [
+   "1878",
+   "1877",
+   "1879",
+   "1880"
+  ],
+  "members": [
+   [
+    "1878"
+   ],
+   [
+    "1877"
+   ],
+   [
+    "1879"
+   ],
+   [
+    "1880"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1374": {
+  "qid": "1374",
+  "question": "Who was the first person to be awarded the \"Pillar of Peace\" Award?",
+  "gold": "Otumfuo Osei Tutu II",
+  "reps": [
+   "Mother Teresa",
+   "Jerry Rawlings",
+   "Lee Kuan Yew",
+   "Kofi Annan",
+   "Nelson Mandela",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "mother teresa"
+   ],
+   [
+    "jerry rawlings"
+   ],
+   [
+    "lee kuan yew"
+   ],
+   [
+    "kofi annan"
+   ],
+   [
+    "nelson mandela"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "11": {
+  "qid": "11",
+  "question": "What year did the Lego part with ID gal56 first release?",
+  "gold": "2002",
+  "reps": [
+   "1997",
+   "2014",
+   "2012",
+   "1978",
+   "2008",
+   "1999",
+   "2013",
+   "2007",
+   "2002",
+   "2010",
+   "2011"
+  ],
+  "members": [
+   [
+    "1997"
+   ],
+   [
+    "2014"
+   ],
+   [
+    "2012"
+   ],
+   [
+    "1978"
+   ],
+   [
+    "2008"
+   ],
+   [
+    "1999"
+   ],
+   [
+    "2013"
+   ],
+   [
+    "2007"
+   ],
+   [
+    "2002"
+   ],
+   [
+    "2010"
+   ],
+   [
+    "2011"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "6": false,
+   "7": false,
+   "8": true,
+   "9": false,
+   "10": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "617": {
+  "qid": "617",
+  "question": "What day, month, and year was the municipality of Tipacoque, Boyac\u00e1, Colombia, created?",
+  "gold": "November 28th, 1968",
+  "reps": [
+   "28 November 1968",
+   "23 December 1809",
+   "December 4, 1819",
+   "22 October 1825",
+   "November 18, 1968",
+   "21 December 1968"
+  ],
+  "members": [
+   [
+    "28 november 1968"
+   ],
+   [
+    "23 december 1809"
+   ],
+   [
+    "december 4 1819"
+   ],
+   [
+    "22 october 1825"
+   ],
+   [
+    "november 18 1968"
+   ],
+   [
+    "21 december 1968"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "573": {
+  "qid": "573",
+  "question": "What was the date (day/month/year) of the professional rower Albert Hamm's (1860-1891) first professional race?",
+  "gold": "August 1st, 1880",
+  "reps": [
+   "1884",
+   "01/08/1880",
+   "04/07/1878",
+   "01/01/1880",
+   "1 January 1880",
+   "15/07/1882"
+  ],
+  "members": [
+   [
+    "1884"
+   ],
+   [
+    "01 08 1880"
+   ],
+   [
+    "04 07 1878"
+   ],
+   [
+    "01 01 1880"
+   ],
+   [
+    "1 january 1880"
+   ],
+   [
+    "15 07 1882"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4150": {
+  "qid": "4150",
+  "question": "Who was the recipient of the Eckert\u2013Mauchly Award in 2021?",
+  "gold": "Margaret Martonosi",
+  "reps": [
+   "David A. Patterson",
+   "Luiz Andr\u00e9 Barroso",
+   "Margaret Martonosi",
+   "Jos\u00e9 Duato"
+  ],
+  "members": [
+   [
+    "david . patterson"
+   ],
+   [
+    "luiz andre barroso"
+   ],
+   [
+    "margaret martonosi"
+   ],
+   [
+    "jose duato"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4027": {
+  "qid": "4027",
+  "question": "In what year was Chattahoochee State Park in Alabama destroyed by a hurricane, which caused its permanent closure shortly thereafter?",
+  "gold": "2018.",
+  "reps": [
+   "1926",
+   "2018",
+   "1995",
+   "1954",
+   "1932",
+   "1975",
+   "1994"
+  ],
+  "members": [
+   [
+    "1926"
+   ],
+   [
+    "2018"
+   ],
+   [
+    "1995"
+   ],
+   [
+    "1954"
+   ],
+   [
+    "1932"
+   ],
+   [
+    "1975"
+   ],
+   [
+    "1994"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "6": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1928": {
+  "qid": "1928",
+  "question": "Who placed 3rd in Women's \u00c9p\u00e9e Individual in the 2020 Tokyo Olympics?",
+  "gold": "Katrina Lehis",
+  "reps": [
+   "Katrina Lehis",
+   "Ana Maria Popescu"
+  ],
+  "members": [
+   [
+    "katrina lehis"
+   ],
+   [
+    "ana maria popescu"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3295": {
+  "qid": "3295",
+  "question": "In what year did Dennis Ichiyama become the designer-in-residence at the Hamilton Wood Type and Printing Museum in Two Rivers, Wisconsin, working with historic wood type?",
+  "gold": "1999",
+  "reps": [
+   "2010",
+   "2009",
+   "1999",
+   "2012",
+   "2011"
+  ],
+  "members": [
+   [
+    "2010"
+   ],
+   [
+    "2009"
+   ],
+   [
+    "1999"
+   ],
+   [
+    "2012"
+   ],
+   [
+    "2011"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "557": {
+  "qid": "557",
+  "question": "Who did the International Photography Awards of 2020 give the Nature Photographer of the Year Award to?",
+  "gold": "Ari Rex",
+  "reps": [
+   "Florian Ledoux",
+   "Mustafa Hassona",
+   "Gheorghe Popa",
+   "Tim Laman",
+   "Eiko Jones",
+   "Joshua Cripps",
+   "Darryn Kemp",
+   "Hong Jen Chiang",
+   "Will Burrard-Lucas"
+  ],
+  "members": [
+   [
+    "florian ledoux"
+   ],
+   [
+    "mustafa hassona"
+   ],
+   [
+    "gheorghe popa"
+   ],
+   [
+    "tim laman"
+   ],
+   [
+    "eiko jones"
+   ],
+   [
+    "joshua cripps"
+   ],
+   [
+    "darryn kemp"
+   ],
+   [
+    "hong jen chiang"
+   ],
+   [
+    "will burrard-lucas"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "8": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1828": {
+  "qid": "1828",
+  "question": "Can you provide me with the DOI of the paper \"Generating Semantic Maps through Multidimensional Scaling: Linguistic Applications and Theory\"?",
+  "gold": "10.1515/cllt-2021-0018",
+  "reps": [
+   "10.1007/s11192-015-1565-8",
+   "10.1515/LING.2008.033",
+   "10.1353/lan.2010.0024",
+   "10.1515/lingty.2016.001",
+   "10.1016/j.lingua.2011.02.004",
+   "10.1016/j.lingua.2011.05.002",
+   "10.1017/S0332586515000118",
+   "10.1075/ll.6.2.03cro",
+   "10.1007/s10579-021-09545-5",
+   "10.1515/LING.2006.033"
+  ],
+  "members": [
+   [
+    "10.1007 s11192-015-1565-8"
+   ],
+   [
+    "10.1515 ling.2008.033"
+   ],
+   [
+    "10.1353 lan.2010.0024"
+   ],
+   [
+    "10.1515 lingty.2016.001"
+   ],
+   [
+    "10.1016 j.lingua.2011.02.004"
+   ],
+   [
+    "10.1016 j.lingua.2011.05.002"
+   ],
+   [
+    "10.1017 s0332586515000118"
+   ],
+   [
+    "10.1075 ll.6.2.03cro"
+   ],
+   [
+    "10.1007 s10579-021-09545-5"
+   ],
+   [
+    "10.1515 ling.2006.033"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "8": false,
+   "9": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "797": {
+  "qid": "797",
+  "question": "Who was the first president of the Supreme Court of Argentina?",
+  "gold": "Francisco de las Carreras",
+  "reps": [
+   "Cornelio Saavedra",
+   "Francisco de las Carreras",
+   "Mat\u00edas de Irigoyen",
+   "Benito Carrasco",
+   "Manuel Antonio S\u00e1enz",
+   "Dr. Benito Nazar Anchorena",
+   "Francisco Antonio de Castro",
+   "Manuel Antonio de Castro"
+  ],
+  "members": [
+   [
+    "cornelio saavedra"
+   ],
+   [
+    "francisco de las carreras"
+   ],
+   [
+    "matias de irigoyen"
+   ],
+   [
+    "benito carrasco"
+   ],
+   [
+    "manuel antonio saenz"
+   ],
+   [
+    "dr. benito nazar anchorena"
+   ],
+   [
+    "francisco antonio de castro"
+   ],
+   [
+    "manuel antonio de castro"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3076": {
+  "qid": "3076",
+  "question": "Whose famous quotation did Thomas Edison have displayed on a placard over his desk?",
+  "gold": "Sir Joshua Reynolds",
+  "reps": [
+   "Sir Joshua Reynolds",
+   "Ralph Waldo Emerson"
+  ],
+  "members": [
+   [
+    "joshua reynolds",
+    "sir joshua reynolds"
+   ],
+   [
+    "ralph waldo emerson"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Sir Joshua Reynolds",
+    "Joshua Reynolds"
+   ]
+  ]
+ },
+ "3989": {
+  "qid": "3989",
+  "question": "What is the full name and surname of the Norwegian politician who served as the County Governor of Finnmark from 1889 to 1894?",
+  "gold": "Nikolai Christian Grove Prebensen",
+  "reps": [
+   "Johan Wilhelm Christian Dietrichson",
+   "Ulrik Fredrik Malt",
+   "Oddmund Hoel",
+   "Nikolai Christian Grove Prebensen",
+   "Karl Adolf Larsen",
+   "Johan Blackstad",
+   "Carl Johan Michelet",
+   "Carl Adolf L\u00f8venskiold",
+   "Carl Johan Berg"
+  ],
+  "members": [
+   [
+    "johan wilhelm christian dietrichson"
+   ],
+   [
+    "ulrik fredrik malt"
+   ],
+   [
+    "oddmund hoel"
+   ],
+   [
+    "nikolai christian grove prebensen"
+   ],
+   [
+    "karl adolf larsen"
+   ],
+   [
+    "johan blackstad"
+   ],
+   [
+    "carl johan michelet"
+   ],
+   [
+    "carl adolf lvenskiold"
+   ],
+   [
+    "carl johan berg"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "8": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1962": {
+  "qid": "1962",
+  "question": "In what year was the praying mantis species Eremiaphila aristidis described by Lucas?",
+  "gold": "1880",
+  "reps": [
+   "1880",
+   "1853",
+   "1877",
+   "1849",
+   "1856"
+  ],
+  "members": [
+   [
+    "1880"
+   ],
+   [
+    "1853"
+   ],
+   [
+    "1877"
+   ],
+   [
+    "1849"
+   ],
+   [
+    "1856"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2289": {
+  "qid": "2289",
+  "question": "What was the final score of Super Bowl LVII?",
+  "gold": "Kansas City Chiefs 38 - 35 Philadelphia Eagles",
+  "reps": [
+   "38-35"
+  ],
+  "members": [
+   [
+    "38-35",
+    "chiefs 38 eagles 35",
+    "kansas city chiefs 38 philadelphia eagles 35"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {
+   "Kansas City Chiefs 38, Philadelphia Eagles 35": "Kansas City Chiefs 38, Philadelphia Eagles 35"
+  },
+  "judge_merges": []
+ },
+ "2128": {
+  "qid": "2128",
+  "question": "Provide the day, month, and year Foxtel and Microsoft announced a new way of receiving Foxtel through Xbox 360's online service Xbox LIVE.",
+  "gold": "20 May, 2010",
+  "reps": [
+   "7 May 2008",
+   "20 May 2010",
+   "20 October 2010",
+   "26 October 2010",
+   "7 October 2010",
+   "8 October 2010",
+   "28 September 2010",
+   "19 October 2010"
+  ],
+  "members": [
+   [
+    "7 may 2008"
+   ],
+   [
+    "20 may 2010"
+   ],
+   [
+    "20 october 2010"
+   ],
+   [
+    "26 october 2010"
+   ],
+   [
+    "7 october 2010"
+   ],
+   [
+    "8 october 2010"
+   ],
+   [
+    "28 september 2010"
+   ],
+   [
+    "19 october 2010"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2423": {
+  "qid": "2423",
+  "question": "What was the name of Grace Naledi Mandisa Pandor's mother?",
+  "gold": "Regina Thelma",
+  "reps": [
+   "Regina Pandor",
+   "Zainunnisa Gool",
+   "Jane Phodi Gqwaka",
+   "Regina",
+   "Patricia Nomvula Pandor",
+   "Zainab Shaik"
+  ],
+  "members": [
+   [
+    "regina nomvula pandor",
+    "regina pandor"
+   ],
+   [
+    "zainunnisa gool"
+   ],
+   [
+    "jane phodi gqwaka"
+   ],
+   [
+    "regina"
+   ],
+   [
+    "patricia nomvula pandor"
+   ],
+   [
+    "zainab shaik"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Regina Pandor",
+    "Regina Nomvula Pandor"
+   ]
+  ]
+ }
+}

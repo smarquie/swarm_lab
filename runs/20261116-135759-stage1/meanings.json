@@ -1,0 +1,3250 @@
+{
+ "1974": {
+  "qid": "1974",
+  "reps": [
+   "1966",
+   "1956",
+   "1960",
+   "1957",
+   "1958",
+   "1962",
+   "1955",
+   "1964",
+   "1952",
+   "1959",
+   "1950",
+   "1953"
+  ],
+  "members": [
+   [
+    "1966"
+   ],
+   [
+    "1956"
+   ],
+   [
+    "1960"
+   ],
+   [
+    "1957"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1962"
+   ],
+   [
+    "1955"
+   ],
+   [
+    "1964"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1959"
+   ],
+   [
+    "1950"
+   ],
+   [
+    "1953"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "1": false,
+   "8": false,
+   "9": false,
+   "10": true,
+   "11": false
+  }
+ },
+ "3668": {
+  "qid": "3668",
+  "reps": [
+   "Play",
+   "Fisher-Price",
+   "Fisher-Price... no, the magnets spell \"READ",
+   "Fisher-Price... no, the word is \"BELL",
+   "Fisher-Price Play Family School House... magnets spelling \"ABCD\"? Best guess: \"B",
+   "Fisher-Price Play Family School House... the magnets spell \"FUN\"? Four-letter guess:",
+   "LOVE"
+  ],
+  "members": [
+   [
+    "fisher-price... actually play best guess play",
+    "fisher-price... nolikely play",
+    "fisher-price... wait four-letter word play",
+    "play"
+   ],
+   [
+    "fisher-price"
+   ],
+   [
+    "fisher-price... no magnets spell read"
+   ],
+   [
+    "fisher-price... no word is bell"
+   ],
+   [
+    "fisher-price play family school house... magnets spelling abcd best guess b"
+   ],
+   [
+    "fisher-price play family school house... magnets spell fun four-letter guess"
+   ],
+   [
+    "love"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  }
+ },
+ "4132": {
+  "qid": "4132",
+  "reps": [
+   "195",
+   "160",
+   "189",
+   "190",
+   "188",
+   "119",
+   "197",
+   "156",
+   "164",
+   "187",
+   "191",
+   "193",
+   "192",
+   "124",
+   "177",
+   "169",
+   "13",
+   "51",
+   "85",
+   "98",
+   "196",
+   "127",
+   "153",
+   "93",
+   "103",
+   "198",
+   "134",
+   "100",
+   "179",
+   "123",
+   "157",
+   "158"
+  ],
+  "members": [
+   [
+    "195"
+   ],
+   [
+    "160"
+   ],
+   [
+    "189"
+   ],
+   [
+    "190"
+   ],
+   [
+    "188"
+   ],
+   [
+    "119"
+   ],
+   [
+    "197"
+   ],
+   [
+    "156"
+   ],
+   [
+    "164"
+   ],
+   [
+    "187"
+   ],
+   [
+    "191"
+   ],
+   [
+    "193"
+   ],
+   [
+    "192"
+   ],
+   [
+    "124"
+   ],
+   [
+    "177"
+   ],
+   [
+    "169"
+   ],
+   [
+    "13"
+   ],
+   [
+    "51"
+   ],
+   [
+    "85"
+   ],
+   [
+    "98"
+   ],
+   [
+    "196"
+   ],
+   [
+    "127"
+   ],
+   [
+    "153"
+   ],
+   [
+    "93"
+   ],
+   [
+    "103"
+   ],
+   [
+    "198"
+   ],
+   [
+    "134"
+   ],
+   [
+    "100"
+   ],
+   [
+    "179"
+   ],
+   [
+    "123"
+   ],
+   [
+    "157"
+   ],
+   [
+    "158"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "3": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false
+  }
+ },
+ "1330": {
+  "qid": "1330",
+  "reps": [
+   "March 1807",
+   "October 1809",
+   "April 1807",
+   "December 1809",
+   "May 1807"
+  ],
+  "members": [
+   [
+    "march 1807"
+   ],
+   [
+    "october 1809"
+   ],
+   [
+    "april 1807"
+   ],
+   [
+    "december 1809"
+   ],
+   [
+    "may 1807"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  }
+ },
+ "2449": {
+  "qid": "2449",
+  "reps": [
+   "Massimiliano Soldani Benzi",
+   "Girolamo Lucenti",
+   "Francesco Bordoni",
+   "Pietro Bernini"
+  ],
+  "members": [
+   [
+    "massimiliano soldani benzi"
+   ],
+   [
+    "girolamo lucenti",
+    "pietro bombelli"
+   ],
+   [
+    "francesco bordoni"
+   ],
+   [
+    "pietro bernini"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  }
+ },
+ "4041": {
+  "qid": "4041",
+  "reps": [
+   "Pope Innocent X",
+   "Pope Alexander VII"
+  ],
+  "members": [
+   [
+    "pope innocent x"
+   ],
+   [
+    "pope alexander vii"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  }
+ },
+ "3097": {
+  "qid": "3097",
+  "reps": [
+   "Michael",
+   "Gus",
+   "The Polanyi Medal winners: 1998 \u2014 I recall J\u00fcrgen Troe? Actually Troe won in 1985",
+   "The Polanyi Medal (RSC) 1998 winner... I recall Michael Pilling won in 1998? Actually",
+   "David",
+   "Richard",
+   "Stephen",
+   "James"
+  ],
+  "members": [
+   [
+    "michael"
+   ],
+   [
+    "gus"
+   ],
+   [
+    "polanyi medal winners 1998 i recall jurgen troe actually troe won in 1985"
+   ],
+   [
+    "polanyi medal rsc 1998 winner... i recall michael pilling won in 1998 actually"
+   ],
+   [
+    "david"
+   ],
+   [
+    "richard"
+   ],
+   [
+    "stephen"
+   ],
+   [
+    "james"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false
+  }
+ },
+ "1048": {
+  "qid": "1048",
+  "reps": [
+   "1.33 GB/s",
+   "1.328 GB/s",
+   "1.3 GB/s",
+   "2.7",
+   "2.656"
+  ],
+  "members": [
+   [
+    "1.33 gb s"
+   ],
+   [
+    "1.328 gb s"
+   ],
+   [
+    "1.3 gb s"
+   ],
+   [
+    "2.7",
+    "2.7 gb s"
+   ],
+   [
+    "2.656"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false,
+   "1": true,
+   "3": false,
+   "4": false
+  }
+ },
+ "3594": {
+  "qid": "3594",
+  "reps": [
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab",
+   "Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium",
+   "Soccer City, Cape Town Stadium, Loftus Versfeld Stadium",
+   "Soccer City, Ellis Park Stadium, Cape Town Stadium"
+  ],
+  "members": [
+   [
+    "soccer city cape town stadium durban stadium",
+    "soccer city johannesburg cape town stadium green point and moses m",
+    "soccer city johannesburg cape town stadium green point durban stad",
+    "soccer city johannesburg cape town stadium green point moses mab",
+    "soccer city johannesburg durban stadium moses mabhida cape",
+    "soccer city johannesburg moses mabhida stadium durban cape"
+   ],
+   [
+    "soccer city ellis park stadium loftus versfeld stadium"
+   ],
+   [
+    "soccer city cape town stadium loftus versfeld stadium"
+   ],
+   [
+    "soccer city ellis park stadium cape town stadium"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  }
+ },
+ "558": {
+  "qid": "558",
+  "reps": [
+   "Institute of Contemporary Art, Boston",
+   "Institute of Contemporary Arts (ICA), Philadelphia",
+   "Institute of Contemporary Arts (ICA), Chicago",
+   "Institute of Contemporary Arts (ICA), London",
+   "Museum of Contemporary Art, Chicago",
+   "MoMA PS1",
+   "Museum of Modern Art Oxford",
+   "University of Chicago's Renaissance Society"
+  ],
+  "members": [
+   [
+    "ica boston",
+    "institute of contemporary art boston"
+   ],
+   [
+    "institute of contemporary art philadelphia",
+    "institute of contemporary arts",
+    "institute of contemporary arts ica philadelphia",
+    "institute of contemporary arts institute of contemporary art philadelphia"
+   ],
+   [
+    "institute of contemporary arts ica chicago"
+   ],
+   [
+    "ica london",
+    "institute of contemporary arts ica london"
+   ],
+   [
+    "museum of contemporary art chicago"
+   ],
+   [
+    "moma ps1"
+   ],
+   [
+    "museum of modern art oxford",
+    "tate gallery"
+   ],
+   [
+    "university of chicago s renaissance society"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "3": false,
+   "0": true,
+   "2": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false
+  }
+ },
+ "135": {
+  "qid": "135",
+  "reps": [
+   "Edward Robinson",
+   "The Met's directors: Luigi Palma di Cesnola (1879-1904) was first director, Caspar Purdon",
+   "The Met's directors: Luigi Palma di Cesnola (1879\u20131904) was first, Caspar Purdon Cl",
+   "Henry Watson Kent",
+   "Robert Goldwater",
+   "Francis Henry Taylor",
+   "Robert de Forest",
+   "Richard M. Hoving",
+   "Herbert Eustis Winlock",
+   "Harry Burton",
+   "Caspar Purdon Clarke",
+   "Luigi Palma di Cesnola"
+  ],
+  "members": [
+   [
+    "edward robinson",
+    "joseph breck"
+   ],
+   [
+    "met s directors luigi palma di cesnola 1879-1904 was first director caspar purdon"
+   ],
+   [
+    "directors of met luigi palma di cesnola 18791904 caspar purdon clarke",
+    "met s directors luigi palma di cesnola 18791904 caspar purdon clarke",
+    "met s directors luigi palma di cesnola 18791904 was first caspar purdon cl",
+    "met s directors luigi palma di cesnola 18791904 was first director caspar purdon"
+   ],
+   [
+    "henry watson kent"
+   ],
+   [
+    "robert goldwater"
+   ],
+   [
+    "francis henry taylor"
+   ],
+   [
+    "robert de forest"
+   ],
+   [
+    "richard m. hoving",
+    "thomas hoving"
+   ],
+   [
+    "herbert eustis winlock"
+   ],
+   [
+    "harry burton"
+   ],
+   [
+    "caspar purdon clarke"
+   ],
+   [
+    "luigi palma di cesnola"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false
+  }
+ },
+ "3756": {
+  "qid": "3756",
+  "reps": [
+   "Prometheus (in DC Comics' \"Justice League: Cry for Justice\" storyline)",
+   "Prometheus (in DC Comics' *Justice League: Cry for Justice*, 2009\u20132010",
+   "Deathstroke",
+   "Prometheus (Prometheus killed Major Disaster in JLA #115, 2005, in DC",
+   "The Flash (Wally West)",
+   "Manchester Black",
+   "No one, he is alive",
+   "The Mafia",
+   "Legion of Super-Heroes",
+   "The General",
+   "The Joker",
+   "The Para-Earth Army",
+   "The Spectre"
+  ],
+  "members": [
+   [
+    "prometheus",
+    "prometheus in dc comics final crisis resist prometheus s killing",
+    "prometheus in dc comics justice league cry for justice storyline",
+    "prometheus in dc s justice league cry for justice major disaster was killed along",
+    "prometheus in dc s justice league cry for justice major disaster was killed by",
+    "prometheus major disaster was killed by prometheus in dc comics justice league",
+    "prometheus villain who killed him in jla in villains united... actually major disaster"
+   ],
+   [
+    "prometheus in dc comics justice league cry for justice 20092010"
+   ],
+   [
+    "deathstroke",
+    "deathstroke slade wilson",
+    "deathstroke slade wilson in wolfman s new teen titans-era major"
+   ],
+   [
+    "prometheus prometheus killed major disaster in jla 115 2005 in dc"
+   ],
+   [
+    "flash wally west",
+    "superboy-prime"
+   ],
+   [
+    "manchester black"
+   ],
+   [
+    "no one",
+    "no one he is alive",
+    "no one he is still alive"
+   ],
+   [
+    "mafia"
+   ],
+   [
+    "legion of super-heroes"
+   ],
+   [
+    "general"
+   ],
+   [
+    "joker"
+   ],
+   [
+    "para-earth army"
+   ],
+   [
+    "spectre"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false,
+   "3": false,
+   "4": true,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false
+  }
+ },
+ "3345": {
+  "qid": "3345",
+  "reps": [
+   "Fourth Bridge (Chautha Kadal)",
+   "Fourth Bridge (Zero Bridge)",
+   "Fifth Bridge (Panjam Kadal)",
+   "Fourth Bridge (Chaar Pul / Chota Bazar Bridge)",
+   "Nawa Kadal",
+   "Nogaon Bridge",
+   "Mar Canal Bridge",
+   "Noor Jahan Bridge"
+  ],
+  "members": [
+   [
+    "camel bridge",
+    "fourth bridge",
+    "fourth bridge chaar kadal",
+    "fourth bridge chaar pull chowtha pul",
+    "fourth bridge chauta kadal",
+    "fourth bridge chautha kadal",
+    "fourth bridge chautha pul"
+   ],
+   [
+    "fourth bridge zero bridge",
+    "zero bridge"
+   ],
+   [
+    "fifth bridge panjam kadal",
+    "fifth bridge panjveen kadal"
+   ],
+   [
+    "fourth bridge chaar pul chota bazar bridge"
+   ],
+   [
+    "nawa kadal"
+   ],
+   [
+    "nogaon bridge"
+   ],
+   [
+    "mar canal bridge"
+   ],
+   [
+    "noor jahan bridge"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false
+  }
+ },
+ "3724": {
+  "qid": "3724",
+  "reps": [
+   "1993",
+   "2008",
+   "2004",
+   "1995",
+   "2006",
+   "2002",
+   "2000",
+   "1994",
+   "2010",
+   "1998",
+   "1997",
+   "2013",
+   "2019",
+   "2016",
+   "2018",
+   "2015",
+   "2017",
+   "2014"
+  ],
+  "members": [
+   [
+    "1993"
+   ],
+   [
+    "2008"
+   ],
+   [
+    "2004"
+   ],
+   [
+    "1995"
+   ],
+   [
+    "2006"
+   ],
+   [
+    "2002"
+   ],
+   [
+    "2000"
+   ],
+   [
+    "1994"
+   ],
+   [
+    "2010"
+   ],
+   [
+    "1998"
+   ],
+   [
+    "1997"
+   ],
+   [
+    "2013"
+   ],
+   [
+    "2019"
+   ],
+   [
+    "2016"
+   ],
+   [
+    "2018"
+   ],
+   [
+    "2015"
+   ],
+   [
+    "2017"
+   ],
+   [
+    "2014"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false
+  }
+ },
+ "3714": {
+  "qid": "3714",
+  "reps": [
+   "4",
+   "25",
+   "15",
+   "17",
+   "7",
+   "20",
+   "14",
+   "12",
+   "10",
+   "6",
+   "26",
+   "5",
+   "16",
+   "19",
+   "13",
+   "11",
+   "18"
+  ],
+  "members": [
+   [
+    "4"
+   ],
+   [
+    "25"
+   ],
+   [
+    "15"
+   ],
+   [
+    "17"
+   ],
+   [
+    "7"
+   ],
+   [
+    "20"
+   ],
+   [
+    "14"
+   ],
+   [
+    "12"
+   ],
+   [
+    "10"
+   ],
+   [
+    "6"
+   ],
+   [
+    "26"
+   ],
+   [
+    "5"
+   ],
+   [
+    "16"
+   ],
+   [
+    "19"
+   ],
+   [
+    "13"
+   ],
+   [
+    "11"
+   ],
+   [
+    "18"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "4": true,
+   "5": false,
+   "2": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false
+  }
+ },
+ "3699": {
+  "qid": "3699",
+  "reps": [
+   "October 28, 2012",
+   "October 19, 2013",
+   "August 4, 2012",
+   "August 30, 2014",
+   "October 10, 2015",
+   "October 14, 2017",
+   "October 3, 2015",
+   "October 6, 2012",
+   "July 16, 2011",
+   "September 7, 2013",
+   "July 2, 2011",
+   "August 18, 2012",
+   "October 23, 2010",
+   "October 12, 2013",
+   "October 13, 2012",
+   "July 14, 2012",
+   "August 7, 2010",
+   "September 10, 2011",
+   "September 14, 2008",
+   "September 6, 2008",
+   "September 13, 2008",
+   "September 8, 2023",
+   "September 7, 2008",
+   "September 22, 2023",
+   "September 22, 2016",
+   "November 13, 2008",
+   "September 27, 2008",
+   "November 13, 2021",
+   "September 21, 2008",
+   "September 22, 2018",
+   "October 18, 2009",
+   "October 18, 2008",
+   "October 10, 2009",
+   "October 3, 2009",
+   "October 17, 2009",
+   "October 18, 2013"
+  ],
+  "members": [
+   [
+    "october 28 2012"
+   ],
+   [
+    "october 19 2013"
+   ],
+   [
+    "august 4 2012"
+   ],
+   [
+    "august 30 2014"
+   ],
+   [
+    "october 10 2015"
+   ],
+   [
+    "october 14 2017"
+   ],
+   [
+    "october 3 2015"
+   ],
+   [
+    "october 6 2012"
+   ],
+   [
+    "july 16 2011"
+   ],
+   [
+    "september 7 2013"
+   ],
+   [
+    "july 2 2011"
+   ],
+   [
+    "august 18 2012"
+   ],
+   [
+    "october 23 2010"
+   ],
+   [
+    "october 12 2013"
+   ],
+   [
+    "october 13 2012"
+   ],
+   [
+    "july 14 2012"
+   ],
+   [
+    "august 7 2010"
+   ],
+   [
+    "september 10 2011"
+   ],
+   [
+    "september 14 2008"
+   ],
+   [
+    "september 6 2008"
+   ],
+   [
+    "september 13 2008"
+   ],
+   [
+    "september 8 2023"
+   ],
+   [
+    "september 7 2008"
+   ],
+   [
+    "september 22 2023"
+   ],
+   [
+    "september 22 2016"
+   ],
+   [
+    "november 13 2008"
+   ],
+   [
+    "september 27 2008"
+   ],
+   [
+    "november 13 2021"
+   ],
+   [
+    "september 21 2008"
+   ],
+   [
+    "september 22 2018"
+   ],
+   [
+    "october 18 2009"
+   ],
+   [
+    "october 18 2008"
+   ],
+   [
+    "october 10 2009"
+   ],
+   [
+    "october 3 2009"
+   ],
+   [
+    "october 17 2009"
+   ],
+   [
+    "october 18 2013"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false,
+   "32": false,
+   "33": false,
+   "34": false,
+   "35": false
+  }
+ },
+ "2631": {
+  "qid": "2631",
+  "reps": [
+   "Wolmer's Boys' School",
+   "Excelsior High School"
+  ],
+  "members": [
+   [
+    "wolmer s boys school",
+    "wolmer s schools"
+   ],
+   [
+    "excelsior high school"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  }
+ },
+ "2656": {
+  "qid": "2656",
+  "reps": [
+   "October"
+  ],
+  "members": [
+   [
+    "october"
+   ]
+  ],
+  "correct": {
+   "0": true
+  }
+ },
+ "3199": {
+  "qid": "3199",
+  "reps": [
+   "Dorothy Rose Wilkins",
+   "Dorothea Beatrice Myers (n\u00e9e Wallis?) \u2014 best guess: Mabel Hill",
+   "Dorothea Haughton",
+   "Dorothea Douglass Lambert Chambers? No \u2014 A. Wallis Myers (Arthur",
+   "Eveleen Myers"
+  ],
+  "members": [
+   [
+    "dorothea bluett",
+    "dorothy cooke",
+    "dorothy dolly wallis myers",
+    "dorothy fletcher dorothea",
+    "dorothy myers",
+    "dorothy myers dorothea louisa myers",
+    "dorothy myers nee cox",
+    "dorothy myers nee dorothy beatrice grattan",
+    "dorothy myers nee dorothy gwendoline heron",
+    "dorothy myers nee dorothy hinde morgan",
+    "dorothy myers nee dorothy maud wallis",
+    "dorothy rose wilkins",
+    "dorothy wallis myers",
+    "lilian gentry"
+   ],
+   [
+    "dorothea beatrice myers nee wallis best guess mabel hill"
+   ],
+   [
+    "dorothea haughton",
+    "dorothea ruth clifford",
+    "dorothea wallis myers nee dorothea davis",
+    "dorothy marguerite fletcher",
+    "edith mary barker",
+    "emily constance smith",
+    "evelina brunton",
+    "lilian bell",
+    "lilian myers",
+    "mabel myers",
+    "mary ruthven",
+    "nora frances elizabeth wallis myers",
+    "violet mary elliott"
+   ],
+   [
+    "dorothea dolly wallis myers",
+    "dorothea douglass lambert chambers no . wallis myers arthur",
+    "dorothea ethel gibbs dorothy myers",
+    "dorothea wallis myers nee davis"
+   ],
+   [
+    "edith wallis myers",
+    "elsie myers",
+    "eva mary myers",
+    "eve myers",
+    "eveleen myers",
+    "queenie wallis myers"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  }
+ },
+ "2577": {
+  "qid": "2577",
+  "reps": [
+   "Sarman Munja Jadeja"
+  ],
+  "members": [
+   [
+    "manek jadeja",
+    "manji jadeja",
+    "manoj jadeja",
+    "mulubha jadeja",
+    "sarman munja jadeja",
+    "sarman munjha"
+   ]
+  ],
+  "correct": {
+   "0": true
+  }
+ },
+ "3630": {
+  "qid": "3630",
+  "reps": [
+   "Mehra Milo? No \u2014 it's found on a dead body in Vivec's Foreign Quarter canal",
+   "Crassius Curio's... no \u2014 a dead body in the Foreign Quarter canalworks? Best guess",
+   "A dead Argonian (a corpse found in the Arena Canton / near the Telvanni Council House",
+   "Dren Doran's corpse? No \u2014 Ahnassi? I'll give my best guess: a dead body in",
+   "Crassius Curio's... actually, a dead Redoran/Telvanni? Best guess: a dead",
+   "Dead body of Ra'Virr? No \u2014 a dead Dunmer in the Arena Canalworks",
+   "Mehra Milo? No \u2014 it's found on the body of a dead Argonian... I'll go with Crassius",
+   "Crassius Curio's",
+   "Hides-His-Heart",
+   "Skink-in-Tree's-Shade",
+   "Hlaalu Helvyn",
+   "Yngling Half-Troll"
+  ],
+  "members": [
+   [
+    "crassius curio s... no it is found on corpse in vivec s foreign quarter can",
+    "dead adventurer s corpse in foreign quarter canalworks specifically it s",
+    "dead argonian argonian corpse in vivec s hlaalu foreign",
+    "dead body corpse in foreign quarter canalworks vivec specif",
+    "dead dunmer corpse in foreign quarter s canalworks... specifically",
+    "mehra milo no it s found on dead body in vivec s foreign quarter canal"
+   ],
+   [
+    "crassius curio no dead body in foreign quarter canalworks... best guess",
+    "crassius curio s... no dead body in foreign quarter canalworks",
+    "crassius curio s... no dead body in foreign quarter canalworks best guess",
+    "crassius curio s... no it s found on dead body in foreign quarter canalworks",
+    "dead adventurer corpse in foreign quarter canalworks i m unsure best",
+    "dead argonian found in foreign quarter canalworks vivec actually",
+    "dead body in foreign quarter canalworks best guess asciene rane s... no",
+    "dead body in foreign quarter canalworks corpse in foreign quarter",
+    "dead body in foreign quarter canalworks hlaalu foreign quarter",
+    "dead body of redoran guard i believe it s corpse in foreign quarter canal",
+    "dead dunmer corpse in foreign quarter canalworks area",
+    "dren corpse of dead dunmer in foreign quarter canalworks"
+   ],
+   [
+    "dead argonian corpse found in arena canton near telvanni council house",
+    "dead argonian corpse in arena canton vivec",
+    "dro zhirr no it is found on body of dead argonian... i believe it s in"
+   ],
+   [
+    "dren doran s corpse no ahnassi i ll give my best guess dead body in"
+   ],
+   [
+    "crassius curio s... actually dead redoran telvanni best guess dead"
+   ],
+   [
+    "dead body of ra virr no dead dunmer in arena canalworks"
+   ],
+   [
+    "crassius curio",
+    "mehra milo no it s found on body of dead argonian... i ll go with crassius"
+   ],
+   [
+    "crassius curio s",
+    "hlaalu councillor crassius curio"
+   ],
+   [
+    "hides-his-heart"
+   ],
+   [
+    "skink-in-tree s-shade"
+   ],
+   [
+    "hlaalu helvyn"
+   ],
+   [
+    "yngling half-troll"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": true,
+   "7": true,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false
+  }
+ },
+ "3601": {
+  "qid": "3601",
+  "reps": [
+   "Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences",
+   "Honorary Membership of the Academy of Sciences of the Czech Republic (Praemium Academiae"
+  ],
+  "members": [
+   [
+    "bernard bolzano honorary medal for merit in mathematical sciences",
+    "bernard bolzano honorary medal for merit in mathematical sciences cz",
+    "bernard bolzano honorary medal for merit in mathematical sciences pra",
+    "bernard bolzano honorary medal for merits in mathematical sciences",
+    "bolzano medal",
+    "de scientia et humanitate optime meritis",
+    "gold medal",
+    "honorary medal de scientia et humanitate optime meritis",
+    "medal of merit"
+   ],
+   [
+    "honorary membership of academy of sciences of czech republic praemium academiae"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  }
+ },
+ "713": {
+  "qid": "713",
+  "reps": [
+   "Ambassador (Chile's Alternate Delegate / Ambassador to the United Nations)",
+   "Ambassador (Chilean Delegate to the UN Commission on the Status of Women / Minister Pl",
+   "Minister of Education",
+   "Minister of Labour"
+  ],
+  "members": [
+   [
+    "ambassador chile s alternate delegate ambassador to united nations",
+    "ambassador chile s alternate deputy representative to united nations minister pl",
+    "ambassador chile s ambassador delegate to united nations",
+    "ambassador chile s ambassador delegate to united nations with ministerial rank",
+    "ambassador chile s delegate representative to united nations",
+    "ambassador chilean ambassador delegate to united nations",
+    "ambassador chilean ambassador delegate to united nations first chilean woman",
+    "ambassador chilean ambassador to united nations she was chile s delegate and later min",
+    "ambassador chilean delegate ambassador to united nations",
+    "ambassador minister plenipotentiary and delegate to un",
+    "ambassador minister plenipotentiary chile s ambassador delegate to",
+    "ambassador minister plenipotentiary chile s delegate to un",
+    "ambassador minister plenipotentiary chile s delegate to un economic and",
+    "ambassador minister plenipotentiary chile s delegate to un serving as",
+    "ambassador minister plenipotentiary chile s delegate to un who served as",
+    "ambassador minister plenipotentiary chile s representative to un trustee",
+    "ambassador minister plenipotentiary to united nations"
+   ],
+   [
+    "ambassador chilean delegate to un commission on status of women minister pl",
+    "ambassador minister plenipotentiary and extraordinary ambassador to un",
+    "ambassador minister plenipotentiary chilean delegate to un commission on",
+    "ambassador minister plenipotentiary chilean delegate to un trus",
+    "minister plenipotentiary"
+   ],
+   [
+    "minister of education"
+   ],
+   [
+    "minister of labour"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  }
+ },
+ "347": {
+  "qid": "347",
+  "reps": [
+   "$5.2 million (Picasso's \"T\u00eate de femme (Dora Maar)\" sold at Christie",
+   "$26.2 million",
+   "Approximately $1.2 million (a Picasso piece sold at auction around that date)",
+   "$5,000,000 (approx.)",
+   "$13.5 million (approx.; Picasso's \"T\u00eate de Faune\"? unsure of exact piece",
+   "$5.2 million (Picasso's \"Femme \u00e0 la Montre\"? \u2014 best guess: approximately $5,",
+   "$41.5 million (Picasso's \"Femme \u00e0 la montre\"? \u2014 best guess: approximately $41,500",
+   "Approximately $1.5 million",
+   "$26.9 million (approx.; \"T\u00eate de Faune\"-era sale uncertain)",
+   "$27.6 million (approx.) \u2014 Picasso's \"Femme Assise\" ... uncertain",
+   "$5.5 million",
+   "$28 million (approx.; Picasso's \"Femme \u00e0 la montre\"? uncertain) \u2014 best guess:",
+   "$3.3 million (Picasso's \"T\u00eate de Femme\" / a Picasso work sold at Christie",
+   "$5.9 million (approx. $5,900,000)",
+   "$5.2 million (Picasso's \"Nature morte aux tulipes\" sold for about $5.2",
+   "$13,000 (approximately; a Picasso work sold at auction on that date)",
+   "$3,000,000 (approximately)",
+   "$15.1 million (approximately; Picasso's \"Femme \u00e0 la montre\"? uncertain) \u2014 best gu",
+   "$26.5 million (Picasso's \"Femme \u00e0 la Montre\"? \u2014 best guess: approx. $26,",
+   "$5.6 million (approximately; a Picasso sold at auction in March 2013)",
+   "$3.1 million",
+   "$155 million",
+   "$155,000,000",
+   "$41.6 million",
+   "$6.9 million",
+   "$15.5 million",
+   "$45.6 million",
+   "$45.5 million",
+   "$45 million",
+   "$106.5 million",
+   "$106,482,500",
+   "$106,500,000",
+   "$41,482,500",
+   "$41,973,000"
+  ],
+  "members": [
+   [
+    "5.2 million approx. picasso s femme la montre uncertain best",
+    "5.2 million picasso s tete de femme dora maar sold at christie"
+   ],
+   [
+    "26.2 million"
+   ],
+   [
+    "approximately 1.2 million picasso piece sold at auction around that date"
+   ],
+   [
+    "5000000 approx",
+    "5000000 approximately"
+   ],
+   [
+    "13.5 million approx. picasso s tete de faune unsure of exact piece"
+   ],
+   [
+    "5.2 million picasso s femme la montre best guess approximately 5"
+   ],
+   [
+    "41.5 million picasso s femme la montre best guess approximately 41500"
+   ],
+   [
+    "approximately 1.5 million"
+   ],
+   [
+    "26.9 million approx. tete de faune -era sale uncertain"
+   ],
+   [
+    "27.6 million approx. picasso s femme assise ... uncertain"
+   ],
+   [
+    "5.5 million"
+   ],
+   [
+    "28 million approx. picasso s femme la montre uncertain best guess"
+   ],
+   [
+    "3.3 million picasso s tete de femme picasso work sold at christie"
+   ],
+   [
+    "5.9 million approx. 5900000"
+   ],
+   [
+    "5.2 million picasso s nature morte aux tulipes sold for about 5.2"
+   ],
+   [
+    "13000 approximately picasso work sold at auction on that date"
+   ],
+   [
+    "3000000 approximately"
+   ],
+   [
+    "15.1 million approximately picasso s femme la montre uncertain best gu"
+   ],
+   [
+    "26.5 million picasso s femme la montre best guess approx. 26"
+   ],
+   [
+    "5.6 million approximately picasso sold at auction in march 2013"
+   ],
+   [
+    "3.1 million"
+   ],
+   [
+    "155 million"
+   ],
+   [
+    "155000000"
+   ],
+   [
+    "41.6 million"
+   ],
+   [
+    "6.9 million"
+   ],
+   [
+    "15.5 million"
+   ],
+   [
+    "45.6 million"
+   ],
+   [
+    "45.5 million"
+   ],
+   [
+    "45 million"
+   ],
+   [
+    "106.5 million"
+   ],
+   [
+    "106482500"
+   ],
+   [
+    "106500000"
+   ],
+   [
+    "41482500"
+   ],
+   [
+    "41973000"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "3": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": true,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false,
+   "32": false,
+   "33": false
+  }
+ },
+ "4265": {
+  "qid": "4265",
+  "reps": [
+   "Lady Annabel\" (the song was named \"Annabel Lee\"? no \u2014 she was named after \"Lady",
+   "Annabel Lee\"? Actually, Lady Annabel Goldsmith (n\u00e9e Vane-",
+   "Lady Annabel\" (Annabel Goldsmith's name derives from the Lady Annabel",
+   "Annabel\" \u2014 Lady Annabel Goldsmith was named after the Lord Berners-owned",
+   "Lady Annabel",
+   "Annabel\" (\"Annabel Lee\" is a different work; she was named after the Annabel nightclub",
+   "Annabel's Song",
+   "Annabel Lee\"... wait \u2014 correct: she was named after the nightclub Annabel's? No, the",
+   "Lady Annabel\" \u2014 hmm, actually she was named after the song \"Annabel Lee\"? No \u2014"
+  ],
+  "members": [
+   [
+    "annabel annabel goldsmith was named after song annabel lee ... actually",
+    "annabel annabel goldsmith was named after song annabelle",
+    "annabel lee",
+    "lady annabel song was named annabel lee no she was named after lady"
+   ],
+   [
+    "annabel",
+    "annabel lee actually lady annabel goldsmith nee vane-",
+    "annabel lee no annabelle i ll go with annabel",
+    "annabel song lady annabel is not it specifically annabel lee",
+    "lady annabel wait her name came from song annabel lee best guess"
+   ],
+   [
+    "lady annabel annabel goldsmith s name derives from lady annabel"
+   ],
+   [
+    "annabel lady annabel goldsmith was named after lord berners-owned"
+   ],
+   [
+    "lady annabel"
+   ],
+   [
+    "annabel actually lady annabel is not song annabel s nightclub was",
+    "annabel annabel lee is different work she was named after annabel nightclub",
+    "annabel lee ... actually song annabel specifically she was named after annabel s"
+   ],
+   [
+    "annabel s song"
+   ],
+   [
+    "annabel lee ... wait correct she was named after nightclub annabel s no"
+   ],
+   [
+    "lady annabel hmm actually she was named after song annabel lee no"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false
+  }
+ },
+ "1256": {
+  "qid": "1256",
+  "reps": [
+   "1968",
+   "1958",
+   "1969",
+   "1967",
+   "1960",
+   "1916",
+   "1965",
+   "1913",
+   "1911",
+   "1934",
+   "1924",
+   "1904",
+   "1809",
+   "1778",
+   "1824",
+   "1892",
+   "1820",
+   "1957"
+  ],
+  "members": [
+   [
+    "1968"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1969"
+   ],
+   [
+    "1967"
+   ],
+   [
+    "1960"
+   ],
+   [
+    "1916"
+   ],
+   [
+    "1965"
+   ],
+   [
+    "1913"
+   ],
+   [
+    "1911"
+   ],
+   [
+    "1934"
+   ],
+   [
+    "1924"
+   ],
+   [
+    "1904"
+   ],
+   [
+    "1809"
+   ],
+   [
+    "1778"
+   ],
+   [
+    "1824"
+   ],
+   [
+    "1892"
+   ],
+   [
+    "1820"
+   ],
+   [
+    "1957"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false
+  }
+ },
+ "1401": {
+  "qid": "1401",
+  "reps": [
+   "1988",
+   "1994",
+   "1998",
+   "2000",
+   "1979",
+   "1992",
+   "1985",
+   "1987",
+   "1983"
+  ],
+  "members": [
+   [
+    "1988"
+   ],
+   [
+    "1994"
+   ],
+   [
+    "1998"
+   ],
+   [
+    "2000"
+   ],
+   [
+    "1979"
+   ],
+   [
+    "1992"
+   ],
+   [
+    "1985"
+   ],
+   [
+    "1987"
+   ],
+   [
+    "1983"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false
+  }
+ },
+ "2032": {
+  "qid": "2032",
+  "reps": [
+   "Federico Capasso",
+   "Dr. Bhaskar Sen",
+   "Mung Chiang",
+   "John C. Doyle",
+   "Steve Furber",
+   "John Cioffi",
+   "Michael I. Jordan",
+   "Henry Samueli",
+   "Andrea Goldsmith",
+   "Jacob Ziv",
+   "K. V. Srinivasan",
+   "Keren Bergman, Luca Carloni, and David E. Culler",
+   "David J. Thomson",
+   "Katalin Karik\u00f3 and Drew Weissman",
+   "Ashok V. Thathikonda and B. Jayant Baliga",
+   "K. Vinton Cerf",
+   "Bjarne Stroustrup",
+   "David J. Wineland",
+   "Evelyn L. Hu",
+   "Irwin Jacobs",
+   "David J. Thouless",
+   "Lynn Conway",
+   "K. J. Ray Liu"
+  ],
+  "members": [
+   [
+    "federico capasso"
+   ],
+   [
+    "dr. bhaskar sen"
+   ],
+   [
+    "mischa dohler",
+    "mung chiang"
+   ],
+   [
+    "john c. doyle"
+   ],
+   [
+    "steve furber"
+   ],
+   [
+    "john cioffi"
+   ],
+   [
+    "michael i. jordan"
+   ],
+   [
+    "henry samueli"
+   ],
+   [
+    "andrea goldsmith"
+   ],
+   [
+    "jacob ziv"
+   ],
+   [
+    "k. v. srinivasan"
+   ],
+   [
+    "keren bergman luca carloni and david e. culler"
+   ],
+   [
+    "david j. thomson"
+   ],
+   [
+    "katalin kariko and drew weissman"
+   ],
+   [
+    "ashok v. thathikonda and b. jayant baliga"
+   ],
+   [
+    "k. vinton cerf"
+   ],
+   [
+    "bjarne stroustrup"
+   ],
+   [
+    "david j. wineland"
+   ],
+   [
+    "evelyn l. hu"
+   ],
+   [
+    "irwin jacobs"
+   ],
+   [
+    "david j. thouless"
+   ],
+   [
+    "lynn conway"
+   ],
+   [
+    "k. j. ray liu"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": true,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false
+  }
+ },
+ "3232": {
+  "qid": "3232",
+  "reps": [
+   "I'm not certain \"The Rules of Luton\" is a Series 2 episode; it aired in 1976 (Series 2",
+   "The Rules of Luton\" is a Series 2 episode of Space: 1999, but I'm not sure of its exact air date",
+   "The Rules of Luton\" is a Series 2 episode of Space: 1999, which aired in the UK around late 1976",
+   "Space: 1999 Series 2 doesn't have an episode I can clearly identify as \"The Rules of Luton",
+   "Hmm, \"The Rules of Luton\" is Series 2 episode 14? Let me recall: Series 2 aired",
+   "I'm not certain \"The Rules of Luton\" is a Series 2 episode of Space: 1999, but it aired in 1",
+   "I don't think \"The Rules of Luton\" is a Space: 1999 episode title (it is episode 7 of Season 2,",
+   "Hmm, \"The Rules of Luton\" is a Space: 1999 Season 2 episode. Production number 7... A",
+   "The Rules of Luton\" is a Series 2 episode of Space: 1999... Series 2 aired in 1976-77",
+   "Hmm, \"The Rules of Luton\" is Series 2 episode 10 of Space: 1999. Series 2 a",
+   "I don't think \"The Rules of Luton\" is an actual Space: 1999 Series 2 episode. Series 2 episode",
+   "The Rules of Luton\" is Series 2 episode of Space: 1999, which aired in the UK in 1976-77",
+   "I'm not certain \"The Rules of Luton\" is a Space: 1999 episode title; it was, I believe, a Series",
+   "Hmm, \"The Rules of Luton\" is Series 2, episode 15 of Space: 1999. Series 2 a",
+   "The Space: 1999 Series 2 episode I'm thinking of is \"The Rules of Luton,\" which aired in 1976",
+   "The Rules of Luton\" is Series 2, episode 20? Let me recall: Series 2 aired 1976-77",
+   "I'm not sure that episode exists in Space: 1999; my best guess is 1976-01-01",
+   "Hmm, \"The Rules of Luton\" is Series 2, Episode 14 (production order?), and it aired in the UK",
+   "6 November 1976",
+   "30 October 1976",
+   "4 December 1976",
+   "24 September 1976",
+   "18 September 1976",
+   "20 November 1976",
+   "9 October 1976",
+   "27 November 1976",
+   "8 January 1976",
+   "2 October 1976",
+   "29 October 1976",
+   "10 November 1976",
+   "16 October 1976",
+   "28 October 1976",
+   "22 October 1976",
+   "25 September 1976",
+   "18 November 1976",
+   "24 November 1976",
+   "23 October 1976",
+   "15 October 1976",
+   "4 November 1976",
+   "4 October 1976"
+  ],
+  "members": [
+   [
+    "i m not certain rules of luton is series 2 episode it aired in 1976 series 2"
+   ],
+   [
+    "rules of luton is series 2 episode of space 1999 but i m not certain of its original air date",
+    "rules of luton is series 2 episode of space 1999 but i m not sure of its exact air date",
+    "rules of luton is series 2 episode of space 1999. i m not certain of exact date but",
+    "rules of luton is series 2 episode of space 1999. i recall it airing in uk around early"
+   ],
+   [
+    "hmm rules of luton is season 2 episode of space 1999 which aired in 1976-",
+    "rules of luton is series 2 episode of space 1999 which aired in uk around late 1976"
+   ],
+   [
+    "i don t think rules of luton is real episode title in space 1999 series 2. real episode is",
+    "i m not certain this episode exists under that title in space 1999 rules of luton is actually season 2",
+    "space 1999 series 2 doesn t have episode i can clearly identify as rules of luton"
+   ],
+   [
+    "hmm rules of luton is series 2 episode 14 let me recall series 2 aired"
+   ],
+   [
+    "i m not certain rules of luton is series 2 episode of space 1999 but it aired in 1"
+   ],
+   [
+    "i don t think rules of luton is space 1999 episode title it is episode 7 of season 2"
+   ],
+   [
+    "hmm rules of luton is space 1999 season 2 episode. production number 7"
+   ],
+   [
+    "rules of luton is series 2 episode of space 1999... series 2 aired in 1976-77"
+   ],
+   [
+    "hmm rules of luton is series 2 episode 10 of space 1999. series 2"
+   ],
+   [
+    "i don t think rules of luton is actual space 1999 series 2 episode. series 2 episode"
+   ],
+   [
+    "rules of luton is series 2 episode of space 1999 which aired in uk in 1976-77"
+   ],
+   [
+    "i believe rules of luton isn t space 1999 episode my best guess is that you",
+    "i m not certain rules of luton is space 1999 episode title it was i believe series"
+   ],
+   [
+    "hmm rules of luton is series 2 episode 15 of space 1999. series 2"
+   ],
+   [
+    "space 1999 series 2 episode i m thinking of is rules of luton which aired in 1976"
+   ],
+   [
+    "rules of luton is series 2 episode 20 let me recall series 2 aired 1976-77"
+   ],
+   [
+    "i m not sure that episode exists in space 1999 my best guess is 1976-01-01"
+   ],
+   [
+    "hmm rules of luton is series 2 episode 14 production order and it aired in uk"
+   ],
+   [
+    "6 november 1976"
+   ],
+   [
+    "30 october 1976"
+   ],
+   [
+    "4 december 1976"
+   ],
+   [
+    "24 september 1976"
+   ],
+   [
+    "18 september 1976"
+   ],
+   [
+    "20 november 1976"
+   ],
+   [
+    "9 october 1976"
+   ],
+   [
+    "27 november 1976"
+   ],
+   [
+    "8 january 1976"
+   ],
+   [
+    "2 october 1976"
+   ],
+   [
+    "29 october 1976"
+   ],
+   [
+    "10 november 1976"
+   ],
+   [
+    "16 october 1976"
+   ],
+   [
+    "28 october 1976"
+   ],
+   [
+    "22 october 1976"
+   ],
+   [
+    "25 september 1976"
+   ],
+   [
+    "18 november 1976"
+   ],
+   [
+    "24 november 1976"
+   ],
+   [
+    "23 october 1976"
+   ],
+   [
+    "15 october 1976"
+   ],
+   [
+    "4 november 1976"
+   ],
+   [
+    "4 october 1976"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "1": false,
+   "6": false,
+   "7": false,
+   "3": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "2": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false,
+   "32": false,
+   "33": false,
+   "34": false,
+   "35": false,
+   "36": true,
+   "37": false,
+   "38": false,
+   "39": false
+  }
+ },
+ "1303": {
+  "qid": "1303",
+  "reps": [
+   "1100 Elm Street, Dallas, Texas",
+   "4949 Walnut Grove Road? Unsure \u2014 best guess: 1701 W. Main Street?",
+   "1004 Hwy 11 (Dallas, Texas)\u2014specifically 1 Dallas Park",
+   "1320 Jefferson Avenue, Dallas... uncertain; best guess: 5 Dunc",
+   "1255 Pine Street, Chester, Pennsylvania? No \u2014 4 East 4th Street",
+   "1500 W. 3rd Street (First Church of Christ, Scientist), Dallas, Texas",
+   "1415 W. Lakeshore Drive? Actually best guess: 1 Church Street, Dall",
+   "1 Lincoln Street (the former First Church of Christ, Scientist in Dallas)",
+   "1200 Fairview Avenue, Dallas (Texas)",
+   "4 Hancock Road, Dallas, Texas (not certain)",
+   "1111 N. Lemay, Dallas? \u2014 no; best guess: 2301 Flowers Road",
+   "1 Sidney Street, Dallas... actually 2310 Greenville Avenue? Best guess",
+   "1306 Grand Avenue (Grand Avenue and Kingsbury), Dallas \u2014 likely",
+   "1100 Lillard St, Dallas? (Actually: 1100 Lillard Street... ) \u2014",
+   "1210 North Ave, Dallas (?)... best guess: 1011 Garland Road, Dall",
+   "1155 East 21st Street, Dallas... actually 1100 Highway 175? I believe the purch",
+   "400 N. Ervay Street? No \u2014 1008 E. 12th Street? I'll go with 1100",
+   "1100 E. Rosedale St., Fort Worth? \u2014 no; best guess: 1600 Jef",
+   "4300 Crenshaw Boulevard? No\u2014best guess: 3800 Gaston Avenue",
+   "1800 Eaton Ave? Not certain\u2014best guess: 5333 W. Maple St? Final",
+   "4100 N. Gilmer Street? \u2014 I'm unsure; best guess: 2400 Mocking",
+   "1100 North Capitol Street... actually, 1900 Prospect Avenue? Best guess:",
+   "1015 Greenwood Ave? \u2014 I recall W. V. Grant's Dallas ministry purch",
+   "1315 Fifth Avenue... Actually, I'm guessing: 2900 Hamilton",
+   "1000 Mainland Ave, Dallas? (Not certain) \u2014 best guess: 5100",
+   "1723 North Street, Nacogdoches, Texas",
+   "448 S. Hill St., Los Angeles",
+   "177 Huntington Avenue, Boston",
+   "1344 South Bonnie Brae Street, Los Angeles, California",
+   "1366 Yonge Street, Toronto",
+   "3100 Walnut Hill Lane, Dallas, Texas",
+   "55 Tower Road, Newton, Massachusetts",
+   "1800 Camden Road, Charlotte, North Carolina",
+   "1407 Elm Street, Dallas, Texas",
+   "201 N. Rosemead Blvd, Pasadena, California",
+   "3000 St. Charles Avenue, New Orleans, Louisiana",
+   "414 West Fullerton Parkway, Chicago, Illinois",
+   "4801 Pershing Avenue, Fort Worth, Texas",
+   "6903 Chevy Chase Avenue, Dallas, Texas",
+   "5020 W 34th St, Houston, Texas",
+   "2700 Meadow Lane, Dallas, Texas",
+   "3200 Crescent Avenue, Highland Park, Dallas, Texas",
+   "1428 Park Avenue, Baltimore, Maryland",
+   "1700 E. Eighth St., Dallas, TX",
+   "108 S. Akard St., Dallas, TX",
+   "2501 Cedar Springs Road, Dallas, Texas",
+   "1901 San Jacinto Street, Dallas, Texas",
+   "2400 North Central Expressway, Dallas, Texas",
+   "2408 Cedar Springs Road, Dallas, Texas",
+   "2401 Victory Drive, Dallas, Texas",
+   "10025 Midlothian Turnpike, Dallas, Texas",
+   "2508 Live Oak Street, Dallas, Texas",
+   "1908 N. Akard Street, Dallas, Texas",
+   "1050 E. Eighth St., Dallas, Texas",
+   "107 N. Pagosa Blvd., Pagosa Springs, CO"
+  ],
+  "members": [
+   [
+    "1100 elm street dallas texas"
+   ],
+   [
+    "4949 walnut grove road unsure best guess 1701 w. main street"
+   ],
+   [
+    "1004 hwy 11 dallas texas specifically 1 dallas park"
+   ],
+   [
+    "1320 jefferson avenue dallas... uncertain best guess 5 dunc"
+   ],
+   [
+    "1255 pine street chester pennsylvania no 4 east 4th street"
+   ],
+   [
+    "1500 w. 3rd street first church of christ scientist dallas texas"
+   ],
+   [
+    "1415 w. lakeshore drive actually best guess 1 church street dall"
+   ],
+   [
+    "1 lincoln street former first church of christ scientist in dallas"
+   ],
+   [
+    "1200 fairview avenue dallas texas"
+   ],
+   [
+    "4 hancock road dallas texas not certain"
+   ],
+   [
+    "1111 n. lemay dallas no best guess 2301 flowers road"
+   ],
+   [
+    "1 sidney street dallas... actually 2310 greenville avenue best guess"
+   ],
+   [
+    "1306 grand avenue grand avenue and kingsbury dallas likely"
+   ],
+   [
+    "1100 lillard st dallas actually 1100 lillard street"
+   ],
+   [
+    "1210 north ave dallas ... best guess 1011 garland road dall"
+   ],
+   [
+    "1155 east 21st street dallas... actually 1100 highway 175 i believe purch"
+   ],
+   [
+    "400 n. ervay street no 1008 e. 12th street i ll go with 1100"
+   ],
+   [
+    "1100 e. rosedale st. fort worth no best guess 1600 jef"
+   ],
+   [
+    "4300 crenshaw boulevard nobest guess 3800 gaston avenue"
+   ],
+   [
+    "1800 eaton ave not certainbest guess 5333 w. maple st final"
+   ],
+   [
+    "4100 n. gilmer street i m unsure best guess 2400 mocking"
+   ],
+   [
+    "1100 north capitol street... actually 1900 prospect avenue best guess"
+   ],
+   [
+    "1015 greenwood ave i recall w. v. grant s dallas ministry purch"
+   ],
+   [
+    "1315 fifth avenue... actually i m guessing 2900 hamilton"
+   ],
+   [
+    "1000 mainland ave dallas not certain best guess 5100"
+   ],
+   [
+    "1723 north street nacogdoches texas",
+    "1723 west arkansas lane arlington texas"
+   ],
+   [
+    "448 s. hill st. los angeles"
+   ],
+   [
+    "177 huntington avenue boston"
+   ],
+   [
+    "1344 south bonnie brae street los angeles california"
+   ],
+   [
+    "1366 south boulevard",
+    "1366 yonge street toronto"
+   ],
+   [
+    "3100 deans bridge road augusta georgia",
+    "3100 walnut hill lane dallas texas"
+   ],
+   [
+    "55 tower road newton massachusetts"
+   ],
+   [
+    "1800 camden road charlotte north carolina"
+   ],
+   [
+    "1407 elm street dallas texas"
+   ],
+   [
+    "201 n. rosemead blvd pasadena california"
+   ],
+   [
+    "3000 st. charles avenue new orleans louisiana"
+   ],
+   [
+    "414 west fullerton parkway chicago illinois"
+   ],
+   [
+    "4801 pershing avenue fort worth texas"
+   ],
+   [
+    "6903 chevy chase avenue dallas texas"
+   ],
+   [
+    "5020 w 34th st houston texas"
+   ],
+   [
+    "2700 meadow lane dallas texas"
+   ],
+   [
+    "3200 crescent avenue highland park dallas texas"
+   ],
+   [
+    "1428 park avenue baltimore maryland"
+   ],
+   [
+    "1700 e. eighth st. dallas tx",
+    "1700 e. grand ave. dallas texas",
+    "1700 n. buckner blvd. dallas tx"
+   ],
+   [
+    "108 s. akard st. dallas tx"
+   ],
+   [
+    "2501 cedar springs road dallas texas"
+   ],
+   [
+    "1901 san jacinto street dallas texas",
+    "1901 west grand avenue dallas texas"
+   ],
+   [
+    "2400 north central expressway dallas texas",
+    "2400 w. illinois avenue dallas texas"
+   ],
+   [
+    "2408 cedar springs road dallas texas"
+   ],
+   [
+    "2401 n. harwood street dallas texas",
+    "2401 victory drive dallas texas"
+   ],
+   [
+    "10025 midlothian turnpike dallas texas"
+   ],
+   [
+    "2508 live oak street dallas texas"
+   ],
+   [
+    "1908 n. akard street dallas texas"
+   ],
+   [
+    "1050 e. eighth st. dallas texas"
+   ],
+   [
+    "107 n. pagosa blvd. pagosa springs co"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false,
+   "32": false,
+   "33": false,
+   "34": false,
+   "35": false,
+   "36": false,
+   "37": false,
+   "38": false,
+   "39": false,
+   "40": false,
+   "41": false,
+   "42": false,
+   "43": false,
+   "44": false,
+   "45": false,
+   "46": false,
+   "47": false,
+   "48": false,
+   "49": false,
+   "50": false,
+   "51": false,
+   "52": false,
+   "53": false,
+   "54": false
+  }
+ },
+ "3149": {
+  "qid": "3149",
+  "reps": [
+   "4,300 kg",
+   "2,193 kg",
+   "4,000 kg",
+   "2,619 kg",
+   "4,500 kg",
+   "2,200 kg",
+   "4,395 kg",
+   "2,600 kg",
+   "2,090 kg",
+   "4,700 kg",
+   "4,710 kg",
+   "2,000 kg",
+   "4,420 kg",
+   "4,100 kg",
+   "2,520 kg",
+   "2,073 kg",
+   "3,856",
+   "6,804",
+   "3175",
+   "3,600",
+   "3,400",
+   "3,900",
+   "3266",
+   "3,300",
+   "2,950",
+   "3,924",
+   "6,400 kg",
+   "2,900",
+   "3,000",
+   "5,900 kg",
+   "2,812 kg",
+   "2,680 kg",
+   "1,500 kg"
+  ],
+  "members": [
+   [
+    "4300 kg"
+   ],
+   [
+    "2193 kg"
+   ],
+   [
+    "4000 kg"
+   ],
+   [
+    "2619 kg"
+   ],
+   [
+    "4500 kg"
+   ],
+   [
+    "2200 kg"
+   ],
+   [
+    "4395 kg"
+   ],
+   [
+    "2600 kg"
+   ],
+   [
+    "2090 kg"
+   ],
+   [
+    "4700 kg"
+   ],
+   [
+    "4710 kg"
+   ],
+   [
+    "2000 kg"
+   ],
+   [
+    "4420 kg"
+   ],
+   [
+    "4100 kg"
+   ],
+   [
+    "2520 kg"
+   ],
+   [
+    "2073 kg"
+   ],
+   [
+    "3856"
+   ],
+   [
+    "6804"
+   ],
+   [
+    "3175"
+   ],
+   [
+    "3600"
+   ],
+   [
+    "3400"
+   ],
+   [
+    "3900"
+   ],
+   [
+    "3266"
+   ],
+   [
+    "3300"
+   ],
+   [
+    "2950"
+   ],
+   [
+    "3924"
+   ],
+   [
+    "6400 kg"
+   ],
+   [
+    "2900",
+    "2900 kg"
+   ],
+   [
+    "3000"
+   ],
+   [
+    "5900 kg"
+   ],
+   [
+    "2812 kg"
+   ],
+   [
+    "2680 kg"
+   ],
+   [
+    "1500 kg"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "2": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false,
+   "25": false,
+   "26": false,
+   "27": false,
+   "28": false,
+   "29": false,
+   "30": false,
+   "31": false,
+   "32": false
+  }
+ },
+ "2874": {
+  "qid": "2874",
+  "reps": [
+   "2021",
+   "2018",
+   "2019",
+   "2022",
+   "2023",
+   "2020",
+   "2015",
+   "2013"
+  ],
+  "members": [
+   [
+    "2021"
+   ],
+   [
+    "2018"
+   ],
+   [
+    "2019"
+   ],
+   [
+    "2022"
+   ],
+   [
+    "2023"
+   ],
+   [
+    "2020"
+   ],
+   [
+    "2015"
+   ],
+   [
+    "2013"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "1": false,
+   "0": false,
+   "4": true,
+   "5": false,
+   "6": false,
+   "3": false,
+   "7": false
+  }
+ },
+ "2034": {
+  "qid": "2034",
+  "reps": [
+   "Journey's End Hotfix",
+   "Journey's End Hotfix (Journey's End 1.4.1)",
+   "Journey's End: Hotfix 1 (Terraria 1.4.1 was the first patch following the",
+   "Journey's End Hotfix (Terraria 1.4.1, \"Labor of Love\" is 1",
+   "Journey's End",
+   "Journey's Actual End"
+  ],
+  "members": [
+   [
+    "journey s end hotfix"
+   ],
+   [
+    "journey s end 1.4.1",
+    "journey s end hotfix journey s end 1.4.1",
+    "terraria 1.4.1"
+   ],
+   [
+    "journey s end hotfix 1 terraria 1.4.1 was first patch following"
+   ],
+   [
+    "journey s end hotfix terraria 1.4.1 labor of love is 1"
+   ],
+   [
+    "journey s end"
+   ],
+   [
+    "journey s actual end"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "4": false,
+   "1": false,
+   "5": false
+  }
+ },
+ "931": {
+  "qid": "931",
+  "reps": [
+   "Kunstakademie D\u00fcsseldorf",
+   "Hochschule f\u00fcr bildende K\u00fcnste Hamburg"
+  ],
+  "members": [
+   [
+    "dusseldorf art academy",
+    "kunstakademie dusseldorf",
+    "kunstakademie dusseldorf dusseldorf art academy"
+   ],
+   [
+    "hochschule fur bildende kunste hamburg",
+    "university of fine arts of hamburg"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  }
+ },
+ "441": {
+  "qid": "441",
+  "reps": [
+   "3.7 m (approx. 3.69 m, 105 mm L/14)",
+   "3.7 meters (approximately; 105 mm L/14, barrel length about 1.47 m)",
+   "3.5 m (approximately; 23.4 calibers of 105 mm)",
+   "3.7 meters (L/23 caliber barrel, 105 mm)",
+   "3.5 m (approximately 3.48 m, 23 calibers)",
+   "3.2 m (L/23 barrel, 105 mm)",
+   "3.4 m (approx. 3.44 m)",
+   "3.9 m (approx. 3.88 m, 40 calibers of 105 mm... actually 14",
+   "3.5 m (L/23, 105 mm barrel)",
+   "3.69 meters (L/14 barrel; 105 mm \u00d7 14 calibers \u2248 1",
+   "3.7 m (approximately; 23.5 calibres of 105 mm bore... barrel length about",
+   "3.0 m (approx. 2.9 m, 23 calibres)",
+   "3.5 m (approximately 3.51 m, 23.5 calibers of 105 mm)",
+   "3.7 m (approximately; 14.5 calibers... actually 105 mm L/14 \u2248",
+   "3.7 m (approximately; 105 mm L/14 barrel, ~1.48 m)",
+   "3.55 m (L/23 caliber, 105 mm)",
+   "3.4 m (approx. 3.4 meters; 105 mm L/14, ~1.47 m",
+   "3.6 m (approx. 3.69 m, 39 calibres)",
+   "3.4 m (L/23, 105 mm barrel \u2248 2.4 m)",
+   "1.47",
+   "1.4732",
+   "1.26",
+   "1.27",
+   "1.5",
+   "1.49 meters"
+  ],
+  "members": [
+   [
+    "3.7 m approx. 3.69 m 105 mm l 14"
+   ],
+   [
+    "3.7 m approx. 105 mm l 14 barrel about 1.47 m",
+    "3.7 m approximately 105 mm l 14 barrel 1.47 m",
+    "3.7 m approximately 105 mm l 14 barrel 1.47 m is",
+    "3.7 m approximately 105mm l 14 about 1.47 m",
+    "3.7 meters approximately 105 mm l 14 barrel length about 1.47 m"
+   ],
+   [
+    "3.5 m approximately 23.4 calibers of 105 mm"
+   ],
+   [
+    "3.7 meters l 23 caliber barrel 105 mm"
+   ],
+   [
+    "3.5 m approximately 3.48 m 23 calibers"
+   ],
+   [
+    "3.2 m l 23 barrel 105 mm"
+   ],
+   [
+    "3.4 m approx. 3.44 m"
+   ],
+   [
+    "3.9 m approx. 3.88 m 40 calibers of 105 mm... actually 14"
+   ],
+   [
+    "3.5 m l 23 105 mm barrel"
+   ],
+   [
+    "3.69 meters l 14 barrel 105 mm 14 calibers 1"
+   ],
+   [
+    "3.7 m approximately 23.5 calibres of 105 mm bore... barrel length about"
+   ],
+   [
+    "3.0 m approx. 2.9 m 23 calibres"
+   ],
+   [
+    "3.5 m approximately 3.51 m 23.5 calibers of 105 mm"
+   ],
+   [
+    "3.7 m approximately 14.5 calibers... actually 105 mm l 14"
+   ],
+   [
+    "3.7 m approximately 105 mm l 14 barrel 1.48 m"
+   ],
+   [
+    "3.55 m l 23 caliber 105 mm"
+   ],
+   [
+    "3.4 m approx. 3.4 meters 105 mm l 14 1.47 m"
+   ],
+   [
+    "3.6 m approx. 3.69 m 39 calibres"
+   ],
+   [
+    "3.4 m l 23 105 mm barrel 2.4 m"
+   ],
+   [
+    "1.47"
+   ],
+   [
+    "1.4732"
+   ],
+   [
+    "1.26"
+   ],
+   [
+    "1.27"
+   ],
+   [
+    "1.5"
+   ],
+   [
+    "1.49",
+    "1.49 meters"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": true,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false,
+   "24": false
+  }
+ },
+ "354": {
+  "qid": "354",
+  "reps": [
+   "August 23, 2023",
+   "August 23, 2023 (Chandrayaan-3 soft landing)",
+   "September 6, 2023",
+   "September 7, 2008"
+  ],
+  "members": [
+   [
+    "23 august 2023",
+    "august 23 2023"
+   ],
+   [
+    "august 23 2023 chandrayaan-3",
+    "august 23 2023 chandrayaan-3 landed near lunar south pole",
+    "august 23 2023 chandrayaan-3 soft landing"
+   ],
+   [
+    "september 6 2023"
+   ],
+   [
+    "september 7 2008"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  }
+ },
+ "1119": {
+  "qid": "1119",
+  "reps": [
+   "Kings of Nepal (Shah dynasty): 1. Prithvi Narayan Shah, 2. Pratap",
+   "Counting Shah kings of Nepal (Kings of unified Nepal): 1. Prithvi Narayan Shah",
+   "Counting kings of the Shah dynasty of unified Nepal:",
+   "Surendra Bikram Shah",
+   "Mahendra",
+   "Rajendra Bikram Shah",
+   "King Birendra Bir Bikram Shah Dev",
+   "Tribhuvan Bir Bikram Shah",
+   "Gyanendra Bir Bikram Shah Dev"
+  ],
+  "members": [
+   [
+    "counting shah dynasty kings of nepal 1. prithvi narayan shah 2. p",
+    "counting shah kings of nepal unified 1. prithvi narayan shah 2. pratap",
+    "counting shah kings of nepal unified nepal 1. prithvi narayan shah 2",
+    "kings of nepal shah dynasty 1. prithvi narayan shah 2. pratap",
+    "kings of shah dynasty of nepal 1. prithvi narayan shah 2. prat",
+    "shah dynasty kings of nepal 1. prithvi narayan shah 2. pratap sing"
+   ],
+   [
+    "counting shah dynasty kings of nepal unified nepal 1. prithvi narayan sh",
+    "counting shah kings of nepal kingdom of nepal unified 1. prithvi narayan",
+    "counting shah kings of nepal kings of unified nepal 1. prithvi narayan shah",
+    "kings of nepal shah dynasty prithvi narayan shah 1 pratap singh",
+    "kings of shah dynasty unified nepal prithvi narayan shah 1 pratap"
+   ],
+   [
+    "counting kings of shah dynasty of unified nepal",
+    "kings of shah dynasty of nepal gorkha nepal",
+    "kings of shah dynasty of nepal unified nepal"
+   ],
+   [
+    "surendra bikram shah"
+   ],
+   [
+    "king mahendra",
+    "mahendra",
+    "mahendra bir bikram shah dev"
+   ],
+   [
+    "rajendra bikram shah"
+   ],
+   [
+    "birendra bir bikram shah dev",
+    "king birendra bir bikram shah dev"
+   ],
+   [
+    "tribhuvan bir bikram shah"
+   ],
+   [
+    "gyanendra",
+    "gyanendra bir bikram shah dev"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": true,
+   "7": false,
+   "8": false
+  }
+ },
+ "1760": {
+  "qid": "1760",
+  "reps": [
+   "Gimzewski",
+   "Gray",
+   "Whitesides",
+   "Wolfbeis",
+   "Dobson",
+   "Zare",
+   "Pendry",
+   "Webb",
+   "Marshall",
+   "Mann",
+   "Brown",
+   "Wilson",
+   "Thompson",
+   "Keith",
+   "Niemeyer",
+   "Aggarwal",
+   "Murko",
+   "Le Brun",
+   "Wolstenholme",
+   "O'Kennedy",
+   "Wolff",
+   "G\u00fcnther",
+   "Compton",
+   "Creaser"
+  ],
+  "members": [
+   [
+    "gimzewski"
+   ],
+   [
+    "diamond",
+    "gray"
+   ],
+   [
+    "whitesides"
+   ],
+   [
+    "wolfbeis"
+   ],
+   [
+    "dobson"
+   ],
+   [
+    "gilbert",
+    "turner",
+    "zare"
+   ],
+   [
+    "pendry"
+   ],
+   [
+    "webb"
+   ],
+   [
+    "marshall"
+   ],
+   [
+    "mann"
+   ],
+   [
+    "brown"
+   ],
+   [
+    "wilson"
+   ],
+   [
+    "thompson"
+   ],
+   [
+    "glennon",
+    "keith"
+   ],
+   [
+    "niemeyer"
+   ],
+   [
+    "aggarwal"
+   ],
+   [
+    "murko"
+   ],
+   [
+    "le brun"
+   ],
+   [
+    "wolstenholme"
+   ],
+   [
+    "o kennedy"
+   ],
+   [
+    "wolff"
+   ],
+   [
+    "gunther"
+   ],
+   [
+    "compton"
+   ],
+   [
+    "creaser"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false,
+   "6": false,
+   "2": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "4": false,
+   "10": false,
+   "11": false,
+   "12": false,
+   "13": false,
+   "14": false,
+   "15": false,
+   "1": false,
+   "16": false,
+   "17": false,
+   "18": false,
+   "19": false,
+   "20": false,
+   "21": false,
+   "22": false,
+   "23": false
+  }
+ },
+ "1520": {
+  "qid": "1520",
+  "reps": [
+   "5.5 feet",
+   "5.0 ft (approx. 5 feet)",
+   "5.5 feet (5 ft 6 in)",
+   "5.25 feet (about 5 ft 3 in)",
+   "5 feet",
+   "5.75 ft",
+   "5 feet 6 inches",
+   "4.5",
+   "5.25",
+   "5.2 feet",
+   "5.0 feet"
+  ],
+  "members": [
+   [
+    "5.5",
+    "5.5 feet"
+   ],
+   [
+    "5.0 ft about 5 feet",
+    "5.0 ft approx. 5 feet"
+   ],
+   [
+    "5.5 feet 5 6",
+    "5.5 feet 5 ft 6 in"
+   ],
+   [
+    "5.25 feet about 5 ft 3 in"
+   ],
+   [
+    "5 feet"
+   ],
+   [
+    "5.75",
+    "5.75 feet",
+    "5.75 ft"
+   ],
+   [
+    "5 feet 6 inches",
+    "5 ft 6 in"
+   ],
+   [
+    "4.5"
+   ],
+   [
+    "5.25",
+    "5.25 feet"
+   ],
+   [
+    "5.2 feet"
+   ],
+   [
+    "5.0 feet"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false,
+   "3": false,
+   "1": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false
+  }
+ },
+ "1981": {
+  "qid": "1981",
+  "reps": [
+   "Father: Purna Chandra Dey; Mother: Kshirodamani Dey",
+   "Father: Purna Chandra Dey; Mother: Kshirodasundari Dey",
+   "Father: Kshetra Mohan Dey; Mother: Kshirodamoyee Dey",
+   "Father: Kshirod Chandra Dey; Mother: Sarojini Dey (Brojobala",
+   "Father: Purna Chandra Dey; Mother: Ruminy Dey (Rukmini D",
+   "Father: Purna Chandra Dey; Mother: Hemangini Dey (note: Mukul",
+   "Hemendranath Dey and Sushila Devi",
+   "Father: Hemendranath Dey; Mother: Tarubala Dey",
+   "Hemendranath Dey and Rematullah Dey",
+   "Hemendranath Dey and Bhadramani Dey",
+   "Hemendranath Dey and Meherbai Dey",
+   "Kula Chandra Dey and Purnashashi Devi",
+   "Kula Chandra Dey and Purnamoyee Dey"
+  ],
+  "members": [
+   [
+    "father purna chandra dey mother kshiroda sundari dey",
+    "father purna chandra dey mother kshirodamani dey",
+    "father purna chandra dey mother kshirodamani dey kshirod",
+    "father purna chandra dey mother kshirodamoyee khirodmay",
+    "father purna chandra dey mother kshirodamoyee kshirodm",
+    "father purna chandra dey mother kshirodamoyi dey",
+    "father purna chandra dey mother kshirodamoyi dey muk",
+    "father purna chandra dey mother kshirodamoyi kshirod",
+    "father purna chandra dey mother kshirodamoyi kshirodam",
+    "father purna chandra dey mother kshirodamoyi kshirodb",
+    "father purna chandra dey mother kshirodamoyi kshirodm",
+    "father purnachandra dey mother kshirodamoyi kshiroda",
+    "father purnachandra dey purna chandra dey mother kshirodam"
+   ],
+   [
+    "father purna chandra dey mother kshirodasundari dey",
+    "father purna chandra dey mother kshirodasundari dey kshe",
+    "father purnachandra dey mother kshirodasundari dey"
+   ],
+   [
+    "father kshetra mohan dey mother kshirodamoyee dey"
+   ],
+   [
+    "father kshirod chandra dey mother sarojini dey brojobala"
+   ],
+   [
+    "father purna chandra dey mother ruminy dey rukmini d"
+   ],
+   [
+    "father purna chandra dey mother hemangini dey note mukul"
+   ],
+   [
+    "hemendranath dey and sushila devi",
+    "hemendranath dey and sushila dey"
+   ],
+   [
+    "father hemendranath dey mother tarubala dey",
+    "hemendranath dey and manishi dey",
+    "hemendranath dey and tarubala dey",
+    "hemendranath dey and tarulata dey"
+   ],
+   [
+    "hemendranath dey and rematullah dey"
+   ],
+   [
+    "hemendranath dey and bhadramani dey"
+   ],
+   [
+    "hemendranath dey and meherbai dey"
+   ],
+   [
+    "kula chandra dey and purnashashi devi"
+   ],
+   [
+    "kula chandra dey and purnamoyee dey"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "2": false,
+   "1": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": true,
+   "12": false
+  }
+ }
+}

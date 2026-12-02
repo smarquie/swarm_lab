@@ -1,0 +1,862 @@
+{
+ "3000": {
+  "qid": "3000",
+  "question": "What is the name of the university where American music producer George Avakian began teaching in 1948?",
+  "gold": "New York University.",
+  "reps": [
+   "Columbia University",
+   "Yale University",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "columbia university"
+   ],
+   [
+    "yale university"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "224": {
+  "qid": "224",
+  "question": "What prize did Jun Takahashi win in 1997?",
+  "gold": "The New Face Prize",
+  "reps": [
+   "Grand Prix at the 1997 Tokyo New Designer Fashion Grand Prix",
+   "Mainichi Fashion Award",
+   "Mainichi Fashion Grand Prix New Face Prize",
+   "Mainichi Fashion Grand Prix",
+   "Mainichi Fashion Grand Prix New Designer Prize",
+   "Grand Prix at the Tokyo New Designer Fashion Grand Prix"
+  ],
+  "members": [
+   [
+    "grand prix at 1997 tokyo new designer fashion grand prix"
+   ],
+   [
+    "mainichi fashion award"
+   ],
+   [
+    "mainichi fashion grand prix new face award",
+    "mainichi fashion grand prix new face prize",
+    "new face prize",
+    "new face prize at mainichi fashion grand prix"
+   ],
+   [
+    "mainichi fashion grand prix"
+   ],
+   [
+    "mainichi fashion grand prix new designer prize"
+   ],
+   [
+    "grand prix at tokyo new designer fashion grand prix",
+    "grand prize at tokyo new designer fashion grand prix"
+   ]
+  ],
+  "correct": {
+   "2": true,
+   "0": false,
+   "1": false
+  },
+  "extracted": {
+   "Grand Prix at the 1997 Tokyo New Designer Fashion Grand Prix": "Grand Prix at the 1997 Tokyo New Designer Fashion Grand Prix",
+   "Mainichi Fashion Grand Prix New Face Prize": "Mainichi Fashion Grand Prix New Face Prize",
+   "Mainichi Fashion Grand Prix New Face Award": "Mainichi Fashion Grand Prix New Face Award",
+   "Mainichi Fashion Grand Prix New Designer Prize": "Mainichi Fashion Grand Prix New Designer Prize",
+   "New Face Prize at the Mainichi Fashion Grand Prix": "New Face Prize at the Mainichi Fashion Grand Prix",
+   "Grand Prix at the Tokyo New Designer Fashion Grand Prix": "Grand Prix at the Tokyo New Designer Fashion Grand Prix",
+   "Grand Prize at the Tokyo New Designer Fashion Grand Prix": "Grand Prize at the Tokyo New Designer Fashion Grand Prix"
+  },
+  "judge_merges": [
+   [
+    "Mainichi Fashion Grand Prix New Face Prize",
+    "Mainichi Fashion Grand Prix New Face Award"
+   ],
+   [
+    "Mainichi Fashion Grand Prix New Face Prize",
+    "New Face Prize"
+   ],
+   [
+    "Mainichi Fashion Grand Prix New Face Prize",
+    "New Face Prize at the Mainichi Fashion Grand Prix"
+   ],
+   [
+    "Grand Prix at the Tokyo New Designer Fashion Grand Prix",
+    "Grand Prize at the Tokyo New Designer Fashion Grand Prix"
+   ]
+  ]
+ },
+ "3374": {
+  "qid": "3374",
+  "question": "What is the name of Helmut Lang's solo exhibition from 2011 in East Hampton?",
+  "gold": "Make it hard",
+  "reps": [
+   "Hans",
+   "Anthropomorphic",
+   "Make It Hard",
+   "Helmut Lang: Sculptures",
+   "Helmut Lang",
+   "Burry My Heart"
+  ],
+  "members": [
+   [
+    "hans"
+   ],
+   [
+    "anthropomorphic"
+   ],
+   [
+    "make it hard"
+   ],
+   [
+    "helmut lang sculptures"
+   ],
+   [
+    "helmut lang"
+   ],
+   [
+    "burry my heart"
+   ]
+  ],
+  "correct": {
+   "5": false,
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "989": {
+  "qid": "989",
+  "question": "From which date, month, and year to which date, month, and year did the Indian lawyer L. N. Sinha serve as Solicitor General of India?",
+  "gold": "17 July 1972 - 5 April 1977",
+  "reps": [
+   "16 February 1983 to 25 January 1986",
+   "17 October 1979 to 8 August 1983",
+   "17 July 1972 to 8 May 1977",
+   "17 July 1972 to 6 May 1977",
+   "17 July 1972 to 5 April 1977"
+  ],
+  "members": [
+   [
+    "16 february 1983 to 25 january 1986"
+   ],
+   [
+    "17 october 1979 to 8 august 1983"
+   ],
+   [
+    "17 july 1972 to 8 may 1977"
+   ],
+   [
+    "17 july 1972 to 6 may 1977"
+   ],
+   [
+    "17 july 1972 to 5 april 1977"
+   ]
+  ],
+  "correct": {
+   "4": true,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {
+   "16 February 1983 to 25 January 1986": "16 February 1983 to 25 January 1986",
+   "17 October 1979 to 8 August 1983": "17 October 1979 to 8 August 1983",
+   "17 July 1972 to 8 May 1977": "17 July 1972 to 8 May 1977",
+   "17 July 1972 to 6 May 1977": "17 July 1972 to 6 May 1977",
+   "17 July 1972 to 5 April 1977": "17 July 1972 to 5 April 1977"
+  },
+  "judge_merges": []
+ },
+ "2870": {
+  "qid": "2870",
+  "question": "What is the surname of the individual who won the Sir George Stokes Award (colloquially the Stokes Medal) in 1999?",
+  "gold": "Jeffreys",
+  "reps": [
+   "Pethica",
+   "Sibbett",
+   "Penrose",
+   "Batchelor",
+   "Hinch",
+   "Williams",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "pethica"
+   ],
+   [
+    "sibbett"
+   ],
+   [
+    "penrose"
+   ],
+   [
+    "batchelor"
+   ],
+   [
+    "hinch"
+   ],
+   [
+    "williams"
+   ],
+   [
+    "none of these",
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "5": false,
+   "0": false,
+   "1": false,
+   "2": false,
+   "6": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "none of these answers",
+    "None of these"
+   ]
+  ]
+ },
+ "1483": {
+  "qid": "1483",
+  "question": "What is the name and length of the 12th song on the original Kingdom Hearts I soundtrack?",
+  "gold": "A Walk in Andante, 1:18",
+  "reps": [
+   "Another Side\" \u2013 3:14",
+   "Always on My Mind\" (3:39)",
+   "Destati\" - 3:20",
+   "Traverse Town\" - 1:24",
+   "Dive into the Heart -Destati- (2:47)",
+   "Dive into the Heart -Destati- (2:49)",
+   "Dearly Beloved\" (1:13)",
+   "Hand in Hand\", 3:05",
+   "Dearly Beloved\" - 2:58"
+  ],
+  "members": [
+   [
+    "another side - 3 14",
+    "another side 3 14"
+   ],
+   [
+    "always on my mind 3 39"
+   ],
+   [
+    "destati - 3 20",
+    "dive into heart -destati- - 3 20"
+   ],
+   [
+    "traverse town - 1 24"
+   ],
+   [
+    "dive into heart -destati- 2 47"
+   ],
+   [
+    "dive into heart -destati- 2 49"
+   ],
+   [
+    "dearly beloved 1 13"
+   ],
+   [
+    "hand in hand - 3 05",
+    "hand in hand 3 05"
+   ],
+   [
+    "dearly beloved - 2 58"
+   ]
+  ],
+  "correct": {
+   "7": false,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {
+   "Always on My Mind\" (3:39)": "Always on My Mind\" (3:39)",
+   "Dive into the Heart -Destati-\" (2:47)": "Dive into the Heart -Destati- (2:47)",
+   "Dive into the Heart -Destati-\" (2:49)": "Dive into the Heart -Destati- (2:49)",
+   "Dearly Beloved\" (1:13)": "Dearly Beloved\" (1:13)",
+   "Dive into the Heart -Destati-\" - 3:20": "Dive into the Heart -Destati-\" - 3:20"
+  },
+  "judge_merges": []
+ },
+ "3300": {
+  "qid": "3300",
+  "question": "From which university did Soraya Sherif, the Egyptian mathematician, get her Ph.D.?",
+  "gold": "University of Birmingham",
+  "reps": [
+   "University of London",
+   "University of Birmingham"
+  ],
+  "members": [
+   [
+    "university of london"
+   ],
+   [
+    "university of birmingham"
+   ]
+  ],
+  "correct": {
+   "1": true,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4065": {
+  "qid": "4065",
+  "question": "What was the name of the MP of Red Deer, Alberta, in 1987?",
+  "gold": "Gordon Towers",
+  "reps": [
+   "Douglas Fee",
+   "John G. (Jack) Ramsay",
+   "Gordon Towers",
+   "Bob Speller"
+  ],
+  "members": [
+   [
+    "doug fee",
+    "douglas fee"
+   ],
+   [
+    "john g. jack ramsay"
+   ],
+   [
+    "gordon towers"
+   ],
+   [
+    "bob speller"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": false,
+   "1": false
+  },
+  "extracted": {
+   "John G. (Jack) Ramsay": "John G. (Jack) Ramsay"
+  },
+  "judge_merges": [
+   [
+    "Douglas Fee",
+    "Doug Fee"
+   ]
+  ]
+ },
+ "2011": {
+  "qid": "2011",
+  "question": "Who coached the Fort William War Veterans hockey team when they won the Memorial Cup in 1922?",
+  "gold": "Stan Bliss",
+  "reps": [
+   "Punch Broadbent",
+   "Fred \"Bud\" McCrimmon",
+   "Stan Bliss",
+   "Jack Adams"
+  ],
+  "members": [
+   [
+    "punch broadbent"
+   ],
+   [
+    "fred bud mccrimmon"
+   ],
+   [
+    "stan bliss"
+   ],
+   [
+    "jack adams"
+   ]
+  ],
+  "correct": {
+   "2": true,
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "541": {
+  "qid": "541",
+  "question": "On what date, month, and year was the Public Order Ordinance commenced in Hong Kong?",
+  "gold": "November 17, 1967",
+  "reps": [
+   "1 January 1968",
+   "10 February 1967",
+   "17 November 1967",
+   "15 November 1967"
+  ],
+  "members": [
+   [
+    "1 january 1968"
+   ],
+   [
+    "10 february 1967"
+   ],
+   [
+    "17 november 1967"
+   ],
+   [
+    "15 november 1967"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2283": {
+  "qid": "2283",
+  "question": "For how many years did Mohamed Abdelaziz Dja\u00eft serve as the Mufti of the Republic of Tunisia?",
+  "gold": "3",
+  "reps": [
+   "10 years",
+   "11 years",
+   "3",
+   "14 years",
+   "2 years",
+   "17 years"
+  ],
+  "members": [
+   [
+    "10",
+    "10 years"
+   ],
+   [
+    "11",
+    "11 years"
+   ],
+   [
+    "3",
+    "3 years"
+   ],
+   [
+    "14 years"
+   ],
+   [
+    "2 years"
+   ],
+   [
+    "17",
+    "17 years"
+   ]
+  ],
+  "correct": {
+   "5": false,
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4176": {
+  "qid": "4176",
+  "question": "How many minutes and seconds is the length of Sidhu Moose Wala's song \"Bitch I'm Back\"?",
+  "gold": "3:50",
+  "reps": [
+   "3 minutes 12 seconds",
+   "3 minutes and 15 seconds",
+   "3 minutes and 45 seconds",
+   "3:27",
+   "3 minutes 44 seconds",
+   "3:34",
+   "2 minutes and 53 seconds"
+  ],
+  "members": [
+   [
+    "3 minutes 12 seconds",
+    "3 minutes and 12 seconds"
+   ],
+   [
+    "3 minutes and 15 seconds"
+   ],
+   [
+    "3 minutes 45 seconds",
+    "3 minutes and 45 seconds"
+   ],
+   [
+    "3 27"
+   ],
+   [
+    "3 minutes 44 seconds"
+   ],
+   [
+    "3 34"
+   ],
+   [
+    "2 minutes and 53 seconds"
+   ]
+  ],
+  "correct": {
+   "6": false,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1644": {
+  "qid": "1644",
+  "question": "What year was the municipality of Hispania, Antioquia, Colombia, founded?",
+  "gold": "1925",
+  "reps": [
+   "1925",
+   "1911",
+   "1803",
+   "1875",
+   "1625",
+   "1865",
+   "1924",
+   "1913"
+  ],
+  "members": [
+   [
+    "1925"
+   ],
+   [
+    "1911"
+   ],
+   [
+    "1803"
+   ],
+   [
+    "1875"
+   ],
+   [
+    "1625"
+   ],
+   [
+    "1865"
+   ],
+   [
+    "1924"
+   ],
+   [
+    "1913"
+   ]
+  ],
+  "correct": {
+   "6": false,
+   "0": true,
+   "1": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3158": {
+  "qid": "3158",
+  "question": "Who was the wife of the 14th Chief Justice of India, A. N. Ray?",
+  "gold": "Himani Mukherjee",
+  "reps": [
+   "Ruma Ray",
+   "Manju Ray",
+   "Sudha Ray",
+   "Jyotsna Ray",
+   "Sumati Ray",
+   "Not publicly documented",
+   "Aparna Ray",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "ruma ray"
+   ],
+   [
+    "manju ray"
+   ],
+   [
+    "sudha ray"
+   ],
+   [
+    "jyotsna ray"
+   ],
+   [
+    "sumati ray"
+   ],
+   [
+    "not publicly documented"
+   ],
+   [
+    "aparna ray"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "6": false,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {
+   "Ajit Nath Ray's wife was Sudha Ray": "Sudha Ray"
+  },
+  "judge_merges": []
+ },
+ "2814": {
+  "qid": "2814",
+  "question": "Who was awarded the Romer-Simpson Medal in 1997?",
+  "gold": "Colin Patterson",
+  "reps": [
+   "Philip D. Gingerich",
+   "Robert H. Denison",
+   "John A. Wilson",
+   "John Bolt",
+   "Michael J. Benton",
+   "Hans-Peter Schultze",
+   "Hans-Dieter Sues",
+   "Richard Estes"
+  ],
+  "members": [
+   [
+    "philip d. gingerich"
+   ],
+   [
+    "robert h. denison"
+   ],
+   [
+    "john . wilson"
+   ],
+   [
+    "john bolt"
+   ],
+   [
+    "michael j. benton"
+   ],
+   [
+    "hans-peter schultze"
+   ],
+   [
+    "hans-dieter sues"
+   ],
+   [
+    "richard estes"
+   ]
+  ],
+  "correct": {
+   "7": false,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2107": {
+  "qid": "2107",
+  "question": "What was the name of the winner of the 1991 Scandinavian Masters golf tournament?",
+  "gold": "Colin Montgomerie",
+  "reps": [
+   "Severiano Ballesteros",
+   "Colin Montgomerie",
+   "Peter Baker"
+  ],
+  "members": [
+   [
+    "severiano ballesteros"
+   ],
+   [
+    "colin montgomerie"
+   ],
+   [
+    "peter baker"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3287": {
+  "qid": "3287",
+  "question": "In what year was the beetle species Glipa annulata described?",
+  "gold": "1868",
+  "reps": [
+   "1886",
+   "1895",
+   "1932",
+   "1925",
+   "1922",
+   "1835"
+  ],
+  "members": [
+   [
+    "1886"
+   ],
+   [
+    "1895"
+   ],
+   [
+    "1932"
+   ],
+   [
+    "1925"
+   ],
+   [
+    "1922"
+   ],
+   [
+    "1835"
+   ]
+  ],
+  "correct": {
+   "5": false,
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "606": {
+  "qid": "606",
+  "question": "Who was the guest star who played Carter on S5 E9 of \"The Dukes of Hazzard\"?",
+  "gold": "Brett Halsey",
+  "reps": [
+   "Charles Napier",
+   "Dennis Hopper",
+   "Jonathan Frakes",
+   "Carter was played by **John Schneider**",
+   "James Hampton",
+   "(no answer)",
+   "Christopher Lloyd",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "charles napier"
+   ],
+   [
+    "dennis hopper"
+   ],
+   [
+    "jonathan frakes"
+   ],
+   [
+    "carter was played by john schneider"
+   ],
+   [
+    "james hampton"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "christopher lloyd"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "6": false,
+   "0": false,
+   "1": false,
+   "2": false,
+   "7": false
+  },
+  "extracted": {
+   "<short answer> I don't have enough reliable information to name the guest star who played Carter in The Dukes of Hazzard Season 5 Episode 9": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "2157": {
+  "qid": "2157",
+  "question": "On what month, day, and year was Mammoth Cave National Park first designated as an International Dark Sky Park?",
+  "gold": "October 28, 2021.",
+  "reps": [
+   "November 15, 2021",
+   "October 28, 2016",
+   "October 28, 2021",
+   "June 29, 2021"
+  ],
+  "members": [
+   [
+    "november 15 2021"
+   ],
+   [
+    "october 28 2016"
+   ],
+   [
+    "october 28 2021"
+   ],
+   [
+    "june 29 2021"
+   ]
+  ],
+  "correct": {
+   "3": false,
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2865": {
+  "qid": "2865",
+  "question": "Which engineer received the Worcester Reed Warner Medal in 1934?",
+  "gold": "Ralph Flanders",
+  "reps": [
+   "Earle Buckingham",
+   "William F. Durand",
+   "Stephen Timoshenko",
+   "Robert E. Flanders",
+   "Ralph E. Flanders",
+   "Fred B. Seely"
+  ],
+  "members": [
+   [
+    "earle buckingham"
+   ],
+   [
+    "william f. durand"
+   ],
+   [
+    "stephen timoshenko"
+   ],
+   [
+    "robert e. flanders"
+   ],
+   [
+    "ralph e. flanders"
+   ],
+   [
+    "fred b. seely"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false,
+   "1": false,
+   "4": true,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ }
+}

@@ -1,0 +1,218 @@
+# Learning swarms: configuration of Model B runs, estimation and validation (specification, sections 6-9).
+# Model definitions (endpoints, prices, API key names) are read from config.yaml; keys stay in .env.
+
+agents: [deepseek, qwen, glm, kimi]   # one type per LLM; kimi runs at its provider-fixed 0.6 (recorded per call)
+temperature: 0.7                      # registered; held fixed in every stage, swarm and design
+max_tokens: 500
+budget_usd: 150                       # hard stop for one command (the ledger aborts before exceeding it)
+run_dir: runs/learning
+data_dir: data/learning
+workers: 16                           # parallel calls for single-agent trials
+parallel_swarms: 4
+
+prompt_version: ls-4                # ls-4 (30 Nov 2026): each clue shows why a neighbour's different answer is wrong; ls-1/2/3 data stay readable with the old value
+                                      # 2026; specification section 6.7). Runs are tagged with it; fits refuse mixtures.
+
+seeds: {stage0: 100, stage1: 101, stage2: 102, stage2b: 107, stage2c: 108, dev: 109, validation2: 110, stage3: 111, stage4: 112, pilot: 113, stage3m1: 114, training_m1: 115, stage4m1: 116, stage1n: 117, stage2n: 118, stage2cn: 119, training_m1b: 120, stage4m1b: 121, validation3: 122, stage2j: 123, stage2cj: 124, stage2r: 125, stage2cr: 126, training: 103, validation: 104, benchmark: 105, sims: 106}
+
+stage0:
+  n_problems: 40
+  n_report_inputs: 40
+  repeats: 20
+  thresholds: {pooled_correct: 0.90, misled: 0.80, report_mad: 0.15}
+
+stage1: {trials: 300}                 # per type (the same views for every type)
+stage2:                               # per type, 400 per display arm
+  trials: 1200
+  holdout: 0.20
+  # extended levels (adopted 27 Nov 2026, before any paid run): the specification's levels (rounds 1-3, up to 3
+  # relayed clues, three histories) were predicted by the dry run to cover only about half of real displays
+  max_round: 5
+  max_relayed: 5
+  histories: [unchanged, changed_last, rising, changed_twice]
+
+stage2b:                              # coverage supplement (section 8.5), added 27 Nov 2026 after the training swarms:
+  trials: 400                         # 10.5% of real displays fell outside Stage 2 (neighbours who changed answer
+  holdout: 0.20                       # three or four times; confidences of 20-25%), and 56% showed a neighbour at
+  max_round: 5                        # 100%, a level Stage 2 never planted
+  max_relayed: 5
+  histories: [unchanged, changed_last, rising, changed_twice, changed_thrice]
+  conf_levels: [0.20, 0.40, 0.60, 0.80, 0.95, 1.00]
+  evt_levels: [0.80, 0.95, 1.00]
+
+stage2c:                              # consistency supplement (sections 4.1, 8.3), added 27 Nov 2026: in the 20 training
+  trials: 400                         # swarms an agent cited again 97% of the clues it cited in its last message, 13% of
+  holdout: 0.20                       # the others. Stage 2 always planted own earlier messages without citations, so
+  min_round: 2                        # this could not be measured. Here the agent's own earlier answers and citations
+  max_round: 5                        # vary.
+  max_relayed: 5
+  histories: [unchanged, changed_last, rising, changed_twice, changed_thrice]
+  conf_levels: [0.20, 0.40, 0.60, 0.80, 0.95, 1.00]
+  evt_levels: [0.80, 0.95, 1.00]
+  own_history: varied
+  K_levels: [5, 6]                    # enough elimination clues for the citation limit to bind
+
+stage3:                               # two-round chains (added 28 Nov 2026 after the diagnosis of the development
+  trials: 120                         # swarms): one agent called at rounds 0-3, its earlier messages its real replies,
+  holdout: 0.20                       # one change planted after round 1 (quiet, a new record ruling out another
+  K_levels: [4, 5, 6]                 # candidate or its own answer, a neighbour switching). Identifies kC and betaM.
+
+stage4:                               # replay chains (added 28 Nov 2026): a fresh agent plays one seat of a real
+  seats_per_swarm: 3                  # TRAINING swarm from round 0, neighbours' messages replayed exactly, its own
+  holdout: 0.20                       # history its own. Built by `make-replay --swarms <training run>`.
+
+stage3m1:                             # added 28 Nov 2026 after the pilot: Stage 3 with ONE citation slot and 5-7
+  trials: 120                         # candidates, so the agent holds more records than it can send. Data only: the
+  holdout: 0.20                       # model's terms are unchanged and refitted on M=3 and M=1 rows together.
+  K_levels: [5, 6, 7]
+  M: 1
+
+training_m1:                          # added 28 Nov 2026: one-slot training swarms, only to be replayed in Stage 4m1
+  n_problems: 15                      # (`make-replay --swarms <run>`). Fresh problems (own seed), ring only, so the
+  cells:                              # pilot's star and six-agent cells stay pure transfer tests.
+    - {name: trm1-ring5-full-m1, group: training, network: ring5, depth: [2, 3], arm: full, T: 10, K: [6, 7], M: 1}
+
+# ---- the new standard (29 Nov 2026): 6-7 candidates, one citation slot, prompt ls-2 -------------------------------
+# Model A is fitted only on single-agent data collected in this setup (Stage 0 is kept: report noise does not depend
+# on it): stage1n, stage2n, stage2cn, stage3m1, and the replays stage4m1 (ring) and stage4m1b (star, six-agent).
+# Development swarms: the pilot and the one-slot training swarms. Validation: validation3, untouched until registered.
+stage1n: {trials: 300, K_levels: [6, 7], M: 1}
+stage2n:                              # Stage 2 and its coverage supplement 2b in one design, one slot
+  trials: 1200
+  holdout: 0.20
+  max_round: 5
+  max_relayed: 5
+  histories: [unchanged, changed_last, rising, changed_twice, changed_thrice]
+  conf_levels: [0.20, 0.40, 0.60, 0.80, 0.95, 1.00]
+  evt_levels: [0.80, 0.95, 1.00]
+  K_levels: [6, 7]
+  M: 1
+stage2cn:                             # the consistency supplement 2c (own earlier answers and citations vary), one slot
+  trials: 400
+  holdout: 0.20
+  min_round: 2
+  max_round: 5
+  max_relayed: 5
+  histories: [unchanged, changed_last, rising, changed_twice, changed_thrice]
+  conf_levels: [0.20, 0.40, 0.60, 0.80, 0.95, 1.00]
+  evt_levels: [0.80, 0.95, 1.00]
+  own_history: varied
+  K_levels: [6, 7]
+  M: 1
+training_m1b:                         # one-slot training swarms on the other two networks, replayed in stage4m1b
+  n_problems: 15
+  cells:
+    - {name: trm1b-star5-full-m1,  group: training, network: star5,  depth: [2, 3], arm: full, T: 10, K: [6, 7], M: 1}
+    - {name: trm1b-mixed6-full-m1, group: training, network: mixed6, depth: [2, 3], arm: full, T: 10, K: [6, 7], M: 1}
+
+# ---- ls-3 (29 Nov 2026): every answer comes with the one clue that is its main reason --------------------------
+# Reused designs (prompt-independent): stage0, stage1n, training-m1 (ring), training-m1b (star, six-agent), pilot
+# (clean development set), validation3. Stage 3 is not used. Rebuilt: Stage 2, so that every planted message carries
+# a coherent justifying clue.
+stage2j:
+  trials: 1200
+  holdout: 0.20
+  max_round: 5
+  max_relayed: 5
+  histories: [unchanged, changed_last, rising, changed_twice, changed_thrice]
+  conf_levels: [0.20, 0.40, 0.60, 0.80, 0.95, 1.00]
+  evt_levels: [0.80, 0.95, 1.00]
+  K_levels: [6, 7]
+  M: 1
+  justify: true
+  q_rec_levels: [0.2, 0.5, 0.8]
+  arms: [full]
+stage2cj:
+  trials: 400
+  holdout: 0.20
+  min_round: 2
+  max_round: 5
+  max_relayed: 5
+  histories: [unchanged, changed_last, rising, changed_twice, changed_thrice]
+  conf_levels: [0.20, 0.40, 0.60, 0.80, 0.95, 1.00]
+  evt_levels: [0.80, 0.95, 1.00]
+  own_history: varied
+  K_levels: [6, 7]
+  M: 1
+  justify: true
+  q_rec_levels: [0.2, 0.5, 0.8]
+  arms: [full]
+# ls-4 (30 Nov 2026): planted clues show why a DIFFERENT answer is wrong (a record ruling out the agent's or
+# another neighbour's previous answer), falling back to the ls-3 planting when no such record exists.
+stage2r:
+  trials: 1200
+  holdout: 0.20
+  max_round: 5
+  max_relayed: 5
+  histories: [unchanged, changed_last, rising, changed_twice, changed_thrice]
+  conf_levels: [0.20, 0.40, 0.60, 0.80, 0.95, 1.00]
+  evt_levels: [0.80, 0.95, 1.00]
+  K_levels: [6, 7]
+  M: 1
+  justify: refute
+  q_rec_levels: [0.2, 0.5, 0.8]
+  arms: [full]
+stage2cr:
+  trials: 400
+  holdout: 0.20
+  min_round: 2
+  max_round: 5
+  max_relayed: 5
+  histories: [unchanged, changed_last, rising, changed_twice, changed_thrice]
+  conf_levels: [0.20, 0.40, 0.60, 0.80, 0.95, 1.00]
+  evt_levels: [0.80, 0.95, 1.00]
+  own_history: varied
+  K_levels: [6, 7]
+  M: 1
+  justify: refute
+  q_rec_levels: [0.2, 0.5, 0.8]
+  arms: [full]
+
+dev:                                  # development swarms for checking a revised model; never used for validation
+  n_problems: 15
+  cells:
+    - {name: dev-ring5-answers,  group: dev, network: ring5,  depth: 2, arm: answers,  T: 8, K: [4, 5]}
+    - {name: dev-ring5-evidence, group: dev, network: ring5,  depth: 2, arm: evidence, T: 8, K: [4, 5]}
+    - {name: dev-mixed6-full,    group: dev, network: mixed6, depth: 2, arm: full,     T: 8, K: [4, 5]}
+    - {name: dev-star5-full,     group: dev, network: star5,  depth: 2, arm: full,     T: 8, K: [4, 5]}
+
+pilot:                                # added 28 Nov 2026: harder problems, one citation slot, longer runs. More
+  n_problems: 15                      # records than one message can carry (6-7 candidates, so 5-6 records, held by 2
+  cells:                              # or 3 seats: 2-3 each), so sharing is a choice at every round. Swarms only,
+    - {name: pilot-ring5-full-m1,   group: dev, network: ring5,  depth: [2, 3], arm: full, T: 12, K: [6, 7], M: 1}
+    - {name: pilot-star5-full-m1,   group: dev, network: star5,  depth: [2, 3], arm: full, T: 12, K: [6, 7], M: 1}
+    - {name: pilot-mixed6-full-m1,  group: dev, network: mixed6, depth: [2, 3], arm: full, T: 12, K: [6, 7], M: 1}
+                                      # never fitted on: a test of whether Model A transfers to the new setup.
+
+estimation:
+  bootstrap: 200
+  form_margin: 0.02                   # an alternative form replaces the specification only above this gain
+  report_block_threshold: 0.05
+
+training:                             # coverage only: no parameter is fitted on swarms
+  n_problems: 20
+  cell: {name: train-ring5-full, group: training, network: ring5, depth: 2, arm: full, T: 8, K: [4, 5]}
+
+validation:                           # validation3 (29 Nov 2026): the new standard; untouched until registered
+  n_problems: 30
+  sims_per_problem: 200
+  bootstrap: 2000
+  folder: validation3                 # v1 'validation' and v2 'validation2' (old setup) stay on disk, unused
+  rule3_interval: 0.95
+  criteria: >-
+    Directional skeleton test, stated before the data. (1) Next-move log score beats every rival in every cell.
+    (2) The model ranks the cells by final all-correct share and by informed share at round 8 in the same order as
+    the real swarms (Spearman rank correlation >= 0.7 over the 8 cells). (3) Density: across ring8, circ8_4 and
+    complete8 the model's change in final all-correct share and in round-8 informed share has the same sign as the
+    real change. (4) Curve error no worse than the best rival by more than 0.02 in at least 6 of 8 cells. (5) The
+    three discovery rates fall inside the 95% predictive interval in at least 5 of 8 cells. Model choice among the
+    registered models: the smallest whose mean curve error is within 0.01 and mean log score within 0.02 of the best.
+  cells:
+    - {name: v3-ring5,      group: familiar, network: ring5,     depth: [2, 3], arm: full, T: 12, K: [6, 7], M: 1}
+    - {name: v3-star5,      group: familiar, network: star5,     depth: [2, 3], arm: full, T: 12, K: [6, 7], M: 1}
+    - {name: v3-mixed6,     group: familiar, network: mixed6,    depth: [2, 3], arm: full, T: 12, K: [6, 7], M: 1}
+    - {name: v3-ring8,      group: density,  network: ring8,     depth: [2, 3], arm: full, T: 12, K: [6, 7], M: 1}
+    - {name: v3-circ8_4,    group: density,  network: circ8_4,   depth: [2, 3], arm: full, T: 12, K: [6, 7], M: 1}
+    - {name: v3-complete8,  group: density,  network: complete8, depth: [2, 3], arm: full, T: 12, K: [6, 7], M: 1}
+    - {name: v3-ring10,     group: new,      network: ring10,    depth: [2, 3], arm: full, T: 14, K: [6, 7], M: 1}
+    - {name: v3-ring5-deep, group: new,      network: ring5,     depth: 3,      arm: full, T: 12, K: [6, 7], M: 1}

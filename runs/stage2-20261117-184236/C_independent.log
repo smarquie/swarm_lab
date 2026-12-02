@@ -1,0 +1,12 @@
+Stage 1 run 20261116-135759-stage1: 34 questions with disagreement, 6 more with an unsure model, out of 40
+probing the 30 questions of 2 earlier P9 run(s)
+30 questions probed
+12810 calls, 1.3006 USD, results in /Users/sergemarquie/PycharmProjects/swarm_lab/runs/20261117-184241-probes-deepseek-C_independent
+Stage 1 run 20261116-135759-stage1: 29 questions with disagreement, 11 more with an unsure model, out of 40
+probing the 30 questions of 2 earlier P9 run(s)
+29 questions probed
+12012 calls, 1.6588 USD, results in /Users/sergemarquie/PycharmProjects/swarm_lab/runs/20261117-190221-probes-qwen-C_independent
+Stage 1 run 20261116-135759-stage1: 29 questions with disagreement, 6 more with an unsure model, out of 40
+probing the 30 questions of 2 earlier P9 run(s)
+{'fit': 'binomial ML (p9fit)', 'params': {'w_self': 2.0, 'r_self': 0.3, 'v_sender': 14.412, 'v_alt': 14.127, 'v_impl': 13.88, 'r': 0.0, 'eta': 0.049, 'delta': 0.8, 'c_switch': 15.033}, 'n_questions': 15, 'mean_logodds': {'own only': [-3.48, -4.38, -4.33, -4.24, -4.1], 'nothing new': [-3.48, -4.0, -4.14, -4.2, -4.2], 'replay': [-3.48, -3.94, -3.9, -3.9, -3.93], 'new source': [-3.48, -4.0, -3.97, -3.69, -3.19], 'other sender': [-3.48, -3.97, -4.15, -4.26, -4.21], 'implausible': [-3.66, -3.45, -3.97, -4.06, -3.93]}}
+15208 calls, 2.1588 USD, results in /Users/sergemarquie/PycharmProjects/swarm_lab/runs/20261117-192654-p9-qwen-C_independent

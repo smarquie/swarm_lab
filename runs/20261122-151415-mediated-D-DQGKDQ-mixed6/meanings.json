@@ -1,0 +1,1189 @@
+{
+ "238": {
+  "qid": "238",
+  "question": "What year did Elizabeth Esteve-Coll become the first female director of the University of Surrey Library?",
+  "gold": "1982",
+  "reps": [
+   "1995",
+   "1977",
+   "1985",
+   "1982"
+  ],
+  "members": [
+   [
+    "1995"
+   ],
+   [
+    "1977"
+   ],
+   [
+    "1985"
+   ],
+   [
+    "1982"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1834": {
+  "qid": "1834",
+  "question": "On which day, month, and year were Alison Mori and Christian Gyrling promoted to vice presidents of Naughty Dog?",
+  "gold": "4 Dec 2020",
+  "reps": [
+   "March 2018",
+   "March 15, 2021",
+   "December 8, 2014",
+   "March 9, 2018",
+   "November 9, 2015",
+   "March 9, 2020",
+   "December 4, 2020"
+  ],
+  "members": [
+   [
+    "march 2018"
+   ],
+   [
+    "march 15 2021"
+   ],
+   [
+    "december 8 2014"
+   ],
+   [
+    "march 9 2018"
+   ],
+   [
+    "november 9 2015"
+   ],
+   [
+    "march 9 2020"
+   ],
+   [
+    "december 4 2020"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "5": false,
+   "6": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2828": {
+  "qid": "2828",
+  "question": "How tall in feet is Zerxus from Exandria Unlimited: Calamity?",
+  "gold": "6 feet",
+  "reps": [
+   "6 feet 2 inches",
+   "6'3",
+   "5'10",
+   "6.5",
+   "6'1",
+   "6'4",
+   "6 feet",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "6 2",
+    "6 feet 2 inches"
+   ],
+   [
+    "6 3"
+   ],
+   [
+    "5 10"
+   ],
+   [
+    "6.5"
+   ],
+   [
+    "6 1"
+   ],
+   [
+    "6 4"
+   ],
+   [
+    "6 feet"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "6": true,
+   "7": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2404": {
+  "qid": "2404",
+  "question": "Who won the Paris Kanellakis Theory and Practice Award in 2014?",
+  "gold": "James Demmel",
+  "reps": [
+   "James Demmel",
+   "Yossi Azar, Andrei Broder, Torsten Suel, and Eli Upfal",
+   "Nikhil Bansal",
+   "Noam Nisan, Amir Ronen, and Moshe Tennenholtz",
+   "Yossi Azar, Andrei Broder, Anna Karlin, Michael Mitzenmacher, and Eli Upfal",
+   "Noam Nisan, Amir Ronen, and \u00c9va Tardos",
+   "Yuri Matiyasevich",
+   "Yevgeniy Dodis, Mihir Bellare, and Phil Rogaway"
+  ],
+  "members": [
+   [
+    "james demmel"
+   ],
+   [
+    "yossi azar andrei broder torsten suel and eli upfal"
+   ],
+   [
+    "nikhil bansal"
+   ],
+   [
+    "noam nisan amir ronen and moshe tennenholtz"
+   ],
+   [
+    "yossi azar andrei broder anna karlin michael mitzenmacher and eli upfal"
+   ],
+   [
+    "noam nisan amir ronen and eva tardos"
+   ],
+   [
+    "yuri matiyasevich"
+   ],
+   [
+    "yevgeniy dodis mihir bellare and phil rogaway"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {
+   "Yossi Azar, Andrei Broder, Torsten Suel, and Eli Upfal": "Yossi Azar, Andrei Broder, Torsten Suel, and Eli Upfal",
+   "Noam Nisan, Amir Ronen, and Moshe Tennenholtz": "Noam Nisan, Amir Ronen, and Moshe Tennenholtz",
+   "Yossi Azar, Andrei Broder, Anna Karlin, Michael Mitzenmacher, and Eli Upfal": "Yossi Azar, Andrei Broder, Anna Karlin, Michael Mitzenmacher, and Eli Upfal",
+   "Noam Nisan, Amir Ronen, and \u00c9va Tardos": "Noam Nisan, Amir Ronen, and \u00c9va Tardos",
+   "Yevgeniy Dodis, Mihir Bellare, and Phil Rogaway": "Yevgeniy Dodis, Mihir Bellare, and Phil Rogaway"
+  },
+  "judge_merges": []
+ },
+ "1912": {
+  "qid": "1912",
+  "question": "In what year did King John II of Portugal commission Diogo de Azambuja to build Elmina Castle?",
+  "gold": "1481",
+  "reps": [
+   "1481",
+   "1482"
+  ],
+  "members": [
+   [
+    "1481"
+   ],
+   [
+    "1482"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1800": {
+  "qid": "1800",
+  "question": "In *Dexter* Season 5, Episode 4, who said, \"My mother told me when I was just a little girl, 'Never lie to someone who trusts you. Never trust someone who lies to you.'\"?",
+  "gold": "Sonya",
+  "reps": [
+   "Lumen Pierce",
+   "Lila West"
+  ],
+  "members": [
+   [
+    "lumen ann pierce",
+    "lumen pierce"
+   ],
+   [
+    "lila west"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Lumen Pierce",
+    "Lumen Ann Pierce"
+   ]
+  ]
+ },
+ "214": {
+  "qid": "214",
+  "question": "What are the four keywords of the paper \"New Avenues and Challenges in Semantic Map Research\"?",
+  "gold": "semantic maps, inference, graph, emotions",
+  "reps": [
+   "semantic map, typology, diachrony, methodology",
+   "semantic map, typology, universals, diachrony",
+   "Semantic map, map representation, spatial cognition, robotics",
+   "Semantic maps; linguistic typology; lexical semantics; polysemy",
+   "Semantic maps, linguistic typology, lexical semantics, grammaticalization",
+   "Semantic maps, linguistic typology, meaning representation, grammaticalization",
+   "semantic map, typology, lexical semantics, grammaticalization"
+  ],
+  "members": [
+   [
+    "semantic map typology diachrony methodology"
+   ],
+   [
+    "semantic map typology universals diachrony"
+   ],
+   [
+    "semantic map map representation spatial cognition robotics"
+   ],
+   [
+    "semantic maps linguistic typology lexical semantics polysemy"
+   ],
+   [
+    "semantic maps linguistic typology lexical semantics grammaticalization"
+   ],
+   [
+    "semantic maps linguistic typology meaning representation grammaticalization"
+   ],
+   [
+    "semantic map typology lexical semantics grammaticalization"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": false,
+   "6": false
+  },
+  "extracted": {
+   "Semantic map, map representation, spatial cognition, robotics": "Semantic map, map representation, spatial cognition, robotics",
+   "Semantic maps; linguistic typology; lexical semantics; polysemy": "Semantic maps; linguistic typology; lexical semantics; polysemy",
+   "Semantic maps, linguistic typology, lexical semantics, grammaticalization": "Semantic maps, linguistic typology, lexical semantics, grammaticalization",
+   "semantic maps; linguistic typology; lexical semantics; grammaticalization": "semantic maps; linguistic typology; lexical semantics; grammaticalization",
+   "semantic maps, linguistic typology, lexical semantics, grammaticalization": "semantic maps, linguistic typology, lexical semantics, grammaticalization",
+   "Semantic maps, linguistic typology, meaning representation, grammaticalization": "Semantic maps, linguistic typology, meaning representation, grammaticalization"
+  },
+  "judge_merges": []
+ },
+ "3391": {
+  "qid": "3391",
+  "question": "What is the PubChem CID of Rimegepant?",
+  "gold": "51049968",
+  "reps": [
+   "51049968",
+   "137402658",
+   "54740004",
+   "11330232",
+   "11761093",
+   "123305",
+   "11615868",
+   "356702",
+   "135425867"
+  ],
+  "members": [
+   [
+    "51049968"
+   ],
+   [
+    "137402658"
+   ],
+   [
+    "54740004"
+   ],
+   [
+    "11330232"
+   ],
+   [
+    "11761093"
+   ],
+   [
+    "123305"
+   ],
+   [
+    "11615868"
+   ],
+   [
+    "356702"
+   ],
+   [
+    "135425867"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false,
+   "8": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1528": {
+  "qid": "1528",
+  "question": "In 1955, what university published Kato's notes \"Quadratic Forms in Hilbert Spaces and Asymptotic Perturbation Series\"?",
+  "gold": "The Department of Mathematics of the University of California, Berkeley",
+  "reps": [
+   "University of California, Berkeley",
+   "University of Maryland"
+  ],
+  "members": [
+   [
+    "university of california berkeley"
+   ],
+   [
+    "university of maryland"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3255": {
+  "qid": "3255",
+  "question": "Which version of Mozilla Firefox was released with this patch note: \"Smooth pinch-zooming using a touchpad is now supported on Linux\"?",
+  "gold": "88.0",
+  "reps": [
+   "Firefox 83",
+   "Firefox 89",
+   "Firefox 109"
+  ],
+  "members": [
+   [
+    "firefox 83"
+   ],
+   [
+    "firefox 89"
+   ],
+   [
+    "firefox 109"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1756": {
+  "qid": "1756",
+  "question": "What was the gun time to the hour, minute, and second that Justin Kemboi Chesire finished in the Old Mutual 56km Ultra Two Oceans Marathon in 2019?",
+  "gold": "03:11:22",
+  "reps": [
+   "3:08:54",
+   "3:08:36",
+   "03:09:18",
+   "3:09:22"
+  ],
+  "members": [
+   [
+    "3 08 54"
+   ],
+   [
+    "3 08 36"
+   ],
+   [
+    "03 09 18"
+   ],
+   [
+    "03 09 22",
+    "3 09 22"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1116": {
+  "qid": "1116",
+  "question": "What year was the municipality of San Pedro de Urab\u00e1, Antioquia, Colombia, founded?",
+  "gold": "1956",
+  "reps": [
+   "1956",
+   "1958",
+   "1978",
+   "1891",
+   "1786",
+   "1886",
+   "1892",
+   "1984"
+  ],
+  "members": [
+   [
+    "1956"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1978"
+   ],
+   [
+    "1891"
+   ],
+   [
+    "1786"
+   ],
+   [
+    "1886"
+   ],
+   [
+    "1892"
+   ],
+   [
+    "1984"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "4": false,
+   "7": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3512": {
+  "qid": "3512",
+  "question": "The sportsperson who suffered from cardiac arrest on January 3, 2021, was from which sports background in India?",
+  "gold": "Cricket",
+  "reps": [
+   "Football",
+   "Boxing",
+   "Football (soccer)",
+   "Kabaddi"
+  ],
+  "members": [
+   [
+    "football"
+   ],
+   [
+    "boxing"
+   ],
+   [
+    "football soccer"
+   ],
+   [
+    "kabaddi"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "3": false
+  },
+  "extracted": {
+   "Football (soccer)": "Football (soccer)"
+  },
+  "judge_merges": []
+ },
+ "1808": {
+  "qid": "1808",
+  "question": "What were the year and month when the Contract Law of the People's Republic of China was abolished?",
+  "gold": "January 2021",
+  "reps": [
+   "January 2021",
+   "October 2020",
+   "2021-01"
+  ],
+  "members": [
+   [
+    "january 2021"
+   ],
+   [
+    "october 2020"
+   ],
+   [
+    "2021-01"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4323": {
+  "qid": "4323",
+  "question": "What month and year was Miranda Lambert's album \"Revolution\" certified platinum by the RIAA?",
+  "gold": "October 2010",
+  "reps": [
+   "January 2010",
+   "October 2010",
+   "June 2010",
+   "September 2010",
+   "November 2010",
+   "April 2010"
+  ],
+  "members": [
+   [
+    "january 2010"
+   ],
+   [
+    "october 2010"
+   ],
+   [
+    "june 2010"
+   ],
+   [
+    "september 2010"
+   ],
+   [
+    "november 2010"
+   ],
+   [
+    "april 2010"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "5": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3745": {
+  "qid": "3745",
+  "question": "What day, month, and year was Franco Bassanini, the Italian lawyer, politician, and minister, born?",
+  "gold": "9 May 1940",
+  "reps": [
+   "9 October 1940",
+   "9 May 1940"
+  ],
+  "members": [
+   [
+    "9 october 1940"
+   ],
+   [
+    "9 may 1940",
+    "may 9 1940"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1576": {
+  "qid": "1576",
+  "question": "Who won the Kalinga Prize for the Popularization of Science in 1987?",
+  "gold": "Marcel Roche",
+  "reps": [
+   "Yash Pal",
+   "Arthur C. Clarke",
+   "Dennis Flanagan",
+   "Marcel Roche",
+   "David F. Attenborough"
+  ],
+  "members": [
+   [
+    "yash pal"
+   ],
+   [
+    "arthur c. clarke",
+    "sir arthur c. clarke"
+   ],
+   [
+    "dennis flanagan"
+   ],
+   [
+    "marcel roche"
+   ],
+   [
+    "david f. attenborough"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Arthur C. Clarke",
+    "Sir Arthur C. Clarke"
+   ]
+  ]
+ },
+ "626": {
+  "qid": "626",
+  "question": "What year was the municipality of Chiscas, Boyac\u00e1, Colombia, founded?",
+  "gold": "1777",
+  "reps": [
+   "1777",
+   "1743",
+   "1620",
+   "1540"
+  ],
+  "members": [
+   [
+    "1777"
+   ],
+   [
+    "1743"
+   ],
+   [
+    "1620"
+   ],
+   [
+    "1540"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3773": {
+  "qid": "3773",
+  "question": "What was the original settlement name of the village of Addison, Michigan?",
+  "gold": "Manetue",
+  "reps": [
+   "Georgetown",
+   "Peru",
+   "Bean Creek",
+   "Addison",
+   "Woodstock",
+   "Manitou"
+  ],
+  "members": [
+   [
+    "georgetown"
+   ],
+   [
+    "peru"
+   ],
+   [
+    "bean creek"
+   ],
+   [
+    "addison"
+   ],
+   [
+    "woodstock"
+   ],
+   [
+    "manitou"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3678": {
+  "qid": "3678",
+  "question": "How many hours of community service was W.V. Grant ordered to perform?",
+  "gold": "100 hours.",
+  "reps": [
+   "1,000 hours",
+   "100 hours",
+   "160",
+   "200",
+   "500 hours"
+  ],
+  "members": [
+   [
+    "1000 hours"
+   ],
+   [
+    "100",
+    "100 hours"
+   ],
+   [
+    "160"
+   ],
+   [
+    "200"
+   ],
+   [
+    "500 hours"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "707": {
+  "qid": "707",
+  "question": "What year was the municipality of El Cocuy, Boyac\u00e1, Colombia, founded?",
+  "gold": "1541",
+  "reps": [
+   "1541",
+   "1756",
+   "1755",
+   "1781",
+   "1642",
+   "1636"
+  ],
+  "members": [
+   [
+    "1541"
+   ],
+   [
+    "1756"
+   ],
+   [
+    "1755"
+   ],
+   [
+    "1781"
+   ],
+   [
+    "1642"
+   ],
+   [
+    "1636"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3032": {
+  "qid": "3032",
+  "question": "\"The Little Village that Grew,\" a local history published in 1987 and contributed to by the Northside Community Association, is about which Alberta village?",
+  "gold": "North Red Deer.",
+  "reps": [
+   "Norglenwold",
+   "Northside",
+   "Thorsby",
+   "Delia",
+   "Village of Boyle",
+   "Vilna"
+  ],
+  "members": [
+   [
+    "norglenwold"
+   ],
+   [
+    "northside"
+   ],
+   [
+    "thorsby"
+   ],
+   [
+    "delia"
+   ],
+   [
+    "boyle",
+    "village of boyle"
+   ],
+   [
+    "vilna"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Village of Boyle",
+    "Boyle"
+   ]
+  ]
+ },
+ "2745": {
+  "qid": "2745",
+  "question": "Who is the voice actor for Tsubomi in all three seasons of Mob Psycho 100's German dub?",
+  "gold": "Patricia Strasburger",
+  "reps": [
+   "Amira Leisner",
+   "Laura Jenni",
+   "Shandra Schadt",
+   "Laura El\u00dfel",
+   "Victoria Frenz",
+   "(no answer)",
+   "Katharina von Daake",
+   "Julia F\u00f6lster",
+   "Julia Bautz"
+  ],
+  "members": [
+   [
+    "amira leisner"
+   ],
+   [
+    "laura jenni"
+   ],
+   [
+    "shandra schadt"
+   ],
+   [
+    "laura elel"
+   ],
+   [
+    "victoria frenz"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "katharina von daake"
+   ],
+   [
+    "julia folster"
+   ],
+   [
+    "julia bautz"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "8": false
+  },
+  "extracted": {
+   "I don't know": "(no answer)"
+  },
+  "judge_merges": []
+ },
+ "2327": {
+  "qid": "2327",
+  "question": "What was the engine size, in cc, of the Grillot engine that was placed in the 1935 Amilcar P\u00e9gase?",
+  "gold": "2490 cc",
+  "reps": [
+   "2490",
+   "2438 cc",
+   "2500"
+  ],
+  "members": [
+   [
+    "2490",
+    "2490 cc"
+   ],
+   [
+    "2438 cc"
+   ],
+   [
+    "2500"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2877": {
+  "qid": "2877",
+  "question": "What number is the painting \"The Meeting at K\u0159\u00ed\u017eky\" in The Slav Epic?",
+  "gold": "9",
+  "reps": [
+   "6",
+   "10",
+   "9",
+   "13",
+   "14"
+  ],
+  "members": [
+   [
+    "6"
+   ],
+   [
+    "10"
+   ],
+   [
+    "9"
+   ],
+   [
+    "13"
+   ],
+   [
+    "14"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2172": {
+  "qid": "2172",
+  "question": "On what day, month, and year was St. Jude's Church, Birmingham consecrated?",
+  "gold": "26 July 1851",
+  "reps": [
+   "23 October 1849",
+   "26 July 1851",
+   "14 June 1842"
+  ],
+  "members": [
+   [
+    "23 october 1849"
+   ],
+   [
+    "26 july 1851"
+   ],
+   [
+    "14 june 1842"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "143": {
+  "qid": "143",
+  "question": "What was the name of the other collection released by Undercover in 2016 alongside 'The Greatest'?",
+  "gold": "Instant Calm",
+  "reps": [
+   "The Greatest Hits",
+   "Instant Calm",
+   "Undercoverism",
+   "The Other Side",
+   "Undercover: The Greatest Hits",
+   "The Greatest"
+  ],
+  "members": [
+   [
+    "greatest hits"
+   ],
+   [
+    "instant calm"
+   ],
+   [
+    "undercoverism"
+   ],
+   [
+    "other side"
+   ],
+   [
+    "undercover greatest hits"
+   ],
+   [
+    "greatest"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3958": {
+  "qid": "3958",
+  "question": "What is the dry weight, in pounds, of the Honda RC143 (1960)?",
+  "gold": "205",
+  "reps": [
+   "187",
+   "225 lbs",
+   "243 pounds",
+   "178",
+   "176 lbs",
+   "none of these answers"
+  ],
+  "members": [
+   [
+    "187",
+    "187 pounds"
+   ],
+   [
+    "225 lbs"
+   ],
+   [
+    "243 pounds"
+   ],
+   [
+    "178"
+   ],
+   [
+    "176 lbs"
+   ],
+   [
+    "none of these answers"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": false,
+   "5": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3844": {
+  "qid": "3844",
+  "question": "What was the title of the first recorded Cape slang (local Afrikaans dialect) hip-hop song in 1990 by Prophets of Da City?",
+  "gold": "Dala Flat",
+  "reps": [
+   "The Cape Flats",
+   "Our World",
+   "Dallah Fl\u00eat",
+   "Stop the Violence",
+   "Dallah Flat",
+   "The Cape of Good Hope",
+   "Never Again"
+  ],
+  "members": [
+   [
+    "cape flats"
+   ],
+   [
+    "our world"
+   ],
+   [
+    "dallah flet"
+   ],
+   [
+    "stop violence"
+   ],
+   [
+    "dala flat",
+    "dallah flat"
+   ],
+   [
+    "cape of good hope"
+   ],
+   [
+    "never again"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "4": true,
+   "5": false,
+   "6": false
+  },
+  "extracted": {
+   "Dala Flat\" (also listed as \"Dala Flet\")": "Dala Flat"
+  },
+  "judge_merges": [
+   [
+    "Dallah Flat",
+    "Dala Flat"
+   ]
+  ]
+ },
+ "994": {
+  "qid": "994",
+  "question": "Who won the 2017 Kalpana Chawla Award for courage and daring enterprise?",
+  "gold": "Preethi Srinivasan",
+  "reps": [
+   "R. S. S. Rajalakshmi",
+   "Preethi Srinivasan",
+   "K. Sreeja",
+   "P. Gopinath",
+   "P. U. Chitra",
+   "P. V. Sindhu",
+   "B. Srinivasan",
+   "P. Gopinathan"
+  ],
+  "members": [
+   [
+    "r. s. s. rajalakshmi"
+   ],
+   [
+    "preethi srinivasan"
+   ],
+   [
+    "k. sreeja"
+   ],
+   [
+    "p. gopinath"
+   ],
+   [
+    "p. u. chitra"
+   ],
+   [
+    "p. v. sindhu"
+   ],
+   [
+    "b. srinivasan"
+   ],
+   [
+    "p. gopinathan"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ }
+}

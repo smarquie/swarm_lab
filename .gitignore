@@ -1,0 +1,21 @@
+# secrets and local environment
+.env
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# third-party question set (fetch with scripts/fetch_simpleqa.py)
+data/questions.csv
+
+# local housekeeping
+_to_delete/
+_transfer*/
+
+# raw transcripts of every API call, trial and swarm (about 2.9 GB, kept locally);
+# run folders keep their small result files (params, fit reports, registrations, validations, criteria)
+runs/**/*.jsonl
+runs/*.jsonl
+paper/build/

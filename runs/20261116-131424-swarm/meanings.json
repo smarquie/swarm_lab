@@ -1,0 +1,159 @@
+{
+ "3398": {
+  "qid": "3398",
+  "reps": [
+   "Doodh Ganga",
+   "Ferozepur Nallah",
+   "Lidder River",
+   "Wangath River",
+   "Ravi River",
+   "Chandra River? No, I'll give my best guess: Chenab River",
+   "Gilgit River",
+   "Chandra River",
+   "Gyalpo Chu",
+   "Parbati River",
+   "Bhaga River",
+   "Tawi River",
+   "Chinamarg Nala",
+   "Dhauladhar stream",
+   "Chandra River? I am not certain of this geography, so my best guess is the Chenab-adjacent stream"
+  ],
+  "members": [
+   [
+    "doodh ganga",
+    "doodh ganga river"
+   ],
+   [
+    "ferozepur nallah"
+   ],
+   [
+    "lidder river"
+   ],
+   [
+    "wangath river"
+   ],
+   [
+    "nurpur pass stream ravi river",
+    "ravi river"
+   ],
+   [
+    "chandra river no i ll give my best guess chenab river",
+    "chenab river"
+   ],
+   [
+    "gilgit river"
+   ],
+   [
+    "chandra river"
+   ],
+   [
+    "gyalpo chu"
+   ],
+   [
+    "parbati river"
+   ],
+   [
+    "bhaga river"
+   ],
+   [
+    "tawi river"
+   ],
+   [
+    "chinamarg nala"
+   ],
+   [
+    "dhauladhar stream"
+   ],
+   [
+    "chandra river i am not certain of this geography so my best guess is chenab-adjacent stream"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "7": false
+  }
+ },
+ "615": {
+  "qid": "615",
+  "reps": [
+   "Bonnie Berger",
+   "Burkhard Rost",
+   "Dr. Christine Vogel",
+   "Lars Juhl Jensen"
+  ],
+  "members": [
+   [
+    "bonnie berger"
+   ],
+   [
+    "burkhard rost"
+   ],
+   [
+    "dr. christine vogel"
+   ],
+   [
+    "lars juhl jensen"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  }
+ },
+ "2781": {
+  "qid": "2781",
+  "reps": [
+   "Don Mat\u00edas Jaramillo",
+   "Donmat\u00edas is named after Mat\u00edas de Mesa? Actually the commonly cited origin: named after Don",
+   "Do\u00f1a Mat\u00edas (a local woman, Matilde/Mat\u00edas Mazo-era settler, traditionally c",
+   "Donmat\u00edas is named after Mat\u00edas Restrepo? No \u2014 the municipality is named after Don Mat\u00edas G\u00f3m",
+   "Donmat\u00edas is named after Don Mat\u00edas, a local figure (Mat\u00edas Gaviria? no\u2014the name is gener",
+   "Donmat\u00edas is named after Don Mat\u00edas, a Spanish-born... (no reliable record of the namesake;"
+  ],
+  "members": [
+   [
+    "dionisio matias don matias local landowner founder figure",
+    "dionisio matias donmatias is named after don matias local figure",
+    "don matias",
+    "don matias jaramillo",
+    "donmatias is named after matias de lombana spanish colonial figure don matias",
+    "donmatias is named after matias de mendoza uncertain best guess don matias",
+    "donmatias is named after matias de sierra no commonly cited origin is don matias",
+    "donmatias is named after matias mejia not confirmed best guess don matias j"
+   ],
+   [
+    "donmatias is named after matias de mesa actually commonly cited origin named after don"
+   ],
+   [
+    "dona matias local woman matias for whom settlement was named",
+    "dona matias local woman matias gomez de estrada s wife or local landowner",
+    "dona matias local woman matilde matias figure name is traditionally linked to",
+    "dona matias local woman matilde matias from whom town takes its name",
+    "dona matias local woman matilde matias mazo-era settler traditionally c",
+    "dona matias local woman named matias after whom settlement was named",
+    "dona matias local woman named matias honored by town s name",
+    "dona matias local woman named matias honored in town s name",
+    "donmatias is named after matias restrepo local figure",
+    "donmatias is named after matias restrepo local figure don matias in honor of man"
+   ],
+   [
+    "donmatias is named after don matias gomez local landowner benefactor",
+    "donmatias is named after don matias local figure matias gomez matias de mes",
+    "donmatias is named after don matias local figure matias gomez uncertain",
+    "donmatias is named after matias de aguirre historically name honors don matias gom",
+    "donmatias is named after matias restrepo no it is named after don matias gomez",
+    "donmatias is named after matias restrepo no municipality is named after don matias gom"
+   ],
+   [
+    "donmatias is named after don matias local figure matias gaviria nothe name is gener"
+   ],
+   [
+    "donmatias is named after don matias spanish-born... no reliable record of namesake"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "2": false
+  }
+ }
+}

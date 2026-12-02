@@ -1,0 +1,441 @@
+{
+ "note": "true model validated on swarms simulated from itself; 12 replications x 60 problems; 100 simulations per problem; bootstrap 300",
+ "cells": {
+  "core-ring5-full": {
+   "cell": "core-ring5-full",
+   "reps": [
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": false,
+     "rule4": true,
+     "passed": false,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": false,
+     "rule4": true,
+     "passed": false,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    }
+   ],
+   "rates": {
+    "rule1": 1.0,
+    "rule2": 1.0,
+    "rule3": 0.8333333333333334,
+    "rule4": 1.0,
+    "passed": 0.8333333333333334,
+    "rule4_diag": 0.75
+   }
+  },
+  "core-mixed6-full": {
+   "cell": "core-mixed6-full",
+   "reps": [
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": false,
+     "rule4": true,
+     "passed": false,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    }
+   ],
+   "rates": {
+    "rule1": 1.0,
+    "rule2": 1.0,
+    "rule3": 0.9166666666666666,
+    "rule4": 1.0,
+    "passed": 0.9166666666666666,
+    "rule4_diag": 0.5
+   }
+  },
+  "core-ring5-evidence": {
+   "cell": "core-ring5-evidence",
+   "reps": [
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    }
+   ],
+   "rates": {
+    "rule1": 1.0,
+    "rule2": 1.0,
+    "rule3": 1.0,
+    "rule4": 1.0,
+    "passed": 1.0,
+    "rule4_diag": 0.5
+   }
+  },
+  "star5-full": {
+   "cell": "star5-full",
+   "reps": [
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": false,
+     "rule4": true,
+     "passed": false,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": false,
+     "rule4": true,
+     "passed": false,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": false,
+     "rule4": true,
+     "passed": false,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": true
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    },
+    {
+     "rule1": true,
+     "rule2": true,
+     "rule3": true,
+     "rule4": true,
+     "passed": true,
+     "rule4_diag": false
+    }
+   ],
+   "rates": {
+    "rule1": 1.0,
+    "rule2": 1.0,
+    "rule3": 0.75,
+    "rule4": 1.0,
+    "passed": 0.75,
+    "rule4_diag": 0.5833333333333334
+   }
+  }
+ }
+}

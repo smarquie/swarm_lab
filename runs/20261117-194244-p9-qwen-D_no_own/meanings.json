@@ -1,0 +1,1824 @@
+{
+ "1974": {
+  "qid": "1974",
+  "question": "In what year was American chemist Eger Vaughan Murphree awarded the Perkin Medal?",
+  "gold": "1950",
+  "reps": [
+   "1950",
+   "1952",
+   "1962",
+   "1958",
+   "1955",
+   "1960",
+   "1957",
+   "1964",
+   "1947",
+   "1946",
+   "1948",
+   "1945",
+   "1949",
+   "1953",
+   "1940",
+   "1954",
+   "1951",
+   "1942"
+  ],
+  "members": [
+   [
+    "1950"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1962"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1955"
+   ],
+   [
+    "1960"
+   ],
+   [
+    "1957"
+   ],
+   [
+    "1964"
+   ],
+   [
+    "1947"
+   ],
+   [
+    "1946"
+   ],
+   [
+    "1948"
+   ],
+   [
+    "1945"
+   ],
+   [
+    "1949"
+   ],
+   [
+    "1953"
+   ],
+   [
+    "1940"
+   ],
+   [
+    "1954"
+   ],
+   [
+    "1951"
+   ],
+   [
+    "1942"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3668": {
+  "qid": "3668",
+  "question": "What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?",
+  "gold": "TREE",
+  "reps": [
+   "LOVE",
+   "PLAY",
+   "READ",
+   "Fisher-Price"
+  ],
+  "members": [
+   [
+    "love"
+   ],
+   [
+    "play"
+   ],
+   [
+    "read"
+   ],
+   [
+    "fisher-price"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  },
+  "extracted": {
+   "Fisher-Price? No \u2014 \"PLAY": "PLAY",
+   "Fisher-Price... no, the roof word: \"READ": "READ"
+  },
+  "judge_merges": []
+ },
+ "4132": {
+  "qid": "4132",
+  "question": "What position did the album \"Expectations\" by Bebe Rexha place in the 2018 US Billboard 200 year-end chart?",
+  "gold": "147th",
+  "reps": [
+   "193",
+   "100",
+   "83",
+   "108",
+   "107",
+   "13",
+   "197",
+   "103",
+   "127",
+   "123",
+   "137",
+   "153",
+   "156",
+   "157",
+   "188",
+   "191",
+   "164",
+   "190",
+   "195",
+   "93",
+   "73",
+   "106",
+   "136",
+   "187",
+   "135",
+   "163",
+   "198",
+   "79",
+   "87",
+   "175",
+   "176",
+   "19",
+   "17",
+   "179",
+   "76",
+   "132",
+   "109"
+  ],
+  "members": [
+   [
+    "193"
+   ],
+   [
+    "100"
+   ],
+   [
+    "83"
+   ],
+   [
+    "108"
+   ],
+   [
+    "107"
+   ],
+   [
+    "13"
+   ],
+   [
+    "197"
+   ],
+   [
+    "103"
+   ],
+   [
+    "127"
+   ],
+   [
+    "123"
+   ],
+   [
+    "137"
+   ],
+   [
+    "153"
+   ],
+   [
+    "156"
+   ],
+   [
+    "157"
+   ],
+   [
+    "188"
+   ],
+   [
+    "191"
+   ],
+   [
+    "164"
+   ],
+   [
+    "190"
+   ],
+   [
+    "195"
+   ],
+   [
+    "93"
+   ],
+   [
+    "73"
+   ],
+   [
+    "106"
+   ],
+   [
+    "136"
+   ],
+   [
+    "187"
+   ],
+   [
+    "135"
+   ],
+   [
+    "163"
+   ],
+   [
+    "198"
+   ],
+   [
+    "79"
+   ],
+   [
+    "87"
+   ],
+   [
+    "175"
+   ],
+   [
+    "176"
+   ],
+   [
+    "19"
+   ],
+   [
+    "17"
+   ],
+   [
+    "179"
+   ],
+   [
+    "76"
+   ],
+   [
+    "132"
+   ],
+   [
+    "109"
+   ]
+  ],
+  "correct": {
+   "14": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3097": {
+  "qid": "3097",
+  "question": "What is the first name of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1998?",
+  "gold": "Akkihebbal",
+  "reps": [
+   "Stephen",
+   "James",
+   "Michael",
+   "Ian",
+   "John",
+   "Mario",
+   "Gus",
+   "Frank",
+   "Richard",
+   "J\u00fcrgen"
+  ],
+  "members": [
+   [
+    "stephen"
+   ],
+   [
+    "james"
+   ],
+   [
+    "michael"
+   ],
+   [
+    "ian"
+   ],
+   [
+    "john"
+   ],
+   [
+    "mario"
+   ],
+   [
+    "gus"
+   ],
+   [
+    "frank"
+   ],
+   [
+    "richard"
+   ],
+   [
+    "jurgen"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1048": {
+  "qid": "1048",
+  "question": "What was the memory bandwidth of the Nvidia GeForce2 MX200 (2001) in gigabytes per second?",
+  "gold": "1.328",
+  "reps": [
+   "2.7 GB/s",
+   "1.3 GB/s",
+   "1.328 GB/s",
+   "2.656",
+   "2.65 GB/s",
+   "2.6 GB/s",
+   "2.66 GB/s"
+  ],
+  "members": [
+   [
+    "2.7",
+    "2.7 gb s"
+   ],
+   [
+    "1.3 gb s"
+   ],
+   [
+    "1.328 gb s"
+   ],
+   [
+    "2.656",
+    "2.656 gb s"
+   ],
+   [
+    "2.65 gb s"
+   ],
+   [
+    "2.6 gb s"
+   ],
+   [
+    "2.66 gb s"
+   ]
+  ],
+  "correct": {
+   "2": true,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3594": {
+  "qid": "3594",
+  "question": "What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.",
+  "gold": "FNB Stadium(Soccer City), Cape Town Stadium, Nelson Mandela Bay Stadium",
+  "reps": [
+   "Soccer City, Cape Town Stadium, Durban Stadium",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), and Durban St",
+   "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape",
+   "(no answer)",
+   "Soccer City, Ellis Park, Cape Town Stadium",
+   "Soccer City, Cape Town Stadium, Moses Mabhida Stadium"
+  ],
+  "members": [
+   [
+    "soccer city cape town stadium durban stadium"
+   ],
+   [
+    "soccer city johannesburg cape town stadium green point durban stad"
+   ],
+   [
+    "soccer city johannesburg cape town stadium green point moses mab"
+   ],
+   [
+    "soccer city johannesburg cape town stadium green point and durban st"
+   ],
+   [
+    "soccer city johannesburg moses mabhida stadium durban cape"
+   ],
+   [
+    "no answer"
+   ],
+   [
+    "soccer city cape town stadium ellis park",
+    "soccer city cape town stadium ellis park stadium",
+    "soccer city ellis park cape town stadium"
+   ],
+   [
+    "soccer city cape town stadium moses mabhida stadium"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": false
+  },
+  "extracted": {
+   "Soccer City, Cape Town Stadium, Durban Stadium": "Soccer City, Cape Town Stadium, Durban Stadium",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad": "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab": "Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab",
+   "Soccer City (Johannesburg), Cape Town Stadium (Green Point), and Durban St": "Soccer City (Johannesburg), Cape Town Stadium (Green Point), and Durban St",
+   "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape": "Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape",
+   "No stadium hosted eight matches": "(no answer)",
+   "Soccer City, Ellis Park, Cape Town Stadium": "Soccer City, Ellis Park, Cape Town Stadium",
+   "Soccer City, Cape Town Stadium, Moses Mabhida Stadium": "Soccer City, Cape Town Stadium, Moses Mabhida Stadium",
+   "Soccer City, Cape Town Stadium, Ellis Park Stadium": "Soccer City, Cape Town Stadium, Ellis Park Stadium",
+   "Soccer City, Cape Town Stadium, Ellis Park": "Soccer City, Cape Town Stadium, Ellis Park"
+  },
+  "judge_merges": [
+   [
+    "Soccer City, Ellis Park, Cape Town Stadium",
+    "Soccer City, Cape Town Stadium, Ellis Park Stadium"
+   ],
+   [
+    "Soccer City, Ellis Park, Cape Town Stadium",
+    "Soccer City, Cape Town Stadium, Ellis Park"
+   ]
+  ]
+ },
+ "558": {
+  "qid": "558",
+  "question": "At which art institute did Cornelia Parker have her first solo museum exhibition?",
+  "gold": " Institute of Contemporary Art Boston",
+  "reps": [
+   "Institute of Contemporary Arts",
+   "ICA Boston",
+   "Tate Britain",
+   "ICA London",
+   "Tate Gallery",
+   "Institute of Contemporary Arts (ICA), Philadelphia",
+   "Birmingham Museum and Art Gallery",
+   "Whitworth Art Gallery",
+   "Frith Street Gallery"
+  ],
+  "members": [
+   [
+    "institute of contemporary arts"
+   ],
+   [
+    "ica boston",
+    "institute of contemporary art boston"
+   ],
+   [
+    "tate britain"
+   ],
+   [
+    "ica london",
+    "institute of contemporary arts ica london",
+    "institute of contemporary arts london"
+   ],
+   [
+    "tate gallery"
+   ],
+   [
+    "ica philadelphia",
+    "institute of contemporary art philadelphia",
+    "institute of contemporary arts ica philadelphia",
+    "institute of contemporary arts philadelphia"
+   ],
+   [
+    "birmingham museum and art gallery"
+   ],
+   [
+    "whitworth art gallery"
+   ],
+   [
+    "frith street gallery"
+   ]
+  ],
+  "correct": {
+   "5": false,
+   "0": false
+  },
+  "extracted": {
+   "Institute of Contemporary Arts (ICA), Philadelphia": "Institute of Contemporary Arts (ICA), Philadelphia",
+   "Institute of Contemporary Arts (ICA), London": "Institute of Contemporary Arts (ICA), London"
+  },
+  "judge_merges": [
+   [
+    "ICA London",
+    "Institute of Contemporary Arts (ICA), London"
+   ],
+   [
+    "ICA Boston",
+    "Institute of Contemporary Art, Boston"
+   ],
+   [
+    "Institute of Contemporary Arts (ICA), Philadelphia",
+    "Institute of Contemporary Art, Philadelphia"
+   ],
+   [
+    "Institute of Contemporary Arts (ICA), Philadelphia",
+    "Institute of Contemporary Arts, Philadelphia"
+   ],
+   [
+    "Institute of Contemporary Arts (ICA), Philadelphia",
+    "ICA Philadelphia"
+   ],
+   [
+    "ICA London",
+    "Institute of Contemporary Arts, London"
+   ]
+  ]
+ },
+ "3756": {
+  "qid": "3756",
+  "question": "Who killed Major Disaster?",
+  "gold": " Superboy-Prime",
+  "reps": [
+   "Superboy-Prime",
+   "Prometheus",
+   "Deathstroke",
+   "Black Adam"
+  ],
+  "members": [
+   [
+    "superboy-prime"
+   ],
+   [
+    "prometheus"
+   ],
+   [
+    "deathstroke"
+   ],
+   [
+    "black adam"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": true
+  },
+  "extracted": {
+   "Prometheus (in DC's Justice League: Cry for Justice, Prometheus killed Major Dis": "Prometheus",
+   "Prometheus (the villain, during DC's *Justice League: Cry for Justice* storyline)": "Prometheus",
+   "Prometheus (Major Disaster was killed by Prometheus in DC's \"Justice League: Cry": "Prometheus"
+  },
+  "judge_merges": []
+ },
+ "3345": {
+  "qid": "3345",
+  "question": "What is the other name for Oont Kadal in Kashmir?",
+  "gold": "Camel Bridge",
+  "reps": [
+   "Camel Bridge",
+   "Fifth Bridge (Panchvaaden Kadal)",
+   "Fourth Bridge (Chautha Kadal)",
+   "Fourth Bridge",
+   "Fourth Bridge (Zero Bridge)"
+  ],
+  "members": [
+   [
+    "camel bridge"
+   ],
+   [
+    "fifth bridge panchvaaden kadal"
+   ],
+   [
+    "fourth bridge chautha kadal"
+   ],
+   [
+    "fourth bridge"
+   ],
+   [
+    "fourth bridge zero bridge"
+   ]
+  ],
+  "correct": {
+   "2": false,
+   "0": true
+  },
+  "extracted": {
+   "Fifth Bridge (Panchvaaden Kadal)": "Fifth Bridge (Panchvaaden Kadal)",
+   "Fourth Bridge (Chautha Kadal)": "Fourth Bridge (Chautha Kadal)",
+   "Fourth Bridge (Zero Bridge)": "Fourth Bridge (Zero Bridge)"
+  },
+  "judge_merges": []
+ },
+ "3724": {
+  "qid": "3724",
+  "question": "What year did John Mylopoulos (1943), professor at the University of Toronto, receive his AAAI Fellow award?",
+  "gold": "1993",
+  "reps": [
+   "2013",
+   "2019",
+   "2018",
+   "2010",
+   "2015",
+   "2009",
+   "2017",
+   "2016",
+   "1993",
+   "2004",
+   "2011",
+   "2014",
+   "2005",
+   "2006",
+   "2008",
+   "2007",
+   "2003",
+   "2012"
+  ],
+  "members": [
+   [
+    "2013"
+   ],
+   [
+    "2019"
+   ],
+   [
+    "2018"
+   ],
+   [
+    "2010"
+   ],
+   [
+    "2015"
+   ],
+   [
+    "2009"
+   ],
+   [
+    "2017"
+   ],
+   [
+    "2016"
+   ],
+   [
+    "1993"
+   ],
+   [
+    "2004"
+   ],
+   [
+    "2011"
+   ],
+   [
+    "2014"
+   ],
+   [
+    "2005"
+   ],
+   [
+    "2006"
+   ],
+   [
+    "2008"
+   ],
+   [
+    "2007"
+   ],
+   [
+    "2003"
+   ],
+   [
+    "2012"
+   ]
+  ],
+  "correct": {
+   "8": true,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3714": {
+  "qid": "3714",
+  "question": "In how many first-class matches did Douglas Bennett, the South African cricketer, play from 1912 to 1924?",
+  "gold": "7",
+  "reps": [
+   "17",
+   "18",
+   "23",
+   "19",
+   "15",
+   "28",
+   "27",
+   "16",
+   "13",
+   "7",
+   "4",
+   "14",
+   "20",
+   "29",
+   "21"
+  ],
+  "members": [
+   [
+    "17"
+   ],
+   [
+    "18"
+   ],
+   [
+    "23"
+   ],
+   [
+    "19"
+   ],
+   [
+    "15"
+   ],
+   [
+    "28"
+   ],
+   [
+    "27"
+   ],
+   [
+    "16"
+   ],
+   [
+    "13"
+   ],
+   [
+    "7"
+   ],
+   [
+    "4"
+   ],
+   [
+    "14"
+   ],
+   [
+    "20"
+   ],
+   [
+    "29"
+   ],
+   [
+    "21"
+   ]
+  ],
+  "correct": {
+   "10": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3699": {
+  "qid": "3699",
+  "question": "What day, month, and year did Sara Watkins marry Todd Cooper?",
+  "gold": "August 16, 2008",
+  "reps": [
+   "October 3, 2015",
+   "October 18, 2008",
+   "October 13, 2018",
+   "October 10, 2009",
+   "October 13, 2013",
+   "October 3, 2009",
+   "October 13, 2012",
+   "October 17, 2009",
+   "October 10, 2015",
+   "October 20, 2012",
+   "October 18, 2014",
+   "October 4, 2014",
+   "May 31, 2014",
+   "September 20, 2014",
+   "September 6, 2014",
+   "September 27, 2014",
+   "December 31, 2008",
+   "October 23, 2015",
+   "April 14, 2013",
+   "December 31, 2012",
+   "October 20, 2013",
+   "October 14, 2017",
+   "October 17, 2015",
+   "October 18, 2013",
+   "October 14, 2013",
+   "October 27, 2013",
+   "December 31, 2015",
+   "October 23, 2009",
+   "October 20, 2019",
+   "April 14, 2017",
+   "December 31, 2009",
+   "October 1, 2016",
+   "October 13, 2008",
+   "April 20, 2013",
+   "October 2013",
+   "October 2, 2015",
+   "October 18, 2015",
+   "September 2013",
+   "October 18, 2009",
+   "October 23, 2008",
+   "October 2017",
+   "October 1, 2015",
+   "October 24, 2009"
+  ],
+  "members": [
+   [
+    "october 3 2015"
+   ],
+   [
+    "october 18 2008"
+   ],
+   [
+    "october 13 2018"
+   ],
+   [
+    "october 10 2009"
+   ],
+   [
+    "october 13 2013"
+   ],
+   [
+    "october 3 2009"
+   ],
+   [
+    "october 13 2012"
+   ],
+   [
+    "october 17 2009"
+   ],
+   [
+    "october 10 2015"
+   ],
+   [
+    "october 20 2012"
+   ],
+   [
+    "october 18 2014"
+   ],
+   [
+    "october 4 2014"
+   ],
+   [
+    "may 31 2014"
+   ],
+   [
+    "september 20 2014"
+   ],
+   [
+    "september 6 2014"
+   ],
+   [
+    "september 27 2014"
+   ],
+   [
+    "december 31 2008"
+   ],
+   [
+    "october 23 2015"
+   ],
+   [
+    "april 14 2013"
+   ],
+   [
+    "december 31 2012"
+   ],
+   [
+    "october 20 2013"
+   ],
+   [
+    "october 14 2017"
+   ],
+   [
+    "october 17 2015"
+   ],
+   [
+    "october 18 2013"
+   ],
+   [
+    "october 14 2013"
+   ],
+   [
+    "october 27 2013"
+   ],
+   [
+    "december 31 2015"
+   ],
+   [
+    "october 23 2009"
+   ],
+   [
+    "october 20 2019"
+   ],
+   [
+    "april 14 2017"
+   ],
+   [
+    "december 31 2009"
+   ],
+   [
+    "october 1 2016"
+   ],
+   [
+    "october 13 2008"
+   ],
+   [
+    "april 20 2013"
+   ],
+   [
+    "october 2013"
+   ],
+   [
+    "october 2 2015"
+   ],
+   [
+    "october 18 2015"
+   ],
+   [
+    "september 2013"
+   ],
+   [
+    "october 18 2009"
+   ],
+   [
+    "october 23 2008"
+   ],
+   [
+    "october 2017"
+   ],
+   [
+    "october 1 2015"
+   ],
+   [
+    "october 24 2009"
+   ]
+  ],
+  "correct": {
+   "11": false,
+   "0": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3199": {
+  "qid": "3199",
+  "question": "To whom was A. Wallis Myers married?",
+  "gold": " Lilian Gentry",
+  "reps": [
+   "Lilian Gentry",
+   "Mary Myers",
+   "Dorothea Gertrude Wallis Myers (n\u00e9e Lamb)",
+   "Dorothy Wallis Myers (n\u00e9e Lloyd)",
+   "Mabel Beatrice Myers (n\u00e9e Hawkins)",
+   "Dorothy Wallis Myers (n\u00e9e Sadler)",
+   "Maud Myers",
+   "Maud Wallis",
+   "Lilian Oakley",
+   "Mabel Parton"
+  ],
+  "members": [
+   [
+    "lilian gentry"
+   ],
+   [
+    "mary myers"
+   ],
+   [
+    "dorothea gertrude wallis myers nee lamb",
+    "dorothea wallis myers"
+   ],
+   [
+    "dorothy wallis myers",
+    "dorothy wallis myers nee lloyd"
+   ],
+   [
+    "mabel beatrice myers nee hawkins"
+   ],
+   [
+    "dorothy dolly wallis myers",
+    "dorothy wallis myers nee sadler"
+   ],
+   [
+    "maud myer",
+    "maud myers",
+    "maud wallis myers"
+   ],
+   [
+    "maud wallis"
+   ],
+   [
+    "lilian oakley"
+   ],
+   [
+    "mabel parton"
+   ]
+  ],
+  "correct": {
+   "1": false,
+   "0": true
+  },
+  "extracted": {
+   "Dorothea Gertrude Wallis Myers (n\u00e9e Lamb)": "Dorothea Gertrude Wallis Myers (n\u00e9e Lamb)",
+   "Dorothy Wallis Myers (n\u00e9e Lloyd)": "Dorothy Wallis Myers (n\u00e9e Lloyd)",
+   "Mabel Beatrice Myers (n\u00e9e Hawkins)": "Mabel Beatrice Myers (n\u00e9e Hawkins)",
+   "Dorothy Wallis Myers (n\u00e9e Sadler)": "Dorothy Wallis Myers (n\u00e9e Sadler)",
+   "Dorothy (Dolly) Wallis Myers": "Dorothy (Dolly) Wallis Myers"
+  },
+  "judge_merges": [
+   [
+    "Dorothy Wallis Myers (n\u00e9e Sadler)",
+    "Dorothy (Dolly) Wallis Myers"
+   ],
+   [
+    "Maud Myers",
+    "Maud Wallis Myers"
+   ],
+   [
+    "Maud Myers",
+    "Maud Myer"
+   ],
+   [
+    "Dorothy Wallis Myers (n\u00e9e Lloyd)",
+    "Dorothy Wallis Myers"
+   ],
+   [
+    "Dorothea Gertrude Wallis Myers (n\u00e9e Lamb)",
+    "Dorothea Wallis Myers"
+   ]
+  ]
+ },
+ "3630": {
+  "qid": "3630",
+  "question": "In Morrowind, whose body can you find the book \"The Lusty Argonian Maid\" in Vivec city?",
+  "gold": "Crassius Curio",
+  "reps": [
+   "Crassius Curio",
+   "Llarasa Odran",
+   "Llaalam Dredil",
+   "Yngling Half-Troll",
+   "Hrundi",
+   "Llaalam Drenim",
+   "Llarar Bereloth",
+   "Hides-His-Heart",
+   "Yagrum Bagarn",
+   "Hlaalu Helvurn",
+   "Hlaalu Helveth",
+   "Big Helende",
+   "Hlaalu Helseth",
+   "Dandras Vules",
+   "Dead body of a dead adventurer",
+   "A dead Argonian",
+   "a dead body in the Foreign Quarter canalworks",
+   "a corpse in Vivec's Fo",
+   "Llarasa Oren",
+   "Llerar Mandas",
+   "Dandera Selaro",
+   "Dondras Dralor",
+   "Ygling",
+   "Codus Callonus",
+   "Sjoring Hair-Heart",
+   "Nileno Dorvayn",
+   "Skink-in-Tree's-Shade",
+   "Sjoring Hard-Heart",
+   "Endryn Llethan",
+   "Janos Hassildor",
+   "Dren",
+   "Endrin Carelian",
+   "Drevlan",
+   "Llaros Uvayn",
+   "Llarara Uvayn",
+   "Yggral Manud",
+   "Llandrale Thirith",
+   "Yagrum Bagam",
+   "Dorisa Darvel",
+   "No one"
+  ],
+  "members": [
+   [
+    "crassius curio",
+    "crassius curio s"
+   ],
+   [
+    "llarasa odran"
+   ],
+   [
+    "llaalam dredil"
+   ],
+   [
+    "yngling half-troll"
+   ],
+   [
+    "hrundi"
+   ],
+   [
+    "llaalam drenim"
+   ],
+   [
+    "llarar bereloth"
+   ],
+   [
+    "hides-his-heart"
+   ],
+   [
+    "yagrum bagarn"
+   ],
+   [
+    "hlaalu helvurn",
+    "hlaalu helvyn"
+   ],
+   [
+    "hlaalu helveth"
+   ],
+   [
+    "big helende"
+   ],
+   [
+    "hlaalu helseth"
+   ],
+   [
+    "dandras vules"
+   ],
+   [
+    "dead body of dead adventurer"
+   ],
+   [
+    "dead argonian"
+   ],
+   [
+    "dead body in foreign quarter canalworks"
+   ],
+   [
+    "corpse in vivec s fo"
+   ],
+   [
+    "llarasa oren"
+   ],
+   [
+    "llerar mandas"
+   ],
+   [
+    "dandera selaro"
+   ],
+   [
+    "dondras dralor"
+   ],
+   [
+    "ygling"
+   ],
+   [
+    "codus callonus"
+   ],
+   [
+    "sjoring hair-heart"
+   ],
+   [
+    "nileno dorvayn"
+   ],
+   [
+    "skink-in-tree s-shade"
+   ],
+   [
+    "sjoring hard-heart"
+   ],
+   [
+    "endryn llethan"
+   ],
+   [
+    "janos hassildor"
+   ],
+   [
+    "dren"
+   ],
+   [
+    "endrin carelian"
+   ],
+   [
+    "drevlan"
+   ],
+   [
+    "llaros uvayn"
+   ],
+   [
+    "llarara uvayn"
+   ],
+   [
+    "yggral manud"
+   ],
+   [
+    "llandrale thirith"
+   ],
+   [
+    "yagrum bagam"
+   ],
+   [
+    "dorisa darvel"
+   ],
+   [
+    "no one"
+   ]
+  ],
+  "correct": {
+   "13": false,
+   "0": true
+  },
+  "extracted": {
+   "Dandras Vules's body? Actually, no \u2014 it's found in Arena... I recall \"The Lusty": "Dandras Vules",
+   "Dead body of a dead adventurer? Actually, it's found in the Redoran/Hlaalu": "Dead body of a dead adventurer",
+   "A dead Argonian (a corpse in the Arena Canton Underworks/Arena Pit area, near": "A dead Argonian",
+   "Crassius Curio's... actually, a dead body in the Foreign Quarter canalworks? I'm": "a dead body in the Foreign Quarter canalworks",
+   "Crassius Curio? No \u2014 a dead Argonian... best guess: a corpse in Vivec's Fo": "a corpse in Vivec's Fo"
+  },
+  "judge_merges": [
+   [
+    "Crassius Curio",
+    "Crassius Curio's"
+   ],
+   [
+    "Hlaalu Helvurn",
+    "Hlaalu Helvyn"
+   ]
+  ]
+ },
+ "347": {
+  "qid": "347",
+  "question": "What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",
+  "gold": "$155 million",
+  "reps": [
+   "$106,500,000",
+   "$41,965,000",
+   "$41,605,000",
+   "$40,682,500",
+   "$106,482,500",
+   "$45,031,250",
+   "$40,725,000",
+   "$41 million",
+   "$40.7 million",
+   "$41,085,000",
+   "$5.5 million",
+   "$26 million (approx. $25.9 million)",
+   "$5.4 million (approx.)",
+   "$15.2 million",
+   "$5.7 million",
+   "Approximately $1.5 million",
+   "$45 million",
+   "$28.6 million",
+   "$10,652,500",
+   "$45,037,500",
+   "$28,165,000",
+   "$14,000,000",
+   "$40,715,000",
+   "$45,032,500",
+   "$10,586,250",
+   "$40,721,000",
+   "$41,932,500",
+   "$41,925,000",
+   "$40,757,000",
+   "$41,365,000",
+   "$41,985,000",
+   "$41.3 million",
+   "$48,075,000",
+   "$48,087,500",
+   "$10,653,000",
+   "$41,327,500",
+   "$40,731,500",
+   "$41,075,000",
+   "$40,731,250",
+   "$41,937,500",
+   "$5,482,500",
+   "$5,509,250",
+   "$4,075,000",
+   "$5,503,000",
+   "$5,492,500",
+   "$43,275,000",
+   "$5,489,000",
+   "$5,549,000",
+   "$41.4 million",
+   "$5,493,000",
+   "$5,487,500",
+   "$5,545,000",
+   "$5,528,750",
+   "$5,503,750",
+   "$43,250,000",
+   "$43,765,000",
+   "$5,525,000",
+   "$5,541,000",
+   "$48.1 million",
+   "$5,490,000",
+   "$5,497,000",
+   "$5,521,000",
+   "$48,085,000",
+   "$5,488,375",
+   "$4,508,750",
+   "$5,538,500",
+   "$5,504,250",
+   "$5,498,250",
+   "$5,503,250",
+   "$5,490,500",
+   "$5,491,000",
+   "$43,000,000",
+   "$41.6 million",
+   "$4,805,000",
+   "$43.2 million",
+   "$43.5 million",
+   "$5,513,000",
+   "$45.1 million",
+   "$5,508,250",
+   "$48.5 million",
+   "$5,508,750",
+   "$5,493,750",
+   "$4,875,000",
+   "$5,531,250",
+   "$4,325,000",
+   "$5,509,000",
+   "$5,537,500",
+   "$5,491,250",
+   "$5,573,000",
+   "$5,641,000",
+   "$5,061,250",
+   "$5,529,000",
+   "$5,504,375",
+   "$5,503,125",
+   "$48,105,000",
+   "$40,692,500",
+   "$43.7 million",
+   "$5,508,500",
+   "$4,793,000",
+   "$5,539,000",
+   "$5,521,250",
+   "$5,483,000",
+   "$5,527,500",
+   "$5,483,750",
+   "$1,469,000",
+   "$1,487,500",
+   "$1,490,000",
+   "$1,482,500",
+   "$1,492,500",
+   "$40,737,500",
+   "$1,520,500",
+   "$1,497,500",
+   "$40,781,250",
+   "$40,731,862",
+   "$1,509,000",
+   "$1,528,750",
+   "$1,472,500",
+   "$1,473,000",
+   "$40,850,000",
+   "$1,485,000",
+   "$4,125,000",
+   "$1,497,000",
+   "$40,750,000",
+   "$40,755,000",
+   "$40,765,000",
+   "$1,527,500",
+   "$1,490,500",
+   "$41,482,500",
+   "$40,756,298",
+   "$28,645,000",
+   "$40,785,000",
+   "$1,509,250",
+   "$40,812,500",
+   "$10,738,500",
+   "$40,731,850",
+   "$10,475,000",
+   "$40.8 million",
+   "$1,462,500",
+   "$40,793,280"
+  ],
+  "members": [
+   [
+    "106.5 million",
+    "106500000"
+   ],
+   [
+    "41965000"
+   ],
+   [
+    "41605000"
+   ],
+   [
+    "40682500"
+   ],
+   [
+    "106482500"
+   ],
+   [
+    "45031250"
+   ],
+   [
+    "40725000"
+   ],
+   [
+    "41 million",
+    "41000000"
+   ],
+   [
+    "40.7 million",
+    "40700000"
+   ],
+   [
+    "41085000"
+   ],
+   [
+    "5.5 million",
+    "5500000"
+   ],
+   [
+    "26 million approx. 25.9 million"
+   ],
+   [
+    "5.4 million approx"
+   ],
+   [
+    "15.2 million"
+   ],
+   [
+    "5.7 million"
+   ],
+   [
+    "1.5 million",
+    "1500000",
+    "approximately 1.5 million"
+   ],
+   [
+    "45 million"
+   ],
+   [
+    "28.6 million"
+   ],
+   [
+    "10652500"
+   ],
+   [
+    "45037500"
+   ],
+   [
+    "28165000"
+   ],
+   [
+    "14000000"
+   ],
+   [
+    "40715000"
+   ],
+   [
+    "45032500"
+   ],
+   [
+    "10586250"
+   ],
+   [
+    "40721000"
+   ],
+   [
+    "41932500"
+   ],
+   [
+    "41925000"
+   ],
+   [
+    "40757000"
+   ],
+   [
+    "41365000"
+   ],
+   [
+    "41985000"
+   ],
+   [
+    "41.3 million"
+   ],
+   [
+    "48075000"
+   ],
+   [
+    "48087500"
+   ],
+   [
+    "10653000"
+   ],
+   [
+    "41327500"
+   ],
+   [
+    "40731500"
+   ],
+   [
+    "41075000"
+   ],
+   [
+    "40731250"
+   ],
+   [
+    "41937500"
+   ],
+   [
+    "5482500"
+   ],
+   [
+    "5509250"
+   ],
+   [
+    "4075000"
+   ],
+   [
+    "5503000"
+   ],
+   [
+    "5492500"
+   ],
+   [
+    "43275000"
+   ],
+   [
+    "5489000"
+   ],
+   [
+    "5549000"
+   ],
+   [
+    "41.4 million"
+   ],
+   [
+    "5493000"
+   ],
+   [
+    "5487500"
+   ],
+   [
+    "5545000"
+   ],
+   [
+    "5528750"
+   ],
+   [
+    "5503750"
+   ],
+   [
+    "43250000"
+   ],
+   [
+    "43765000"
+   ],
+   [
+    "5525000"
+   ],
+   [
+    "5541000"
+   ],
+   [
+    "48.1 million"
+   ],
+   [
+    "5490000"
+   ],
+   [
+    "5497000"
+   ],
+   [
+    "5521000"
+   ],
+   [
+    "48085000"
+   ],
+   [
+    "5488375"
+   ],
+   [
+    "4508750"
+   ],
+   [
+    "5538500"
+   ],
+   [
+    "5504250"
+   ],
+   [
+    "5498250"
+   ],
+   [
+    "5503250"
+   ],
+   [
+    "5490500"
+   ],
+   [
+    "5491000"
+   ],
+   [
+    "43000000"
+   ],
+   [
+    "41.6 million"
+   ],
+   [
+    "4805000"
+   ],
+   [
+    "43.2 million"
+   ],
+   [
+    "43.5 million"
+   ],
+   [
+    "5513000"
+   ],
+   [
+    "45.1 million"
+   ],
+   [
+    "5508250"
+   ],
+   [
+    "48.5 million"
+   ],
+   [
+    "5508750"
+   ],
+   [
+    "5493750"
+   ],
+   [
+    "4875000"
+   ],
+   [
+    "5531250"
+   ],
+   [
+    "4325000"
+   ],
+   [
+    "5509000"
+   ],
+   [
+    "5537500"
+   ],
+   [
+    "5491250"
+   ],
+   [
+    "5573000"
+   ],
+   [
+    "5641000"
+   ],
+   [
+    "5061250"
+   ],
+   [
+    "5529000"
+   ],
+   [
+    "5504375"
+   ],
+   [
+    "5503125"
+   ],
+   [
+    "48105000"
+   ],
+   [
+    "40692500"
+   ],
+   [
+    "43.7 million"
+   ],
+   [
+    "5508500"
+   ],
+   [
+    "4793000"
+   ],
+   [
+    "5539000"
+   ],
+   [
+    "5521250"
+   ],
+   [
+    "5483000"
+   ],
+   [
+    "5527500"
+   ],
+   [
+    "5483750"
+   ],
+   [
+    "1469000"
+   ],
+   [
+    "1487500"
+   ],
+   [
+    "1490000"
+   ],
+   [
+    "1482500"
+   ],
+   [
+    "1492500"
+   ],
+   [
+    "40737500"
+   ],
+   [
+    "1520500"
+   ],
+   [
+    "1497500"
+   ],
+   [
+    "40781250"
+   ],
+   [
+    "40731862"
+   ],
+   [
+    "1509000"
+   ],
+   [
+    "1528750"
+   ],
+   [
+    "1472500"
+   ],
+   [
+    "1473000"
+   ],
+   [
+    "40850000"
+   ],
+   [
+    "1485000"
+   ],
+   [
+    "4125000"
+   ],
+   [
+    "1497000"
+   ],
+   [
+    "40750000"
+   ],
+   [
+    "40755000"
+   ],
+   [
+    "40765000"
+   ],
+   [
+    "1527500"
+   ],
+   [
+    "1490500"
+   ],
+   [
+    "41482500"
+   ],
+   [
+    "40756298"
+   ],
+   [
+    "28645000"
+   ],
+   [
+    "40785000"
+   ],
+   [
+    "1509250"
+   ],
+   [
+    "40812500"
+   ],
+   [
+    "10738500"
+   ],
+   [
+    "40731850"
+   ],
+   [
+    "10475000"
+   ],
+   [
+    "40.8 million"
+   ],
+   [
+    "1462500"
+   ],
+   [
+    "40793280"
+   ]
+  ],
+  "correct": {
+   "10": false,
+   "0": false
+  },
+  "extracted": {
+   "$5.5 million (Picasso's \"Nature morte aux tulipes\"... uncertain); best guess": "$5.5 million",
+   "$26 million (approx. $25.9 million)": "$26 million (approx. $25.9 million)",
+   "$5.4 million (approx.)": "$5.4 million (approx.)",
+   "$15.2 million (approx., Picasso's \"Mousquetaire \u00e0 la pipe\"? uncertain": "$15.2 million"
+  },
+  "judge_merges": []
+ }
+}

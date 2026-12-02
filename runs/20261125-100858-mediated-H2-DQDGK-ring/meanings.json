@@ -1,0 +1,1851 @@
+{
+ "2115": {
+  "qid": "2115",
+  "question": "The main ingredients of Braulio liquor are medicinal herbs, fruits, roots, and berries that originally were collected on the slopes of what valley?",
+  "gold": "Braulio Valley",
+  "reps": [
+   "Valtellina",
+   "Val di Gresta"
+  ],
+  "members": [
+   [
+    "valtellina"
+   ],
+   [
+    "val di gresta"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "142": {
+  "qid": "142",
+  "question": "What is the name of the individual in whose memory the Taj Mahal was built by Mughal Emperor Shah Jahan?",
+  "gold": "Mumtaz Mahal",
+  "reps": [
+   "Mumtaz Mahal"
+  ],
+  "members": [
+   [
+    "mumtaz mahal"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "433": {
+  "qid": "433",
+  "question": "How many times did Joe Powell (stunt performer) get married? What are the names of his wives?",
+  "gold": "Twice, first to Marguerite and then to Juliet.",
+  "reps": [
+   "Twice; Ann Powell and Wendy Powell",
+   "Twice; Pat and Annette",
+   "Twice; Ann Powell and Pat Powell",
+   "Twice; Beryl Reid and Mary Powell",
+   "Once, to Margaret \"Maggie\" Powell"
+  ],
+  "members": [
+   [
+    "twice ann powell and wendy powell"
+   ],
+   [
+    "twice pat and annette"
+   ],
+   [
+    "twice ann powell and pat powell"
+   ],
+   [
+    "twice beryl reid and mary powell"
+   ],
+   [
+    "once to margaret maggie powell"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {
+   "Twice; Ann Powell and Wendy Powell": "Twice; Ann Powell and Wendy Powell",
+   "Twice; Pat and Annette": "Twice; Pat and Annette",
+   "Twice; Ann Powell and Pat Powell": "Twice; Ann Powell and Pat Powell",
+   "Twice; Beryl Reid and Mary Powell": "Twice; Beryl Reid and Mary Powell"
+  },
+  "judge_merges": []
+ },
+ "4063": {
+  "qid": "4063",
+  "question": "Where was the first \"All-India Ijtema of Jamaat-e-Islami\" held?",
+  "gold": " Pathankot",
+  "reps": [
+   "Rampur",
+   "Pathankot",
+   "Hyderabad",
+   "Malihabad"
+  ],
+  "members": [
+   [
+    "rampur"
+   ],
+   [
+    "pathankot"
+   ],
+   [
+    "hyderabad"
+   ],
+   [
+    "malihabad"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1546": {
+  "qid": "1546",
+  "question": "Name the person who won the Aryabhata Award in the year 2004.",
+  "gold": "Roddam Narasimha",
+  "reps": [
+   "G. Madhavan Nair",
+   "P. D. Bhavsar",
+   "V. K. Saraswat",
+   "Dr. K. Kasturirangan"
+  ],
+  "members": [
+   [
+    "g. madhavan nair"
+   ],
+   [
+    "p. d. bhavsar"
+   ],
+   [
+    "v. k. saraswat"
+   ],
+   [
+    "dr. k. kasturirangan"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2912": {
+  "qid": "2912",
+  "question": "What are the season number, episode number, and title of the \"Community\" episode in which Troy's grandma hit Britta?",
+  "gold": "Season 1, Episode 18, Basic Genealogy",
+  "reps": [
+   "Season 2, Episode 9, \"Conspiracy Theories and Interior Design",
+   "Season 3, Episode 4, \"Remedial Chaos Theory",
+   "Season 2, Episode 10, \"Mixology Certification",
+   "Season 2, Episode 15, \"Celebrity Pharmacology 212",
+   "Season 2, Episode 14, \"Advanced Dungeons & Dragons"
+  ],
+  "members": [
+   [
+    "season 2 episode 9 conspiracy theories and interior design"
+   ],
+   [
+    "season 3 episode 4 remedial chaos theory"
+   ],
+   [
+    "season 2 episode 10 mixology certification"
+   ],
+   [
+    "season 2 episode 15 celebrity pharmacology 212"
+   ],
+   [
+    "season 2 episode 14 advanced dungeons dragons"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {
+   "Season 2, Episode 9, \"Conspiracy Theories and Interior Design": "Season 2, Episode 9, \"Conspiracy Theories and Interior Design",
+   "Season 3, Episode 4, \"Remedial Chaos Theory": "Season 3, Episode 4, \"Remedial Chaos Theory",
+   "Season 2, Episode 15, \"Celebrity Pharmacology 212": "Season 2, Episode 15, \"Celebrity Pharmacology 212",
+   "Season 2, Episode 14, \"Advanced Dungeons & Dragons": "Season 2, Episode 14, \"Advanced Dungeons & Dragons"
+  },
+  "judge_merges": []
+ },
+ "4241": {
+  "qid": "4241",
+  "question": "What was the first name of the Uruguayan mathematician Mischa Cotlar's father?",
+  "gold": "Ovsey",
+  "reps": [
+   "Jos\u00e9",
+   "Marcos",
+   "Mischa"
+  ],
+  "members": [
+   [
+    "jose"
+   ],
+   [
+    "marcos"
+   ],
+   [
+    "mischa"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1235": {
+  "qid": "1235",
+  "question": "What was the population of Spring Rock Township, Clinton County, Iowa, at the time of the 2000 Census?",
+  "gold": "1,142",
+  "reps": [
+   "2,900",
+   "1,072",
+   "1,059",
+   "1,024",
+   "1,174"
+  ],
+  "members": [
+   [
+    "2900"
+   ],
+   [
+    "1072"
+   ],
+   [
+    "1059"
+   ],
+   [
+    "1024"
+   ],
+   [
+    "1174"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1428": {
+  "qid": "1428",
+  "question": "In what year was the Sing Sing Correctional Facility accredited for the first time?",
+  "gold": "1989",
+  "reps": [
+   "1985",
+   "1989",
+   "1976",
+   "1982"
+  ],
+  "members": [
+   [
+    "1985"
+   ],
+   [
+    "1989"
+   ],
+   [
+    "1976"
+   ],
+   [
+    "1982"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3165": {
+  "qid": "3165",
+  "question": "What was the water depth in meters at which the Akoma-1X well was drilled?",
+  "gold": " 350 meters",
+  "reps": [
+   "1,500",
+   "1,155 meters",
+   "1,050 meters",
+   "1,150 meters"
+  ],
+  "members": [
+   [
+    "1500"
+   ],
+   [
+    "1155 meters"
+   ],
+   [
+    "1050 meters"
+   ],
+   [
+    "1150 meters"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3746": {
+  "qid": "3746",
+  "question": "What was the name (first and last) of the fact-checker for They Might Be Giants' \"Here Comes Science\" album?",
+  "gold": "Eric Siegel",
+  "reps": [
+   "Eric Siegel",
+   "David Goldhaber",
+   "Lee Maretsky"
+  ],
+  "members": [
+   [
+    "eric siegel"
+   ],
+   [
+    "david goldhaber"
+   ],
+   [
+    "lee maretsky"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1710": {
+  "qid": "1710",
+  "question": "On what day, month, and year was Christopher Ndarathi Murungaru, a former Kenyan politician, born?",
+  "gold": "19th August 1954",
+  "reps": [
+   "1957-05-01",
+   "19 November 1954",
+   "August 19, 1956",
+   "19 August 1954",
+   "1957"
+  ],
+  "members": [
+   [
+    "1957-05-01"
+   ],
+   [
+    "19 november 1954"
+   ],
+   [
+    "august 19 1956"
+   ],
+   [
+    "19 august 1954"
+   ],
+   [
+    "1957"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2980": {
+  "qid": "2980",
+  "question": "What was the name of the winner of the 1995 Scandinavian Masters golf tournament?",
+  "gold": "Jesper Parnevik",
+  "reps": [
+   "Adam Scott",
+   "Colin Montgomerie",
+   "Klas Eriksson",
+   "Jesper Parnevik"
+  ],
+  "members": [
+   [
+    "adam scott"
+   ],
+   [
+    "colin montgomerie"
+   ],
+   [
+    "klas eriksson"
+   ],
+   [
+    "jesper parnevik"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1454": {
+  "qid": "1454",
+  "question": "Who are the two authors who wrote the review paper \"Infant sleep disturbance: Description of a problem behavior process,\" published in Volume 3, Number 4 of Sleep Medicine Reviews in 1999?",
+  "gold": "France, Karyn G. and Blampied, Neville M.",
+  "reps": [
+   "France, Blampied",
+   "Jodi A. Mindell and Charles H. Scher",
+   "Douglas A. Teti and Cynthia M. Bohnert"
+  ],
+  "members": [
+   [
+    "france blampied",
+    "france kg blampied nm",
+    "karyn g. france and neville m. blampied"
+   ],
+   [
+    "jodi . mindell and charles h. scher"
+   ],
+   [
+    "douglas . teti and cynthia m. bohnert"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {
+   "Jodi A. Mindell and Charles H. Scher": "Jodi A. Mindell and Charles H. Scher",
+   "Douglas A. Teti and Cynthia M. Bohnert": "Douglas A. Teti and Cynthia M. Bohnert",
+   "Karyn G. France and Neville M. Blampied": "Karyn G. France and Neville M. Blampied"
+  },
+  "judge_merges": [
+   [
+    "France, Blampied",
+    "France KG, Blampied NM"
+   ],
+   [
+    "France, Blampied",
+    "Karyn G. France and Neville M. Blampied"
+   ]
+  ]
+ },
+ "770": {
+  "qid": "770",
+  "question": "Which scientist received the William Henry Twenhofel Medal in 1978?",
+  "gold": "Carl Owen Dunbar",
+  "reps": [
+   "Robert L. Folk",
+   "William R. Evitt",
+   "Robert N. Ginsburg"
+  ],
+  "members": [
+   [
+    "robert l. folk"
+   ],
+   [
+    "william r. evitt"
+   ],
+   [
+    "robert n. ginsburg"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2424": {
+  "qid": "2424",
+  "question": "How many of Jacob Abraham Camille Pissarro's seven children also became painters?",
+  "gold": "6",
+  "reps": [
+   "5",
+   "3"
+  ],
+  "members": [
+   [
+    "5"
+   ],
+   [
+    "3"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3928": {
+  "qid": "3928",
+  "question": "Who played the character of Boyle in the Brooklyn Nine-Nine series?",
+  "gold": "Joe Lo Truglio ",
+  "reps": [
+   "Joel McKinnon Miller",
+   "Joe Lo Truglio"
+  ],
+  "members": [
+   [
+    "joel mckinnon miller"
+   ],
+   [
+    "joe lo truglio"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2142": {
+  "qid": "2142",
+  "question": "After Madie Hall Xuma arrived in South Africa, what was the name of the musical she produced?",
+  "gold": "The Green Pastures",
+  "reps": [
+   "The Black Mikado",
+   "American Negro Review",
+   "King Kong",
+   "Ntsikana",
+   "The King and I"
+  ],
+  "members": [
+   [
+    "black mikado"
+   ],
+   [
+    "american negro review"
+   ],
+   [
+    "king kong"
+   ],
+   [
+    "ntsikana"
+   ],
+   [
+    "king and i"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3250": {
+  "qid": "3250",
+  "question": "What year did Andr\u00e9-Jean-Jacques Deshayes retire from ballet?",
+  "gold": "1842",
+  "reps": [
+   "1829",
+   "1842",
+   "1823"
+  ],
+  "members": [
+   [
+    "1829"
+   ],
+   [
+    "1842"
+   ],
+   [
+    "1823"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2101": {
+  "qid": "2101",
+  "question": "How many natural lakes does Puerto Rico have?",
+  "gold": "none",
+  "reps": [
+   "17",
+   "1",
+   "0"
+  ],
+  "members": [
+   [
+    "17"
+   ],
+   [
+    "1"
+   ],
+   [
+    "0"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3998": {
+  "qid": "3998",
+  "question": "How many children did Robert Moog and his first wife, Shirley May Leigh, have?",
+  "gold": "4",
+  "reps": [
+   "3",
+   "Four",
+   "4"
+  ],
+  "members": [
+   [
+    "3"
+   ],
+   [
+    "four"
+   ],
+   [
+    "4"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1182": {
+  "qid": "1182",
+  "question": "Which supervillain was responsible for the death of Black Condor II?",
+  "gold": "Sinestro",
+  "reps": [
+   "The Spider",
+   "Sinestro",
+   "The Mist",
+   "Black Adam"
+  ],
+  "members": [
+   [
+    "spider"
+   ],
+   [
+    "sinestro"
+   ],
+   [
+    "mist"
+   ],
+   [
+    "black adam"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "71": {
+  "qid": "71",
+  "question": "Who replaced Don Santos in the band group Immature?",
+  "gold": "Kelton \"LDB\" Kessee",
+  "reps": [
+   "Marques \"Batman\" Houston",
+   "Kelton Mitchell",
+   "Kelton Kessee"
+  ],
+  "members": [
+   [
+    "marques batman houston"
+   ],
+   [
+    "kelton mitchell"
+   ],
+   [
+    "kelton kessee",
+    "kelton ldb kessee"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Kelton Kessee",
+    "Kelton \"LDB\" Kessee"
+   ]
+  ]
+ },
+ "2658": {
+  "qid": "2658",
+  "question": "On what date, month, and year was the Indian politician T. M. Selvaganapathy acquitted by the High Court in connection to the Pleasant Stay hotel case?",
+  "gold": "4 December 2001",
+  "reps": [
+   "30 April 2009",
+   "4 December 2001",
+   "December 1, 1998",
+   "30 November 2023"
+  ],
+  "members": [
+   [
+    "30 april 2009"
+   ],
+   [
+    "4 december 2001"
+   ],
+   [
+    "december 1 1998"
+   ],
+   [
+    "30 november 2023"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3748": {
+  "qid": "3748",
+  "question": "In One on One, Season 1, Episode 5, titled \"My Life as a Dog,\" what celebrity made a guest appearance?",
+  "gold": "Laila Ali",
+  "reps": [
+   "Lil' Romeo",
+   "Snoop Dogg",
+   "Kyla Pratt",
+   "Queen Latifah"
+  ],
+  "members": [
+   [
+    "lil romeo"
+   ],
+   [
+    "snoop dogg"
+   ],
+   [
+    "kyla pratt"
+   ],
+   [
+    "queen latifah"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3560": {
+  "qid": "3560",
+  "question": "In which year was the SSL SL 4000 G Series console introduced?",
+  "gold": "1987",
+  "reps": [
+   "1987"
+  ],
+  "members": [
+   [
+    "1987"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1592": {
+  "qid": "1592",
+  "question": "What is the name of the campus where Princess Shruti Rajya Lakshmi Devi Shah completed her bachelor's degree?",
+  "gold": "Padma Kanya Campus ",
+  "reps": [
+   "Padma Kanya Campus",
+   "Tribhuvan University Campus"
+  ],
+  "members": [
+   [
+    "padma kanya campus",
+    "padma kanya multiple campus"
+   ],
+   [
+    "tribhuvan university campus"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Padma Kanya Campus",
+    "Padma Kanya Multiple Campus"
+   ]
+  ]
+ },
+ "2929": {
+  "qid": "2929",
+  "question": "What year was the first time that William Kentridge was awarded the Honorary Doctorate of Vrije Universiteit Brussel?",
+  "gold": "2021",
+  "reps": [
+   "2016",
+   "2017",
+   "2012"
+  ],
+  "members": [
+   [
+    "2016"
+   ],
+   [
+    "2017"
+   ],
+   [
+    "2012"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "632": {
+  "qid": "632",
+  "question": "What does the band name Shai mean in Swahili?",
+  "gold": "Personification of destiny",
+  "reps": [
+   "Honor",
+   "It has no meaning in Swahili",
+   "Friend",
+   "Tea"
+  ],
+  "members": [
+   [
+    "honor"
+   ],
+   [
+    "it has no meaning in swahili"
+   ],
+   [
+    "friend"
+   ],
+   [
+    "tea"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {
+   "It has no meaning in Swahili": "It has no meaning in Swahili"
+  },
+  "judge_merges": []
+ },
+ "721": {
+  "qid": "721",
+  "question": "Who started Game 5 of the '04 ALCS for the Red Sox?",
+  "gold": "Pedro Martinez",
+  "reps": [
+   "Pedro Mart\u00ednez",
+   "Derek Lowe",
+   "Tim Wakefield"
+  ],
+  "members": [
+   [
+    "pedro martinez"
+   ],
+   [
+    "derek lowe"
+   ],
+   [
+    "tim wakefield"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3819": {
+  "qid": "3819",
+  "question": "What day, month, and year did Russia annex Donetsk and Luhansk after invading and occupying the territory in 2022?",
+  "gold": "30 September 2022",
+  "reps": [
+   "September 30, 2022"
+  ],
+  "members": [
+   [
+    "30 september 2022",
+    "september 30 2022"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "575": {
+  "qid": "575",
+  "question": "Who was the lead sound for the Kirby Star Allies 2019 original soundtrack?",
+  "gold": "Hirokazu Ando",
+  "reps": [
+   "Shinya Kumazaki",
+   "Hirokazu Ando",
+   "Jun Ishikawa"
+  ],
+  "members": [
+   [
+    "shinya kumazaki"
+   ],
+   [
+    "hirokazu ando"
+   ],
+   [
+    "jun ishikawa"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "905": {
+  "qid": "905",
+  "question": "What is the day, month, and year that the ten venues of the 2010 FIFA World Cup were officially announced?",
+  "gold": "17 March 2006",
+  "reps": [
+   "October 6, 2006",
+   "17 March 2006",
+   "6 March 2005",
+   "21 July 2006"
+  ],
+  "members": [
+   [
+    "october 6 2006"
+   ],
+   [
+    "17 march 2006"
+   ],
+   [
+    "6 march 2005"
+   ],
+   [
+    "21 july 2006"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3256": {
+  "qid": "3256",
+  "question": "In which NYC borough was pharmacist David Morris Kern born?",
+  "gold": "Manhattan",
+  "reps": [
+   "Brooklyn",
+   "Manhattan"
+  ],
+  "members": [
+   [
+    "brooklyn"
+   ],
+   [
+    "manhattan"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2070": {
+  "qid": "2070",
+  "question": "What did CSA Brigadier General James Lusk Alcorn denounce as \"a cancer upon the body of the nation\"?",
+  "gold": "slavery",
+  "reps": [
+   "The Freedmen's Bureau",
+   "Secession",
+   "Slavery"
+  ],
+  "members": [
+   [
+    "freedmen s bureau"
+   ],
+   [
+    "secession"
+   ],
+   [
+    "slavery"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3875": {
+  "qid": "3875",
+  "question": "In what year did Henry Petty, 1st Earl of Shelburne, succeed his elder brother to the family estates?",
+  "gold": "1696",
+  "reps": [
+   "1751",
+   "1696",
+   "1687"
+  ],
+  "members": [
+   [
+    "1751"
+   ],
+   [
+    "1696"
+   ],
+   [
+    "1687"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2783": {
+  "qid": "2783",
+  "question": "For how many years was the original Omsund Bridge in Kristiansund, Norway, in use?",
+  "gold": "41",
+  "reps": [
+   "68",
+   "40",
+   "30 years",
+   "65"
+  ],
+  "members": [
+   [
+    "68",
+    "68 years"
+   ],
+   [
+    "40"
+   ],
+   [
+    "30 years"
+   ],
+   [
+    "65"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1421": {
+  "qid": "1421",
+  "question": "What is the name and surname of the late celebrity chef Fatima Sydow's birth mother?",
+  "gold": "Waseela Sydow.",
+  "reps": [
+   "(no answer)",
+   "Gadija Sydow",
+   "Maria Sydow",
+   "Fatima Sydow"
+  ],
+  "members": [
+   [
+    "no answer"
+   ],
+   [
+    "gadija sydow"
+   ],
+   [
+    "maria sydow"
+   ],
+   [
+    "fatima sydow"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {
+   "Fatima Sydow was born to her mother, whose name is not widely documented; her birth mother is often referred to as her mother, but no widely known full name is available": "(no answer)",
+   "Fatima Sydow was born to her mother, Gadija Sydow": "Gadija Sydow"
+  },
+  "judge_merges": []
+ },
+ "2871": {
+  "qid": "2871",
+  "question": "On what day, month, and year did ASEAN and ASEAN+3 health ministers meet in response to the H1N1 pandemic?",
+  "gold": "8 May 2009",
+  "reps": [
+   "May 8, 2009",
+   "May 7, 2009"
+  ],
+  "members": [
+   [
+    "8 may 2009",
+    "may 8 2009"
+   ],
+   [
+    "may 7 2009"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3139": {
+  "qid": "3139",
+  "question": "Which month and year did George Melly join Roy Hudd and others to unveil a statue of Miller in Brighton?",
+  "gold": "May 2005",
+  "reps": [
+   "July 1998",
+   "May 2013",
+   "August 2005",
+   "June 1996"
+  ],
+  "members": [
+   [
+    "july 1998"
+   ],
+   [
+    "may 2013"
+   ],
+   [
+    "august 2005"
+   ],
+   [
+    "june 1996"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2204": {
+  "qid": "2204",
+  "question": "What day, month, and year was the New Zealand actress Ria Vandervis born?",
+  "gold": "5 July 1984",
+  "reps": [
+   "1984-06-01",
+   "5 July 1984",
+   "24 May 1984",
+   "7 May 1984"
+  ],
+  "members": [
+   [
+    "1984-06-01"
+   ],
+   [
+    "5 july 1984"
+   ],
+   [
+    "24 may 1984"
+   ],
+   [
+    "7 may 1984"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "217": {
+  "qid": "217",
+  "question": "After the War of 1812, Edward William McBride (1791-1834) worked as what for the king's printer, John Cameron, on the York Gazette until April 1815?",
+  "gold": "Assistant",
+  "reps": [
+   "apprentice printer",
+   "assistant",
+   "Compositor",
+   "apprentice"
+  ],
+  "members": [
+   [
+    "apprentice printer"
+   ],
+   [
+    "assistant"
+   ],
+   [
+    "compositor"
+   ],
+   [
+    "apprentice"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2910": {
+  "qid": "2910",
+  "question": "In 2022, how much money in US dollars did one person win from a $1 superfecta bet at the Mohegan Sun sportsbook?",
+  "gold": "$321,500",
+  "reps": [
+   "$163,000",
+   "$321,500",
+   "$73,000",
+   "$15,153",
+   "$1.1 million"
+  ],
+  "members": [
+   [
+    "163000"
+   ],
+   [
+    "321500"
+   ],
+   [
+    "73000"
+   ],
+   [
+    "15153"
+   ],
+   [
+    "1.1 million"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "220": {
+  "qid": "220",
+  "question": "On what date (day/month/year) was Henry Charles Howard, 13th Duke of Norfolk, elected to the House of Commons for Horsham?",
+  "gold": "May 4, 1829",
+  "reps": [
+   "31 January 1832",
+   "18/05/1829",
+   "26/05/1799",
+   "27 July 1837",
+   "18 May 1829"
+  ],
+  "members": [
+   [
+    "31 january 1832"
+   ],
+   [
+    "18 05 1829"
+   ],
+   [
+    "26 05 1799"
+   ],
+   [
+    "27 july 1837"
+   ],
+   [
+    "18 may 1829"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "33": {
+  "qid": "33",
+  "question": "In the series \"El guardi\u00e1n invisible,\" who portrays the character Alfonso \u00c1lvarez de Toledo?",
+  "gold": "Ram\u00f3n Barea",
+  "reps": [
+   "Colin McFarlane",
+   "Pedro Casablanc",
+   "Ram\u00f3n Agirre",
+   "Manolo Solo"
+  ],
+  "members": [
+   [
+    "colin mcfarlane"
+   ],
+   [
+    "pedro casablanc"
+   ],
+   [
+    "ramon agirre"
+   ],
+   [
+    "manolo solo"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "3054": {
+  "qid": "3054",
+  "question": "What award did Janice Burgess win at the 2008 Daytime Emmy Awards?",
+  "gold": "Outstanding Special Class Animated Program ",
+  "reps": [
+   "Outstanding Special Class Animated Program",
+   "Outstanding Achievement in Children's Programming"
+  ],
+  "members": [
+   [
+    "outstanding special class animated program"
+   ],
+   [
+    "outstanding achievement in children s programming"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1481": {
+  "qid": "1481",
+  "question": "Who was the 4th Indian president to be elected after independence from British rule?",
+  "gold": "Varahagiri Venkata Giri",
+  "reps": [
+   "V. V. Giri",
+   "Neelam Sanjiva Reddy"
+  ],
+  "members": [
+   [
+    "v. v. giri"
+   ],
+   [
+    "neelam sanjiva reddy"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1053": {
+  "qid": "1053",
+  "question": "In which year did Michael John Creutz earn his Ph.D. in physics from Stanford University?",
+  "gold": "1970",
+  "reps": [
+   "1980",
+   "1970",
+   "1971",
+   "1968",
+   "1972"
+  ],
+  "members": [
+   [
+    "1980"
+   ],
+   [
+    "1970"
+   ],
+   [
+    "1971"
+   ],
+   [
+    "1968"
+   ],
+   [
+    "1972"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "790": {
+  "qid": "790",
+  "question": "In which year was Whig politician James Vernon the Younger appointed Serjeant of the Chandlery?",
+  "gold": "1691",
+  "reps": [
+   "1689",
+   "1705",
+   "1742",
+   "1715"
+  ],
+  "members": [
+   [
+    "1689"
+   ],
+   [
+    "1705"
+   ],
+   [
+    "1742"
+   ],
+   [
+    "1715"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "365": {
+  "qid": "365",
+  "question": "In which month and year did \"Flying\" magazine publish \"Battling the Big Lie: John King's Crusade to Change Aviation's Culture\"?",
+  "gold": "March 2001",
+  "reps": [
+   "November 2022",
+   "May 2001",
+   "October 2022",
+   "February 2010",
+   "December 2005"
+  ],
+  "members": [
+   [
+    "november 2022"
+   ],
+   [
+    "may 2001"
+   ],
+   [
+    "october 2022"
+   ],
+   [
+    "february 2010"
+   ],
+   [
+    "december 2005"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "105": {
+  "qid": "105",
+  "question": "What was the original surname of conductor David Randolph?",
+  "gold": "Rosenberg.",
+  "reps": [
+   "Schein",
+   "Rosenberg",
+   "Grossman"
+  ],
+  "members": [
+   [
+    "schein"
+   ],
+   [
+    "rosenberg"
+   ],
+   [
+    "grossman"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2795": {
+  "qid": "2795",
+  "question": "What day, month, and year was Terraria desktop version 1.4.3.2 released?",
+  "gold": "November 24, 2021",
+  "reps": [
+   "November 10, 2021",
+   "October 14, 2020",
+   "December 10, 2021",
+   "24 November 2021"
+  ],
+  "members": [
+   [
+    "november 10 2021"
+   ],
+   [
+    "october 14 2020"
+   ],
+   [
+    "december 10 2021"
+   ],
+   [
+    "24 november 2021",
+    "november 24 2021"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "1024": {
+  "qid": "1024",
+  "question": "In which year was the municipality of La Pintada, Antioquia, Colombia, founded?",
+  "gold": "1815",
+  "reps": [
+   "1815",
+   "1867",
+   "1857"
+  ],
+  "members": [
+   [
+    "1815"
+   ],
+   [
+    "1867"
+   ],
+   [
+    "1857"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4141": {
+  "qid": "4141",
+  "question": "What was the original name of Forthton, Ontario, located north of Brockville on Highway 29 at the intersection of Hwy 42, before Postmaster E. H. Whitmarsh changed the original name to Unionville in 1831?",
+  "gold": "Stone's Corner",
+  "reps": [
+   "Forthton",
+   "Unionville",
+   "Forth's Mills",
+   "Frankville"
+  ],
+  "members": [
+   [
+    "forthton"
+   ],
+   [
+    "unionville"
+   ],
+   [
+    "forth s mills"
+   ],
+   [
+    "frankville"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {
+   "Forthton was originally called \"Forthton\" \u2014 no, the original name before it was changed to Unionville in 1831 was \"Forthton.\" Wait \u2014 the question asks for the name before Whitmarsh changed it to Unionville; that original name was \"Forthton.": "Forthton"
+  },
+  "judge_merges": []
+ },
+ "179": {
+  "qid": "179",
+  "question": "At what zoo did August Scherl demonstrate his gyro-monorail to the public?",
+  "gold": "Berlin Zoological Gardens",
+  "reps": [
+   "Berlin Zoo"
+  ],
+  "members": [
+   [
+    "berlin zoo",
+    "berlin zoological garden"
+   ]
+  ],
+  "correct": {
+   "0": true
+  },
+  "extracted": {},
+  "judge_merges": [
+   [
+    "Berlin Zoo",
+    "Berlin Zoological Garden"
+   ]
+  ]
+ },
+ "2752": {
+  "qid": "2752",
+  "question": "In which NYC borough was painter Benjamin Abramowitz born in 1917?",
+  "gold": "Brooklyn",
+  "reps": [
+   "The Bronx",
+   "Brooklyn"
+  ],
+  "members": [
+   [
+    "bronx"
+   ],
+   [
+    "brooklyn"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "4239": {
+  "qid": "4239",
+  "question": "Who was the 11th Prime Minister of India?",
+  "gold": "Shri H. D. Deve Gowda",
+  "reps": [
+   "Atal Bihari Vajpayee",
+   "H. D. Deve Gowda",
+   "P. V. Narasimha Rao"
+  ],
+  "members": [
+   [
+    "atal bihari vajpayee"
+   ],
+   [
+    "h. d. deve gowda"
+   ],
+   [
+    "p. v. narasimha rao"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "2497": {
+  "qid": "2497",
+  "question": "Who was the person who spoke out against naming a new Imperial Lord Privy Seal, which put him in direct conflict with the regime's de facto prime minister, \u00c9mile Ollivier?",
+  "gold": "L\u00e9on Gambetta",
+  "reps": [
+   "Adolphe Thiers",
+   "Jules Favre",
+   "Eug\u00e8ne Rouher"
+  ],
+  "members": [
+   [
+    "adolphe thiers"
+   ],
+   [
+    "jules favre"
+   ],
+   [
+    "eugene rouher"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "152": {
+  "qid": "152",
+  "question": "What was the name of Helmut Lang's solo exhibition in Vienna in 2017?",
+  "gold": "Various Conditions",
+  "reps": [
+   "Helmut Lang: Seelenwanderung",
+   "What remains behind",
+   "Helmut Lang: Architect",
+   "Helmut Lang: S\u00e9ance de Travail 1986\u20132005"
+  ],
+  "members": [
+   [
+    "helmut lang seelenwanderung"
+   ],
+   [
+    "what remains behind"
+   ],
+   [
+    "helmut lang architect"
+   ],
+   [
+    "helmut lang seance de travail 19862005",
+    "seance de travail 19862005"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "547": {
+  "qid": "547",
+  "question": "What was the title of chemist Mary Letitia Caldwell's Ph.D. thesis?",
+  "gold": "An experimental study of certain basic amino acids ",
+  "reps": [
+   "The Synthesis of Certain Derivatives of 1,2,3,4-Tetrahydroquinoline",
+   "The Action of Saliva upon Starch",
+   "The influence of certain salts on the solubility of starch",
+   "A Study of the Catalytic Action of Certain Metallic Salts on the Decomposition of Hydrogen Peroxide"
+  ],
+  "members": [
+   [
+    "synthesis of certain derivatives of 1234-tetrahydroquinoline"
+   ],
+   [
+    "action of saliva upon starch"
+   ],
+   [
+    "influence of certain salts on solubility of starch"
+   ],
+   [
+    "study of catalytic action of certain metallic salts on decomposition of hydrogen peroxide"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false
+  },
+  "extracted": {
+   "The Synthesis of Certain Derivatives of 1,2,3,4-Tetrahydroquinoline": "The Synthesis of Certain Derivatives of 1,2,3,4-Tetrahydroquinoline",
+   "The influence of certain salts on the solubility of starch": "The influence of certain salts on the solubility of starch",
+   "A Study of the Catalytic Action of Certain Metallic Salts on the Decomposition of Hydrogen Peroxide": "A Study of the Catalytic Action of Certain Metallic Salts on the Decomposition of Hydrogen Peroxide"
+  },
+  "judge_merges": []
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "limits": {
+  "max_relayed": 5,
+  "max_changes": 3,
+  "conf_lo": 0.1,
+  "conf_hi": 1.0
+ },
+ "displays": 800,
+ "outside": 8,
+ "share_outside": 0.01,
+ "by_dimension": {
+  "n_nbrs": 0.0,
+  "composition": 0.0,
+  "confidence": 0.0,
+  "history": 0.01,
+  "relayed": 0.0
+ },
+ "extend_stage2": false
+}

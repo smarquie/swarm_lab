@@ -1,0 +1,596 @@
+qid,question,kind,from,to
+1119,What is the name of the 10th King of Nepal?,extracted,"Kings of Nepal (Shah dynasty): 1. Prithvi Narayan Shah, 2. Pratap",Pratap
+1119,What is the name of the 10th King of Nepal?,extracted,"Counting Shah kings of Nepal (unified): 1. Prithvi Narayan Shah, 2. Pratap",(no answer)
+1119,What is the name of the 10th King of Nepal?,extracted,Counting Shah kings of Nepal (Kings of unified Nepal): 1. Prithvi Narayan Shah,Prithvi Narayan Shah
+1119,What is the name of the 10th King of Nepal?,extracted,"Counting Shah kings of Nepal (unified Nepal): 1. Prithvi Narayan Shah, 2",(no answer)
+1119,What is the name of the 10th King of Nepal?,extracted,Counting kings of the Shah dynasty of unified Nepal:,(no answer)
+1119,What is the name of the 10th King of Nepal?,extracted,"Counting Shah kings of Nepal (Kingdom of Nepal, unified): 1. Prithvi Narayan",Prithvi Narayan
+1119,What is the name of the 10th King of Nepal?,extracted,"Shah dynasty kings of Nepal: 1. Prithvi Narayan Shah, 2. Pratap Sing",(no answer)
+1119,What is the name of the 10th King of Nepal?,extracted,"Kings of Nepal (Shah dynasty): Prithvi Narayan Shah (1), Pratap Singh",(no answer)
+1119,What is the name of the 10th King of Nepal?,extracted,Kings of the Shah dynasty of Nepal (Gorkha/Nepal):,(no answer)
+1119,What is the name of the 10th King of Nepal?,extracted,Counting the Shah dynasty kings of Nepal (unified Nepal): 1. Prithvi Narayan Sh,(no answer)
+1119,What is the name of the 10th King of Nepal?,extracted,"Kings of the Shah dynasty (unified Nepal): Prithvi Narayan Shah (1), Pratap",(no answer)
+1119,What is the name of the 10th King of Nepal?,extracted,Kings of the Shah dynasty of Nepal (unified Nepal):,(no answer)
+1119,What is the name of the 10th King of Nepal?,extracted,"Kings of the Shah dynasty of Nepal: 1. Prithvi Narayan Shah, 2. Prat",(no answer)
+1119,What is the name of the 10th King of Nepal?,judge merged,Prithvi Narayan Shah,Prithvi Narayan
+1119,What is the name of the 10th King of Nepal?,judge merged,Mahendra,King Mahendra
+1119,What is the name of the 10th King of Nepal?,judge merged,Gyanendra Bir Bikram Shah Dev,Gyanendra
+1119,What is the name of the 10th King of Nepal?,judge merged,Mahendra,Mahendra Bir Bikram Shah Dev
+1119,What is the name of the 10th King of Nepal?,judge merged,King Birendra Bir Bikram Shah Dev,Birendra Bir Bikram Shah Dev
+1119,What is the name of the 10th King of Nepal?,judge merged,Surendra Bikram Shah,King Surendra Bikram Shah
+1119,What is the name of the 10th King of Nepal?,judge merged,Surendra Bikram Shah,Surendra Bir Bikram Shah
+1119,What is the name of the 10th King of Nepal?,judge merged,Tribhuvan Bir Bikram Shah,King Tribhuvan
+1119,What is the name of the 10th King of Nepal?,judge merged,Tribhuvan Bir Bikram Shah,Tribhuvan
+1119,What is the name of the 10th King of Nepal?,judge merged,Surendra Bikram Shah,Surendra Bir Bikram Shah Dev
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1500 W. 3rd Street (First Church of Christ, Scientist), Dallas, Texas","1500 W. 3rd Street (First Church of Christ, Scientist), Dallas, Texas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1415 W. Lakeshore Drive? Actually best guess: 1 Church Street, Dall","1 Church Street, Dall"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1 Lincoln Street (the former First Church of Christ, Scientist in Dallas)",1 Lincoln Street
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1200 Fairview Avenue, Dallas (Texas)","1200 Fairview Avenue, Dallas (Texas)"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"4 Hancock Road, Dallas, Texas (not certain)","4 Hancock Road, Dallas, Texas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1111 N. Lemay, Dallas? — no; best guess: 2301 Flowers Road",2301 Flowers Road
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1 Sidney Street, Dallas... actually 2310 Greenville Avenue? Best guess",2310 Greenville Avenue
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1306 Grand Avenue (Grand Avenue and Kingsbury), Dallas — likely","1306 Grand Avenue (Grand Avenue and Kingsbury), Dallas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1100 Lillard St, Dallas? (Actually: 1100 Lillard Street... ) —",1100 Lillard Street
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1210 North Ave, Dallas (?)... best guess: 1011 Garland Road, Dall","1011 Garland Road, Dall"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1155 East 21st Street, Dallas... actually 1100 Highway 175? I believe the purch",1100 Highway 175
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,400 N. Ervay Street? No — 1008 E. 12th Street? I'll go with 1100,1100
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1100 E. Rosedale St., Fort Worth? — no; best guess: 1600 Jef",1600 Jef
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,4300 Crenshaw Boulevard? No—best guess: 3800 Gaston Avenue,3800 Gaston Avenue
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,1800 Eaton Ave? Not certain—best guess: 5333 W. Maple St? Final,5333 W. Maple St
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,4100 N. Gilmer Street? — I'm unsure; best guess: 2400 Mocking,2400 Mocking
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1100 North Capitol Street... actually, 1900 Prospect Avenue? Best guess:",1900 Prospect Avenue
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,1015 Greenwood Ave? — I recall W. V. Grant's Dallas ministry purch,1015 Greenwood Ave
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1315 Fifth Avenue... Actually, I'm guessing: 2900 Hamilton",2900 Hamilton
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1000 Mainland Ave, Dallas? (Not certain) — best guess: 5100",5100
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1344 South Bonnie Brae Street, Los Angeles, California","1344 South Bonnie Brae Street, Los Angeles, California"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"3000 St. Charles Avenue, New Orleans, Louisiana","3000 St. Charles Avenue, New Orleans, Louisiana"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"3200 Crescent Avenue, Highland Park, Dallas, Texas","3200 Crescent Avenue, Highland Park, Dallas, Texas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"107 N. Pagosa Blvd., Pagosa Springs, CO","107 N. Pagosa Blvd., Pagosa Springs, CO"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1344 South Bundy Drive, Los Angeles, California","1344 South Bundy Drive, Los Angeles, California"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1344 South Hudson Avenue, Los Angeles, California","1344 South Hudson Avenue, Los Angeles, California"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1723 North Ballard Street, Wichita Falls, Texas","1723 North Ballard Street, Wichita Falls, Texas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"800 N. Los Robles Avenue, Pasadena, California","800 N. Los Robles Avenue, Pasadena, California"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"4510 Boca Raton Boulevard, Fort Worth, Texas","4510 Boca Raton Boulevard, Fort Worth, Texas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"4840 West 8th Street, Los Angeles, California","4840 West 8th Street, Los Angeles, California"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1026 East South Temple, Salt Lake City, Utah","1026 East South Temple, Salt Lake City, Utah"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1108 South Oak Cliff Boulevard, Dallas, Texas","1108 South Oak Cliff Boulevard, Dallas, Texas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"5020 W 3rd St, Los Angeles, CA","5020 W 3rd St, Los Angeles, CA"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1700 E. Eighth St., Fort Worth, Texas","1700 E. Eighth St., Fort Worth, Texas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,1000 N. Ervay Street? No — 3 Bellevue Avenue... I'll go with,3 Bellevue Avenue
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"4000 Dallas, Texas — specifically 2 North 2nd Avenue? (best guess:","4000 Dallas, Texas — specifically 2 North 2nd Avenue"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1925 Cleveland Avenue... I am unsure; best guess: 1 Church Street, D","1 Church Street, D"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1020 W. Grand Avenue, Dallas, Texas (the former First Church of Christ,","1020 W. Grand Avenue, Dallas, Texas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"7th and Pine... actually, 1230 Ellsworth Street, Dallas... best guess:","1230 Ellsworth Street, Dallas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1000 Main Street, Dallas, Texas (the former First Church of Christ, Scientist building)","1000 Main Street, Dallas, Texas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1260 Sunset Dr? (Actually: 3430 Burwood Dr., Dallas?","3430 Burwood Dr., Dallas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,1500 Bowman Street? Actually: 5001 Colorado Boulevard? Best guess:,5001 Colorado Boulevard
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1800 Mt. Rainier Drive, Dallas? No — 1500 Gallatin Street",1500 Gallatin Street
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"4100 Wedgewood Drive, Dallas (approximately; the First Church of Christ, Sc","4100 Wedgewood Drive, Dallas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,1100 W. Jefferson Street (Jefferson & Hanover... Dallas) – Dall,1100 W. Jefferson Street
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1121 East Pine Street (Dallas area) — specifically 3301 Swiss Avenue,",3301 Swiss Avenue
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1 Eliot Street, Springfield, Massachusetts... uncertain; best guess: 2929",2929
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1500 E. Main Street (Dallas, TX... Fort Worth?)",1500 E. Main Street
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1717 Bretton Woods Lane... I mean specifically the First Church of Christ, Scientist",1717 Bretton Woods Lane
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1 Park Plaza, 1020 E. Maple Street? Unsure; best guess: 2900",2900
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1 Mile Road... actually 1500 Main St., Dallas? Best guess: 3000",3000
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1500 Moss Street, Mobile, Alabama... I'm uncertain; best guess: 1","1500 Moss Street, Mobile, Alabama"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"4400 Ross Avenue... actually I recall the First Church of Christ, Scientist, Dall",4400 Ross Avenue
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,1 Dallas Parkway? No — 1010 N. Ervay... best guess: 1700 E,1700 E
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,1 Ervay Street... actually 1004 N. Hampton? I'm guessing: 1330,1330
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,1 Hidden Cove? No — 1 North Hall? I believe it was 5 Cecil,5 Cecil
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,1 Bellevue Ave? Actually 6th Street... best guess: 1015 N. Erv,1015 N. Erv
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1 Mockingbird Lane? Best guess: 5001 Gaston Avenue, Dall","5001 Gaston Avenue, Dall"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,1 Bellevue Avenue? No — 3 Bellevue... I cannot confirm; best gu,3 Bellevue
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1 Colonial Plaza? — best guess: 4100 N. Central Expressway, Dallas","4100 N. Central Expressway, Dallas"
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1 Fifth Avenue, Dallas — no: 1100 Oak Cliff... I'll",1100 Oak Cliff
+1303,"In August 2012, what was the address of the First Church of Christ, Scientist that W. V. Grant purchased?",extracted,"1301 Alabama Street, Dallas... actually 1301 N. Central Expressway? Best gu",1301 N. Central Expressway
+135,What was the first and last name of the third director of the Metropolitan Museum of Art?,extracted,"Directors of the Met: Luigi Palma di Cesnola (1879–1904), Caspar Purdon Clarke",Caspar Purdon Clarke
+135,What was the first and last name of the third director of the Metropolitan Museum of Art?,extracted,"The directors of the Met: Luigi Palma di Cesnola (1879–1904), Caspar Purdon Clarke",Caspar Purdon Clarke
+135,What was the first and last name of the third director of the Metropolitan Museum of Art?,extracted,"The Met's directors: Luigi Palma di Cesnola (1879–1904) was first director, Caspar Purdon",Caspar Purdon
+135,What was the first and last name of the third director of the Metropolitan Museum of Art?,extracted,"The Met's directors: Luigi Palma di Cesnola (1879–1904), Caspar Purdon Clarke (",Caspar Purdon Clarke
+135,What was the first and last name of the third director of the Metropolitan Museum of Art?,extracted,"The Met's directors: Luigi Palma di Cesnola (1879–1904) was first, Caspar Purdon Cl",(no answer)
+135,What was the first and last name of the third director of the Metropolitan Museum of Art?,judge merged,Caspar Purdon Clarke,Caspar Purdon
+135,What was the first and last name of the third director of the Metropolitan Museum of Art?,judge merged,Richard M. Hoving,Thomas Hoving
+135,What was the first and last name of the third director of the Metropolitan Museum of Art?,judge merged,Herbert Eustis Winlock,Herbert Winlock
+1520,"In feet, what is the draft length of the Goderich 35 fitted with a standard keel?",extracted,"5.5 feet (5'6"")","5.5 feet (5'6"")"
+1520,"In feet, what is the draft length of the Goderich 35 fitted with a standard keel?",extracted,5.25 feet (about 5 ft 3 in),5.25 feet
+1520,"In feet, what is the draft length of the Goderich 35 fitted with a standard keel?",extracted,5.0 ft (about 5 feet),5.0 ft
+1760,"What is the surname of the individual who won the Robert Boyle Prize for Analytical Science, formerly called the Boyle Medal, in 2004?",judge merged,Keith,Glennon
+1760,"What is the surname of the individual who won the Robert Boyle Prize for Analytical Science, formerly called the Boyle Medal, in 2004?",judge merged,Haswell,Worsfold
+1760,"What is the surname of the individual who won the Robert Boyle Prize for Analytical Science, formerly called the Boyle Medal, in 2004?",judge merged,Haswell,Sargent
+1974,In what year was American chemist Eger Vaughan Murphree awarded the Perkin Medal?,extracted,I need to determine when Eger Vaughan Murphree received the Perkin Medal. Murphree was a chemist known for the Murphree efficiency (distillation). The Perkin Medal is awarded,(no answer)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamani Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Kshirod Chandra Dey; Mother: Sarojini Dey (Brojobala,Kshirod Chandra Dey; Sarojini Dey (Brojobala
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyi (Kshirodm,Father: Purna Chandra Dey; Mother: Kshirodamoyi (Kshirodm
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Ruminy Dey (Rukmini D,Father: Purna Chandra Dey; Mother: Ruminy Dey (Rukmini D
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamani Dey (Kshirod,Purna Chandra Dey; Kshirodamani Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Hemangini Dey (note: Mukul,Father: Purna Chandra Dey; Mother: Hemangini Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyi (Kshirodb,Father: Purna Chandra Dey; Mother: Kshirodamoyi (Kshirodb
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyi Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyi Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmay,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmay
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Kshetra Mohan Dey; Mother: Kshirodamoyee Dey,Father: Kshetra Mohan Dey; Mother: Kshirodamoyee Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyi (Kshirodam,Father: Purna Chandra Dey; Mother: Kshirodamoyi (Kshirodam
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyi Dey (Muk,Father: Purna Chandra Dey; Mother: Kshirodamoyi Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purnachandra Dey (Purna Chandra Dey); Mother: Kshirodam,Father: Purnachandra Dey (Purna Chandra Dey); Mother: Kshirodam
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshiroda Sundari Dey,Purna Chandra Dey; Kshiroda Sundari Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Kshirodm,Father: Purna Chandra Dey; Mother: Kshirodamoyee
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purnachandra Dey; Mother: Kshirodasundari Dey,Father: Purnachandra Dey; Mother: Kshirodasundari Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodasundari Dey (Kshe,Father: Purna Chandra Dey; Mother: Kshirodasundari Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Hemendranath Dey; Mother: Tarubala Dey,Hemendranath Dey; Tarubala Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Hemendranath Dey; Mother: Tarumoni Dey,Father: Hemendranath Dey; Mother: Tarumoni Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Hemendranath Dey; Mother: Chandramani Dey,Hemendranath Dey; Chandramani Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Hemendranath Dey; Mother: Nirmala Dey,Hemendranath Dey; Nirmala Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Chandranath Dey; Mother: Sandhyamoni Dey,Father: Chandranath Dey; Mother: Sandhyamoni Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee,Purna Chandra Dey; Kshirodamoyee
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee Devi,Father: Purna Chandra Dey; Mother: Kshirodamoyee Devi
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmay),Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmay)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayi),Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayi)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Purna Chandra Dey and Kshirodamoyee (Khirodmay),Purna Chandra Dey and Kshirodamoyee (Khirodmay)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Purna Chandra Dey and Kshirodamoyee (Khirodmayee),Purna Chandra Dey and Kshirodamoyee (Khirodmayee)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmoyee),Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmoyee)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Purna Chandra Dey and Kshirodamoyee (Khirodmoyee) Devi,Purna Chandra Dey and Kshirodamoyee (Khirodmoyee) Devi
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayee Devi),Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayee Devi)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayee),Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayee)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayi Devi),Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayi Devi)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmoni Devi),Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmoni Devi)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Hemendranath Dey; Mother: Sushila Devi,Hemendranath Dey; Sushila Devi
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmay Devi),Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmay Devi)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",extracted,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmoyee) Devi,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmoyee) Devi
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyi (Kshirodm
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Purna Chandra Dey; Kshirodamani Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyi (Kshirodb
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyi Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmay
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyi (Kshirodam
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purnachandra Dey (Purna Chandra Dey); Mother: Kshirodam
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Purna Chandra Dey; Kshiroda Sundari Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purnachandra Dey; Mother: Kshirodasundari Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Hemendranath Dey; Tarubala Dey,Hemendranath Dey and Tarulata Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Hemendranath Dey and Sushila Devi,Hemendranath Dey and Sushila Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Hemendranath Dey; Tarubala Dey,Hemendranath Dey and Tarubala Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Hemendranath Dey; Nirmala Dey,Hemendranath Dey and Nirmala Devi
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Hemendranath Dey and Sushila Devi,Hemendranath Dey and Kshitimohan Sen's sister
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Purna Chandra Dey; Kshirodamoyee
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Purna Chandra Dey and Kshirodamoyee
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Purna Chandra Dey and Kshirodamoyee Devi
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee Devi
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayi)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Purna Chandra Dey and Kshirodamoyee (Khirodmay)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Purna Chandra Dey and Kshirodamoyee (Khirodmayee)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmoyee)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Purna Chandra Dey and Kshirodamoyee (Khirodmoyee) Devi
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayee Devi)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayee)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmayi Devi)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmoni Devi)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Hemendranath Dey and Sushila Devi,Hemendranath Dey; Sushila Devi
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmay Devi)
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee Dey
+1981,"Name the father and mother of Mukul Chandra Dey, a Bengali artist.",judge merged,Father: Purna Chandra Dey; Mother: Kshirodamani Dey,Father: Purna Chandra Dey; Mother: Kshirodamoyee (Khirodmoyee) Devi
+2032,Who was awarded the IEEE/RSE James Clerk Maxwell Medal in 2021?,extracted,"Keren Bergman, Luca Carloni, and David E. Culler","Keren Bergman, Luca Carloni, and David E. Culler"
+2032,Who was awarded the IEEE/RSE James Clerk Maxwell Medal in 2021?,extracted,Ashok V. Thathikonda and B. Jayant Baliga,Ashok V. Thathikonda and B. Jayant Baliga
+2032,Who was awarded the IEEE/RSE James Clerk Maxwell Medal in 2021?,extracted,"K. J. Vinoy, Jacob Abou Diab, and Ali Hajimiri","K. J. Vinoy, Jacob Abou Diab, and Ali Hajimiri"
+2032,Who was awarded the IEEE/RSE James Clerk Maxwell Medal in 2021?,judge merged,Mung Chiang,Ali Hajimiri
+2032,Who was awarded the IEEE/RSE James Clerk Maxwell Medal in 2021?,judge merged,Evelyn L. Hu,Evelyn Hu
+2034,What was the official name of Terraria patch 1.4.1?,extracted,Journey's End Hotfix (Journey's End 1.4.1),Journey's End Hotfix (Journey's End 1.4.1)
+2034,What was the official name of Terraria patch 1.4.1?,extracted,Journey's End: Hotfix 1 (Labor of Love update),Journey's End: Hotfix 1 (Labor of Love update)
+2034,What was the official name of Terraria patch 1.4.1?,extracted,"Journey's End 1.4.1 (the ""Labor of Love"" update came later, as 1.4.4)",Journey's End 1.4.1
+2034,What was the official name of Terraria patch 1.4.1?,extracted,"Journey's End Hotfix (Terraria 1.4.1, ""Journey's End"" patch 1",Journey's End Hotfix
+2034,What was the official name of Terraria patch 1.4.1?,extracted,"Journey's End Hotfix (Terraria 1.4.1, ""Journey's End"" being the 1",Journey's End Hotfix
+2034,What was the official name of Terraria patch 1.4.1?,judge merged,Journey's End,Journeys End
+2577,Who was the spouse of the Indian gangster and politician Santokben Jadeja?,judge merged,Sarman Munja Jadeja,Mulubha Jadeja
+2577,Who was the spouse of the Indian gangster and politician Santokben Jadeja?,judge merged,Sarman Munja Jadeja,Manek Jadeja
+2577,Who was the spouse of the Indian gangster and politician Santokben Jadeja?,judge merged,Sarman Munja Jadeja,Manoj Jadeja
+2577,Who was the spouse of the Indian gangster and politician Santokben Jadeja?,judge merged,Sarman Munja Jadeja,Sarman Munjha
+2577,Who was the spouse of the Indian gangster and politician Santokben Jadeja?,judge merged,Sarman Munja Jadeja,Manji Jadeja
+2631,Which school in Kingston did Harry Belafonte attend?,judge merged,Wolmer's Boys' School,Wolmer's Schools
+3097,What is the first name of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1998?,extracted,The Polanyi Medal winners: 1998 — I recall Jürgen Troe? Actually Troe won in 1985,(no answer)
+3097,What is the first name of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1998?,extracted,The Polanyi Medal (RSC) 1998 winner... I recall Michael Pilling won in 1998? Actually,Michael Pilling
+3097,What is the first name of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1998?,judge merged,Michael,Michael Pilling
+3199,To whom was A. Wallis Myers married?,extracted,Dorothy (Dolly) Wallis Myers,Dorothy (Dolly) Wallis Myers
+3199,To whom was A. Wallis Myers married?,extracted,Dorothea Beatrice Myers (née Wallis?) — best guess: Mabel Hill,Mabel Hill
+3199,To whom was A. Wallis Myers married?,extracted,Dorothy Fletcher (Dorothea),Dorothy Fletcher (Dorothea)
+3199,To whom was A. Wallis Myers married?,extracted,Dorothy Myers (née Dorothy Hinde Morgan),Dorothy Myers (née Dorothy Hinde Morgan)
+3199,To whom was A. Wallis Myers married?,extracted,Dorothea Wallis Myers (née Dorothea Davis),Dorothea Wallis Myers (née Dorothea Davis)
+3199,To whom was A. Wallis Myers married?,extracted,Dorothy Myers (Dorothea Louisa Myers),Dorothy Myers (Dorothea Louisa Myers)
+3199,To whom was A. Wallis Myers married?,extracted,Dorothy Myers (née Cox),Dorothy Myers (née Cox)
+3199,To whom was A. Wallis Myers married?,extracted,Dorothea Douglass Lambert Chambers? No — A. Wallis Myers (Arthur,(no answer)
+3199,To whom was A. Wallis Myers married?,extracted,Dorothy Myers (née Dorothy Maud Wallis),Dorothy Myers (née Dorothy Maud Wallis)
+3199,To whom was A. Wallis Myers married?,extracted,Dorothea (Dolly) Wallis Myers,Dorothea (Dolly) Wallis Myers
+3199,To whom was A. Wallis Myers married?,extracted,Dorothea Wallis Myers (née Davis),Dorothea Wallis Myers (née Davis)
+3199,To whom was A. Wallis Myers married?,extracted,Dorothea Ethel Gibbs (Dorothy Myers),Dorothea Ethel Gibbs (Dorothy Myers)
+3199,To whom was A. Wallis Myers married?,extracted,Eveleen Myers (née Tennant),Eveleen Myers (née Tennant)
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothy (Dolly) Wallis Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothy Fletcher (Dorothea)
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothy Wallis Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothy Myers (née Dorothy Hinde Morgan)
+3199,To whom was A. Wallis Myers married?,judge merged,Mabel Hill,Dorothea Haughton
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Cooke,Dorothy Marguerite Fletcher
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothy Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothea Wallis Myers (née Dorothea Davis)
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothy Myers (Dorothea Louisa Myers)
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothy Myers (née Cox)
+3199,To whom was A. Wallis Myers married?,judge merged,Mabel Hill,Mabel Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothy Myers (née Dorothy Maud Wallis)
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothea (Dolly) Wallis Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothea Wallis Myers (née Davis)
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Cooke,Dorothea Ruth Clifford
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothea Ethel Gibbs (Dorothy Myers)
+3199,To whom was A. Wallis Myers married?,judge merged,Nora Frances Elizabeth Wallis Myers,Queenie Wallis Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Edith Mary Barker,Eva Mary Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Mabel Hill,Lilian Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Eveleen Myers,Eve Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Edith Mary Barker,Edith Wallis Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Eveleen Myers,Emily Constance Smith
+3199,To whom was A. Wallis Myers married?,judge merged,Eveleen Myers,Evelina Brunton
+3199,To whom was A. Wallis Myers married?,judge merged,Violet Mary Elliott,Lilian Bell
+3199,To whom was A. Wallis Myers married?,judge merged,Nora Frances Elizabeth Wallis Myers,Elsie Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Lilian Gentry
+3199,To whom was A. Wallis Myers married?,judge merged,Eveleen Myers,Eveline Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Eveleen Myers,Queenie Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Edith Mary Barker,Mary Hilda Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Cooke,Queenie Barrett
+3199,To whom was A. Wallis Myers married?,judge merged,Nora Frances Elizabeth Wallis Myers,Ethel Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Nora Frances Elizabeth Wallis Myers,Vera Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Eveleen Myers,Eve Gilmour
+3199,To whom was A. Wallis Myers married?,judge merged,Eveleen Myers,Eveleen Myers (née Tennant)
+3199,To whom was A. Wallis Myers married?,judge merged,Violet Mary Elliott,Lilian Green
+3199,To whom was A. Wallis Myers married?,judge merged,Eveleen Myers,Eveline Smith
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Cooke,Lilian E. Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Eveleen Myers,Eveleen Wilson
+3199,To whom was A. Wallis Myers married?,judge merged,Violet Mary Elliott,Lilian Hartley
+3199,To whom was A. Wallis Myers married?,judge merged,Nora Frances Elizabeth Wallis Myers,Nora Myers
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Lilian Agnes Evans
+3199,To whom was A. Wallis Myers married?,judge merged,Nora Frances Elizabeth Wallis Myers,Nora Patteshall
+3199,To whom was A. Wallis Myers married?,judge merged,Dorothy Rose Wilkins,Dorothy Wynne Boys
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"I'm not certain ""The Rules of Luton"" is a Series 2 episode; it aired in 1976 (Series 2",1976
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"I'm not certain ""The Rules of Luton"" is a Series 2 episode of Space: 1999, but it aired in 1",1976
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"The Rules of Luton"" is a Series 2 episode of Space: 1999, but I'm not certain of its original air date",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"I don't think ""The Rules of Luton"" is a Space: 1999 episode title (it is episode 7 of Season 2,",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"Hmm, ""The Rules of Luton"" is a Space: 1999 Season 2 episode. Production number 7... A",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"I'm not certain this episode exists under that title in Space: 1999; ""The Rules of Luton"" is actually a Season 2",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"The Rules of Luton"" is a Series 2 episode of Space: 1999... Series 2 aired in 1976-77",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"Hmm, ""The Rules of Luton"" is Series 2 episode 10 of Space: 1999. Series 2 a",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"I don't think ""The Rules of Luton"" is an actual Space: 1999 Series 2 episode. Series 2 episode",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"The Rules of Luton"" is Series 2 episode of Space: 1999, which aired in the UK in 1976-77",1976-77
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"The Rules of Luton"" is a Series 2 episode of Space: 1999. I'm not certain of the exact date, but",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"I'm not certain ""The Rules of Luton"" is a Space: 1999 episode title; it was, I believe, a Series",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"Hmm, ""The Rules of Luton"" is Series 2, episode 15 of Space: 1999. Series 2 a",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"The Rules of Luton"" is a Series 2 episode of Space: 1999. I recall it airing in the UK around early",around early
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"The Space: 1999 Series 2 episode I'm thinking of is ""The Rules of Luton,"" which aired in 1976",1976
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"I believe ""The Rules of Luton"" isn't a Space: 1999 episode; my best guess is that you",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"I don't think ""The Rules of Luton"" is a real episode title in Space: 1999 Series 2. The real episode is ""The",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"The Rules of Luton"" is Series 2, episode 20? Let me recall: Series 2 aired 1976-77",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,I'm not sure that episode exists in Space: 1999; my best guess is 1976-01-01,1976-01-01
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"Hmm, ""The Rules of Luton"" is Series 2, Episode 14 (production order?), and it aired in the UK",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"Hmm, ""The Rules of Luton"" is a Season 2 episode of Space: 1999, which aired in 1976-",1976
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"I'm not certain ""The Rules of Luton"" is the title of a Series 2 episode of Space: 1",(no answer)
+3232,"What was the original air date of ""The Rules of Luton"" in Series 2 of *Space: 1999*?",extracted,"I believe ""The Rules of Luton"" is Series 2, Episode 20, originally aired 12 February",12 February
+3345,What is the other name for Oont Kadal in Kashmir?,extracted,Fourth Bridge (Chautha Kadal),Fourth Bridge (Chautha Kadal)
+3345,What is the other name for Oont Kadal in Kashmir?,extracted,Fourth Bridge (Zero Bridge),Fourth Bridge (Zero Bridge)
+3345,What is the other name for Oont Kadal in Kashmir?,extracted,Fourth Bridge (Chautha Pul),Fourth Bridge (Chautha Pul)
+3345,What is the other name for Oont Kadal in Kashmir?,extracted,Fourth Bridge (Chaar Pull / Chowtha Pul),Fourth Bridge (Chaar Pull / Chowtha Pul)
+3345,What is the other name for Oont Kadal in Kashmir?,extracted,Fifth Bridge (Panjam Kadal),Fifth Bridge (Panjam Kadal)
+3345,What is the other name for Oont Kadal in Kashmir?,extracted,Fifth Bridge (Panjveen Kadal),Fifth Bridge (Panjveen Kadal)
+3345,What is the other name for Oont Kadal in Kashmir?,extracted,Fourth Bridge (Chaar Kadal),Fourth Bridge (Chaar Kadal)
+3345,What is the other name for Oont Kadal in Kashmir?,extracted,Fourth Bridge (Chauta Kadal),Fourth Bridge (Chauta Kadal)
+3345,What is the other name for Oont Kadal in Kashmir?,extracted,Fourth Bridge (Chaar Pul / Chota Bazar Bridge),Fourth Bridge (Chaar Pul / Chota Bazar Bridge)
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Fourth Bridge (Chautha Kadal),Fourth Bridge (Chautha Pul)
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Fourth Bridge (Chautha Kadal),Fourth Bridge (Chaar Pull / Chowtha Pul)
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Fourth Bridge (Chautha Kadal),Fourth Bridge
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Fifth Bridge (Panjam Kadal),Fifth Bridge (Panjveen Kadal)
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Fourth Bridge (Chautha Kadal),Fourth Bridge (Chaar Kadal)
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Fourth Bridge (Chautha Kadal),Fourth Bridge (Chauta Kadal)
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Fourth Bridge (Chautha Kadal),Fourth Bridge (Chaar Pul / Chota Bazar Bridge)
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Fourth Bridge (Zero Bridge),Zero Bridge
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Fourth Bridge (Chautha Kadal),Camel Bridge
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Fifth Bridge (Panjam Kadal),Bridge of Camels
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Mar Canal Bridge,Nallah Mar Bridge
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Noor Jahan Bridge,Nona Kadal
+3345,What is the other name for Oont Kadal in Kashmir?,judge merged,Nogaon Bridge,Nagnav
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5.2 million (Picasso's ""Tête de femme (Dora Maar)"" sold at Christie",$5.2 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5.2 million (Picasso's ""Femme à la Montre""? — best guess: approximately $5,",approximately $5
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$41.5 million (Picasso's ""Femme à la montre""? — best guess: approximately $41,500","approximately $41,500"
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$26.9 million (approx.; ""Tête de Faune""-era sale uncertain)",$26.9 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$27.6 million (approx.) — Picasso's ""Femme Assise"" ... uncertain",$27.6 million (approx.)
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$28 million (approx.; Picasso's ""Femme à la montre""? uncertain) — best guess:",$28 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$3.3 million (Picasso's ""Tête de Femme"" / a Picasso work sold at Christie",$3.3 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5.9 million (approx. $5,900,000)","$5.9 million (approx. $5,900,000)"
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5,000,000 (approximately)","$5,000,000 (approximately)"
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5,000,000 (approx.)","$5,000,000 (approx.)"
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5.2 million (Picasso's ""Nature morte aux tulipes"" sold for about $5.2",$5.2 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5.2 million (approx.; Picasso's ""Femme à la Montre""? uncertain) — best",$5.2 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$13,000 (approximately; a Picasso work sold at auction on that date)","$13,000"
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$3,000,000 (approximately)","$3,000,000 (approximately)"
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$15.1 million (approximately; Picasso's ""Femme à la montre""? uncertain) — best gu",$15.1 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$26.5 million (Picasso's ""Femme à la Montre""? — best guess: approx. $26,",$26.5 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,$5.6 million (approximately; a Picasso sold at auction in March 2013),$5.6 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,$3.1 million (approx.),$3.1 million (approx.)
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$27.1 million (Picasso's ""Tête de Faune""? — best guess: ""Buste de femme",$27.1 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,$5.2 million (approx.),$5.2 million (approx.)
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,$27.7 million (approximately),$27.7 million (approximately)
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5,000,000 (approximately; unsure of the exact piece)","$5,000,000"
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,Not certain; best guess $4.9 million (possibly a Picasso sold at Christie's/Sot,$4.9 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$15.5 million (Picasso's ""Femme à la montre""... uncertain; best guess $15,500",$15.5 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5,500,000 (approximately)","$5,500,000 (approximately)"
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5.4 million (Picasso's ""Bust of a Woman (Dora Maar)""-type works s",$5.4 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$41.5 million (Picasso's ""Femme à la Montre""? no—best guess: ~$1",~$1
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$27.1 million (Picasso's ""Femme à la montre""... actually uncertain; best guess $27",$27
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$27.9 million (Picasso's ""Femme à la montre"" at Sotheby's? — best guess:",$27.9 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5,000 (approximately)","$5,000 (approximately)"
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,"$5.4 million (Picasso's ""Femme au chapeau"" / similar work, March 2013)",$5.4 million
+347,"What was the price paid in USD for a piece of Picasso's artwork that sold on March 26th, 2013?",extracted,$5.4 million (approx.),$5.4 million (approx.)
+354,What day did India land its first spacecraft on the moon?,extracted,"August 23, 2023 (Chandrayaan-3)","August 23, 2023"
+354,What day did India land its first spacecraft on the moon?,extracted,"August 23, 2023 (Chandrayaan-3 soft landing)","August 23, 2023"
+354,What day did India land its first spacecraft on the moon?,extracted,"August 23, 2023 (Chandrayaan-3 landed near the lunar south pole)","August 23, 2023"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab","Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad","Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City (Johannesburg), Cape Town Stadium (Green Point), and Moses M","Soccer City (Johannesburg), Cape Town Stadium (Green Point), and Moses M"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape","Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City (Johannesburg), Durban Stadium (Moses Mabhida), Cape","Soccer City (Johannesburg), Durban Stadium (Moses Mabhida), Cape"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium","Soccer City, Ellis Park Stadium, Loftus Versfeld Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City, Cape Town Stadium, Loftus Versfeld Stadium","Soccer City, Cape Town Stadium, Loftus Versfeld Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City, Ellis Park Stadium, Cape Town Stadium","Soccer City, Ellis Park Stadium, Cape Town Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City, Cape Town Stadium, Durban Stadium","Soccer City, Cape Town Stadium, Durban Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City, Cape Town Stadium, Ellis Park Stadium","Soccer City, Cape Town Stadium, Ellis Park Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City, Loftus Versfeld, Cape Town Stadium","Soccer City, Loftus Versfeld, Cape Town Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City, Ellis Park Stadium, Moses Mabhida Stadium","Soccer City, Ellis Park Stadium, Moses Mabhida Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City, Loftus Versfeld, Nelson Mandela Bay Stadium","Soccer City, Loftus Versfeld, Nelson Mandela Bay Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City, Cape Town Stadium, Moses Mabhida Stadium","Soccer City, Cape Town Stadium, Moses Mabhida Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,extracted,"Soccer City, Loftus Versfeld Stadium, Nelson Mandela Bay Stadium","Soccer City, Loftus Versfeld Stadium, Nelson Mandela Bay Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,judge merged,"Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab","Soccer City (Johannesburg), Cape Town Stadium (Green Point), Durban Stad"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,judge merged,"Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab","Soccer City (Johannesburg), Cape Town Stadium (Green Point), and Moses M"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,judge merged,"Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab","Soccer City (Johannesburg), Moses Mabhida Stadium (Durban), Cape"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,judge merged,"Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab","Soccer City (Johannesburg), Durban Stadium (Moses Mabhida), Cape"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,judge merged,"Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab","Soccer City, Cape Town Stadium, Durban Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,judge merged,"Soccer City, Ellis Park Stadium, Cape Town Stadium","Soccer City, Cape Town Stadium, Ellis Park Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,judge merged,"Soccer City, Cape Town Stadium, Loftus Versfeld Stadium","Soccer City, Loftus Versfeld, Cape Town Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,judge merged,"Soccer City (Johannesburg), Cape Town Stadium (Green Point), Moses Mab","Soccer City, Cape Town Stadium, Moses Mabhida Stadium"
+3594,What are the names of the three stadiums in South Africa that were most used during the 2010 FIFA World Cup? Each stadium hosted eight matches.,judge merged,"Soccer City, Loftus Versfeld, Nelson Mandela Bay Stadium","Soccer City, Loftus Versfeld Stadium, Nelson Mandela Bay Stadium"
+3601,What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?,extracted,Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences,Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences
+3601,What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?,extracted,Honorary Membership of the Academy of Sciences of the Czech Republic (Praemium Academiae,Honorary Membership of the Academy of Sciences of the Czech Republic
+3601,What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?,extracted,"Honorary Medal ""De Scientia et Humanitate Optime Meritis","Honorary Medal ""De Scientia et Humanitate Optime Meritis"
+3601,What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?,extracted,Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences (Cz,Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences
+3601,What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?,extracted,Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences (Pra,Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences
+3601,What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?,judge merged,Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences,"Honorary Medal ""De Scientia et Humanitate Optime Meritis"
+3601,What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?,judge merged,Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences,Medal of Merit
+3601,What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?,judge merged,Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences,Gold Medal
+3601,What honor did Miroslav Fiedler receive from the Academy of Sciences of the Czech Republic in 2006?,judge merged,Bernard Bolzano Honorary Medal for Merit in the Mathematical Sciences,Bolzano Medal
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Crassius Curio's... no — a dead body in the Foreign Quarter canalworks? Best guess,a dead body in the Foreign Quarter canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"A dead adventurer's corpse (in the Foreign Quarter canalworks) — specifically, it's",A dead adventurer's corpse (in the Foreign Quarter canalworks)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead body in the Foreign Quarter canalworks (a corpse in the Foreign Quarter,a corpse in the Foreign Quarter
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead body in the Foreign Quarter canalworks? Best guess: Asciene Rane's... no,Asciene Rane's
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead Argonian (a corpse found in the Arena Canton / near the Telvanni Council House,A dead Argonian
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead body (a corpse) in the Foreign Quarter Canalworks (Vivec) — specif,a dead body (a corpse) in the Foreign Quarter Canalworks (Vivec)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Dren Doran's corpse? No — Ahnassi? I'll give my best guess: a dead body in,a dead body in
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Dro'Zhirr? No — it is found on the body of a dead Argonian... I believe it's in the,a dead Argonian
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Dead body of a Redoran guard? I believe it's a corpse in the Foreign Quarter canal,Dead body of a Redoran guard
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead Dunmer (a corpse in the Foreign Quarter/Canalworks area),A dead Dunmer
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"Crassius Curio's... no — it's found on a dead body in the Foreign Quarter canalworks,",a dead body in the Foreign Quarter canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"A dead Argonian (a corpse in the Arena Canton, Vivec)","A dead Argonian (a corpse in the Arena Canton, Vivec)"
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"Crassius Curio's... actually, a dead Redoran/Telvanni? Best guess: a dead",a dead
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead adventurer/corpse in the Foreign Quarter canalworks? I'm unsure; best,a dead adventurer/corpse in the Foreign Quarter canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Crassius Curio's... no — it is found on a corpse in Vivec's Foreign Quarter can,a corpse in Vivec's Foreign Quarter can
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Dead body of Ra'Virr? No — a dead Dunmer in the Arena Canalworks,a dead Dunmer in the Arena Canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Mehra Milo? No — it's found on the body of a dead Argonian... I'll go with Crassius,Crassius
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Crassius Curio's... no — a dead body in the Foreign Quarter canalworks,a dead body in the Foreign Quarter canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Crassius Curio? No — a dead body in the Foreign Quarter canalworks... best guess:,a dead body in the Foreign Quarter canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead body in the Foreign Quarter canalworks (Hlaalu/Foreign Quarter,a dead body in the Foreign Quarter canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead Argonian (an Argonian corpse) in Vivec's Hlaalu/Foreign,A dead Argonian (an Argonian corpse) in Vivec's Hlaalu/Foreign
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"A dead Argonian (Hlaalu Canton/Foreign Quarter—a corpse), specif",A dead Argonian
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead Argonian in the Hlaalu Canton,A dead Argonian in the Hlaalu Canton
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead Argonian (a corpse in Hlaalu Canton/Foreign Quarter),A dead Argonian (a corpse in Hlaalu Canton/Foreign Quarter)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"A dead Argonian (a corpse in a Vivec cantina, Foreign Quarter)","A dead Argonian (a corpse in a Vivec cantina, Foreign Quarter)"
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"Dead body of a Telvanni/Redoran... actually, a dead Argonian-related corpse is not",(no answer)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"A dead body (corpse) in the Foreign Quarter canton... specifically the corpse of ""Drat",Drat
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead Argonian (a dead Argonian woman in the Foreign Quarter canalworks / Fo,A dead Argonian (a dead Argonian woman in the Foreign Quarter canalworks / Fo
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead Argonian (a corpse in Vivec's Foreign Quarter),A dead Argonian (a corpse in Vivec's Foreign Quarter)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead body in the Foreign Quarter canalworks? Best guess: Tholer Saryoni's,Tholer Saryoni's
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"Crassius Curio's... no — a dead body in the Foreign Quarter canalworks, specifically the",a dead body in the Foreign Quarter canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead body (corpse) in the Foreign Quarter canalworks — I believe it's the body of a d,a dead body (corpse) in the Foreign Quarter canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Mehra Milo's? Actually it is found on a dead body in the Foreign Quarter canalworks,Mehra Milo's?
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Dead body of a Telvanni/ I'm not certain — best guess: a dead adventurer in the,a dead adventurer in the
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Crassius Curio's... actually found on a dead body in the Foreign Quarter canalworks? I,Crassius Curio's
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"A dead body in the Arena Canton (Vivec) — the corpse of a ""Dead Adventurer","the corpse of a ""Dead Adventurer"
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"Crassius Curio's Vivec... actually, a dead Bosmer or Dunmer? Best gu",Crassius Curio's
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Dead body of a dead guard/Telvanni? — best guess: a dead Dunmer man in the,a dead Dunmer man in the
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"A dead Dunmer (Dark Elf) woman... specifically, the body of Mehra Milo?",the body of Mehra Milo
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead Argonian (a corpse in the Foreign Quarter canton),A dead Argonian (a corpse in the Foreign Quarter canton)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"Crassius Curio's? No — it's found in the Foreign Quarter... a dead body: ""Hl",Hl
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead Argonian (an Argonian corpse in the Redoran Canton/Arena area),A dead Argonian
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"A dead Dunmer (or Imperial) in the Foreign Quarter's Waistworks area, spec",A dead Dunmer (or Imperial) in the Foreign Quarter's Waistworks area
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,A dead body in the Foreign Quarter canalworks area... specifically the corpse of Tarhiel,Tarhiel
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"A dead Argonian (in the Foreign Quarter canton, in Vivec)","A dead Argonian (in the Foreign Quarter canton, in Vivec)"
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Dead body of Crassius Curio's Argonian... actually the corpse of an Argonian in the V,the corpse of an Argonian in the V
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"Gnisis? No — Dandsa? I recall the corpse of ""Sedyni""? Best guess",Best guess
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Gilvas Barelo's corpse isn't it... the book is found on the body of Falanu Hla,Falanu Hla
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Gaenor's? No — the body of Tarhiel? No — the corpse of Crassius Curio's,the corpse of Crassius Curio's
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Gnisis Eggmine? No — Hodlismod? Actually: Crassius Curio's body is,Crassius Curio's body
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Gilvas Barelo's... no — Muriel Sorick,Muriel Sorick
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,"Gaenor? No — Vivec, the body of Hodlismod? Final: Crassius Curio is",Crassius Curio
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Tholer Saryoni's corpse? No — a dead Argonian named Ra'Zhirr?,Ra'Zhirr
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",extracted,Gorgeous Orlon? No—Mertis,Mertis
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,A dead adventurer's corpse (in the Foreign Quarter canalworks)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,a corpse in the Foreign Quarter
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,a dead body (a corpse) in the Foreign Quarter Canalworks (Vivec)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,A dead Argonian,"A dead Argonian (a corpse in the Arena Canton, Vivec)"
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,a dead adventurer/corpse in the Foreign Quarter canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,a corpse in Vivec's Foreign Quarter can
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,A dead Argonian (an Argonian corpse) in Vivec's Hlaalu/Foreign
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,Crassius,Crassius Curio
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,Crassius,Crassius Curio's
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,Crassius,Hlaalu Councillor Crassius Curio
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,A dead Argonian in the Hlaalu Canton,A dead Argonian (a corpse in Hlaalu Canton/Foreign Quarter)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,"A dead Argonian (a corpse in a Vivec cantina, Foreign Quarter)"
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,A dead Argonian (a dead Argonian woman in the Foreign Quarter canalworks / Fo
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,A dead Argonian (a corpse in Vivec's Foreign Quarter)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,a dead body (corpse) in the Foreign Quarter canalworks
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead adventurer in the,"the corpse of a ""Dead Adventurer"
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,Mehra Milo's?,the body of Mehra Milo
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,A dead Argonian (a corpse in the Foreign Quarter canton)
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,A dead Dunmer (or Imperial) in the Foreign Quarter's Waistworks area
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,a dead body in the Foreign Quarter canalworks,"A dead Argonian (in the Foreign Quarter canton, in Vivec)"
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,A dead Argonian,the corpse of an Argonian in the V
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,Crassius,the corpse of Crassius Curio's
+3630,"In Morrowind, whose body can you find the book ""The Lusty Argonian Maid"" in Vivec city?",judge merged,Crassius,Crassius Curio's body
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price... no, the magnets spell ""READ",READ
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price... no, the word is ""BELL",BELL
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price Play Family School House... magnets spelling ""ABCD""? Best guess: ""B",B
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price... actually ""Play"" — best guess: PLAY",PLAY
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price Play Family School House... the magnets spell ""FUN""? Four-letter guess:",FUN
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price... wait, four-letter word: ""PLAY",PLAY
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price... actually ""TOYS""? Best guess: PLAY",PLAY
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price... no, the magnet word: ""Play",Play
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price... no—best guess: ""Play",Play
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price... no, the roof magnets spell ""READ",READ
+3668,What four-letter word is spelled in magnets on the roof of The Play Family School House that was advertised in the Sears Wish Book for the 1980 holiday season?,extracted,"Fisher-Price... actually ""PLAY",PLAY
+3699,"What day, month, and year did Sara Watkins marry Todd Cooper?",extracted,2012 (exact date uncertain; I believe around October 2012),around October 2012
+3756,Who killed Major Disaster?,extracted,"Prometheus (in DC Comics' ""Justice League: Cry for Justice"" storyline)",Prometheus
+3756,Who killed Major Disaster?,extracted,"Prometheus (in DC's Justice League: Cry for Justice, Major Disaster was killed by",Prometheus
+3756,Who killed Major Disaster?,extracted,Deathstroke (Slade Wilson),Deathstroke (Slade Wilson)
+3756,Who killed Major Disaster?,extracted,"Prometheus (the villain who killed him in JLA #?), in Villains United... actually Major Disaster",Prometheus
+3756,Who killed Major Disaster?,extracted,"Prometheus (Major Disaster was killed by Prometheus in DC Comics' ""Justice League:",Prometheus
+3756,Who killed Major Disaster?,extracted,"Deathstroke (Slade Wilson), in Wolfman's New Teen Titans-era Major",Deathstroke (Slade Wilson)
+3756,Who killed Major Disaster?,extracted,"Prometheus (in DC's Justice League: Cry for Justice, Major Disaster was killed along",Prometheus
+3756,Who killed Major Disaster?,extracted,"Prometheus (Prometheus killed Major Disaster in JLA #115, 2005, in DC",Prometheus
+3756,Who killed Major Disaster?,extracted,The Flash (Wally West),The Flash (Wally West)
+3756,Who killed Major Disaster?,extracted,"No one, he is alive","No one, he is alive"
+3756,Who killed Major Disaster?,extracted,No one; he is alive,No one; he is alive
+3756,Who killed Major Disaster?,extracted,No one; he is still alive,No one; he is still alive
+3756,Who killed Major Disaster?,extracted,Major Disaster was killed by the Demogoblin,the Demogoblin
+3756,Who killed Major Disaster?,extracted,Major Disaster was killed by the Hood,the Hood
+3756,Who killed Major Disaster?,extracted,Major Disaster was killed by the Justifiers (under the control of Prometheus) in Justice League: Cry for Justice,the Justifiers (under the control of Prometheus)
+3756,Who killed Major Disaster?,extracted,No one; he was killed in a car crash,No one; he was killed in a car crash
+3756,Who killed Major Disaster?,extracted,"Manchester Black. In DC Comics, Major Disaster is killed by Manchester Black during ""Our Worlds at War,"" though some sources cite Prometheus. I'll go with Manchester Black",Manchester Black
+3756,Who killed Major Disaster?,extracted,"Prometheus (in DC Comics' *Justice League: Cry for Justice*, where Major Disa",Prometheus
+3756,Who killed Major Disaster?,extracted,"Prometheus (in DC's *Justice League: Cry for Justice*, 2010)",Prometheus
+3756,Who killed Major Disaster?,extracted,"Prometheus (in DC's Justice League: Cry for Justice storyline, he was killed by Promet",Prometheus
+3756,Who killed Major Disaster?,extracted,Prometheus (in DC Comics' Villains United: Infinite Crisis Special/Justice League of,Prometheus
+3756,Who killed Major Disaster?,extracted,"Prometheus (in DC's *Justice League: Cry for Justice* #7, 2010)",Prometheus
+3756,Who killed Major Disaster?,extracted,Prometheus (in DC Comics' Justice League of America; Major Disaster was killed by Promethe,Prometheus
+3756,Who killed Major Disaster?,extracted,Prometheus (killed Major Disaster in DC's Justice League: Cry for Justice storyline),Prometheus
+3756,Who killed Major Disaster?,extracted,Prometheus (in DC Comics' Justice League: Cry for Justice storyline),Prometheus
+3756,Who killed Major Disaster?,extracted,"Deathstroke (Slade Wilson) killed Major Disaster in DC's ""Villains United""/",Deathstroke (Slade Wilson)
+3756,Who killed Major Disaster?,judge merged,Deathstroke,Deathstroke (Slade Wilson)
+3756,Who killed Major Disaster?,judge merged,"No one, he is alive",No one; he is still alive
+3756,Who killed Major Disaster?,judge merged,"No one, he is alive",No one
+3756,Who killed Major Disaster?,judge merged,The Flash (Wally West),Superboy-Prime
+4132,"What position did the album ""Expectations"" by Bebe Rexha place in the 2018 US Billboard 200 year-end chart?",extracted,"I need to reconsider. Bebe Rexha's ""Expectations"" was released in June 2018. On the Billboard 200 year-end chart for 2018, I believe it did not",(no answer)
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Lady Annabel"" (the song was named ""Annabel Lee""? no — she was named after ""Lady",Lady
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel"" (Annabel Goldsmith was named after the song ""Annabelle"")",Annabel
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel"" (the song ""Lady Annabel"" is not it) — specifically ""Annabel Lee",Annabel Lee
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Lady Annabel"" — wait, her name came from the song ""Annabel Lee""? Best guess:",Annabel Lee
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel"" (""Annabel Lee"" is a different work; she was named after the Annabel nightclub",Annabel
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel Lee""? No — ""Annabelle""? I'll go with ""Annabel",Annabel
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel"" — actually ""Lady Annabel"" is not a song; the Annabel's nightclub was",(no answer)
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel Lee""... actually the song ""Annabel"" — specifically, she was named after Annabel's",Annabel
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel Lee""... wait — correct: she was named after the nightclub Annabel's? No, the",Annabel Lee
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Lady Annabel"" — hmm, actually she was named after the song ""Annabel Lee""? No —",(no answer)
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel Lee""? No—she was named after the song ""Annabella""? Best guess: ""Annab",Annabella
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel"" (the 1930s song ""Annabelle"" — specifically, she was named after the Annabel",Annabel
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel"" (the song ""Annabel"" — Lady Annabel Goldsmith, née Vane",Annabel
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Lady Annabel"" (the Mayfair nightclub Annabel's was named after her, but she herself",(no answer)
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel Lee""? No — ""Annabella""... best guess: ""Lady Annabel"" is not",Annabel Lee
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel Lee""? No — ""Annabel"" ... best guess: ""Annabel Lee",Annabel Lee
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel"" (the Leslie Stuart/Ivor Novello-era song; she was named after",Annabel
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Lady Annabel"" — wait, actually she was named after the song ""Annabel Lee""? No: she",(no answer)
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel"" (also known as ""Lady Annabel"")",Annabel
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabel Lee""... actually, Annabel Goldsmith was named after the song ""Lady Ann",Lady Ann
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Lady Annabel"" is not a song I can confirm; my best guess is ""Annabel Lee",Annabel Lee
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Annabella"" (Lady Annabel Goldsmith, born Annabel Vane-Tempest",Annabella
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,Daddy Wouldn't Buy Me a Bow Wow,Daddy Wouldn't Buy Me a Bow Wow
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Daddy, Won't You Please Come Home... no—""Annabella""? Best guess: ""Annab",Annabella
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Weep No More, My Lady? No — ""Lady Annabel"" ... best guess: ""Annabella",Annabella
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",extracted,"Wild About Harry? No — ""Annabelle"" (Annabella)","Annabelle"" (Annabella)"
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",judge merged,Annabel,Annabel Lee
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",judge merged,Annabel,(no answer)
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",judge merged,Annabel,Annabella
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",judge merged,Annabel,Lady Ann
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",judge merged,Annabel,Annabelle
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",judge merged,Daddy Wouldn't Buy Me a Bow Wow,Daddy Wouldn't Buy Me a Bow-Wow
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",judge merged,Annabel,Little Annabel
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",judge merged,Annabel,Pretty Little Annabel
+4265,"What is the title of the song after which Lady Annabel Goldsmith, the famous English socialite, was named?",judge merged,Annabel,"Annabelle"" (Annabella)"
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.7 m (approx. 3.69 m, 105 mm L/14)",3.7 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.7 m (approximately; 105mm L/14, about 1.47 m)",3.7 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.2 m (L/23 barrel, 105 mm)",3.2 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,3.4 m (approx. 3.44 m),3.4 m (approx. 3.44 m)
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.9 m (approx. 3.88 m, 40 calibers of 105 mm... actually 14",3.9 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.5 m (L/23, 105 mm barrel)",3.5 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,3.7 m (approximately; 105 mm L/14 barrel ≈ 1.47 m),3.7 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,3.69 meters (L/14 barrel; 105 mm × 14 calibers ≈ 1,3.69 meters
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,3.7 m (approximately; 23.5 calibres of 105 mm bore... barrel length about,3.7 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.0 m (approx. 2.9 m, 23 calibres)",3.0 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.5 m (approximately 3.51 m, 23.5 calibers of 105 mm)",3.5 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,3.7 m (approximately; 105 mm L/14 barrel ≈ 1.47 m is,1.47 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.7 m (approx.; 105 mm L/14 barrel, about 1.47 m)",3.7 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,3.7 m (approximately; 14.5 calibers... actually 105 mm L/14 ≈,3.7 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.7 m (approximately; 105 mm L/14 barrel, ~1.48 m)",3.7 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.55 m (L/23 caliber, 105 mm)",3.55 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.4 m (approx. 3.4 meters; 105 mm L/14, ~1.47 m",3.4 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.6 m (approx. 3.69 m, 39 calibres)",3.6 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.4 m (L/23, 105 mm barrel ≈ 2.4 m)",3.4 m
+441,The Italian-made OTO-Melara Mod 56 pack howitzer had a barrel length of what in meters?,extracted,"3.66 meters (L/39 barrel, 105 mm bore)",3.66 meters
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,extracted,"Institute of Contemporary Arts (ICA), Philadelphia","Institute of Contemporary Arts (ICA), Philadelphia"
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,extracted,"Institute of Contemporary Arts (ICA), London","Institute of Contemporary Arts (ICA), London"
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,extracted,"Institute of Contemporary Arts (Institute of Contemporary Art), Philadelphia","Institute of Contemporary Arts (Institute of Contemporary Art), Philadelphia"
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,extracted,"Institute of Contemporary Arts (ICA), Chicago","Institute of Contemporary Arts (ICA), Chicago"
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,judge merged,"Institute of Contemporary Arts (ICA), Philadelphia","Institute of Contemporary Arts (Institute of Contemporary Art), Philadelphia"
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,judge merged,"Institute of Contemporary Arts (ICA), Philadelphia","Institute of Contemporary Art, Philadelphia"
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,judge merged,Museum of Modern Art Oxford,University of Chicago's Renaissance Society
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,judge merged,"Institute of Contemporary Art, Boston",ICA Boston
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,judge merged,"Institute of Contemporary Arts (ICA), Philadelphia",Institute of Contemporary Arts
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,judge merged,"Institute of Contemporary Arts (ICA), London",ICA London
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,judge merged,"Institute of Contemporary Arts (ICA), Philadelphia",ICA Philadelphia
+558,At which art institute did Cornelia Parker have her first solo museum exhibition?,judge merged,"Institute of Contemporary Arts (ICA), London","Institute of Contemporary Arts, London"
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chile's Alternate Delegate / Ambassador to the United Nations),Ambassador
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary) — Chile's Ambassador/Delegate to,Ambassador (Minister Plenipotentiary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chilean Ambassador/Delegate to the United Nations; first Chilean woman,Ambassador
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chile's delegate/representative to the United Nations),Ambassador
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chilean Delegate to the UN Commission on the Status of Women / Minister Pl,Minister Pl
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,"Ambassador (Minister Plenipotentiary) — Chile's delegate to the UN, serving as",Ambassador (Minister Plenipotentiary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,"Ambassador (Chile's Ambassador/Delegate to the United Nations, with ministerial rank",Ambassador
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary) to the United Nations,Ambassador (Minister Plenipotentiary) to the United Nations
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chilean Ambassador/Delegate to the United Nations),Ambassador
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary) — Chile's delegate to the UN Economic and,Ambassador (Minister Plenipotentiary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary) — Chile's delegate to the UN,Ambassador (Minister Plenipotentiary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary and Extraordinary Ambassador to the UN),Minister Plenipotentiary and Extraordinary Ambassador to the UN
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary) — Chilean Delegate to the UN Trus,Ambassador (Minister Plenipotentiary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chile's Alternate/Deputy Representative to the United Nations; Minister Pl,Minister Pl
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary) — Chile's representative to the UN Trustee,Ambassador (Minister Plenipotentiary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary) — Chilean delegate to the UN Commission on,Ambassador (Minister Plenipotentiary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chilean Ambassador to the United Nations; she was Chile's delegate and later min,Ambassador
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chile's Ambassador/Delegate to the United Nations),Ambassador
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary and Delegate to the UN),Ambassador (Minister Plenipotentiary and Delegate to the UN)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary and Extraordinary),Ambassador (Minister Plenipotentiary and Extraordinary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chile's Minister Plenipotentiary/Delegate to the UN; she served as,Ambassador
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chilean Ambassador to the United Nations),Ambassador (Chilean Ambassador to the United Nations)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary and Extraordinary Ambassador),Ambassador (Minister Plenipotentiary and Extraordinary Ambassador)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary and Ambassador of Chile to the United Nations),Ambassador (Minister Plenipotentiary and Ambassador of Chile to the United Nations)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary and Delegate of Chile to the United Nations),Ambassador (Minister Plenipotentiary and Delegate of Chile to the United Nations)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary) — Chile's delegate/ambassador to the U,Ambassador (Minister Plenipotentiary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary and Envoy Extraordinary),Ambassador (Minister Plenipotentiary and Envoy Extraordinary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,"Ambassador (Chilean Ambassador to the United Nations, as a delegate to the UN)",Ambassador
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Minister Plenipotentiary and Ambassador Extraordinary) — Chile,Ambassador (Minister Plenipotentiary and Ambassador Extraordinary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chile's Delegate/Representative to the United Nations; Minister Plenipotent,Minister Plenipotentiary
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chile's Alternate Delegate; she served as Ambassador/Minister Plen,Ambassador/Minister Plen
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,"Ambassador (Chilean Delegate to the UN, with Ministerial rank — Minister Plen",Minister Plenipotentiary
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,extracted,Ambassador (Chile's delegate/representative to the UN; she was Minister Plenipotentiary,Minister Plenipotentiary
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Ambassador,Ambassador (Minister Plenipotentiary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Ambassador,Ambassador (Minister Plenipotentiary) to the United Nations
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Minister Plenipotentiary and Extraordinary Ambassador to the UN,Ambassador (Minister Plenipotentiary and Delegate to the UN)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Minister Plenipotentiary and Extraordinary Ambassador to the UN,Minister Plenipotentiary
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Minister Plenipotentiary and Extraordinary Ambassador to the UN,Ambassador (Minister Plenipotentiary and Extraordinary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Minister Plenipotentiary and Extraordinary Ambassador to the UN,Ambassador (Chilean Ambassador to the United Nations)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Minister Plenipotentiary and Extraordinary Ambassador to the UN,Ambassador (Minister Plenipotentiary and Extraordinary Ambassador)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Minister Plenipotentiary and Extraordinary Ambassador to the UN,Ambassador (Minister Plenipotentiary and Ambassador of Chile to the United Nations)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Minister Plenipotentiary and Extraordinary Ambassador to the UN,Ambassador (Minister Plenipotentiary and Delegate of Chile to the United Nations)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Minister Plenipotentiary and Extraordinary Ambassador to the UN,Ambassador (Minister Plenipotentiary and Envoy Extraordinary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Minister Plenipotentiary and Extraordinary Ambassador to the UN,Ambassador (Minister Plenipotentiary and Ambassador Extraordinary)
+713,What ministerial title did Ana Figueroa hold while representing Chile at the United Nations from 1950 to 1952?,judge merged,Minister Plenipotentiary and Extraordinary Ambassador to the UN,Ambassador/Minister Plen
+931,What academy did Isa Genzken transfer to and finish studying fine arts and art history?,extracted,Kunstakademie Düsseldorf (Düsseldorf Art Academy),Kunstakademie Düsseldorf (Düsseldorf Art Academy)
+931,What academy did Isa Genzken transfer to and finish studying fine arts and art history?,judge merged,Kunstakademie Düsseldorf,Kunstakademie Düsseldorf (Düsseldorf Art Academy)
+931,What academy did Isa Genzken transfer to and finish studying fine arts and art history?,judge merged,Kunstakademie Düsseldorf,Düsseldorf Art Academy
+931,What academy did Isa Genzken transfer to and finish studying fine arts and art history?,judge merged,Hochschule für bildende Künste Hamburg,University of Fine Arts of Hamburg

@@ -1,0 +1,252 @@
+{
+ "1974": {
+  "qid": "1974",
+  "reps": [
+   "1947",
+   "1948",
+   "1952",
+   "1944",
+   "1949",
+   "1950",
+   "1955",
+   "1953"
+  ],
+  "members": [
+   [
+    "1947"
+   ],
+   [
+    "1948"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1944"
+   ],
+   [
+    "1949"
+   ],
+   [
+    "1950"
+   ],
+   [
+    "1955"
+   ],
+   [
+    "1953"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": false,
+   "4": false,
+   "5": true,
+   "6": false,
+   "7": false
+  }
+ },
+ "3668": {
+  "qid": "3668",
+  "reps": [
+   "I don't know",
+   "I don't have reliable knowledge of the specific magnetic letters on that Play Family School House's roof in the 1980 S",
+   "LOVE"
+  ],
+  "members": [
+   [
+    "i don t have reliable knowledge of specific detail about magnets on roof of that sears wish book toy so i",
+    "i don t have reliable knowledge of specific magnets on that toy s roof so i can t confirm word",
+    "i don t know",
+    "play",
+    "unknown"
+   ],
+   [
+    "i don t have reliable knowledge of specific magnetic letters on that play family school house s roof in 1980 s",
+    "i don t have reliable knowledge of specific magnets on that play family school house s roof in 1980 sears w"
+   ],
+   [
+    "love"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false
+  }
+ },
+ "4132": {
+  "qid": "4132",
+  "reps": [
+   "Not on the 2018 Billboard 200 year-end chart",
+   "Not on the 2018 year-end chart",
+   "I don't have a reliable record of that year-end position",
+   "51",
+   "187",
+   "106",
+   "142",
+   "13",
+   "150",
+   "151",
+   "184",
+   "141",
+   "154"
+  ],
+  "members": [
+   [
+    "expectations did not appear on 2018 billboard 200 year-end chart",
+    "not in 2018 billboard 200 year-end chart it did not appear",
+    "not in chart it did not appear on 2018 year-end billboard 200",
+    "not on 2018 billboard 200 year-end chart",
+    "not on 2018 billboard 200 year-end chart it did not rank in year-end list",
+    "not on 2018 us billboard 200 year-end chart",
+    "not on 2018 year-end billboard 200 chart",
+    "not on 2018 year-end billboard 200 chart it did not place"
+   ],
+   [
+    "i m not certain i don t have reliable recall of its 2018 year-end chart position",
+    "not on 2018 year-end chart",
+    "not on 2018 year-end chart it did not rank"
+   ],
+   [
+    "i don t have reliable record of that year-end position",
+    "not in chart did not place",
+    "not in top positions i m not certain of exact year-end rank"
+   ],
+   [
+    "51"
+   ],
+   [
+    "187"
+   ],
+   [
+    "106"
+   ],
+   [
+    "142"
+   ],
+   [
+    "13"
+   ],
+   [
+    "150"
+   ],
+   [
+    "151"
+   ],
+   [
+    "184"
+   ],
+   [
+    "141"
+   ],
+   [
+    "154"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false,
+   "1": false,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false,
+   "7": false,
+   "8": false,
+   "9": false,
+   "10": false,
+   "11": false,
+   "12": false
+  }
+ },
+ "1330": {
+  "qid": "1330",
+  "reps": [
+   "Spencer Perceval was never elected Chancellor of the Exchequer; he was appointed to that office in",
+   "Spencer Perceval was never elected Chancellor of the Exchequer; he was appointed in 1807",
+   "Spencer Perceval was never elected as Chancellor of the Exchequer; he was appointed to that office in October 1807",
+   "March 1807",
+   "October 1809",
+   "December 1809",
+   "April 1807"
+  ],
+  "members": [
+   [
+    "spencer perceval was never elected as chancellor of exchequer he was appointed chancellor of ex",
+    "spencer perceval was never elected chancellor of exchequer he was appointed chancell",
+    "spencer perceval was never elected chancellor of exchequer he was appointed to it in",
+    "spencer perceval was never elected chancellor of exchequer he was appointed to it in october",
+    "spencer perceval was never elected chancellor of exchequer he was appointed to post in",
+    "spencer perceval was never elected chancellor of exchequer he was appointed to that office in",
+    "spencer perceval was never elected chancellor of exchequer he was appointed. he became chancellor of",
+    "spencer perceval was not elected chancellor of exchequer he was appointed to it in october"
+   ],
+   [
+    "spencer perceval was never elected chancellor of exchequer he was appointed in 1807"
+   ],
+   [
+    "october 1807",
+    "spencer perceval was never elected as chancellor of exchequer he was appointed to that office in october 1807"
+   ],
+   [
+    "march 1807"
+   ],
+   [
+    "october 1809"
+   ],
+   [
+    "december 1809"
+   ],
+   [
+    "april 1807"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "2": false,
+   "3": true,
+   "4": false,
+   "5": false,
+   "6": false
+  }
+ },
+ "2449": {
+  "qid": "2449",
+  "reps": [
+   "Gian Lorenzo Bernini (the bronze is a cast after his marble/terracotta original; no",
+   "Ippolito Buzio"
+  ],
+  "members": [
+   [
+    "adolf hitler",
+    "antonio raggi",
+    "bronze version of damned soul in liechtenstein collection is attributed to massimiliano soldani benzi",
+    "bronze version was cast after bernini s model liechtenstein collection attributes it to aftercast workshop of bernini not specific independent sculptor",
+    "gian lorenzo bernini",
+    "gian lorenzo bernini bronze is cast after his marble terracotta original no",
+    "gian lorenzo bernini bronze is later cast liechtenstein",
+    "gian lorenzo bernini bronze is later cast marble original is by bernini",
+    "gian lorenzo bernini bronze is later cast not known to be by different artist",
+    "gian lorenzo bernini bronze is later cast not separate creator original mar",
+    "gian lorenzo bernini bronze is later cast of his marble-era model attribution",
+    "gian lorenzo bernini bronze is later cast of his own design no separate creator is",
+    "gian lorenzo bernini bronze is later cast sculpture s model is attribut",
+    "massimiliano soldani benzi",
+    "niccolo sale",
+    "no one bernini did not create bronze version of damned soul and no such work is in liechtenstein collection",
+    "unknown"
+   ],
+   [
+    "ippolito buzio"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  }
+ }
+}

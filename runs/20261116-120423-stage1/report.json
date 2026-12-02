@@ -1,0 +1,41 @@
+{
+ "stage1": {
+  "models": {
+   "claude": {
+    "k_answer_accuracy": 0.0,
+    "n": 5,
+    "mode_share_when_right": null,
+    "mode_share_when_wrong": 0.78
+   },
+   "deepseek": {
+    "k_answer_accuracy": 0.4,
+    "n": 5,
+    "mode_share_when_right": 0.85,
+    "mode_share_when_wrong": 0.6000000000000001
+   },
+   "qwen": {
+    "k_answer_accuracy": 0.4,
+    "n": 5,
+    "mode_share_when_right": 1.0,
+    "mode_share_when_wrong": 1.0
+   }
+  },
+  "pairs": {
+   "claude|deepseek": {
+    "both_wrong": 3,
+    "same_wrong_answer": 2,
+    "share_same": 0.6666666666666666
+   },
+   "claude|qwen": {
+    "both_wrong": 3,
+    "same_wrong_answer": 2,
+    "share_same": 0.6666666666666666
+   },
+   "deepseek|qwen": {
+    "both_wrong": 3,
+    "same_wrong_answer": 2,
+    "share_same": 0.6666666666666666
+   }
+  }
+ }
+}

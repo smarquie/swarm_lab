@@ -1,0 +1,89 @@
+agents:
+- deepseek
+- qwen
+- glm
+- kimi
+budget_usd: 150
+data_dir: runs/learning-dryrun/data
+estimation:
+  bootstrap: 200
+  form_margin: 0.02
+  report_block_threshold: 0.05
+max_tokens: 500
+parallel_swarms: 4
+run_dir: runs/learning-dryrun/runs
+seeds:
+  benchmark: 105
+  sims: 106
+  stage0: 100
+  stage1: 101
+  stage2: 102
+  training: 103
+  validation: 104
+stage0:
+  n_problems: 8
+  n_report_inputs: 6
+  repeats: 5
+  thresholds:
+    misled: 0.8
+    pooled_correct: 0.9
+    report_mad: 0.15
+stage1:
+  trials: 300
+stage2:
+  histories:
+  - unchanged
+  - changed_last
+  - rising
+  - changed_twice
+  holdout: 0.2
+  max_relayed: 5
+  max_round: 5
+  trials: 1200
+temperature: 0.7
+training:
+  cell:
+    K:
+    - 4
+    - 5
+    T: 8
+    arm: full
+    depth: 2
+    group: training
+    name: train-ring5-full
+    network: ring5
+  n_problems: 3
+validation:
+  bootstrap: 200
+  cells:
+  - K:
+    - 4
+    - 5
+    T: 8
+    arm: full
+    depth: 2
+    group: core
+    name: core-ring5-full
+    network: ring5
+  - K:
+    - 4
+    - 5
+    T: 8
+    arm: evidence
+    depth: 2
+    group: core
+    name: core-ring5-evidence
+    network: ring5
+  - K:
+    - 4
+    - 5
+    T: 8
+    arm: full
+    depth: 2
+    group: new
+    name: star5-full
+    network: star5
+  n_problems: 12
+  rule3_interval: 0.95
+  sims_per_problem: 40
+workers: 16

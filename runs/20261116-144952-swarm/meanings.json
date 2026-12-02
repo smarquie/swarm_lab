@@ -1,0 +1,1738 @@
+{
+ "1974": {
+  "qid": "1974",
+  "reps": [
+   "1950",
+   "1952",
+   "1955",
+   "1957",
+   "1962",
+   "1958",
+   "1966",
+   "1956",
+   "1959"
+  ],
+  "members": [
+   [
+    "1950"
+   ],
+   [
+    "1952"
+   ],
+   [
+    "1955"
+   ],
+   [
+    "1957"
+   ],
+   [
+    "1962"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1966"
+   ],
+   [
+    "1956"
+   ],
+   [
+    "1959"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "2": false
+  }
+ },
+ "3668": {
+  "qid": "3668",
+  "reps": [
+   "LOVE",
+   "PLAY",
+   "Sears",
+   "Fisher-Price... no\u2014best guess: \"Play",
+   "Fisher-Price... no, the roof magnets spell \"READ"
+  ],
+  "members": [
+   [
+    "love"
+   ],
+   [
+    "fisher-price... actually toys best guess play",
+    "fisher-price... no magnet word play",
+    "play"
+   ],
+   [
+    "sears"
+   ],
+   [
+    "fisher-price... actually play",
+    "fisher-price... nobest guess play"
+   ],
+   [
+    "fisher-price... no roof magnets spell read"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  }
+ },
+ "4132": {
+  "qid": "4132",
+  "reps": [
+   "193",
+   "153",
+   "93",
+   "107",
+   "156",
+   "108",
+   "127",
+   "103",
+   "197",
+   "123",
+   "135",
+   "134",
+   "196",
+   "163",
+   "152",
+   "177",
+   "187",
+   "190",
+   "195",
+   "188",
+   "192",
+   "169",
+   "191",
+   "160"
+  ],
+  "members": [
+   [
+    "193"
+   ],
+   [
+    "153"
+   ],
+   [
+    "93"
+   ],
+   [
+    "107"
+   ],
+   [
+    "156"
+   ],
+   [
+    "108"
+   ],
+   [
+    "127"
+   ],
+   [
+    "103"
+   ],
+   [
+    "197"
+   ],
+   [
+    "123"
+   ],
+   [
+    "135"
+   ],
+   [
+    "134"
+   ],
+   [
+    "196"
+   ],
+   [
+    "163"
+   ],
+   [
+    "152"
+   ],
+   [
+    "177"
+   ],
+   [
+    "187"
+   ],
+   [
+    "190"
+   ],
+   [
+    "195"
+   ],
+   [
+    "188"
+   ],
+   [
+    "192"
+   ],
+   [
+    "169"
+   ],
+   [
+    "191"
+   ],
+   [
+    "160"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "15": false
+  }
+ },
+ "3097": {
+  "qid": "3097",
+  "reps": [
+   "James",
+   "Michael",
+   "Richard",
+   "Stephen",
+   "John",
+   "Ian",
+   "Mark"
+  ],
+  "members": [
+   [
+    "james"
+   ],
+   [
+    "michael"
+   ],
+   [
+    "richard"
+   ],
+   [
+    "stephen"
+   ],
+   [
+    "john"
+   ],
+   [
+    "ian"
+   ],
+   [
+    "mark"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  }
+ },
+ "1048": {
+  "qid": "1048",
+  "reps": [
+   "2.7 GB/s",
+   "1.3 GB/s",
+   "1.33 GB/s",
+   "1.328 GB/s"
+  ],
+  "members": [
+   [
+    "2.7 gb s"
+   ],
+   [
+    "1.3 gb s"
+   ],
+   [
+    "1.33 gb s"
+   ],
+   [
+    "1.328 gb s"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": true
+  }
+ },
+ "3756": {
+  "qid": "3756",
+  "reps": [
+   "Superboy-Prime",
+   "Prometheus (in DC's *Justice League: Cry for Justice*, 2010)",
+   "Deathstroke",
+   "Prometheus (in DC Comics' Villains United: Infinite Crisis Special/Justice League of",
+   "Prometheus (in DC's *Justice League: Cry for Justice* #7, 2010)"
+  ],
+  "members": [
+   [
+    "prometheus",
+    "prometheus in dc comics justice league cry for justice where major disa",
+    "prometheus in dc comics justice league of america major disaster was killed by vill",
+    "prometheus in dc s justice league cry for justice storyline he was killed by promet",
+    "superboy-prime"
+   ],
+   [
+    "prometheus in dc s justice league cry for justice 2010"
+   ],
+   [
+    "deathstroke",
+    "deathstroke slade wilson killed major disaster in dc s villains united"
+   ],
+   [
+    "prometheus in dc comics justice league cry for justice storyline",
+    "prometheus in dc comics justice league of america major disaster was killed by promethe",
+    "prometheus in dc comics villains united infinite crisis special justice league of",
+    "prometheus killed major disaster in dc s justice league cry for justice storyline"
+   ],
+   [
+    "prometheus in dc s justice league cry for justice 7 2010"
+   ]
+  ],
+  "correct": {
+   "0": true
+  }
+ },
+ "3724": {
+  "qid": "3724",
+  "reps": [
+   "2017",
+   "2018",
+   "2014",
+   "2013",
+   "2019",
+   "2016",
+   "2011",
+   "2008",
+   "2015",
+   "1993"
+  ],
+  "members": [
+   [
+    "2017"
+   ],
+   [
+    "2018"
+   ],
+   [
+    "2014"
+   ],
+   [
+    "2013"
+   ],
+   [
+    "2019"
+   ],
+   [
+    "2016"
+   ],
+   [
+    "2011"
+   ],
+   [
+    "2008"
+   ],
+   [
+    "2015"
+   ],
+   [
+    "1993"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "9": true
+  }
+ },
+ "3714": {
+  "qid": "3714",
+  "reps": [
+   "19",
+   "23",
+   "29",
+   "17",
+   "18",
+   "15",
+   "13",
+   "16",
+   "7",
+   "26",
+   "4",
+   "3"
+  ],
+  "members": [
+   [
+    "19"
+   ],
+   [
+    "23"
+   ],
+   [
+    "29"
+   ],
+   [
+    "17"
+   ],
+   [
+    "18"
+   ],
+   [
+    "15"
+   ],
+   [
+    "13"
+   ],
+   [
+    "16"
+   ],
+   [
+    "7"
+   ],
+   [
+    "26"
+   ],
+   [
+    "4"
+   ],
+   [
+    "3"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "10": false
+  }
+ },
+ "3699": {
+  "qid": "3699",
+  "reps": [
+   "October 10, 2009",
+   "October 18, 2008",
+   "October 3, 2015",
+   "October 18, 2009",
+   "October 3, 2009",
+   "October 18, 2015",
+   "October 23, 2015",
+   "October 23, 2010",
+   "October 18, 2014",
+   "October 17, 2009",
+   "October 10, 2015",
+   "October 2, 2009",
+   "October 13, 2012",
+   "October 1, 2016",
+   "October 16, 2021",
+   "October 9, 2010",
+   "October 12, 2013",
+   "July 2, 2011",
+   "October 22, 2016",
+   "October 14, 2017",
+   "October 6, 2012",
+   "September 12, 2010",
+   "June 9, 2012",
+   "2012 (exact date uncertain; I believe around October 2012)",
+   "August 11, 2012",
+   "July 11, 2015",
+   "October 20, 2012",
+   "June 2, 2012",
+   "October 4, 2014",
+   "June 24, 2017",
+   "September 6, 2014",
+   "August 18, 2012"
+  ],
+  "members": [
+   [
+    "october 10 2009"
+   ],
+   [
+    "october 18 2008"
+   ],
+   [
+    "october 3 2015"
+   ],
+   [
+    "october 18 2009"
+   ],
+   [
+    "october 3 2009"
+   ],
+   [
+    "october 18 2015"
+   ],
+   [
+    "october 23 2015"
+   ],
+   [
+    "october 23 2010"
+   ],
+   [
+    "october 18 2014"
+   ],
+   [
+    "october 17 2009"
+   ],
+   [
+    "october 10 2015"
+   ],
+   [
+    "october 2 2009"
+   ],
+   [
+    "october 13 2012"
+   ],
+   [
+    "october 1 2016"
+   ],
+   [
+    "october 16 2021"
+   ],
+   [
+    "october 9 2010"
+   ],
+   [
+    "october 12 2013"
+   ],
+   [
+    "july 2 2011"
+   ],
+   [
+    "october 22 2016"
+   ],
+   [
+    "october 14 2017"
+   ],
+   [
+    "october 6 2012"
+   ],
+   [
+    "september 12 2010"
+   ],
+   [
+    "june 9 2012"
+   ],
+   [
+    "2012 exact date uncertain i believe around october 2012"
+   ],
+   [
+    "august 11 2012"
+   ],
+   [
+    "july 11 2015"
+   ],
+   [
+    "october 20 2012"
+   ],
+   [
+    "june 2 2012"
+   ],
+   [
+    "october 4 2014"
+   ],
+   [
+    "june 24 2017"
+   ],
+   [
+    "september 6 2014"
+   ],
+   [
+    "august 18 2012"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "13": false
+  }
+ },
+ "3630": {
+  "qid": "3630",
+  "reps": [
+   "Crassius Curio",
+   "Yngling Half-Troll",
+   "Hides-His-Heart",
+   "Llarar Bereloth",
+   "Hrisskar Flat-Foot",
+   "Shuzura",
+   "Dren",
+   "The corpse of a dead Argonian (actually a dead Dunmer/Redoran?) \u2014 best guess",
+   "A dead Argonian (a corpse in a Vivec cantina, Foreign Quarter)",
+   "Crassius Curio's... actually, a dead body (a corpse) in the Foreign Quarter canal",
+   "Dead body of a Telvanni/Redoran... actually, a dead Argonian-related corpse is not",
+   "A dead body in the Foreign Quarter canalworks? Best guess: Tholer Saryoni's",
+   "Dead body of a Telvanni/ I'm not certain \u2014 best guess: a dead adventurer in the",
+   "A dead body in the Arena Canton (Vivec) \u2014 the corpse of a \"Dead Adventurer",
+   "Crassius Curio's Vivec... actually, a dead Bosmer or Dunmer? Best gu",
+   "Dead body of a dead guard/Telvanni? \u2014 best guess: a dead Dunmer man in the",
+   "A dead Dunmer (Dark Elf) woman... specifically, the body of Mehra Milo?",
+   "A dead body in the Foreign Quarter canalworks area... specifically the corpse of Tarhiel",
+   "Gilvas Barelo",
+   "Gluineth",
+   "Gnisis? No \u2014 Dandsa? I recall the corpse of \"Sedyni\"? Best guess",
+   "Gilvas Barelo's corpse isn't it... the book is found on the body of Falanu Hla",
+   "Gaenor's? No \u2014 the body of Tarhiel? No \u2014 the corpse of Crassius Curio's",
+   "Gilvas Barelo's... no \u2014 Muriel Sorick",
+   "Gaenor? No \u2014 Vivec, the body of Hodlismod? Final: Crassius Curio is",
+   "Tholer Saryoni's corpse? No \u2014 a dead Argonian named Ra'Zhirr?",
+   "Gadayn Andarys",
+   "Gorgeous Orlon? No\u2014Mertis"
+  ],
+  "members": [
+   [
+    "crassius curio",
+    "gnisis eggmine no hodlismod actually crassius curio s body is"
+   ],
+   [
+    "yngling half-troll"
+   ],
+   [
+    "hides-his-heart"
+   ],
+   [
+    "llarar bereloth"
+   ],
+   [
+    "hrisskar flat-foot"
+   ],
+   [
+    "shuzura"
+   ],
+   [
+    "dren"
+   ],
+   [
+    "corpse of dead argonian actually dead dunmer redoran best guess"
+   ],
+   [
+    "dead argonian corpse in foreign quarter canton",
+    "dead argonian corpse in foreign quarter canton though i m unsure of",
+    "dead argonian corpse in vivec cantina foreign quarter",
+    "dead argonian corpse in vivec s foreign quarter",
+    "dead argonian dead argonian woman in foreign quarter canalworks fo",
+    "dead argonian in foreign quarter canton in vivec",
+    "dead body corpse in foreign quarter canalworks specifically book is found on"
+   ],
+   [
+    "crassius curio s no it s found in foreign quarter... dead body hl",
+    "crassius curio s... actually dead body corpse in foreign quarter canal",
+    "crassius curio s... actually found on dead body in foreign quarter canalworks i",
+    "crassius curio s... no dead body in foreign quarter canalworks specifically",
+    "dead body corpse in foreign quarter canalworks i believe it s body of d",
+    "dead body corpse in foreign quarter canton... specifically corpse of drat",
+    "dead body of crassius curio s argonian... actually corpse of argonian in v",
+    "dead dunmer or imperial in foreign quarter s waistworks area spec",
+    "mehra milo s actually it is found on dead body in foreign quarter canalworks"
+   ],
+   [
+    "dead body of telvanni redoran... actually dead argonian-related corpse is not"
+   ],
+   [
+    "dead body in foreign quarter canalworks best guess tholer saryoni s"
+   ],
+   [
+    "dead body of telvanni i m not certain best guess dead adventurer in"
+   ],
+   [
+    "dead argonian argonian corpse in redoran canton arena area",
+    "dead body in arena canton vivec corpse of dead adventurer"
+   ],
+   [
+    "crassius curio s vivec... actually dead bosmer or dunmer best gu"
+   ],
+   [
+    "dead body of dead guard telvanni best guess dead dunmer man in"
+   ],
+   [
+    "dead dunmer dark elf woman... specifically body of mehra milo"
+   ],
+   [
+    "dead body in foreign quarter canalworks area... specifically corpse of tarhiel"
+   ],
+   [
+    "gilvas barelo"
+   ],
+   [
+    "gluineth"
+   ],
+   [
+    "gnisis no dandsa i recall corpse of sedyni best guess"
+   ],
+   [
+    "gilvas barelo s corpse isn t it... book is found on body of falanu hla"
+   ],
+   [
+    "gaenor s no body of tarhiel no corpse of crassius curio s"
+   ],
+   [
+    "gilvas barelo s... no muriel sorick"
+   ],
+   [
+    "gaenor no vivec body of hodlismod final crassius curio is"
+   ],
+   [
+    "tholer saryoni s corpse no dead argonian named ra zhirr"
+   ],
+   [
+    "gadayn andarys"
+   ],
+   [
+    "gorgeous orlon nomertis"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "8": false
+  }
+ },
+ "713": {
+  "qid": "713",
+  "reps": [
+   "Minister Plenipotentiary",
+   "Ambassador (Chilean Ambassador/Delegate to the United Nations)"
+  ],
+  "members": [
+   [
+    "ambassador minister plenipotentiary and ambassador extraordinary chile",
+    "ambassador minister plenipotentiary and envoy extraordinary",
+    "ambassador minister plenipotentiary and extraordinary",
+    "ambassador minister plenipotentiary and extraordinary ambassador",
+    "ambassador minister plenipotentiary chile s delegate to un economic and",
+    "minister plenipotentiary"
+   ],
+   [
+    "ambassador chile s alternate delegate she served as ambassador minister plen",
+    "ambassador chile s ambassador delegate to united nations",
+    "ambassador chile s delegate representative to un she was minister plenipotentiary",
+    "ambassador chile s delegate representative to united nations minister plenipotent",
+    "ambassador chile s minister plenipotentiary delegate to un she served as",
+    "ambassador chilean ambassador delegate to united nations",
+    "ambassador chilean ambassador to united nations",
+    "ambassador chilean ambassador to united nations as delegate to un",
+    "ambassador chilean delegate to un first woman ambassador minister plen",
+    "ambassador chilean delegate to un with ministerial rank minister plen",
+    "ambassador minister plenipotentiary and ambassador of chile to united nations",
+    "ambassador minister plenipotentiary and delegate of chile to united nations",
+    "ambassador minister plenipotentiary and delegate to un",
+    "ambassador minister plenipotentiary chile s delegate ambassador to u",
+    "ambassador minister plenipotentiary chile s delegate to un",
+    "ambassador minister plenipotentiary chile s delegate to un amb",
+    "ambassador minister plenipotentiary chile s delegate to un serving as"
+   ]
+  ],
+  "correct": {
+   "0": true,
+   "1": false
+  }
+ },
+ "347": {
+  "qid": "347",
+  "reps": [
+   "$106,500,000",
+   "$106.5 million",
+   "$40.7 million",
+   "$41 million",
+   "$45,032,500",
+   "$106,482,500",
+   "$40,785,000",
+   "$28.6 million",
+   "$41,605,000",
+   "$40,682,500",
+   "$41,925,000",
+   "$41,085,000",
+   "$27.1 million (Picasso's \"T\u00eate de Faune\"? \u2014 best guess: \"Buste de femme",
+   "$3.1 million (approximately; Picasso's \"Femme Assise\" type works sold around that time \u2014 best gu",
+   "$5,800,000 (approx.)",
+   "$5,000 (approx.; unverified guess)",
+   "$5.6 million (approx.; \"Portrait of Jacqueline\"-era works aside, likely a",
+   "$5.2 million (approx.)",
+   "$27.5 million",
+   "$27.7 million (approximately)",
+   "$5,000,000 (approximately; unsure of the exact piece)",
+   "Not certain; best guess $4.9 million (possibly a Picasso sold at Christie's/Sot",
+   "$5.5 million",
+   "$15.5 million (Picasso's \"Femme \u00e0 la montre\"... uncertain; best guess $15,500",
+   "$5,500,000 (approximately)",
+   "$5.4 million (Picasso's \"Bust of a Woman (Dora Maar)\"-type works s",
+   "$41.5 million (Picasso's \"Femme \u00e0 la Montre\"? no\u2014best guess: ~$1",
+   "$27.1 million (Picasso's \"Femme \u00e0 la montre\"... actually uncertain; best guess $27",
+   "$27.9 million (Picasso's \"Femme \u00e0 la montre\" at Sotheby's? \u2014 best guess:",
+   "$5.4 million (Picasso's \"Femme au chapeau\" / similar work, March 2013)",
+   "$15 million"
+  ],
+  "members": [
+   [
+    "106500000"
+   ],
+   [
+    "106.5 million"
+   ],
+   [
+    "40.7 million"
+   ],
+   [
+    "41 million"
+   ],
+   [
+    "45032500"
+   ],
+   [
+    "106482500"
+   ],
+   [
+    "40785000"
+   ],
+   [
+    "28.6 million"
+   ],
+   [
+    "41605000"
+   ],
+   [
+    "40682500"
+   ],
+   [
+    "41925000"
+   ],
+   [
+    "41085000"
+   ],
+   [
+    "27.1 million",
+    "27.1 million picasso s tete de faune best guess buste de femme"
+   ],
+   [
+    "3.1 million approximately picasso s femme assise type works sold around that time best gu"
+   ],
+   [
+    "5800000 approx"
+   ],
+   [
+    "5000 approx. unverified guess",
+    "5000 approximately"
+   ],
+   [
+    "5.6 million approx. portrait of jacqueline -era works aside likely"
+   ],
+   [
+    "5.2 million approx"
+   ],
+   [
+    "27.5 million"
+   ],
+   [
+    "27.7 million approximately"
+   ],
+   [
+    "5000000 approx",
+    "5000000 approximately unsure of exact piece"
+   ],
+   [
+    "not certain best guess 4.9 million possibly picasso sold at christie s sot"
+   ],
+   [
+    "5.5 million"
+   ],
+   [
+    "15.5 million picasso s femme la montre ... uncertain best guess 15500"
+   ],
+   [
+    "5500000 approximately"
+   ],
+   [
+    "5.4 million",
+    "5.4 million approx",
+    "5.4 million picasso s bust of woman dora maar -type works s"
+   ],
+   [
+    "41.5 million picasso s femme la montre nobest guess 1"
+   ],
+   [
+    "27.1 million picasso s femme la montre ... actually uncertain best guess 27"
+   ],
+   [
+    "27.9 million picasso s femme la montre at sotheby s best guess"
+   ],
+   [
+    "5.4 million picasso s femme au chapeau similar work march 2013"
+   ],
+   [
+    "15 million"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false,
+   "12": false
+  }
+ },
+ "4265": {
+  "qid": "4265",
+  "reps": [
+   "Annabel",
+   "Lady Annabel",
+   "Annabel Lee\"? No\u2014she was named after the song \"Annabella\"? Best guess: \"Annab",
+   "Lady Annabel\" \u2014 more precisely, she was named after the song \"Annabel Lee\"? Best single",
+   "Annabel\" (the 1930s song \"Annabelle\" \u2014 specifically, she was named after the Annabel",
+   "Lady Annabel\" (the Mayfair nightclub Annabel's was named after her, but she herself",
+   "Annabel Lee\"? No \u2014 \"Annabella\"... best guess: \"Lady Annabel\" is not",
+   "Lady Annabel\" is not a song I can confirm; my best guess is \"Annabel Lee",
+   "Daddy Wouldn't Buy Me a Bow Wow",
+   "Dear Miss Annabel",
+   "Weep No More, My Lady? No \u2014 \"Lady Annabel\" ... best guess: \"Annabella",
+   "Wild About Harry? No \u2014 \"Annabelle\" (Annabella)"
+  ],
+  "members": [
+   [
+    "always",
+    "annabel",
+    "annabel also called annabelle",
+    "annabelle",
+    "daddy won t you please come home",
+    "lily of laguna",
+    "little annabel",
+    "pretty little annabel"
+   ],
+   [
+    "annabel also known as lady annabel",
+    "annabel lee ... actually annabel goldsmith was named after song lady ann",
+    "annabel song annabel lady annabel goldsmith nee vane",
+    "lady annabel"
+   ],
+   [
+    "annabel annabel lee nothe song annabella best guess annab",
+    "annabel lee noshe was named after song annabella best guess annab",
+    "annabel leslie stuart ivor novello-era song she was named after",
+    "annabella",
+    "annabella lady annabel goldsmith born annabel vane-tempest",
+    "daddy won t you please come home... no annabella best guess annab"
+   ],
+   [
+    "annabel lee",
+    "lady annabel more precisely she was named after song annabel lee best single",
+    "lady annabel wait actually she was named after song annabel lee no she"
+   ],
+   [
+    "annabel 1930s song annabelle specifically she was named after annabel"
+   ],
+   [
+    "lady annabel mayfair nightclub annabel s was named after her but she herself"
+   ],
+   [
+    "annabel lee no annabel ... best guess annabel lee",
+    "annabel lee no annabella ... best guess lady annabel is not"
+   ],
+   [
+    "lady annabel is not song i can confirm my best guess is annabel lee"
+   ],
+   [
+    "daddy wouldn t buy me bow wow",
+    "daddy wouldn t buy me bow-wow"
+   ],
+   [
+    "dear miss annabel"
+   ],
+   [
+    "weep no more my lady no lady annabel ... best guess annabella"
+   ],
+   [
+    "wild about harry no annabelle annabella"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false,
+   "3": false
+  }
+ },
+ "1256": {
+  "qid": "1256",
+  "reps": [
+   "1809",
+   "1794",
+   "1913",
+   "1904",
+   "1834",
+   "1953",
+   "1897",
+   "1934",
+   "1935",
+   "1778",
+   "1820",
+   "1932",
+   "1775",
+   "1915",
+   "1832",
+   "1785",
+   "1963",
+   "1905",
+   "1876",
+   "1968",
+   "1969",
+   "1958",
+   "1960",
+   "1950",
+   "1971"
+  ],
+  "members": [
+   [
+    "1809"
+   ],
+   [
+    "1794"
+   ],
+   [
+    "1913"
+   ],
+   [
+    "1904"
+   ],
+   [
+    "1834"
+   ],
+   [
+    "1953"
+   ],
+   [
+    "1897"
+   ],
+   [
+    "1934"
+   ],
+   [
+    "1935"
+   ],
+   [
+    "1778"
+   ],
+   [
+    "1820"
+   ],
+   [
+    "1932"
+   ],
+   [
+    "1775"
+   ],
+   [
+    "1915"
+   ],
+   [
+    "1832"
+   ],
+   [
+    "1785"
+   ],
+   [
+    "1963"
+   ],
+   [
+    "1905"
+   ],
+   [
+    "1876"
+   ],
+   [
+    "1968"
+   ],
+   [
+    "1969"
+   ],
+   [
+    "1958"
+   ],
+   [
+    "1960"
+   ],
+   [
+    "1950"
+   ],
+   [
+    "1971"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "19": false
+  }
+ },
+ "2032": {
+  "qid": "2032",
+  "reps": [
+   "Katalin Karik\u00f3 and Drew Weissman",
+   "Evelyn Hu",
+   "Amar G. Bose",
+   "Jacob Ziv",
+   "Lynn Conway",
+   "K. J. Vinoy, Jacob Abou Diab, and Ali Hajimiri",
+   "David D. Friedman and Ivan Sutherland",
+   "Kees Schouhamer Immink",
+   "David J. Frankel",
+   "David Flynn",
+   "Kiyoo Takagi",
+   "Kourosh Parizi and Ali Hajimiri",
+   "Kiyosi It\u00f4 and Henry P. McKean",
+   "David J. Thouless",
+   "David D. Clark",
+   "David D. Feng",
+   "David D. Wentzlaff and Boris Murmann",
+   "Federico Capasso",
+   "Wen-Hua Chen",
+   "Mung Chiang",
+   "Dr. Paul Hanrahan"
+  ],
+  "members": [
+   [
+    "katalin kariko and drew weissman"
+   ],
+   [
+    "evelyn hu",
+    "evelyn l. hu"
+   ],
+   [
+    "amar g. bose"
+   ],
+   [
+    "jacob ziv"
+   ],
+   [
+    "lynn conway"
+   ],
+   [
+    "k. j. vinoy jacob abou diab and ali hajimiri"
+   ],
+   [
+    "david d. friedman and ivan sutherland"
+   ],
+   [
+    "kees schouhamer immink"
+   ],
+   [
+    "david j. frankel"
+   ],
+   [
+    "david flynn"
+   ],
+   [
+    "kiyoo takagi"
+   ],
+   [
+    "kourosh parizi and ali hajimiri"
+   ],
+   [
+    "kiyosi ito and henry p. mckean"
+   ],
+   [
+    "david j. thouless"
+   ],
+   [
+    "david d. clark"
+   ],
+   [
+    "david d. feng"
+   ],
+   [
+    "david d. wentzlaff and boris murmann"
+   ],
+   [
+    "federico capasso"
+   ],
+   [
+    "wen-hua chen"
+   ],
+   [
+    "mung chiang"
+   ],
+   [
+    "dr. paul hanrahan"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "17": false
+  }
+ },
+ "3232": {
+  "qid": "3232",
+  "reps": [
+   "29 October 1976",
+   "12 November 1976",
+   "10 November 1976",
+   "October 23, 1976",
+   "October 21, 1976",
+   "4 November 1976",
+   "25 September 1976",
+   "24 November 1976",
+   "15 October 1976",
+   "2 October 1976",
+   "12 February 1977",
+   "18 November 1976",
+   "24 September 1976",
+   "28 October 1976",
+   "22 October 1976",
+   "October 8, 1976",
+   "16 October 1976",
+   "18 September 1976",
+   "4 December 1976",
+   "20 November 1976",
+   "15 January 1977",
+   "30 October 1976",
+   "I'm not certain \"The Rules of Luton\" is the title of a Series 2 episode of Space: 1",
+   "5 March 1977",
+   "25 February 1977",
+   "15 April 1976",
+   "I believe \"The Rules of Luton\" is Series 2, Episode 20, originally aired 12 February"
+  ],
+  "members": [
+   [
+    "29 october 1976",
+    "october 29 1976"
+   ],
+   [
+    "12 november 1976"
+   ],
+   [
+    "10 november 1976"
+   ],
+   [
+    "23 october 1976",
+    "october 23 1976"
+   ],
+   [
+    "october 21 1976"
+   ],
+   [
+    "4 november 1976"
+   ],
+   [
+    "25 september 1976"
+   ],
+   [
+    "24 november 1976"
+   ],
+   [
+    "15 october 1976"
+   ],
+   [
+    "2 october 1976"
+   ],
+   [
+    "12 february 1977"
+   ],
+   [
+    "18 november 1976"
+   ],
+   [
+    "24 september 1976"
+   ],
+   [
+    "28 october 1976",
+    "october 28 1976"
+   ],
+   [
+    "22 october 1976"
+   ],
+   [
+    "october 8 1976"
+   ],
+   [
+    "16 october 1976"
+   ],
+   [
+    "18 september 1976"
+   ],
+   [
+    "4 december 1976"
+   ],
+   [
+    "20 november 1976"
+   ],
+   [
+    "15 january 1977"
+   ],
+   [
+    "30 october 1976"
+   ],
+   [
+    "i m not certain rules of luton is title of series 2 episode of space 1"
+   ],
+   [
+    "5 march 1977"
+   ],
+   [
+    "25 february 1977"
+   ],
+   [
+    "15 april 1976"
+   ],
+   [
+    "i believe rules of luton is series 2 episode 20 originally aired 12 february"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": true,
+   "18": false
+  }
+ },
+ "1303": {
+  "qid": "1303",
+  "reps": [
+   "1700 E. Grand Ave., Dallas, TX",
+   "1025 Eldorado Parkway, Little Elm, Texas",
+   "1901 W. Gray Street, Houston, Texas",
+   "100 N. Broad Street, Philadelphia",
+   "1908 N. Beckley Avenue, Dallas, Texas",
+   "2401 North Central Expressway, Dallas, Texas",
+   "2501 Live Oak Street, Dallas, Texas",
+   "2508 Cedar Springs Road, Dallas, Texas",
+   "10825 Harry Hines Boulevard, Dallas, Texas",
+   "10 N. High Street, Columbus, Ohio",
+   "10700 Midway Road, Dallas, Texas",
+   "2400 Coral Way, Miami, Florida",
+   "1201 Elm Street, Dallas, Texas",
+   "1508 Cadiz Street, Dallas, Texas",
+   "1807 North Beckley Avenue, Dallas, Texas",
+   "1801 Sherman Avenue, Evanston, Illinois",
+   "1000 N. Ervay Street? No \u2014 3 Bellevue Avenue... I'll go with",
+   "1100 N. Elm Street, Dallas... actually uncertain; best guess: 6 Hun",
+   "1301 N. Ervay? No \u2014 600 Meadowview, Dallas... best guess: 1011",
+   "1901 S. 3rd Street? \u2014 no; best guess: 1001 N. Kingshighway? \u2014",
+   "1 East 60th Street... actually, unsure; best guess: 1 Kennedy Plaza",
+   "4000 Dallas, Texas \u2014 specifically 2 North 2nd Avenue? (best guess:",
+   "1925 Cleveland Avenue... I am unsure; best guess: 1 Church Street, D",
+   "1015 E. 5th Street, Dallas, Texas",
+   "1020 W. Grand Avenue, Dallas, Texas (the former First Church of Christ,",
+   "7th and Pine... actually, 1230 Ellsworth Street, Dallas... best guess:",
+   "1000 Main Street, Dallas, Texas (the former First Church of Christ, Scientist building)",
+   "1410 Heights Boulevard, Houston, Texas",
+   "1260 Sunset Dr? (Actually: 3430 Burwood Dr., Dallas?",
+   "1500 Bowman Street? Actually: 5001 Colorado Boulevard? Best guess:",
+   "1800 Mt. Rainier Drive, Dallas? No \u2014 1500 Gallatin Street",
+   "1015 N. Main Street, Dallas, Texas",
+   "4100 Wedgewood Drive, Dallas (approximately; the First Church of Christ, Sc",
+   "1100 W. Jefferson Street (Jefferson & Hanover... Dallas) \u2013 Dall",
+   "1121 East Pine Street (Dallas area) \u2014 specifically 3301 Swiss Avenue,",
+   "1 Eliot Street, Springfield, Massachusetts... uncertain; best guess: 2929",
+   "1500 E. Main Street (Dallas, TX... Fort Worth?)",
+   "1717 Bretton Woods Lane... I mean specifically the First Church of Christ, Scientist",
+   "1 Park Plaza, 1020 E. Maple Street? Unsure; best guess: 2900",
+   "1 Mile Road... actually 1500 Main St., Dallas? Best guess: 3000",
+   "1500 Moss Street, Mobile, Alabama... I'm uncertain; best guess: 1",
+   "1000 N. Ervay Street? No \u2014 1701 Gaston Avenue, Dallas,",
+   "1 Bellevue Avenue, Newport? No \u2014 4001 N. Central Expressway... Best",
+   "1300 N. Hampton Road, Dallas, Texas",
+   "4400 Ross Avenue... actually I recall the First Church of Christ, Scientist, Dall",
+   "1 Dallas Parkway? No \u2014 1010 N. Ervay... best guess: 1700 E",
+   "1 Ervay Street... actually 1004 N. Hampton? I'm guessing: 1330",
+   "1 East Colorado Boulevard, Dallas, Texas",
+   "1 Hidden Cove? No \u2014 1 North Hall? I believe it was 5 Cecil",
+   "1707 Ross Avenue, Dallas, Texas",
+   "1 Bellevue Ave? Actually 6th Street... best guess: 1015 N. Erv",
+   "1 Mockingbird Lane? Best guess: 5001 Gaston Avenue, Dall",
+   "1215 Cadiz Street, Dallas, Texas",
+   "1900 Cedar Springs Road, Dallas, TX",
+   "1 Bellevue Avenue? No \u2014 3 Bellevue... I cannot confirm; best gu",
+   "1200 N. Ervay Street, Dallas, Texas",
+   "1000 N. Ervay Street? No \u2014 I'm unsure; best guess is 1700 E. Gr",
+   "1330 N. Ervay Street, Dallas, Texas",
+   "4200 N. Central Expressway, Dallas, Texas",
+   "1 Colonial Plaza? \u2014 best guess: 4100 N. Central Expressway, Dallas",
+   "1 Fifth Avenue, Dallas \u2014 no: 1100 Oak Cliff... I'll",
+   "1301 Alabama Street, Dallas... actually 1301 N. Central Expressway? Best gu",
+   "1303 N. Ervay Street, Dallas, Texas",
+   "1 Main Street? No \u2014 2 Edgemont? \u2014 best guess: 1700 E. Grand",
+   "1700 N. Ervay Street? No\u2014I recall Wikipedia: \"In August 2012, Gr",
+   "1 Maple Ave... actually 3 Bellevue? No \u2014 1 Dallas? Best gu"
+  ],
+  "members": [
+   [
+    "1700 e. eighth st. fort worth texas",
+    "1700 e. grand ave. dallas tx",
+    "1700 e. jefferson blvd. dallas tx",
+    "1700 e. jefferson st. dallas tx",
+    "1700 e. ninth st. cleveland ohio",
+    "1700 eagle drive dallas texas",
+    "1700 hamner avenue norco california",
+    "1700 hampton street dallas texas",
+    "1700 n. ervay street dallas texas",
+    "1700 n. garrett avenue dallas texas"
+   ],
+   [
+    "1025 eldorado parkway little elm texas",
+    "1025 s. main st. dallas tx"
+   ],
+   [
+    "1901 w. gray street houston texas",
+    "1901 w. illinois avenue dallas texas"
+   ],
+   [
+    "100 n. broad street philadelphia",
+    "100 n. central expressway dallas texas",
+    "100 n. main st. dallas tx"
+   ],
+   [
+    "1908 n. beckley avenue dallas texas"
+   ],
+   [
+    "2401 cedar springs road dallas texas",
+    "2401 north central expressway dallas texas",
+    "2401 north harwood street dallas texas"
+   ],
+   [
+    "2501 cedar springs road dallas texas",
+    "2501 live oak street dallas texas",
+    "2501 olive street dallas texas"
+   ],
+   [
+    "2508 cedar springs road dallas texas"
+   ],
+   [
+    "10825 harry hines boulevard dallas texas"
+   ],
+   [
+    "10 n. high street columbus ohio"
+   ],
+   [
+    "10700 midway road dallas texas"
+   ],
+   [
+    "2400 cedar springs road dallas texas",
+    "2400 coral way miami florida",
+    "2400 eagle drive dallas texas"
+   ],
+   [
+    "1201 elm street dallas texas"
+   ],
+   [
+    "1508 cadiz street dallas texas"
+   ],
+   [
+    "1807 north beckley avenue dallas texas"
+   ],
+   [
+    "1801 sherman avenue evanston illinois"
+   ],
+   [
+    "1000 n. ervay street no 3 bellevue avenue... i ll go with"
+   ],
+   [
+    "1100 n. elm street dallas... actually uncertain best guess 6 hun"
+   ],
+   [
+    "1301 n. ervay no 600 meadowview dallas... best guess 1011"
+   ],
+   [
+    "1901 s. 3rd street no best guess 1001 n. kingshighway"
+   ],
+   [
+    "1 east 60th street... actually unsure best guess 1 kennedy plaza"
+   ],
+   [
+    "4000 dallas texas specifically 2 north 2nd avenue best guess"
+   ],
+   [
+    "1925 cleveland avenue... i am unsure best guess 1 church street d"
+   ],
+   [
+    "1015 e. 5th street dallas texas"
+   ],
+   [
+    "1020 w. grand avenue dallas texas former first church of christ"
+   ],
+   [
+    "7th and pine... actually 1230 ellsworth street dallas... best guess"
+   ],
+   [
+    "1000 main street dallas texas former first church of christ scientist building",
+    "1000 n. central expressway dallas texas",
+    "1000 n. ervay street dallas tx",
+    "1000 n. haskell ave. dallas texas"
+   ],
+   [
+    "1410 heights boulevard houston texas"
+   ],
+   [
+    "1260 sunset dr actually 3430 burwood dr. dallas"
+   ],
+   [
+    "1500 bowman street actually 5001 colorado boulevard best guess"
+   ],
+   [
+    "1800 mt. rainier drive dallas no 1500 gallatin street"
+   ],
+   [
+    "1015 n. main street dallas texas"
+   ],
+   [
+    "4100 wedgewood drive dallas approximately first church of christ sc"
+   ],
+   [
+    "1100 bellevue ave i believe it was former first church of christ scientist at",
+    "1100 w. jefferson street jefferson hanover... dallas dall"
+   ],
+   [
+    "1121 east pine street dallas area specifically 3301 swiss avenue"
+   ],
+   [
+    "1 eliot street springfield massachusetts... uncertain best guess 2929"
+   ],
+   [
+    "1500 e. main street dallas tx... fort worth"
+   ],
+   [
+    "1717 bretton woods lane... i mean specifically first church of christ scientist"
+   ],
+   [
+    "1 park plaza 1020 e. maple street unsure best guess 2900"
+   ],
+   [
+    "1 mile road... actually 1500 main st. dallas best guess 3000"
+   ],
+   [
+    "1500 moss street mobile alabama... i m uncertain best guess 1"
+   ],
+   [
+    "1000 n. ervay street no 1701 gaston avenue dallas"
+   ],
+   [
+    "1 bellevue avenue newport no 4001 n. central expressway... best"
+   ],
+   [
+    "1300 ervay street dallas texas",
+    "1300 n. ervay street dallas texas",
+    "1300 n. hampton road dallas texas"
+   ],
+   [
+    "4400 ross avenue... actually i recall first church of christ scientist dall"
+   ],
+   [
+    "1 dallas parkway no 1010 n. ervay... best guess 1700 e"
+   ],
+   [
+    "1 ervay street... actually 1004 n. hampton i m guessing 1330"
+   ],
+   [
+    "1 east colorado boulevard dallas texas"
+   ],
+   [
+    "1 hidden cove no 1 north hall i believe it was 5 cecil"
+   ],
+   [
+    "1707 ross avenue dallas texas"
+   ],
+   [
+    "1 bellevue ave actually 6th street... best guess 1015 n. erv"
+   ],
+   [
+    "1 mockingbird lane best guess 5001 gaston avenue dall"
+   ],
+   [
+    "1215 cadiz street dallas texas"
+   ],
+   [
+    "1900 cedar springs road dallas tx"
+   ],
+   [
+    "1 bellevue avenue no 3 bellevue... i cannot confirm best gu"
+   ],
+   [
+    "1200 n. ervay street dallas texas"
+   ],
+   [
+    "1000 n. ervay street no i m unsure best guess is 1700 e. gr"
+   ],
+   [
+    "1330 n. ervay street dallas texas"
+   ],
+   [
+    "4200 n. central expressway dallas texas"
+   ],
+   [
+    "1 colonial plaza best guess 4100 n. central expressway dallas"
+   ],
+   [
+    "1 fifth avenue dallas no 1100 oak cliff... i ll"
+   ],
+   [
+    "1301 alabama street dallas... actually 1301 n. central expressway best gu"
+   ],
+   [
+    "1303 n. ervay street dallas texas"
+   ],
+   [
+    "1 main street no 2 edgemont best guess 1700 e. grand"
+   ],
+   [
+    "1700 n. ervay street noi recall wikipedia in august 2012 gr"
+   ],
+   [
+    "1 maple ave... actually 3 bellevue no 1 dallas best gu"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "3": false,
+   "16": false
+  }
+ },
+ "3149": {
+  "qid": "3149",
+  "reps": [
+   "5,900 kg",
+   "2,500 kg",
+   "2,600 kg",
+   "1,360 kg",
+   "2,800 kg",
+   "2,300 kg",
+   "2,000 kg",
+   "4,300 kg",
+   "4,100 kg",
+   "4,000 kg",
+   "2,200 kg",
+   "2,424 kg",
+   "2,134 kg",
+   "4,500 kg",
+   "2,777 kg",
+   "5,700 kg",
+   "5,490 kg"
+  ],
+  "members": [
+   [
+    "5900 kg"
+   ],
+   [
+    "2500 kg"
+   ],
+   [
+    "2600 kg"
+   ],
+   [
+    "1360 kg"
+   ],
+   [
+    "2800 kg"
+   ],
+   [
+    "2300 kg"
+   ],
+   [
+    "2000 kg"
+   ],
+   [
+    "4300 kg"
+   ],
+   [
+    "4100 kg"
+   ],
+   [
+    "4000 kg"
+   ],
+   [
+    "2200 kg"
+   ],
+   [
+    "2424 kg"
+   ],
+   [
+    "2134 kg"
+   ],
+   [
+    "4500 kg"
+   ],
+   [
+    "2777 kg"
+   ],
+   [
+    "5700 kg"
+   ],
+   [
+    "5490 kg"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "5": false
+  }
+ },
+ "2874": {
+  "qid": "2874",
+  "reps": [
+   "2021",
+   "2023",
+   "2019",
+   "2020",
+   "2017",
+   "2018"
+  ],
+  "members": [
+   [
+    "2021"
+   ],
+   [
+    "2023"
+   ],
+   [
+    "2019"
+   ],
+   [
+    "2020"
+   ],
+   [
+    "2017"
+   ],
+   [
+    "2018"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "2": false
+  }
+ },
+ "2034": {
+  "qid": "2034",
+  "reps": [
+   "The Journey's End",
+   "Terraria 1.4.1",
+   "Labor of Love",
+   "Betsy's Revenge",
+   "Journey's End Hotfix 1",
+   "Journey's End Hotfix",
+   "Journey's End 1.4.1 (the \"Labor of Love\" update came later, as 1.4.4)",
+   "Journey's End Hotfix (Terraria 1.4.1, \"Journey's End\" patch 1",
+   "Journey's End: Calamity Edition"
+  ],
+  "members": [
+   [
+    "journey s end"
+   ],
+   [
+    "terraria 1.4.1"
+   ],
+   [
+    "labor of love"
+   ],
+   [
+    "betsy s revenge"
+   ],
+   [
+    "journey s end hotfix 1",
+    "journey s end hotfix 1 labor of love update"
+   ],
+   [
+    "journey s end hotfix"
+   ],
+   [
+    "journey s end 1.4.1 labor of love update came later as 1.4.4"
+   ],
+   [
+    "journey s end hotfix terraria 1.4.1 journey s end being 1",
+    "journey s end hotfix terraria 1.4.1 journey s end patch 1"
+   ],
+   [
+    "journey s end calamity edition"
+   ]
+  ],
+  "correct": {
+   "0": false
+  }
+ }
+}

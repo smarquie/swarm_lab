@@ -1,0 +1,62 @@
+{
+ "stage1": {
+  "models": {
+   "deepseek": {
+    "k_answer_accuracy": 0.3,
+    "n": 40,
+    "mode_share_when_right": 0.75,
+    "mode_share_when_wrong": 0.5339285714285714
+   },
+   "qwen": {
+    "k_answer_accuracy": 0.425,
+    "n": 40,
+    "mode_share_when_right": 0.9,
+    "mode_share_when_wrong": 0.5375
+   },
+   "glm": {
+    "k_answer_accuracy": 0.3,
+    "n": 40,
+    "mode_share_when_right": 0.875,
+    "mode_share_when_wrong": 0.445
+   },
+   "kimi": {
+    "k_answer_accuracy": 0.5,
+    "n": 40,
+    "mode_share_when_right": 0.8295454545454547,
+    "mode_share_when_wrong": 0.5833333333333333
+   }
+  },
+  "pairs": {
+   "deepseek|qwen": {
+    "both_wrong": 20,
+    "same_wrong_answer": 3,
+    "share_same": 0.15
+   },
+   "deepseek|glm": {
+    "both_wrong": 23,
+    "same_wrong_answer": 1,
+    "share_same": 0.043478260869565216
+   },
+   "deepseek|kimi": {
+    "both_wrong": 19,
+    "same_wrong_answer": 3,
+    "share_same": 0.15789473684210525
+   },
+   "qwen|glm": {
+    "both_wrong": 20,
+    "same_wrong_answer": 2,
+    "share_same": 0.1
+   },
+   "qwen|kimi": {
+    "both_wrong": 17,
+    "same_wrong_answer": 3,
+    "share_same": 0.17647058823529413
+   },
+   "glm|kimi": {
+    "both_wrong": 18,
+    "same_wrong_answer": 3,
+    "share_same": 0.16666666666666666
+   }
+  }
+ }
+}

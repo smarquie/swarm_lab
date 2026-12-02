@@ -1,0 +1,13 @@
+{
+ "displays": 120,
+ "outside": 71,
+ "share_outside": 0.5916666666666667,
+ "by_dimension": {
+  "n_nbrs": 0.0,
+  "composition": 0.0,
+  "confidence": 0.075,
+  "history": 0.48333333333333334,
+  "relayed": 0.13333333333333333
+ },
+ "extend_stage2": true
+}

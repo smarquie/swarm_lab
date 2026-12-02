@@ -1,0 +1,62 @@
+{
+ "3000": {
+  "qid": "3000",
+  "question": "What is the name of the university where American music producer George Avakian began teaching in 1948?",
+  "gold": "New York University.",
+  "reps": [
+   "Columbia University",
+   "Yale University"
+  ],
+  "members": [
+   [
+    "columbia university"
+   ],
+   [
+    "yale university"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": false
+  },
+  "extracted": {},
+  "judge_merges": []
+ },
+ "224": {
+  "qid": "224",
+  "question": "What prize did Jun Takahashi win in 1997?",
+  "gold": "The New Face Prize",
+  "reps": [
+   "Grand Prix at the 1997 Tokyo Collection",
+   "New Face Prize",
+   "Mainichi Fashion Award"
+  ],
+  "members": [
+   [
+    "grand prix at 1997 tokyo collection"
+   ],
+   [
+    "mainichi fashion award new face prize",
+    "new face prize"
+   ],
+   [
+    "mainichi fashion award"
+   ]
+  ],
+  "correct": {
+   "0": false,
+   "1": true,
+   "2": false
+  },
+  "extracted": {
+   "Grand Prix at the 1997 Tokyo Collection": "Grand Prix at the 1997 Tokyo Collection",
+   "Mainichi Fashion Award (New Face Prize)": "Mainichi Fashion Award (New Face Prize)"
+  },
+  "judge_merges": [
+   [
+    "New Face Prize",
+    "Mainichi Fashion Award (New Face Prize)"
+   ]
+  ]
+ }
+}
