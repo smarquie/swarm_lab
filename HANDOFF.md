@@ -811,3 +811,25 @@ Optional: paraphrase robustness check of Refute on the pilot.
 - RETAINED MODEL: runs/learning_gpt/lean-r0-fit/params.json (10 params per LLM + round-0 rule).
 - Paper (Docs rev 210): NEW 9.10 "Ten parameters instead of nineteen" (19/10/9/8 table; fourth-set criteria table;
   4-set density result); "Where it stands" rewritten; 9.8 closing points to the 10-parameter model.
+
+## Status 20:50 (2 Dec 2026): TOPOLOGY STUDY — classification, bounds, simulations, paper written
+* **Question (SM):** for a fixed 16 agents, how do categories of topology shape information propagation and consensus
+  in the theoretical model (lean-r0 parameters, `runs/learning_gpt/lean-r0-fit/params.json`)? No API calls.
+* **Paper:** Claude Docs artifact `ff58fafc-b25b-4f11-8daa-7aeec1a85a31` (tab file `526db08d-70c2`, body
+  `10fdadbc-001d`, rev 27). Sections: 1 task/protocol/model; 2 classification (7 invariants, 6 families, 41 networks);
+  3 protocol bounds (Props 1-3: hop, holder pipeline, receiving bandwidth; LB = max over nodes; ideal relay IR);
+  4 design + 7 pre-stated predictions; 5 results (5.1 tau vs IR, 5.2 star->cycle, 5.3 density, 5.4 shortcuts /
+  modularity / heterogeneity / placement, 5.5 consensus, 5.6 one-type swarms, 5.7 scorecard); 6 discussion, limits,
+  5 suggested real-swarm checks (~$10 each).
+* **Code:** `swarm_lab/topology/{families,invariants,propagation}.py`, `scripts/topology/{run_topology,analyse_topology}.py`.
+  `networkx>=3.0` added to requirements. Run: `TOPO_PARAMS=<params.json> python scripts/topology/run_topology.py
+  runs/topology/main [--homogeneous --only FAMILY]`; resumable. `analyse_topology.py RUNDIR` -> `summary.json`.
+* **Results:** `runs/topology/main/`: main 77 conditions x 600 runs (`runs.jsonl`, also `.gz`; `summary.json`);
+  one-type runs, centralization + density families, 4 types x 180 runs (`runs_homog.jsonl`, `summary_homog.json`).
+* **Findings:** tau ~= 3.18 x IR - 2.1 (R2 0.96, Spearman 0.97); distance / lambda2 govern, centralization per se does
+  not (double star 20 vs absorption j=9 27 rounds at equal centralization); star 18 vs cycle 31 rounds; density
+  saturates at d ~ 8 (tau ~12.3), complete 11.0; central holders save 1.2-3.6 rounds in all 18 networks; mixed swarms
+  fail slowly when sparse, briefly agree on wrong answers when dense (wrong consensus 6.5% complete graph).
+  One-type swarms: same network order for every type, but Qwen-only (79%) and GPT-only (44%) complete graphs lock
+  onto wrong answers; GLM-only never. Predictions: 1,3,4 confirmed; 5,6 in direction; 2,7 not confirmed.
+* **Open:** real-swarm checks of section 6.3 (SM runs them); PDF of the topology paper not yet built.
