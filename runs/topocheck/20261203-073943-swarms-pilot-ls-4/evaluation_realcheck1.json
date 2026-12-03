@@ -1,0 +1,419 @@
+{
+ "registration": "runs/topocheck/registrations/realcheck1.json",
+ "runs": [
+  "runs/topocheck/20261203-073943-swarms-pilot-ls-4"
+ ],
+ "cells": {
+  "K16-qwen16": {
+   "n": 20,
+   "of": 20,
+   "stuck": 0.05,
+   "wrong_cons": 0.35,
+   "cc": 0.95,
+   "final_acc": 0.95,
+   "filled_messages": 0,
+   "model_stuck": {
+    "mean": 0.7575000000000001,
+    "lo": 0.59875,
+    "hi": 0.95
+   }
+  },
+  "K16-mixed": {
+   "n": 20,
+   "of": 20,
+   "stuck": 0.25,
+   "wrong_cons": 0.3,
+   "cc": 0.55,
+   "final_acc": 0.75,
+   "filled_messages": 2,
+   "model_stuck": {
+    "mean": 0.01125,
+    "lo": 0.0,
+    "hi": 0.051249999999999934
+   }
+  },
+  "K16-qwen8gpt8": {
+   "n": 0,
+   "of": 20,
+   "stuck": null,
+   "wrong_cons": null,
+   "cc": null,
+   "final_acc": null,
+   "filled_messages": 0,
+   "model_stuck": {
+    "mean": 0.42750000000000005,
+    "lo": 0.24875,
+    "hi": 0.60125
+   }
+  },
+  "D8-qwen16": {
+   "n": 0,
+   "of": 20,
+   "stuck": null,
+   "wrong_cons": null,
+   "cc": null,
+   "final_acc": null,
+   "filled_messages": 0,
+   "model_stuck": {
+    "mean": 0.27999999999999997,
+    "lo": 0.14875,
+    "hi": 0.45124999999999993
+   }
+  },
+  "D8-qwen14glm2": {
+   "n": 0,
+   "of": 20,
+   "stuck": null,
+   "wrong_cons": null,
+   "cc": null,
+   "final_acc": null,
+   "filled_messages": 0,
+   "model_stuck": {
+    "mean": 0.0475,
+    "lo": 0.0,
+    "hi": 0.1512499999999999
+   }
+  }
+ },
+ "p_values": {
+  "R1": 0.9899019899019899,
+  "R2": null,
+  "R3": null
+ },
+ "R1": false,
+ "R2": false,
+ "R3": false,
+ "R4": {
+  "K16-qwen16": false,
+  "K16-mixed": false
+ },
+ "swarms": {
+  "K16-qwen16": [
+   {
+    "key": "topo-K16-qwen16-000",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-001",
+    "stuck": false,
+    "wrong_cons": true,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-002",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-003",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-004",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-005",
+    "stuck": false,
+    "wrong_cons": true,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-006",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-007",
+    "stuck": false,
+    "wrong_cons": true,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-008",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-009",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-010",
+    "stuck": false,
+    "wrong_cons": true,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-011",
+    "stuck": true,
+    "wrong_cons": true,
+    "cc": false,
+    "final_acc": 0.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-012",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-013",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-014",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-015",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-016",
+    "stuck": false,
+    "wrong_cons": true,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-017",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-018",
+    "stuck": false,
+    "wrong_cons": true,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-qwen16-019",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   }
+  ],
+  "K16-mixed": [
+   {
+    "key": "topo-K16-mixed-000",
+    "stuck": true,
+    "wrong_cons": false,
+    "cc": false,
+    "final_acc": 0.0625,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-001",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": false,
+    "final_acc": 0.9375,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-002",
+    "stuck": true,
+    "wrong_cons": true,
+    "cc": false,
+    "final_acc": 0.0625,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-003",
+    "stuck": true,
+    "wrong_cons": true,
+    "cc": false,
+    "final_acc": 0.0625,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-004",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-005",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-006",
+    "stuck": true,
+    "wrong_cons": false,
+    "cc": false,
+    "final_acc": 0.0625,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-007",
+    "stuck": true,
+    "wrong_cons": true,
+    "cc": false,
+    "final_acc": 0.0625,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-008",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-009",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-010",
+    "stuck": false,
+    "wrong_cons": true,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-011",
+    "stuck": false,
+    "wrong_cons": true,
+    "cc": false,
+    "final_acc": 0.9375,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-012",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-013",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": false,
+    "final_acc": 0.875,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-014",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-015",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": false,
+    "final_acc": 0.9375,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-016",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-017",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-018",
+    "stuck": false,
+    "wrong_cons": false,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 0
+   },
+   {
+    "key": "topo-K16-mixed-019",
+    "stuck": false,
+    "wrong_cons": true,
+    "cc": true,
+    "final_acc": 1.0,
+    "filled": 2
+   }
+  ],
+  "K16-qwen8gpt8": [],
+  "D8-qwen16": [],
+  "D8-qwen14glm2": []
+ }
+}

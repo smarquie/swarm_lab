@@ -1,0 +1,281 @@
+{
+ "name": "realcheck1",
+ "created": "2026-12-03",
+ "T": 20,
+ "problems": 20,
+ "cells": [
+  "K16-qwen16",
+  "K16-mixed",
+  "K16-qwen8gpt8",
+  "D8-qwen16",
+  "D8-qwen14glm2"
+ ],
+ "model_reps": 40,
+ "params": "runs/learning_gpt/lean-r0-fit/params.json",
+ "hashes": {
+  "swarm_lab/learning/model.py": "fa559b0d0641d4f556e69839d46c7e695feb03d386910e64ae16a74dfd82f3d3",
+  "swarm_lab/learning/swarm.py": "36c208f5ec6408aaa5a7a7e60292cbc11452fd3776103688241036daad86d82e",
+  "swarm_lab/learning/protocol.py": "f9cf7b8c6f31c8c706903eff7996ffb03f8050c3ab709a3ec186b88c53d2d9e9",
+  "scripts/topology/run_composition.py": "d6f0cd4583aa15cb8daaf7c384798be032b2bee9ad892728c30d023cd057deca",
+  "scripts/topology/run_topology.py": "d0a7ff623a4d67ee83e8bb64ca2e0ff7a5c062f5ed22d8ece9fc4223a40bfeaf",
+  "scripts/topology/build_realcheck.py": "d0603f4e7a2915362764a6002b67f0e741e5b8644c4c98a24563cc7910bc2f46",
+  "params": "ea136a12fb518490ef2b564b458339c89a42efb61f6883c4e8feb0b1185dd29f",
+  "jobs.json": "3c050184c3b368b12270805b82bf37fb037bc892320a0b0d23a0d5095abc6de8",
+  "problems.json": "5218ca0811fcf6604f7d712f745b824a31d206a57ae3e3f41da641f4735a9073"
+ },
+ "predictions": {
+  "K16-qwen16": {
+   "stuck": {
+    "mean": 0.7575000000000001,
+    "lo": 0.59875,
+    "hi": 0.95
+   },
+   "wrong_cons": {
+    "mean": 0.76875,
+    "lo": 0.59875,
+    "hi": 0.9512499999999999
+   },
+   "cc": {
+    "mean": 0.2425,
+    "lo": 0.05,
+    "hi": 0.40124999999999994
+   },
+   "final_acc": {
+    "mean": 0.242578125,
+    "lo": 0.05,
+    "hi": 0.40124999999999994
+   },
+   "tau": {
+    "mean": 13.8875,
+    "lo": 12.32875,
+    "hi": 16.00375
+   },
+   "p_stuck_by_job": {
+    "topo-K16-qwen16-000": 0.825,
+    "topo-K16-qwen16-001": 0.725,
+    "topo-K16-qwen16-002": 0.7,
+    "topo-K16-qwen16-003": 0.7,
+    "topo-K16-qwen16-004": 0.85,
+    "topo-K16-qwen16-005": 0.675,
+    "topo-K16-qwen16-006": 0.525,
+    "topo-K16-qwen16-007": 0.925,
+    "topo-K16-qwen16-008": 0.75,
+    "topo-K16-qwen16-009": 0.775,
+    "topo-K16-qwen16-010": 0.75,
+    "topo-K16-qwen16-011": 0.75,
+    "topo-K16-qwen16-012": 0.825,
+    "topo-K16-qwen16-013": 0.9,
+    "topo-K16-qwen16-014": 0.775,
+    "topo-K16-qwen16-015": 0.925,
+    "topo-K16-qwen16-016": 0.625,
+    "topo-K16-qwen16-017": 0.775,
+    "topo-K16-qwen16-018": 0.55,
+    "topo-K16-qwen16-019": 0.825
+   }
+  },
+  "K16-mixed": {
+   "stuck": {
+    "mean": 0.01125,
+    "lo": 0.0,
+    "hi": 0.051249999999999934
+   },
+   "wrong_cons": {
+    "mean": 0.06375,
+    "lo": 0.0,
+    "hi": 0.15
+   },
+   "cc": {
+    "mean": 0.98375,
+    "lo": 0.9,
+    "hi": 1.0
+   },
+   "final_acc": {
+    "mean": 0.987578125,
+    "lo": 0.927421875,
+    "hi": 1.0
+   },
+   "tau": {
+    "mean": 10.64875,
+    "lo": 8.865,
+    "hi": 13.10125
+   },
+   "p_stuck_by_job": {
+    "topo-K16-mixed-000": 0.025,
+    "topo-K16-mixed-001": 0.025,
+    "topo-K16-mixed-002": 0.0,
+    "topo-K16-mixed-003": 0.0,
+    "topo-K16-mixed-004": 0.0,
+    "topo-K16-mixed-005": 0.0,
+    "topo-K16-mixed-006": 0.025,
+    "topo-K16-mixed-007": 0.025,
+    "topo-K16-mixed-008": 0.0,
+    "topo-K16-mixed-009": 0.0,
+    "topo-K16-mixed-010": 0.0,
+    "topo-K16-mixed-011": 0.075,
+    "topo-K16-mixed-012": 0.0,
+    "topo-K16-mixed-013": 0.05,
+    "topo-K16-mixed-014": 0.0,
+    "topo-K16-mixed-015": 0.0,
+    "topo-K16-mixed-016": 0.0,
+    "topo-K16-mixed-017": 0.0,
+    "topo-K16-mixed-018": 0.0,
+    "topo-K16-mixed-019": 0.0
+   }
+  },
+  "K16-qwen8gpt8": {
+   "stuck": {
+    "mean": 0.42750000000000005,
+    "lo": 0.24875,
+    "hi": 0.60125
+   },
+   "wrong_cons": {
+    "mean": 0.445,
+    "lo": 0.24875,
+    "hi": 0.65
+   },
+   "cc": {
+    "mean": 0.5725,
+    "lo": 0.39875000000000005,
+    "hi": 0.75125
+   },
+   "final_acc": {
+    "mean": 0.5725,
+    "lo": 0.39875000000000005,
+    "hi": 0.75125
+   },
+   "tau": {
+    "mean": 13.52625,
+    "lo": 10.9825,
+    "hi": 15.961249999999998
+   },
+   "p_stuck_by_job": {
+    "topo-K16-qwen8gpt8-000": 0.275,
+    "topo-K16-qwen8gpt8-001": 0.325,
+    "topo-K16-qwen8gpt8-002": 0.325,
+    "topo-K16-qwen8gpt8-003": 0.325,
+    "topo-K16-qwen8gpt8-004": 0.475,
+    "topo-K16-qwen8gpt8-005": 0.3,
+    "topo-K16-qwen8gpt8-006": 0.375,
+    "topo-K16-qwen8gpt8-007": 0.65,
+    "topo-K16-qwen8gpt8-008": 0.325,
+    "topo-K16-qwen8gpt8-009": 0.4,
+    "topo-K16-qwen8gpt8-010": 0.6,
+    "topo-K16-qwen8gpt8-011": 0.275,
+    "topo-K16-qwen8gpt8-012": 0.45,
+    "topo-K16-qwen8gpt8-013": 0.55,
+    "topo-K16-qwen8gpt8-014": 0.45,
+    "topo-K16-qwen8gpt8-015": 0.525,
+    "topo-K16-qwen8gpt8-016": 0.4,
+    "topo-K16-qwen8gpt8-017": 0.525,
+    "topo-K16-qwen8gpt8-018": 0.475,
+    "topo-K16-qwen8gpt8-019": 0.525
+   }
+  },
+  "D8-qwen16": {
+   "stuck": {
+    "mean": 0.27999999999999997,
+    "lo": 0.14875,
+    "hi": 0.45124999999999993
+   },
+   "wrong_cons": {
+    "mean": 0.33875,
+    "lo": 0.19875,
+    "hi": 0.55
+   },
+   "cc": {
+    "mean": 0.71875,
+    "lo": 0.5487500000000001,
+    "hi": 0.85125
+   },
+   "final_acc": {
+    "mean": 0.719609375,
+    "lo": 0.5487500000000001,
+    "hi": 0.85125
+   },
+   "tau": {
+    "mean": 14.26,
+    "lo": 12.791250000000002,
+    "hi": 15.969999999999999
+   },
+   "p_stuck_by_job": {
+    "topo-D8-qwen16-000": 0.175,
+    "topo-D8-qwen16-001": 0.075,
+    "topo-D8-qwen16-002": 0.5,
+    "topo-D8-qwen16-003": 0.4,
+    "topo-D8-qwen16-004": 0.3,
+    "topo-D8-qwen16-005": 0.25,
+    "topo-D8-qwen16-006": 0.225,
+    "topo-D8-qwen16-007": 0.325,
+    "topo-D8-qwen16-008": 0.15,
+    "topo-D8-qwen16-009": 0.325,
+    "topo-D8-qwen16-010": 0.35,
+    "topo-D8-qwen16-011": 0.15,
+    "topo-D8-qwen16-012": 0.275,
+    "topo-D8-qwen16-013": 0.475,
+    "topo-D8-qwen16-014": 0.175,
+    "topo-D8-qwen16-015": 0.325,
+    "topo-D8-qwen16-016": 0.25,
+    "topo-D8-qwen16-017": 0.35,
+    "topo-D8-qwen16-018": 0.35,
+    "topo-D8-qwen16-019": 0.175
+   }
+  },
+  "D8-qwen14glm2": {
+   "stuck": {
+    "mean": 0.0475,
+    "lo": 0.0,
+    "hi": 0.1512499999999999
+   },
+   "wrong_cons": {
+    "mean": 0.10125000000000002,
+    "lo": 0.0,
+    "hi": 0.20249999999999987
+   },
+   "cc": {
+    "mean": 0.9375,
+    "lo": 0.84875,
+    "hi": 1.0
+   },
+   "final_acc": {
+    "mean": 0.954375,
+    "lo": 0.858515625,
+    "hi": 1.0
+   },
+   "tau": {
+    "mean": 13.15,
+    "lo": 11.49875,
+    "hi": 15.15375
+   },
+   "p_stuck_by_job": {
+    "topo-D8-qwen14glm2-000": 0.0,
+    "topo-D8-qwen14glm2-001": 0.025,
+    "topo-D8-qwen14glm2-002": 0.125,
+    "topo-D8-qwen14glm2-003": 0.075,
+    "topo-D8-qwen14glm2-004": 0.025,
+    "topo-D8-qwen14glm2-005": 0.0,
+    "topo-D8-qwen14glm2-006": 0.0,
+    "topo-D8-qwen14glm2-007": 0.125,
+    "topo-D8-qwen14glm2-008": 0.075,
+    "topo-D8-qwen14glm2-009": 0.025,
+    "topo-D8-qwen14glm2-010": 0.025,
+    "topo-D8-qwen14glm2-011": 0.025,
+    "topo-D8-qwen14glm2-012": 0.0,
+    "topo-D8-qwen14glm2-013": 0.15,
+    "topo-D8-qwen14glm2-014": 0.025,
+    "topo-D8-qwen14glm2-015": 0.0,
+    "topo-D8-qwen14glm2-016": 0.0,
+    "topo-D8-qwen14glm2-017": 0.1,
+    "topo-D8-qwen14glm2-018": 0.1,
+    "topo-D8-qwen14glm2-019": 0.05
+   }
+  }
+ },
+ "rules": {
+  "primary": "wrong majority at round 20 (more than 8 of 16 agents on the same wrong answer)",
+  "R1": "K16-qwen16 share of wrong majorities exceeds K16-mixed (one-sided Fisher exact test, p < 0.05)",
+  "R2": "K16-qwen8gpt8 share exceeds K16-mixed (same test)",
+  "R3": "D8-qwen16 share exceeds D8-qwen14glm2 (same test)",
+  "R4": "each real cell share lies within the model 95% predictive interval for that cell",
+  "verdict": "the lock-in prediction stands if R1 holds; the composition results stand if R2 and R3 also hold; R4 measures calibration, not direction"
+ }
+}

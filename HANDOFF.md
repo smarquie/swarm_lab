@@ -833,3 +833,37 @@ Optional: paraphrase robustness check of Refute on the pilot.
   One-type swarms: same network order for every type, but Qwen-only (79%) and GPT-only (44%) complete graphs lock
   onto wrong answers; GLM-only never. Predictions: 1,3,4 confirmed; 5,6 in direction; 2,7 not confirmed.
 * **Open:** real-swarm checks of section 6.3 (SM runs them); PDF of the topology paper not yet built.
+
+## Status 22:45 (2 Dec 2026): TOPOLOGY STUDY — composition and schedule experiments (paper section 6)
+* **Code:** `scripts/topology/run_composition.py OUT [--runs 4 --T 30 --only dose|pairs|hub|schedule]` (TOPO_PARAMS as
+  before; uses OUT/problems.json); `scripts/topology/analyse_composition.py OUT` -> `summary_comp.json`.
+  Results in `runs/topology/main/{runs_comp.jsonl, summary_comp.json, conditions_comp.json}` (96 conditions x 240 runs).
+  Schedules: `simulate_phases` switches adjacency at round s; a new neighbour's whole history becomes visible.
+* **Paper:** new section 6 (6.1 dose, 6.2 pairs, 6.3 hub type, 6.4 schedules, 6.5 summary); Discussion renumbered 7;
+  7.1 point 5 now "resistant agents protect"; 7.2 and 7.3 extended (checks 5-7). Exploratory, designed after section 5.
+* **Findings (wrong majority at round 30):** Qwen-only 74% (complete) / 28% (d=8). With 8 neighbours, 2 GLM or
+  DeepSeek among 14 Qwen cut it to ~5%; in the complete graph 2 GLM do nothing (73%), 4 give 38%, 8 give 1%.
+  Qwen+GPT 8+8 still 47% -> mixing does not protect, resistant agents (GLM, partly DeepSeek) do. Hub type changes
+  speed (GLM core 15.4 vs DeepSeek core 20.5 rounds) more than placement; little effect on correctness in sparse
+  networks. No sparse-then-dense schedule beats the best fixed network (fixed d=8 for mixed swarms).
+
+## Status 07:15 (3 Dec 2026): REAL-SWARM CHECK of the topology study — registered, ready for SM to run (paid)
+* Design `data/topocheck/pilot/{problems,jobs}.json` (folder named pilot so `learning.py swarms --set pilot` runs it):
+  5 cells x 20 swarms, 16 agents, T = 20, M = 1, first 20 topology problems. Config `topocheck.yaml` (run_dir
+  runs/topocheck, budget 60 USD per command). Built by `scripts/topology/build_realcheck.py` (refuses to overwrite).
+* Registration `runs/topocheck/registrations/realcheck1.json`: hashes, model predictions (40 runs per swarm), rules
+  R1-R4 (paper 7.3). Predicted wrong majority at 20: K16-qwen16 0.76, K16-mixed 0.01, K16-qwen8gpt8 0.43,
+  D8-qwen16 0.28, D8-qwen14glm2 0.05.
+* Evaluate: `python scripts/topology/evaluate_realcheck.py RUN_DIR [RUN_DIR ...]` -> RUN_DIR/evaluation_realcheck1.json.
+* Estimated cost ~9-11 USD per cell (6,720 calls each), ~45 USD for all five.
+
+## Status 08:35 (3 Dec 2026): REAL-SWARM CHECK — lock-in prediction FAILS (paper 7.4)
+* Run `runs/topocheck/20261203-073943-swarms-pilot-ls-4` (K16-qwen16, K16-mixed; 40 swarms, 2 filled messages).
+  Evaluation `evaluation_realcheck1.json` in that folder.
+* Wrong majority at round 20: Qwen-only complete 5% (model 76%), mixed complete 25% (model 1%). All correct: 95% vs
+  55%. R1 fails (p = 0.99); R4 fails both cells. Remaining 3 cells not run (they presuppose lock-in).
+* Diagnosis: real Qwen swarms do reach wrong unanimity (7/20) but then 43% of messages cite a record refuting the
+  shared answer (model 17%) and they recover (86% correct vs model 3%). The model's disagreement penalty suppresses
+  refuting records under a unanimous majority. Mixed real swarms recover worse (52%).
+* Paper: 7.4 added; notes on 5.6, section 6 and 7.1 point 5 that these describe the model only. Topology results
+  5.1-5.4 unaffected. Candidate model revision: refuting records exempt from / valued above the disagreement penalty.
