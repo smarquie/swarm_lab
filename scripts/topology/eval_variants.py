@@ -87,17 +87,19 @@ def main():
     for spec in a.models:
         name, rest = spec.split('=')
         path, var = (rest.split(':') + ['plain'])[:2]
-        VF.mA.options = VF._orig
         VF.apply(var)
         params = D.load_params(Path(path))
+        raw = json.loads(Path(path).read_text())
         for g in params:
             params[g].q0 = q0[g]
+            if 'rho' in raw[g]:
+                params[g].rho = float(raw[g]['rho'])
         rng = np.random.default_rng(2026)
         results[name] = dict(params=path, variant=var, topocheck=topocheck(params, a.S, rng),
                              validation3=validation3(params, a.Sv, rng))
         print(name, json.dumps(results[name]['topocheck'], default=float))
         print(name, 'validation3 mean curve MSE %.4f' % results[name]['validation3']['_mean_curve_mse'], flush=True)
-    VF.mA.options = VF._orig
+    VF.reset()
     Path(a.out).write_text(json.dumps(results, indent=1, default=float))
     print('real', json.dumps(results['real']['topocheck'], default=float))
 

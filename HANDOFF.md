@@ -902,3 +902,15 @@ Optional: paraphrase robustness check of Refute on the pilot.
   (Qwen betaR 0.078 -> 0.021, D 0.20 -> 0.06); GPT h 0.03 -> 0.12.
 * Conclusion: parameters depend on neighbourhood size; candidate form = neighbour weights / n^rho (rho per type),
   fitted on short + long trials. `scripts/topology/score_long_trials.py` (cloud paths) scores long trials.
+
+## Status 14:45 (3 Dec 2026): neighbour-scaling form (paper 7.6) — best model so far, NOT validated
+* Form: testimony terms (ST, SR, SF, NC) and disagreement count U divided by n^rho (n = visible neighbours), one rho
+  per type; rest = lean 10-parameter model. `scripts/topology/variant_fit.py scale:RHO` (in-memory; act reads th.rho).
+  Fit on single-agent data only: existing trials + long trials (stage2crlong); degree form disabled (form_margin 1000).
+* Profile over rho in {0, .25, .5, .75, 1} (`runs/topocheck/variants/rho_profile.json`): best Qwen 0.5 (+423 loglik
+  vs rho 0), DeepSeek 0.75 (+198), GLM 0.5 (+161), GPT 0.25 (+23). Params `runs/topocheck/variants/rho.json`
+  (each type has "rho"; q0 from lean-r0 applied in eval).
+* Real swarms (`eval_rho.json`): validation3 curve MSE 0.0078 (lean 0.0100, best of all variants); complete8 all
+  correct 78% (real 60%, lean 99%); Qwen K16 wrong majority 19% (real 5%, lean 72%), wrong unanimity 29% (real 35%);
+  mixed K16 1% (real 25%: GPT clue matching, not modelled).
+* Not validation (both real sets seen). Next: register, fresh real swarms (5-10 agents and 16), rerun topology study.
