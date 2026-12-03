@@ -763,3 +763,51 @@ Optional: paraphrase robustness check of Refute on the pilot.
   keeps the table and the three checks; the majority-pressure account is stated as a hypothesis requiring a
   fitted term and a fresh validation set. 11.2 item qualified the same way.
 - HYPOTHESIS ONLY: majority pressure not fully cancelled by a refutation. Not adopted in the model.
+
+## Status 11:40 (2 Dec 2026): PARSIMONY — a 10-parameter model predicts swarms as well as the 19
+
+- fit.py SPECS gains "lean" (10 free: alpha, omega (P=R), betaR (=betaC), betaM, tau, eta, D, k (kO=kR),
+  persistence (h=c), kN; betaT=betaF=kC=kD=jW=0) and seven "drop_*" specs (one group each). scripts/learning.py
+  --spec accepts every SPECS key. Originals in _to_delete/*.before_lean_20261202.
+- Fits on the GPT line-up data (same data, same rule files): runs/learning_gpt/lean-plain-fit, + round-0 rule
+  -> lean-r0-fit (q0 unchanged: 0.777/0.870/0.913/0.623). Only drop_testimony was also fitted (20261202-080617/
+  -080620); the other drop fits were stopped for CPU (not needed once lean passed).
+- Single-agent likelihood: lean worse by 0.01-0.05 log points per trial; BIC favours 19 for every LLM (by 11
+  DeepSeek, 62 GLM, 260 Qwen, 136 GPT).
+- Swarms (devcheck, comparisons in runs/learning_gpt/parsimony/), lean vs 19 (both with round-0 rule):
+  pilot log -0.115 vs -0.117, curve 0.087 vs 0.086; GPT validation set log -0.111 vs -0.107, curve 0.084 vs 0.086;
+  round-0 validation set log -0.115 vs -0.111, curve 0.079 vs 0.080. Criteria identical on both validation sets
+  (round-0 set: C1 8/8, C2 0.92/0.88 vs 0.92/0.90, C3 4/6, C4 8/8, C5 7/8; GPT set: all pass incl. 6/6 signs,
+  C5 5/8 both). Within the retention margins (0.01 curve, 0.02 log) everywhere.
+- Caveat: the validation sets were used before (as tests of the 19); lean was defined a priori and fitted only on
+  single-agent data, but a clean confirmation is a fresh set (~$22). Not yet adopted in the paper.
+
+## Status 14:30 (2 Dec 2026): 10 is the floor — dropping neighbour testimony costs the swarm curves
+
+- fit.py SPECS gains lean9 (lean without neighbour testimony: betaR = betaC = 0) and lean8 (lean9 with exact
+  eliminations, omega = 30). Fits: runs/learning_gpt/lean9-*, lean8-* (+ round-0 rule).
+- Single-agent loglik per trial (19 / 10 / 9 / 8): DeepSeek -1.625/-1.638/-1.665/-1.667; GLM -0.224/-0.244/
+  -0.364/-0.364; Qwen -2.057/-2.106/-2.262/-2.308; GPT -1.166/-1.197/-1.240/-1.266.
+- Swarms (curve error, margin 0.01): pilot 0.086 / 0.087 / 0.113 / 0.114; GPT validation set 0.086 / 0.084 /
+  0.107 / 0.107. Log scores unchanged (-0.11). 9 and 8 FAIL the margin (+0.02 to +0.03); round-0 set runs for
+  9/8 stopped once both failed.
+- Conclusion: neighbours' answers (beta_R, one weight) matter for swarm trajectories; exact eliminations add
+  nothing on top. Retain LEAN (10). Next: fresh validation of lean-r0 (~$22), then paper.
+
+## Status 17:10 (2 Dec 2026): FOURTH validation — 10-parameter model registered and tested; paper (52 pp) updated
+
+- learning_gpt_lean.yaml (data/learning_gpt_lean, runs/learning_gpt_lean, seed 444); 240 new problems, zero overlap
+  with the three earlier sets. Registered gptline-lean-r0 (14:29:03, before the swarms); swarms
+  20261202-142904-swarms-validation3-ls-4: 240, 0 placeholders.
+- Cloud evaluation (devcheck + criteria script; runs/learning_gpt_lean/cloud-check/). The official `validate`
+  on the Mac is still to be run (command in the chat); its numbers may differ slightly (more simulations).
+  10 params: C1 8/8 PASS; C2 PASS (0.79 / 0.83); C3 FAIL 4/6; C4 8/8 PASS; C5 FAIL 2/8. log -0.105, curve 0.099.
+  19 params on the same swarms: C1 PASS; C2 PASS (0.71 / 0.83); C3 FAIL 4/6; C4 PASS; C5 FAIL 3/8; -0.106 / 0.100.
+- Harder set for both (curve 0.10 vs 0.08). Discovery itself in range 6/8; misses are collective/complete rates:
+  under-predicted in rings and mixed6, over-predicted in complete8.
+- Top of density range, now 4 sets: real circ8_4 -> complete8 all-correct +0.20, +0.16, 0.00, -0.10 (mean +0.07);
+  models ~+0.22. Ring8 -> circ8_4 real +0.49, models +0.63. Real swarms gain little or nothing beyond ~4
+  neighbours each.
+- RETAINED MODEL: runs/learning_gpt/lean-r0-fit/params.json (10 params per LLM + round-0 rule).
+- Paper (Docs rev 210): NEW 9.10 "Ten parameters instead of nineteen" (19/10/9/8 table; fourth-set criteria table;
+  4-set density result); "Where it stands" rewritten; 9.8 closing points to the 10-parameter model.

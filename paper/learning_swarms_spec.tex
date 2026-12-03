@@ -99,7 +99,7 @@
 \title{Learning Swarms: Specification of the Theoretical Model, the LLM
 Protocol and Their Joint Fit}
 \author{Serge Marquie}
-\date{1 December 2026}
+\date{2 December 2026}
 
 \begin{document}
 \maketitle
@@ -113,20 +113,22 @@ theoretical model of a swarm (Model A) and a real swarm of LLM agents
 fitted on, and only then used to study which swarm designs let agents
 discover answers that none of them could reach alone.
 
-\textbf{Where it stands.} Fitted on single agents only, with 19
-parameters per LLM, Model A was tested on three fresh validation sets of
-240 swarms each. It beats every rival on next moves in every cell of all
-three. With GPT in the line-up it ranks the eight test cells almost
-exactly as the real swarms do (rank correlations 0.90 to 0.93). A first
-version scattered its agents' first, lone answers too much and failed
-the discovery criterion; one measured rule for round 0 (each LLM names
-its best-supported candidate as often as it does when tested alone)
-corrected this, and the corrected model passes the discovery criterion
-in 7 of 8 cells (section 9.9). The one effect it still gets wrong is the
-top of the density range: real swarms gain little from going from four
-neighbours each to full connection, and the model overstates that gain
-about twofold. It is therefore used as a directional model of swarm
-design, not as an exact replica of any swarm.
+\textbf{Where it stands.} Fitted on single agents only, Model A was
+tested on four fresh validation sets of 240 swarms each. Ten parameters
+per LLM predict swarms as well as nineteen (section 9.10). The model
+beats every rival on next moves in every cell of all four sets, matches
+the round-by-round accuracy curves as well as the best rival, and ranks
+the eight test networks in nearly the same order as the real swarms
+(rank correlations 0.71 to 0.93). A measured rule for round 0 corrected
+its agents' too-scattered first answers (section 9.9). Two weaknesses
+remain. It under-predicts how often sparse swarms end fully on the truth
+and over-predicts it for the complete network. And real swarms gain
+little or nothing from connections beyond about four neighbours each,
+while the model keeps predicting gains; the exploratory analysis of
+section 9.9 links this to agents yielding to a visible majority. Model A
+is therefore a directional model of swarm design, reliable for comparing
+protocols and moderately dense structures, and not an exact replica of
+any swarm.
 
 \textbf{What the model must avoid, and the requirements that follow.} A
 model of a swarm can make discovery impossible by construction. If
@@ -2802,7 +2804,8 @@ The model is a directional skeleton: it ranks protocols and structures
 correctly and predicts the size of their effects roughly, with one known
 defect: its agents' first, lone answers are too scattered. That defect
 is corrected in section 9.9; the corrected model, fitted on the GPT
-line-up, is the one used for the theoretical studies of section 10.
+line-up and reduced to ten parameters per LLM (section 9.10), is the one
+used for the theoretical studies of section 10.
 
 \hypertarget{the-round-0-rule-validated-on-a-third-set}{%
 \subsubsection{9.9 The round-0 rule, validated on a third
@@ -2951,6 +2954,111 @@ share the wrong answer, the stronger the pull. This is consistent with
 the excess adoption of unanimous neighbours noted in section 11.2. It
 remains a hypothesis: confirming it requires a term fitted on
 single-agent data and a fresh validation set.
+
+\hypertarget{ten-parameters-instead-of-nineteen}{%
+\subsubsection{9.10 Ten parameters instead of
+nineteen}\label{ten-parameters-instead-of-nineteen}}
+
+Several of the 19 parameters are small in every LLM. A reduced model was
+therefore specified in advance and fitted on the same single-agent data.
+It keeps ten parameters per LLM: α (graded evidence); one elimination
+weight ω for own and relayed records; β\_R for neighbours' answers (also
+used as the tie-break weight β\_C); β\_M for the agent's own previous
+answer; the report precision τ; the decisiveness η; the disagreement
+cost D; one cost k for giving a record, own or relayed; one persistence
+value c for keeping the previous answer and re-citing the previous clue;
+and the news value k\^{}N. It sets β\_T, β\_F, k\^{}C, k\^{}D and j\^{}W
+to 0. The round-0 rule of section 4.2 is kept with the same measured
+q0\_g. Two smaller models were also fitted: nine parameters without
+neighbour testimony (β\_R = 0), and eight, with exact eliminations in
+addition.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+19
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+10
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+9
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+8
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Single-agent log-likelihood per trial, mean of four LLMs & −1.27 & −1.30
+& −1.38 & −1.40 \\
+Development swarms: curve error & 0.086 & 0.087 & 0.113 & 0.114 \\
+Second validation set (GPT line-up): log score / curve error & −0.107 /
+0.086 & −0.111 / 0.084 & −0.110 / 0.107 & −0.111 / 0.107 \\
+Third validation set (round-0 rule): log score / curve error & −0.111 /
+0.080 & −0.115 / 0.079 & & \\
+\end{longtable}
+
+On single agents the dropped parameters are not noise: the Bayesian
+information criterion still prefers the 19-parameter model for every
+LLM. On swarms they add nothing: the ten-parameter model is within the
+retention margins of section 9.7 everywhere and passes and fails the
+same criteria. Dropping neighbour testimony as well raises the curve
+error by 0.02 to 0.03, beyond the margin, so ten is the smallest model
+that predicts swarms as well. The details of single replies that the
+nine extra parameters capture average out in collective dynamics.
+
+The ten-parameter model was then registered and tested on a fourth
+validation set (same eight cells, 240 new problems, none shared with the
+earlier sets). The 19-parameter model was evaluated on the same swarms
+for comparison.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Criterion
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+10 parameters (registered)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+19 parameters
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1. Log score beats every rival, every cell & pass (8/8) & pass (8/8) \\
+2. Rank correlation ≥ 0.7 (all correct / informed at round 8) & pass
+(0.79 / 0.83) & pass (0.71 / 0.83) \\
+3. Density signs agree & fail (4/6) & fail (4/6) \\
+4. Curve error within 0.02 of the best rival & pass (8/8) & pass
+(8/8) \\
+5. Discovery rates inside the 95\% interval & fail (2/8) & fail (3/8) \\
+Mean log score / mean curve error & −0.105 / 0.099 & −0.106 / 0.100 \\
+\end{longtable}
+
+The two models are again equivalent, and the smaller one is retained.
+This set was harder for both than the third: curve errors are about 0.10
+instead of 0.08. The discovery rate itself falls inside the model's
+interval in 6 of 8 cells; the misses are in the shares of runs ending
+with a majority or all agents on the truth, which the model
+under-predicts in the rings and the six-agent network and over-predicts
+in the complete network. The density criterion fails as on the third
+set, at the top of the range: here real swarms did worse in the complete
+network than in the circulant (0.60 all correct against 0.70), while the
+model predicts 0.93. Over the four validation sets, going from four
+neighbours each to full connection changed the real all-correct share by
++0.20, +0.16, 0.00 and −0.10 (mean +0.07), against about +0.22 in the
+models; the step from the ring to the circulant is reproduced (real
++0.49, models +0.63 on average). Real swarms of eight LLM agents gain
+little or nothing from connections beyond about four neighbours each,
+and the model does not capture this.
 
 \hypertarget{using-model-a-the-design-problem}{%
 \subsection{10. Using Model A: the design

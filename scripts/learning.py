@@ -780,7 +780,7 @@ def main():
     s.add_argument("--types", help="fit only these types (comma-separated); default all")
     s.add_argument("--balance-real", action="store_true",
                    help="weight the Stage 4 replays of real messages to equal the planted Stage 2 trials in total")
-    s.add_argument("--spec", default="full", choices=["core", "deduction", "testimony", "choice", "full"],
+    s.add_argument("--spec", default="full", choices=sorted(F.SPECS),
                    help="restricted model (fit.SPECS): parameters held fixed or tied; default the full model")
     s.add_argument("--choice", choices=["test", "belief"], default="test",
                    help="belief: the answer follows the belief (R), the report is a noisy view of it; "

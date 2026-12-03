@@ -48,6 +48,22 @@ SPECS = {
     # 18 free: + disagreement cost, separate relayed cost, answer consistency, case-change and declined-clue costs
     "choice": dict(fixed=dict(lam=0.0, lamc=0.0), tie={}),
     "full": None,
+    # Parsimony study (2 Dec 2026). Each "drop" spec removes one group from "choice" (19 free); "lean" removes all.
+    "drop_testimony": dict(fixed=dict(lam=0.0, lamc=0.0, betaT=0.0, betaF=0.0), tie={}),        # 17: no new/switch testimony
+    "drop_tiebreak": dict(fixed=dict(lam=0.0, lamc=0.0), tie=dict(betaC="betaR")),             # 18: one weight for repeats and tie-break
+    "drop_omega": dict(fixed=dict(lam=0.0, lamc=0.0), tie=dict(omegaP="omegaR")),              # 18: one elimination weight
+    "drop_cost": dict(fixed=dict(lam=0.0, lamc=0.0), tie=dict(kR="kO")),                       # 18: one clue cost
+    "drop_persist": dict(fixed=dict(lam=0.0, lamc=0.0), tie=dict(h="c")),                      # 18: one persistence value
+    "drop_case": dict(fixed=dict(lam=0.0, lamc=0.0, kC=0.0, kD=0.0), tie={}),                  # 17: no case-change / declined costs
+    "drop_witness": dict(fixed=dict(lam=0.0, lamc=0.0, jW=0.0), tie={}),                       # 18: no witness-support value
+    "lean": dict(fixed=dict(lam=0.0, lamc=0.0, betaT=0.0, betaF=0.0, kC=0.0, kD=0.0, jW=0.0),  # 10 free
+                 tie=dict(betaC="betaR", omegaP="omegaR", kR="kO", h="c")),
+    # 9 free: lean without neighbour testimony (neighbours act only through the clues they send and through D)
+    "lean9": dict(fixed=dict(lam=0.0, lamc=0.0, betaT=0.0, betaF=0.0, betaR=0.0, betaC=0.0, kC=0.0, kD=0.0, jW=0.0),
+                  tie=dict(omegaP="omegaR", kR="kO", h="c")),
+    # 8 free: lean9 with exact eliminations (omega at the cap, as in "core")
+    "lean8": dict(fixed=dict(lam=0.0, lamc=0.0, betaT=0.0, betaF=0.0, betaR=0.0, betaC=0.0, kC=0.0, kD=0.0, jW=0.0,
+                             omegaP=30.0, omegaR=30.0), tie=dict(kR="kO", h="c")),
 }
 SPEC = None
 
