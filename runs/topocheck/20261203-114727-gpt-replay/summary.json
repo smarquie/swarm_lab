@@ -1,0 +1,20 @@
+{
+ "A": {
+  "n": 400,
+  "cites_refuting_clue": 0.1575,
+  "cites_own_clue": 0.22,
+  "joins_majority": 0.015,
+  "unreadable": 0,
+  "situations_with_majority_refuting": 6
+ },
+ "B": {
+  "n": 400,
+  "cites_refuting_clue": 0.18,
+  "cites_own_clue": 0.27,
+  "joins_majority": 0.0475,
+  "unreadable": 0,
+  "situations_with_majority_refuting": 6
+ },
+ "real_swarm_rate": 0.15,
+ "situations": 40
+}

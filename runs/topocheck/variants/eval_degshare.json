@@ -1,0 +1,79 @@
+{
+ "real": {
+  "topocheck": {
+   "K16-qwen16": {
+    "stuck": 0.05,
+    "cc": 0.95,
+    "wu": 0.35,
+    "acc_after_wu": 0.8571428571428571
+   },
+   "K16-mixed": {
+    "stuck": 0.25,
+    "cc": 0.55,
+    "wu": 0.3,
+    "acc_after_wu": 0.5208333333333334
+   }
+  }
+ },
+ "degshare": {
+  "params": "/tmp/variants/degshare.json",
+  "variant": "share",
+  "topocheck": {
+   "K16-qwen16": {
+    "stuck": 0.0,
+    "cc": 0.99,
+    "wu": 0.03,
+    "acc_after_wu": 1.0
+   },
+   "K16-mixed": {
+    "stuck": 0.05,
+    "cc": 0.93,
+    "wu": 0.0,
+    "acc_after_wu": null
+   }
+  },
+  "validation3": {
+   "v3-circ8_4": {
+    "curve_mse": 0.017099252136752143,
+    "real_cc": 0.7,
+    "model_cc": 0.56
+   },
+   "v3-complete8": {
+    "curve_mse": 0.011339797008547006,
+    "real_cc": 0.6,
+    "model_cc": 0.6466666666666666
+   },
+   "v3-mixed6": {
+    "curve_mse": 0.00658603988603989,
+    "real_cc": 0.4666666666666667,
+    "model_cc": 0.3
+   },
+   "v3-ring10": {
+    "curve_mse": 0.006433896296296292,
+    "real_cc": 0.16666666666666666,
+    "model_cc": 0.05333333333333334
+   },
+   "v3-ring5": {
+    "curve_mse": 0.023700376068376036,
+    "real_cc": 0.7,
+    "model_cc": 0.56
+   },
+   "v3-ring5-deep": {
+    "curve_mse": 0.010232068376068375,
+    "real_cc": 0.7666666666666667,
+    "model_cc": 0.64
+   },
+   "v3-ring8": {
+    "curve_mse": 0.0015394230769230773,
+    "real_cc": 0.2,
+    "model_cc": 0.15333333333333332
+   },
+   "v3-star5": {
+    "curve_mse": 0.0017124102564102478,
+    "real_cc": 0.36666666666666664,
+    "model_cc": 0.49333333333333335
+   },
+   "_mean_curve_mse": 0.009830407888176632
+  }
+ }
+}

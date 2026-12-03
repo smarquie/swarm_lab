@@ -867,3 +867,38 @@ Optional: paraphrase robustness check of Refute on the pilot.
   refuting records under a unanimous majority. Mixed real swarms recover worse (52%).
 * Paper: 7.4 added; notes on 5.6, section 6 and 7.1 point 5 that these describe the model only. Topology results
   5.1-5.4 unaffected. Candidate model revision: refuting records exempt from / valued above the disagreement penalty.
+
+## Status 09:45 (3 Dec 2026): after the real check — diagnosis and model variants (paper 7.5), exploratory, no API cost
+* Failed mixed swarms (5/20): the refuting record was never cited by anyone; in all 5 its single holder was a GPT
+  agent that kept the right answer but cited relayed records instead. GPT never cites 29% of its own elimination
+  records (DeepSeek, GLM 0%; Qwen 13%). Scripts: `scripts/topology/diag_*.py` (run from repo root).
+* Variants (refit on the same single-agent data, lean spec, R/R' held via --rule-from, q0 from lean-r0):
+  `scripts/topology/variant_fit.py VARIANT learning.py-args` (in-memory change, registered code untouched; 'plain'
+  reproduces lean-plain exactly) and `scripts/topology/eval_variants.py`. Params + evals in `runs/topocheck/variants/`.
+  - degree (testimony averaged over neighbours, all types; config form_margin -1000): loglik -20; Qwen K16 0%/100%
+    (real 5%/95%); mixed K16 0%/100% (real 25%/55%); validation3 curve MSE 0.0096 (lean 0.0100).
+  - share (U / number of neighbours): loglik -62; Qwen worse (87% wrong majority); val3 0.0088.
+  - both: loglik -162; Qwen fixed, mixed 5%.
+* Candidate repair = degree for all types. Not adopted: needs registration + fresh real swarms (incl. dense), and the
+  topology runs of section 5 redone with it. Nothing explains the GPT non-sharing; no variant reproduces mixed failure.
+
+## Status 12:00 (3 Dec 2026): GPT replay test (paper 7.5) — the prompt is not the cause
+* `scripts/topology/gpt_replay.py`, run `runs/topocheck/20261203-114727-gpt-replay` (800 calls): 40 real rounds where a
+  GPT agent owned a record refuting the majority answer, replayed 10x each. Cites the refuting record: A (prompt as
+  used) 15.8% (real 15%), B (+ clarification: own clues unknown to others, cited clues already known, verified
+  records refute best) 18.0%. Instead GPT repeats its own previous clue (78% A, 72% B) and keeps its answer (98%).
+* Diagnosis: GPT clue persistence (self-commitment), not prompt ambiguity. Model's h for GPT = 0.03 (far too small).
+  Possible next test: replay with GPT's own earlier clue hidden from its view.
+
+## Status 13:00 (3 Dec 2026): own-history replay and long-prompt trials (paper 7.5)
+* Replay C/D (`runs/topocheck/20261203-120225-gpt-replay`): hiding GPT's own earlier clues cuts clue repetition
+  78% -> 35% (C) / 31% (D) but refuting-record citation stays 17.5% / 15.5%. GPT picks other records instead, mostly
+  ruling out other candidates. Hiding its own messages entirely (D) makes GPT join the wrong majority 46% (vs 1.5%).
+* Long single-agent trials (`data/learning_gpt/stage2crlong`, run `runs/topocheck/20261203-120909-stage2crlong-ls-4`,
+  300 trials x 4 types, 8/12/15 neighbours): GPT repeats last clue 6% -> 12/17/19%, keeps answer 22% -> 29/36/42%.
+  Short-prompt fits predict long trials badly (per-trial loglik Qwen -12.7 vs -4.1 on short; GPT -7.4 vs -3.8).
+  Refits (`runs/topocheck/variants/plus*.json`, `longonly*.json`, `eval_long.json`): plus-long halves Qwen lock-in
+  (37%) but val3 curve error 0.0131 (vs 0.0100); long-only fails val3 (0.0815). Long-only weights fall like averaging
+  (Qwen betaR 0.078 -> 0.021, D 0.20 -> 0.06); GPT h 0.03 -> 0.12.
+* Conclusion: parameters depend on neighbourhood size; candidate form = neighbour weights / n^rho (rho per type),
+  fitted on short + long trials. `scripts/topology/score_long_trials.py` (cloud paths) scores long trials.

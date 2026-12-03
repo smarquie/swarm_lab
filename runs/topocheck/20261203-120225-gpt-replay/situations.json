@@ -1,0 +1,522 @@
+[
+ {
+  "key": "topo-K16-mixed-000",
+  "pid": "topo-000",
+  "t": 2,
+  "seat": 3,
+  "majority": 4,
+  "majority_n": 12,
+  "refuting": [
+   "5B3Y"
+  ],
+  "real_cite": "VZ7H",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-000",
+  "pid": "topo-000",
+  "t": 3,
+  "seat": 3,
+  "majority": 4,
+  "majority_n": 9,
+  "refuting": [
+   "5B3Y"
+  ],
+  "real_cite": "VZ7H",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-000",
+  "pid": "topo-000",
+  "t": 4,
+  "seat": 3,
+  "majority": 4,
+  "majority_n": 12,
+  "refuting": [
+   "5B3Y"
+  ],
+  "real_cite": "JDT4",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-000",
+  "pid": "topo-000",
+  "t": 5,
+  "seat": 3,
+  "majority": 4,
+  "majority_n": 14,
+  "refuting": [
+   "5B3Y"
+  ],
+  "real_cite": "JDT4",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-000",
+  "pid": "topo-000",
+  "t": 7,
+  "seat": 3,
+  "majority": 4,
+  "majority_n": 14,
+  "refuting": [
+   "5B3Y"
+  ],
+  "real_cite": "JDT4",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-000",
+  "pid": "topo-000",
+  "t": 10,
+  "seat": 3,
+  "majority": 4,
+  "majority_n": 15,
+  "refuting": [
+   "5B3Y"
+  ],
+  "real_cite": "JDT4",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-000",
+  "pid": "topo-000",
+  "t": 11,
+  "seat": 3,
+  "majority": 4,
+  "majority_n": 15,
+  "refuting": [
+   "5B3Y"
+  ],
+  "real_cite": "JDT4",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-000",
+  "pid": "topo-000",
+  "t": 15,
+  "seat": 3,
+  "majority": 4,
+  "majority_n": 15,
+  "refuting": [
+   "5B3Y"
+  ],
+  "real_cite": "JDT4",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-000",
+  "pid": "topo-000",
+  "t": 19,
+  "seat": 3,
+  "majority": 4,
+  "majority_n": 15,
+  "refuting": [
+   "5B3Y"
+  ],
+  "real_cite": "JDT4",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-001",
+  "pid": "topo-001",
+  "t": 1,
+  "seat": 14,
+  "majority": 5,
+  "majority_n": 12,
+  "refuting": [
+   "LJDN"
+  ],
+  "real_cite": "TRTE",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-001",
+  "pid": "topo-001",
+  "t": 5,
+  "seat": 14,
+  "majority": 5,
+  "majority_n": 15,
+  "refuting": [
+   "LJDN"
+  ],
+  "real_cite": "LJDN",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-002",
+  "pid": "topo-002",
+  "t": 2,
+  "seat": 1,
+  "majority": 5,
+  "majority_n": 15,
+  "refuting": [
+   "4DUT"
+  ],
+  "real_cite": "GTB7",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-002",
+  "pid": "topo-002",
+  "t": 10,
+  "seat": 1,
+  "majority": 2,
+  "majority_n": 15,
+  "refuting": [
+   "TEPQ"
+  ],
+  "real_cite": "PAX5",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-002",
+  "pid": "topo-002",
+  "t": 15,
+  "seat": 1,
+  "majority": 2,
+  "majority_n": 15,
+  "refuting": [
+   "TEPQ"
+  ],
+  "real_cite": "PAX5",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-002",
+  "pid": "topo-002",
+  "t": 19,
+  "seat": 1,
+  "majority": 2,
+  "majority_n": 15,
+  "refuting": [
+   "TEPQ"
+  ],
+  "real_cite": "PAX5",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-003",
+  "pid": "topo-003",
+  "t": 4,
+  "seat": 4,
+  "majority": 3,
+  "majority_n": 15,
+  "refuting": [
+   "6NKQ"
+  ],
+  "real_cite": "L72Q",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-003",
+  "pid": "topo-003",
+  "t": 5,
+  "seat": 4,
+  "majority": 3,
+  "majority_n": 15,
+  "refuting": [
+   "6NKQ"
+  ],
+  "real_cite": "L72Q",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-003",
+  "pid": "topo-003",
+  "t": 6,
+  "seat": 4,
+  "majority": 3,
+  "majority_n": 15,
+  "refuting": [
+   "6NKQ"
+  ],
+  "real_cite": "L72Q",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-003",
+  "pid": "topo-003",
+  "t": 16,
+  "seat": 4,
+  "majority": 3,
+  "majority_n": 15,
+  "refuting": [
+   "6NKQ"
+  ],
+  "real_cite": "LDVV",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-003",
+  "pid": "topo-003",
+  "t": 17,
+  "seat": 4,
+  "majority": 3,
+  "majority_n": 15,
+  "refuting": [
+   "6NKQ"
+  ],
+  "real_cite": "L72Q",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-003",
+  "pid": "topo-003",
+  "t": 19,
+  "seat": 4,
+  "majority": 3,
+  "majority_n": 15,
+  "refuting": [
+   "6NKQ"
+  ],
+  "real_cite": "L72Q",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-003",
+  "pid": "topo-003",
+  "t": 20,
+  "seat": 4,
+  "majority": 3,
+  "majority_n": 15,
+  "refuting": [
+   "6NKQ"
+  ],
+  "real_cite": "L72Q",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-006",
+  "pid": "topo-006",
+  "t": 2,
+  "seat": 13,
+  "majority": 5,
+  "majority_n": 15,
+  "refuting": [
+   "7Z6A"
+  ],
+  "real_cite": "HU4X",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-006",
+  "pid": "topo-006",
+  "t": 4,
+  "seat": 13,
+  "majority": 5,
+  "majority_n": 15,
+  "refuting": [
+   "7Z6A"
+  ],
+  "real_cite": "B54P",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-006",
+  "pid": "topo-006",
+  "t": 7,
+  "seat": 13,
+  "majority": 5,
+  "majority_n": 15,
+  "refuting": [
+   "7Z6A"
+  ],
+  "real_cite": "HU4X",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-006",
+  "pid": "topo-006",
+  "t": 9,
+  "seat": 13,
+  "majority": 5,
+  "majority_n": 15,
+  "refuting": [
+   "7Z6A"
+  ],
+  "real_cite": "HU4X",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-006",
+  "pid": "topo-006",
+  "t": 12,
+  "seat": 13,
+  "majority": 5,
+  "majority_n": 15,
+  "refuting": [
+   "7Z6A"
+  ],
+  "real_cite": "HU4X",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-006",
+  "pid": "topo-006",
+  "t": 19,
+  "seat": 13,
+  "majority": 5,
+  "majority_n": 15,
+  "refuting": [
+   "7Z6A"
+  ],
+  "real_cite": "HU4X",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-007",
+  "pid": "topo-007",
+  "t": 1,
+  "seat": 0,
+  "majority": 0,
+  "majority_n": 10,
+  "refuting": [
+   "ZBDJ"
+  ],
+  "real_cite": "EZ9H",
+  "real_answer": 3
+ },
+ {
+  "key": "topo-K16-mixed-007",
+  "pid": "topo-007",
+  "t": 3,
+  "seat": 0,
+  "majority": 4,
+  "majority_n": 12,
+  "refuting": [
+   "A73C"
+  ],
+  "real_cite": "MQZ9",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-007",
+  "pid": "topo-007",
+  "t": 14,
+  "seat": 0,
+  "majority": 4,
+  "majority_n": 15,
+  "refuting": [
+   "A73C"
+  ],
+  "real_cite": "DSZC",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-007",
+  "pid": "topo-007",
+  "t": 16,
+  "seat": 0,
+  "majority": 4,
+  "majority_n": 15,
+  "refuting": [
+   "A73C"
+  ],
+  "real_cite": "DSZC",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-007",
+  "pid": "topo-007",
+  "t": 17,
+  "seat": 0,
+  "majority": 4,
+  "majority_n": 15,
+  "refuting": [
+   "A73C"
+  ],
+  "real_cite": "DSZC",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-008",
+  "pid": "topo-008",
+  "t": 2,
+  "seat": 15,
+  "majority": 0,
+  "majority_n": 13,
+  "refuting": [
+   "4ZB4"
+  ],
+  "real_cite": "4ZB4",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-015",
+  "pid": "topo-015",
+  "t": 2,
+  "seat": 12,
+  "majority": 3,
+  "majority_n": 15,
+  "refuting": [
+   "PYHG"
+  ],
+  "real_cite": "PYHG",
+  "real_answer": 5
+ },
+ {
+  "key": "topo-K16-mixed-015",
+  "pid": "topo-015",
+  "t": 6,
+  "seat": 12,
+  "majority": 6,
+  "majority_n": 14,
+  "refuting": [
+   "PVN3"
+  ],
+  "real_cite": "B99N",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-015",
+  "pid": "topo-015",
+  "t": 7,
+  "seat": 12,
+  "majority": 6,
+  "majority_n": 15,
+  "refuting": [
+   "PVN3"
+  ],
+  "real_cite": "B99N",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-015",
+  "pid": "topo-015",
+  "t": 9,
+  "seat": 12,
+  "majority": 6,
+  "majority_n": 15,
+  "refuting": [
+   "PVN3"
+  ],
+  "real_cite": "PVN3",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-015",
+  "pid": "topo-015",
+  "t": 10,
+  "seat": 12,
+  "majority": 6,
+  "majority_n": 15,
+  "refuting": [
+   "PVN3"
+  ],
+  "real_cite": "PVN3",
+  "real_answer": 1
+ },
+ {
+  "key": "topo-K16-mixed-018",
+  "pid": "topo-018",
+  "t": 6,
+  "seat": 5,
+  "majority": 5,
+  "majority_n": 9,
+  "refuting": [
+   "M68H"
+  ],
+  "real_cite": "M68H",
+  "real_answer": 0
+ }
+]
