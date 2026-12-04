@@ -1,0 +1,198 @@
+{
+ "circulant d=2|random|deepseek": {
+  "runs": 180,
+  "tau": 30.966666666666665,
+  "cc": 0.08888888888888889,
+  "wrong_cons": 0,
+  "stuck": 0.06666666666666667
+ },
+ "circulant d=2|random|qwen": {
+  "runs": 180,
+  "tau": 30.43888888888889,
+  "cc": 0.5055555555555555,
+  "wrong_cons": 0.011111111111111112,
+  "stuck": 0.044444444444444446
+ },
+ "circulant d=2|random|gpt": {
+  "runs": 180,
+  "tau": 29.16111111111111,
+  "cc": 0.6944444444444444,
+  "wrong_cons": 0,
+  "stuck": 0.05555555555555555
+ },
+ "circulant d=2|random|glm": {
+  "runs": 180,
+  "tau": 26.288888888888888,
+  "cc": 0.9777777777777777,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=4|random|deepseek": {
+  "runs": 180,
+  "tau": 22.872222222222224,
+  "cc": 1,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=4|random|qwen": {
+  "runs": 180,
+  "tau": 20.166666666666668,
+  "cc": 0.9777777777777777,
+  "wrong_cons": 0.05555555555555555,
+  "stuck": 0
+ },
+ "circulant d=4|random|glm": {
+  "runs": 180,
+  "tau": 16.505555555555556,
+  "cc": 0.9944444444444445,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=4|random|gpt": {
+  "runs": 180,
+  "tau": 19.877777777777776,
+  "cc": 0.9722222222222222,
+  "wrong_cons": 0,
+  "stuck": 0.011111111111111112
+ },
+ "circulant d=6|random|deepseek": {
+  "runs": 180,
+  "tau": 17.63888888888889,
+  "cc": 0.9888888888888889,
+  "wrong_cons": 0,
+  "stuck": 0.005555555555555556
+ },
+ "circulant d=6|random|qwen": {
+  "runs": 180,
+  "tau": 16.555555555555557,
+  "cc": 0.9722222222222222,
+  "wrong_cons": 0.14444444444444443,
+  "stuck": 0.022222222222222223
+ },
+ "circulant d=6|random|glm": {
+  "runs": 180,
+  "tau": 12.9,
+  "cc": 1,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=6|random|gpt": {
+  "runs": 180,
+  "tau": 17.694444444444443,
+  "cc": 0.9944444444444445,
+  "wrong_cons": 0.05555555555555555,
+  "stuck": 0.005555555555555556
+ },
+ "circulant d=8|random|deepseek": {
+  "runs": 180,
+  "tau": 15.466666666666667,
+  "cc": 1,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=8|random|qwen": {
+  "runs": 180,
+  "tau": 15.238888888888889,
+  "cc": 0.9888888888888889,
+  "wrong_cons": 0.10555555555555556,
+  "stuck": 0.011111111111111112
+ },
+ "circulant d=8|random|glm": {
+  "runs": 180,
+  "tau": 13.072222222222223,
+  "cc": 1,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=8|random|gpt": {
+  "runs": 180,
+  "tau": 16.81111111111111,
+  "cc": 0.9666666666666667,
+  "wrong_cons": 0.09444444444444444,
+  "stuck": 0.022222222222222223
+ },
+ "circulant d=10|random|deepseek": {
+  "runs": 180,
+  "tau": 14.155555555555555,
+  "cc": 1,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=10|random|qwen": {
+  "runs": 180,
+  "tau": 13.966666666666667,
+  "cc": 0.9444444444444444,
+  "wrong_cons": 0.17222222222222222,
+  "stuck": 0.05
+ },
+ "circulant d=10|random|glm": {
+  "runs": 180,
+  "tau": 11.95,
+  "cc": 1,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=10|random|gpt": {
+  "runs": 180,
+  "tau": 16.716666666666665,
+  "cc": 0.9722222222222222,
+  "wrong_cons": 0.12222222222222222,
+  "stuck": 0.027777777777777776
+ },
+ "circulant d=12|random|deepseek": {
+  "runs": 180,
+  "tau": 13.655555555555555,
+  "cc": 1,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=12|random|qwen": {
+  "runs": 180,
+  "tau": 14.25,
+  "cc": 0.9444444444444444,
+  "wrong_cons": 0.21666666666666667,
+  "stuck": 0.05
+ },
+ "circulant d=12|random|glm": {
+  "runs": 180,
+  "tau": 11.5,
+  "cc": 1,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=12|random|gpt": {
+  "runs": 180,
+  "tau": 18.18888888888889,
+  "cc": 0.9388888888888889,
+  "wrong_cons": 0.17777777777777778,
+  "stuck": 0.06111111111111111
+ },
+ "circulant d=15|random|deepseek": {
+  "runs": 180,
+  "tau": 13.561111111111112,
+  "cc": 1,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=15|random|qwen": {
+  "runs": 180,
+  "tau": 12.977777777777778,
+  "cc": 0.8944444444444445,
+  "wrong_cons": 0.23333333333333334,
+  "stuck": 0.10555555555555556
+ },
+ "circulant d=15|random|glm": {
+  "runs": 180,
+  "tau": 10.21111111111111,
+  "cc": 1,
+  "wrong_cons": 0,
+  "stuck": 0
+ },
+ "circulant d=15|random|gpt": {
+  "runs": 180,
+  "tau": 16.377777777777776,
+  "cc": 0.8722222222222222,
+  "wrong_cons": 0.2777777777777778,
+  "stuck": 0.12222222222222222
+ }
+}

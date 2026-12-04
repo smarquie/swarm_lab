@@ -914,3 +914,11 @@ Optional: paraphrase robustness check of Refute on the pilot.
   correct 78% (real 60%, lean 99%); Qwen K16 wrong majority 19% (real 5%, lean 72%), wrong unanimity 29% (real 35%);
   mixed K16 1% (real 25%: GPT clue matching, not modelled).
 * Not validation (both real sets seen). Next: register, fresh real swarms (5-10 agents and 16), rerun topology study.
+
+## Status 18:00 (3 Dec 2026): topology study rerun with the neighbour-scaling model (paper 7.7)
+* `scripts/topology/run_topology_rho.py` (wraps run_topology.py with variant scale, rho per type, q0 from lean-r0).
+  Results `runs/topology/rho/` (main 77 conditions x 600; one-type density 28 x 180; summary.json, summary_homog.json).
+* Topology results robust: rank correlation of tau across 41 networks 0.99; tau = 3.13 IR - 1.2 (R2 0.95); star 18.1,
+  cycle 30.3, double star 21.4 vs j=9 27.2; density saturates at d=8 (12.9), complete 11.5; placement saves 0.7-3.1.
+* Consensus: mixed complete wrong consensus 4.3% (was 6.5%). One-type lock-in shrinks: Qwen-only wrong majority at 30
+  complete 11% (was 79%), d=8 1% (was 28%); GPT-only complete 12% (was 36%).
