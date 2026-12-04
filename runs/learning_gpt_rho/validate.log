@@ -1,0 +1,15 @@
+v3-ring5               fail  rules 1:y 2:y 3:y 4:n   [168s]
+v3-star5               fail  rules 1:y 2:n 3:n 4:n   [157s]
+v3-mixed6              fail  rules 1:y 2:n 3:n 4:n   [195s]
+v3-ring8               fail  rules 1:y 2:n 3:n 4:n   [252s]
+v3-circ8_4             fail  rules 1:y 2:n 3:y 4:n   [269s]
+v3-complete8           fail  rules 1:y 2:y 3:y 4:n   [296s]
+v3-ring10              fail  rules 1:y 2:y 3:y 4:n   [365s]
+v3-ring5-deep          fail  rules 1:y 2:n 3:n 4:n   [176s]
+{
+ "validated": false,
+ "core_passed": "0/0",
+ "new_passed": "0/8",
+ "cells_clearly_worse": []
+}
+written /tmp/rhoroot/runs/learning_gpt_rho/validation-gptline-rho.json

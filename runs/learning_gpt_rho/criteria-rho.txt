@@ -1,0 +1,24 @@
+mean squared curve error by cell: {'v3-ring5': 0.0054, 'v3-star5': 0.0107, 'v3-mixed6': 0.0095, 'v3-ring8': 0.0041, 'v3-circ8_4': 0.0205, 'v3-complete8': 0.0044, 'v3-ring10': 0.0011, 'v3-ring5-deep': 0.0099} mean 0.0082
+== rho (10 simulated runs per real swarm)
+cell             n    all correct real/model    informed r8 real/model    log model / best rival    curve model / best rival  R3
+v3-ring5        30         0.47 / 0.50               0.33 / 0.26             -0.094 / -0.885            0.062 / 0.106 (pooler)  y
+v3-star5        30         0.63 / 0.43               0.43 / 0.23             -0.119 / -0.854            0.093 / 0.081 (pooler)  n
+v3-mixed6       30         0.60 / 0.32               0.31 / 0.20             -0.113 / -0.941            0.108 / 0.134 (pooler)  n
+v3-ring8        30         0.20 / 0.14               0.18 / 0.12             -0.121 / -0.976            0.087 / 0.108 (pooler)  n
+v3-circ8_4      30         0.80 / 0.62               0.40 / 0.30             -0.098 / -0.817            0.124 / 0.155 (pooler)  y
+v3-complete8    30         0.67 / 0.81               0.35 / 0.39             -0.133 / -0.923            0.097 / 0.173 (pooler)  y
+v3-ring10       30         0.13 / 0.06               0.10 / 0.07             -0.096 / -0.848            0.084 / 0.114 (stay)  y
+v3-ring5-deep   30         0.83 / 0.58               0.50 / 0.30             -0.086 / -0.757            0.105 / 0.103 (pooler)  n
+
+Criterion 1 (log score beats every rival, every cell): 8/8 PASS
+Criterion 2 (rank correlation >= 0.7): all correct 0.83, informed r8 0.71 PASS
+Criterion 3 (density signs):
+    ('all_correct', 'ring8', 'circ8_4', np.float64(0.6), np.float64(0.48), True)
+    ('all_correct', 'circ8_4', 'complete8', np.float64(-0.13), np.float64(0.19), False)
+    ('all_correct', 'ring8', 'complete8', np.float64(0.47), np.float64(0.67), True)
+    ('informed8', 'ring8', 'circ8_4', np.float64(0.22), np.float64(0.18), True)
+    ('informed8', 'circ8_4', 'complete8', np.float64(-0.05), np.float64(0.09), False)
+    ('informed8', 'ring8', 'complete8', np.float64(0.18), np.float64(0.27), True)
+    4/6 signs agree
+Criterion 4 (curve within 0.02 of best rival, >= 6/8): 8/8 PASS
+Criterion 5 (discovery rates in 95% interval, >= 5/8): 4/8 FAIL

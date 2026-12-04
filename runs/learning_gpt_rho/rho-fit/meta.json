@@ -1,0 +1,35 @@
+{
+ "model": "lean 10-parameter model + neighbour-scaling exponent rho per type (testimony terms and disagreement count divided by n^rho)",
+ "created": "2026-12-03",
+ "fitted_on": "single-agent data only: stage1n, stage2r, stage2cr, stage0, stage4m1, stage4m1b, and the long-prompt trials stage2crlong (8-15 neighbours)",
+ "rho": {
+  "gpt": 0.25,
+  "deepseek": 0.75,
+  "glm": 0.5,
+  "qwen": 0.5
+ },
+ "rho_grid": [
+  0,
+  0.25,
+  0.5,
+  0.75,
+  1
+ ],
+ "selection": "per type, maximum log-likelihood over the grid",
+ "degree_form": "disabled (form_margin 1000)",
+ "rule_from": "runs/learning_gpt/lean-plain-fit/fit_report.json",
+ "q0": "from runs/learning_gpt/lean-r0-fit (round-0 rule, measured on Stage 1)",
+ "fits": {
+  "rho0-gpt": "cloud:20261203-134102-fit-ls-4",
+  "rho0-A": "cloud:20261203-134105-fit-ls-4",
+  "rho0.25-gpt": "cloud:20261203-135048-fit-ls-4",
+  "rho0.25-A": "cloud:20261203-135052-fit-ls-4",
+  "rho0.5-gpt": "cloud:20261203-135944-fit-ls-4",
+  "rho0.5-A": "cloud:20261203-135947-fit-ls-4",
+  "rho0.75-gpt": "cloud:20261203-140802-fit-ls-4",
+  "rho0.75-A": "cloud:20261203-140806-fit-ls-4",
+  "rho1-gpt": "cloud:20261203-141638-fit-ls-4",
+  "rho1-A": "cloud:20261203-141641-fit-ls-4"
+ },
+ "code": "scripts/topology/variant_fit.py (fit: scale:R; simulation/validation: scale)"
+}

@@ -5,12 +5,14 @@ scripts/learning.py with one change to the model applied in memory; the register
 
 VARIANT: plain      no change
          share      the disagreement count U becomes a share: divided by the number of neighbours whose answers are seen
-         scale:R    neighbour scaling: testimony terms (ST, SR, SF, NC) and the disagreement count U are divided by
-                    n^R, n the number of neighbours whose answers are seen (R = 0 sums, R = 1 averages). In
-                    simulation each type uses its own R, read from Params.rho (set by eval_variants.py).
+         scale:R    neighbour scaling, for FITTING: testimony terms (ST, SR, SF, NC) and the disagreement count U are
+                    divided by n^R, n the number of neighbours whose answers are seen (R = 0 sums, R = 1 averages),
+                    with one R for every type (the fit is run once per R).
+         scale      the same form for SIMULATION and VALIDATION: each type uses its own exponent, read from
+                    Params.rho, inside log_belief and utilities (so every path through the model applies it).
 Testimony normalised by the number of neighbours (the 'degree' form) needs no code change: use a config with
 form_margin -1000 (learning_gpt_degree.yaml)."""
-import sys, runpy
+import sys, runpy, dataclasses
 import numpy as np
 sys.path.insert(0, '.')
 from swarm_lab.learning import model as mA
@@ -18,6 +20,8 @@ from swarm_lab.learning import model as mA
 _orig = mA.options
 _orig_features = mA.features
 _orig_act = mA.act
+_orig_log_belief = mA.log_belief
+_orig_utilities = mA.utilities
 RHO = {'value': 0.0}
 
 
@@ -49,8 +53,31 @@ def act_scaled(rng, problem, view, th, *args, **kw):
     return _orig_act(rng, problem, view, th, *args, **kw)
 
 
+def log_belief_th(f, th, degree_norm=False, offset=None):
+    rho = float(getattr(th, 'rho', 0.0))
+    if rho:
+        sc = float(max(f.nvis, 1)) ** -rho
+        f = dataclasses.replace(f, **{k: np.asarray(getattr(f, k), float) * sc
+                                       for k in ('ST', 'SR', 'SF', 'NC') if getattr(f, k, None) is not None})
+    return _orig_log_belief(f, th, degree_norm, offset)
+
+
+def options_th(f, M=None):
+    o = _orig(f, M)
+    o.nvis = int(f.nvis)
+    return o
+
+
+def utilities_th(p_for_choice, opts, th):
+    rho = float(getattr(th, 'rho', 0.0))
+    if rho:
+        opts = dataclasses.replace(opts, U=opts.U / float(max(getattr(opts, 'nvis', 1), 1)) ** rho)
+    return _orig_utilities(p_for_choice, opts, th)
+
+
 def reset():
     mA.options, mA.features, mA.act = _orig, _orig_features, _orig_act
+    mA.log_belief, mA.utilities = _orig_log_belief, _orig_utilities
     RHO['value'] = 0.0
 
 
@@ -58,9 +85,11 @@ def apply(variant):
     reset()
     if variant == 'share':
         mA.options = options_share
-    elif variant.startswith('scale'):
-        RHO['value'] = float(variant.split(':')[1]) if ':' in variant else 0.0
-        mA.features, mA.options, mA.act = features_scaled, options_scaled, act_scaled
+    elif variant.startswith('scale:'):
+        RHO['value'] = float(variant.split(':')[1])
+        mA.features, mA.options = features_scaled, options_scaled
+    elif variant == 'scale':
+        mA.log_belief, mA.options, mA.utilities = log_belief_th, options_th, utilities_th
     elif variant != 'plain':
         raise SystemExit(f'unknown variant {variant}')
 

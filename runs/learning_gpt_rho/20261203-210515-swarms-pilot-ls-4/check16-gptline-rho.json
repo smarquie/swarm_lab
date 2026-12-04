@@ -1,0 +1,65 @@
+{
+ "registration": "/tmp/rho_reg_cloud.json",
+ "runs": [
+  "runs/learning_gpt_rho/20261203-210515-swarms-pilot-ls-4"
+ ],
+ "cells": {
+  "K16-qwen16": {
+   "n": 20,
+   "real_wrong_majority": 0.0,
+   "real_wrong_unanimity": 0.35,
+   "real_all_correct": 1.0,
+   "rho": {
+    "mean": 0.12000000000000002,
+    "lo": 0.04875000000000001,
+    "hi": 0.2512499999999999
+   },
+   "lean": {
+    "mean": 0.6962499999999999,
+    "lo": 0.49875,
+    "hi": 0.9
+   },
+   "R1": false
+  },
+  "K16-mixed": {
+   "n": 20,
+   "real_wrong_majority": 0.6,
+   "real_wrong_unanimity": 0.0,
+   "real_all_correct": 0.0,
+   "rho": {
+    "mean": 0.01,
+    "lo": 0.0,
+    "hi": 0.05
+   },
+   "lean": {
+    "mean": 0.017499999999999998,
+    "lo": 0.0,
+    "hi": 0.15
+   },
+   "R1": false
+  },
+  "D8-qwen16": {
+   "n": 20,
+   "real_wrong_majority": 0.0,
+   "real_wrong_unanimity": 0.25,
+   "real_all_correct": 1.0,
+   "rho": {
+    "mean": 0.026250000000000002,
+    "lo": 0.0,
+    "hi": 0.10124999999999994
+   },
+   "lean": {
+    "mean": 0.24125000000000002,
+    "lo": 0.04875000000000001,
+    "hi": 0.40374999999999983
+   },
+   "R1": true
+  }
+ },
+ "brier": {
+  "rho": 0.20115624999999995,
+  "lean": 0.38254166666666667
+ },
+ "R1": false,
+ "R2": true
+}

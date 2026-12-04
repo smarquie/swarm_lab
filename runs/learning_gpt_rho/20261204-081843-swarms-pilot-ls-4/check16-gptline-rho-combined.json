@@ -1,0 +1,173 @@
+{
+ "registration": "runs/learning_gpt_rho/registrations/gptline-rho.json",
+ "runs": {
+  "K16-qwen16": "runs/learning_gpt_rho/20261203-210515-swarms-pilot-ls-4",
+  "D8-qwen16": "runs/learning_gpt_rho/20261203-210515-swarms-pilot-ls-4",
+  "K16-mixed": "runs/learning_gpt_rho/20261204-081843-swarms-pilot-ls-4"
+ },
+ "note": "K16-mixed of run 20261203-210515 is invalid (GPT key expired); its rerun 20261204-081843 is used",
+ "cells": {
+  "K16-qwen16": {
+   "n": 20,
+   "real_wrong_majority": 0.0,
+   "real_wrong_unanimity": 0.35,
+   "real_all_correct": 1.0,
+   "real_final_acc": 1.0,
+   "rho": {
+    "stuck": {
+     "mean": 0.12000000000000002,
+     "lo": 0.04875000000000001,
+     "hi": 0.2512499999999999
+    },
+    "wrong_unanimity": {
+     "mean": 0.26375000000000004,
+     "lo": 0.1,
+     "hi": 0.5
+    },
+    "all_correct": {
+     "mean": 0.8800000000000001,
+     "lo": 0.74875,
+     "hi": 0.9512499999999999
+    },
+    "final_acc": {
+     "mean": 0.88015625,
+     "lo": 0.74875,
+     "hi": 0.9512499999999999
+    }
+   },
+   "lean": {
+    "stuck": {
+     "mean": 0.6962499999999999,
+     "lo": 0.49875,
+     "hi": 0.9
+    },
+    "wrong_unanimity": {
+     "mean": 0.70875,
+     "lo": 0.49875,
+     "hi": 0.9
+    },
+    "all_correct": {
+     "mean": 0.30374999999999996,
+     "lo": 0.1,
+     "hi": 0.50125
+    },
+    "final_acc": {
+     "mean": 0.303828125,
+     "lo": 0.1,
+     "hi": 0.50125
+    }
+   },
+   "R1": false
+  },
+  "K16-mixed": {
+   "n": 20,
+   "real_wrong_majority": 0.3,
+   "real_wrong_unanimity": 0.3,
+   "real_all_correct": 0.5,
+   "real_final_acc": 0.690625,
+   "rho": {
+    "stuck": {
+     "mean": 0.01,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    "wrong_unanimity": {
+     "mean": 0.04,
+     "lo": 0.0,
+     "hi": 0.15
+    },
+    "all_correct": {
+     "mean": 0.9850000000000001,
+     "lo": 0.94875,
+     "hi": 1.0
+    },
+    "final_acc": {
+     "mean": 0.9885156250000001,
+     "lo": 0.9496874999999999,
+     "hi": 1.0
+    }
+   },
+   "lean": {
+    "stuck": {
+     "mean": 0.017499999999999998,
+     "lo": 0.0,
+     "hi": 0.15
+    },
+    "wrong_unanimity": {
+     "mean": 0.06499999999999999,
+     "lo": 0.0,
+     "hi": 0.1512499999999999
+    },
+    "all_correct": {
+     "mean": 0.9824999999999999,
+     "lo": 0.85,
+     "hi": 1.0
+    },
+    "final_acc": {
+     "mean": 0.9834375,
+     "lo": 0.8621875,
+     "hi": 1.0
+    }
+   },
+   "R1": false
+  },
+  "D8-qwen16": {
+   "n": 20,
+   "real_wrong_majority": 0.0,
+   "real_wrong_unanimity": 0.25,
+   "real_all_correct": 1.0,
+   "real_final_acc": 1.0,
+   "rho": {
+    "stuck": {
+     "mean": 0.026250000000000002,
+     "lo": 0.0,
+     "hi": 0.10124999999999994
+    },
+    "wrong_unanimity": {
+     "mean": 0.11124999999999999,
+     "lo": 0.0,
+     "hi": 0.25249999999999984
+    },
+    "all_correct": {
+     "mean": 0.9649999999999999,
+     "lo": 0.8975000000000001,
+     "hi": 1.0
+    },
+    "final_acc": {
+     "mean": 0.9709375000000001,
+     "lo": 0.898671875,
+     "hi": 1.0
+    }
+   },
+   "lean": {
+    "stuck": {
+     "mean": 0.24125000000000002,
+     "lo": 0.04875000000000001,
+     "hi": 0.40374999999999983
+    },
+    "wrong_unanimity": {
+     "mean": 0.29500000000000004,
+     "lo": 0.05,
+     "hi": 0.50125
+    },
+    "all_correct": {
+     "mean": 0.755,
+     "lo": 0.5475000000000001,
+     "hi": 0.9512499999999999
+    },
+    "final_acc": {
+     "mean": 0.75734375,
+     "lo": 0.581015625,
+     "hi": 0.9512499999999999
+    }
+   },
+   "R1": true
+  }
+ },
+ "brier": {
+  "rho": 0.10365625000000002,
+  "lean": 0.28920833333333335
+ },
+ "R1": false,
+ "R2": true
+}

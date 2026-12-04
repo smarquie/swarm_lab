@@ -922,3 +922,37 @@ Optional: paraphrase robustness check of Refute on the pilot.
   cycle 30.3, double star 21.4 vs j=9 27.2; density saturates at d=8 (12.9), complete 11.5; placement saves 0.7-3.1.
 * Consensus: mixed complete wrong consensus 4.3% (was 6.5%). One-type lock-in shrinks: Qwen-only wrong majority at 30
   complete 11% (was 79%), d=8 1% (was 28%); GPT-only complete 12% (was 36%).
+
+## Status 19:00 (3 Dec 2026): neighbour-scaling model "gptline-rho" — ready to register and test on FRESH swarms
+* Params `runs/learning_gpt_rho/rho-fit/params.json` (lean + rho per type: Qwen .5, DeepSeek .75, GLM .5, GPT .25;
+  q0 from lean-r0; meta.json gives provenance). Config `learning_gpt_rho.yaml` (seed validation3 555).
+* Fresh designs: `data/learning_gpt_rho/validation3` (240 swarms, 5-10 agents, no overlap with any earlier set) and
+  `data/learning_gpt_rho/pilot` (16 agents: K16-qwen16, K16-mixed, D8-qwen16; 20 fresh problems each, T = 20).
+  Predictions for the 16-agent cells (rho and lean, 40 runs per swarm): `runs/learning_gpt_rho/predictions16.json`
+  (wrong majority at 20: K16-qwen16 rho .12 vs lean .70; K16-mixed .01 vs .02; D8-qwen16 .03 vs .24).
+* All steps: `scripts/topology/rho_model.py` design | register | validate | check16 (model change applied in
+  memory by variant_fit.py 'scale'; both scripts hashed in the registration). Rules in the registration.
+
+## Status 07:10 (4 Dec 2026): gptline-rho test — GPT KEY EXPIRED during both runs; Qwen cells valid
+* Registration `runs/learning_gpt_rho/registrations/gptline-rho.json` (18:45:48, 3 Dec), before both runs. Cloud check:
+  all 22 hashed files identical.
+* Runs 20261203-184601 (validation3, $17.74) and 20261203-210515 (pilot, $26.26): every GPT call -> 401 key expired,
+  messages filled (fixed answer, no clue). validation3 run INVALID (GPT in all 240 swarms); K16-mixed INVALID. Notes
+  `INVALID_GPT.md` in both folders. check16 json in the pilot folder: use only the two Qwen rows.
+* Valid: K16-qwen16 real wrong majority 0/20 (rho 12% [5,25], lean 70%), wrong unanimity 35% (rho 26%, lean 71%),
+  all correct 100% (rho 88%); D8-qwen16 0/20 (rho 3% [0,10], lean 24%). Brier on 40 Qwen swarms rho 0.010, lean 0.288.
+* TODO: renew GPT key in .env, `python scripts/provider_check.py`, then rerun validation3 and pilot --cells K16-mixed
+  (new run folders; registration unchanged).
+* Lesson: the runner keeps going on authentication errors; check provider_check before any paid run.
+
+## Status 09:30 (4 Dec 2026): gptline-rho FINAL — better for 16-agent swarms, not for 5-10; not adopted (paper 7.8)
+* Reruns (renewed key, clean): validation3 20261204-065545 ($20.87, 1 filled msg), pilot K16-mixed 20261204-081843
+  ($11.79). Validation computed in the cloud on identical files: `runs/learning_gpt_rho/validation-gptline-rho.json`;
+  criteria `criteria-gptline-rho-{rho,lean}.json/.txt` (`scripts/analysis/validation_criteria_rho.py MODEL S`; the
+  lean run uses rho's validate file, so its C1/C4/C5 columns are rho's; only its curve MSE, C2, C3 are lean's).
+* validation3: C1 8/8, C2 0.83/0.71 pass, C3 4/6, C4 8/8, C5 4/8. Curve MSE rho 0.0082 vs lean 0.0074 -> registered
+  comparison FAILS. complete8 all correct real .67 / rho .81 / lean .96; circ8_4 real .80 / rho .62 / lean .77.
+* 16 agents (`check16-gptline-rho-combined.json`): K16-mixed real wrong majority 6/20 (both models 1%; refuting holder
+  GPT x4, Qwen x2, never cited); Brier rho 0.104 vs lean 0.289 (R2 pass); R1 fails.
+* Verdict: rho for large/dense neighbourhoods, lean stays the reference for 5-10 agents. Open: decisive-record
+  non-sharing in mixed swarms; no real gain from full connection (5th set: circ8_4 .80 vs complete8 .67).
