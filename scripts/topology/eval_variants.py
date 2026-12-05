@@ -15,7 +15,7 @@ from pathlib import Path
 from swarm_lab.learning import problems as P, protocol as pr, model as mA
 from swarm_lab.learning.runner import read_jsonl
 import learning_diagnose as D
-import variant_fit as VF
+import variant_forms as VF
 from run_composition import simulate_phases
 
 pr.set_version('ls-4')
@@ -34,11 +34,14 @@ def summarise(A, truth, T):
                 wu=float(wu), acc=float((last == truth).mean()))
 
 
-def topocheck(params, S, rng, real=False):
-    probs = P.load_problems(TC_DATA / 'problems.json')
-    jobs = {j['key']: j for j in json.loads((TC_DATA / 'jobs.json').read_text())}
+def topocheck(params, S, rng, real=False, run=None, data=None, only=None):
+    run, data = Path(run or TC_RUN), Path(data or TC_DATA)
+    probs = P.load_problems(data / 'problems.json')
+    jobs = {j['key']: j for j in json.loads((data / 'jobs.json').read_text())}
     out = collections.defaultdict(list)
-    for sw in read_jsonl(TC_RUN / 'swarms.jsonl'):
+    for sw in read_jsonl(run / 'swarms.jsonl'):
+        if only and jobs[sw['key']]['cell'] not in only:
+            continue
         j = jobs[sw['key']]; p = probs[sw['pid']]
         if real:
             A = np.array([[x['a'] for x in row] for row in sw['msgs']])
@@ -56,12 +59,13 @@ def topocheck(params, S, rng, real=False):
     return res
 
 
-def validation3(params, S, rng):
-    probs = P.load_problems(V3_DATA / 'problems.json')
-    jobs = {j['key']: j for j in json.loads((V3_DATA / 'jobs.json').read_text())}
+def validation3(params, S, rng, run=None, data=None):
+    run, data = Path(run or V3_RUN), Path(data or V3_DATA)
+    probs = P.load_problems(data / 'problems.json')
+    jobs = {j['key']: j for j in json.loads((data / 'jobs.json').read_text())}
     real = collections.defaultdict(list); mod = collections.defaultdict(list)
     rcc = collections.defaultdict(list); mcc = collections.defaultdict(list)
-    for sw in read_jsonl(V3_RUN / 'swarms.jsonl'):
+    for sw in read_jsonl(run / 'swarms.jsonl'):
         j = jobs[sw['key']]; p = probs[sw['pid']]; c = sw['cell']
         A = np.array([[x['a'] for x in row] for row in sw['msgs']]); T = len(A) - 1
         real[c].append((A == p.truth).mean(1)); rcc[c].append(float((A[T] == p.truth).all()))
@@ -94,6 +98,8 @@ def main():
             params[g].q0 = q0[g]
             if 'rho' in raw[g]:
                 params[g].rho = float(raw[g]['rho'])
+            if raw[g].get('K'):
+                params[g].K = float(raw[g]['K'])
         rng = np.random.default_rng(2026)
         results[name] = dict(params=path, variant=var, topocheck=topocheck(params, a.S, rng),
                              validation3=validation3(params, a.Sv, rng))

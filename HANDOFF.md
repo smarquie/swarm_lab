@@ -956,3 +956,33 @@ Optional: paraphrase robustness check of Refute on the pilot.
   GPT x4, Qwen x2, never cited); Brier rho 0.104 vs lean 0.289 (R2 pass); R1 fails.
 * Verdict: rho for large/dense neighbourhoods, lean stays the reference for 5-10 agents. Open: decisive-record
   non-sharing in mixed swarms; no real gain from full connection (5th set: circ8_4 .80 vs complete8 .67).
+
+## Status 12:30 (4 Dec 2026): influence shape and SATURATING form (paper 7.9) — candidate to register
+* Mid-range single-agent trials `data/learning_gpt/stage2crmid` (5/6/7 neighbours), run
+  `runs/topocheck/20261204-092946-stage2crmid-ls-4` ($1.44). Shape (`scripts/topology/influence_shape.py`,
+  `runs/topocheck/variants/influence_shape_full.json`): unanimous pull rises over 3-4 neighbours then slowly; at 15
+  neighbours ~1.9-2.9x one neighbour.
+* Form: influence terms x 1/(1+(n-1)/K). Code `scripts/topology/variant_forms.py` ('sat:K' fit, 'sat' simulate);
+  variant_fit.py kept unchanged (hashed in gptline-rho). Fits on all single-agent data incl. long + mid trials:
+  `runs/topocheck/variants/sat_profile.json`; best K: DeepSeek 3, GLM 3, Qwen 5, GPT 8; shared K=5 nearly as good.
+* All real swarms (`eval50_*.json`, `evalall_*.json`, `scripts/topology/eval_all_real.py`): curve MSE (50 sims) set444 /
+  set555: current .0100/.0086, rho .0082/.0078, sat per type .0070/.0068, sat K=5 .0075/.0066. 16-agent Brier:
+  .339 / .124 / .126 / .125. Candidate: sat K=5 shared (1 parameter).
+* Correction: registered rho-vs-lean comparison used 10 sims (noise ~.001); with 50 sims rho beats lean. Verdict as
+  recorded stands; future registrations: 50 model runs per swarm.
+
+## Status 16:40 (4 Dec 2026): gptline-sat REGISTERED TEST — passes everything on 5-10 agents; R1 fails on mixed 16 only
+* **Runs (SM, ~$51):** `runs/learning_gpt_sat/20261204-134904-swarms-validation3-ls-4` (240 swarms) and
+  `20261204-144606-swarms-pilot-ls-4` (60 swarms). All four LLMs answered; registration 13:49:03 precedes both runs;
+  every registered file verified by sha256 before evaluation (cloud copy of the registration with mapped paths).
+* **Results:** C1 8/8, C2 0.77/0.98, C3 6/6, C4 8/8, C5 5/8 (`criteria-gptline-sat-sat.json`, script
+  `scripts/analysis/validation_criteria_sat.py sat 50`). Curve MSE at 50 runs: sat .0075, rho .0080, current .0096
+  (`curve50-gptline-sat.json`, `scripts/topology/curve50_sat.py`). 16 agents (`check16-gptline-sat.json`):
+  Qwen16 real .10 vs sat .12 [0,.25] (current .75); K16-mixed .25 vs .01; D8-mixed .15 vs .01; Brier sat .156,
+  rho .159, current .307 -> R2 pass, R1 fail (mixed only, anticipated in the registration note).
+* **Diagnosis:** all 8 failing mixed swarms contain a record never sent by its single holder (GPT in 7, Qwen in 1;
+  GPT holds 20 of 23 never-sent records). Real complete8 vs circ8_4 on this set: +0.07 (model +0.21).
+* **Papers:** theory paper rewritten as a NEW doc presenting only the final model (Claude Docs
+  caaff959-df06-4328-b4a3-5a7a88cbfea5, https://claude.ai/artifact/S2fZWYymjS199HzFZeBtRi); old spec doc c6558319 is
+  the archive. Topology paper NEW doc 9e21eb6f (sections 1-4, 6 written; 5 and 7 wait for the sat topology rerun,
+  cloud runs/topology/sat, resumable).

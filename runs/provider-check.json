@@ -1,4 +1,574 @@
 {
+ "deepseek": {
+  "listed": [
+   "deepseek-flash",
+   "deepseek-v4-pro"
+  ],
+  "calls": [
+   {
+    "model": "deepseek-chat",
+    "extra": {},
+    "temperature": 1.0,
+    "ok": true,
+    "served": "deepseek-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 19,
+    "tokens_out": 2,
+    "reasoning_tokens": null,
+    "seconds": 0.5
+   },
+   {
+    "model": "deepseek-chat",
+    "extra": {},
+    "temperature": 0.0,
+    "ok": true,
+    "served": "deepseek-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 19,
+    "tokens_out": 2,
+    "reasoning_tokens": null,
+    "seconds": 0.6
+   },
+   {
+    "model": "deepseek-flash",
+    "extra": {},
+    "temperature": 1.0,
+    "ok": true,
+    "served": "deepseek-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 45,
+    "tokens_out": 22,
+    "reasoning_tokens": 19,
+    "seconds": 0.5
+   },
+   {
+    "model": "deepseek-flash",
+    "extra": {},
+    "temperature": 0.0,
+    "ok": true,
+    "served": "deepseek-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 45,
+    "tokens_out": 25,
+    "reasoning_tokens": 22,
+    "seconds": 0.5
+   }
+  ]
+ },
+ "qwen": {
+  "listed": [
+   "qwen-plus",
+   "qwen-plus-2025-01-25",
+   "qwen-plus-2025-04-28",
+   "qwen-plus-2025-07-14",
+   "qwen-plus-2025-12-01",
+   "qwen-plus-character",
+   "qwen-plus-latest",
+   "qwen3.7-flash",
+   "qwen3.7-flash-2026-07-15",
+   "qwen3.7-max",
+   "qwen3.7-max-2026-05-17",
+   "qwen3.7-max-2026-05-20",
+   "qwen3.7-max-2026-06-08",
+   "qwen3.7-max-preview",
+   "qwen3.7-plus",
+   "qwen3.7-plus-2026-05-26",
+   "qwen3.7-text-embedding"
+  ],
+  "calls": [
+   {
+    "model": "qwen3.7-plus",
+    "extra": {
+     "enable_thinking": false
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "qwen3.7-plus",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 4,
+    "reasoning_tokens": null,
+    "seconds": 1.1
+   },
+   {
+    "model": "qwen3.7-plus",
+    "extra": {
+     "enable_thinking": false
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "qwen3.7-plus",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 4,
+    "reasoning_tokens": null,
+    "seconds": 1.0
+   }
+  ]
+ },
+ "glm": {
+  "listed": [
+   "glm-4.5",
+   "glm-4.5-air",
+   "glm-4.6",
+   "glm-4.7",
+   "glm-5",
+   "glm-5-turbo",
+   "glm-5.1",
+   "glm-5.2",
+   "glm-5.3",
+   "glm-5.3-flash",
+   "glm-5.3-flashx",
+   "glm-5.3-flashx-legal",
+   "glm-5.4"
+  ],
+  "calls": [
+   {
+    "model": "glm-5.3-flash",
+    "extra": {
+     "thinking": {
+      "type": "disabled"
+     }
+    },
+    "temperature": 1.0,
+    "ok": false,
+    "error": "Error code: 400 - This model always engages in thinking and cannot be disabled; please use low, high, or max"
+   },
+   {
+    "model": "glm-5.3-flash",
+    "extra": {
+     "thinking": {
+      "type": "disabled"
+     }
+    },
+    "temperature": 0.0,
+    "ok": false,
+    "error": "Error code: 400 - This model always engages in thinking and cannot be disabled; please use low, high, or max"
+   },
+   {
+    "model": "glm-5.3-flash",
+    "extra": {
+     "thinking": {
+      "type": "low"
+     }
+    },
+    "temperature": 1.0,
+    "ok": false,
+    "error": "Error code: 400 - This model always engages in thinking and cannot be disabled; please use low, high, or max"
+   },
+   {
+    "model": "glm-5.3-flash",
+    "extra": {
+     "thinking": {
+      "type": "low"
+     }
+    },
+    "temperature": 0.0,
+    "ok": false,
+    "error": "Error code: 400 - This model always engages in thinking and cannot be disabled; please use low, high, or max"
+   },
+   {
+    "model": "glm-5.3-flash",
+    "extra": {
+     "thinking": {
+      "type": "enabled",
+      "effort": "low"
+     }
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "glm-5.3-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 31,
+    "reasoning_tokens": 28,
+    "seconds": 1.2
+   },
+   {
+    "model": "glm-5.3-flash",
+    "extra": {
+     "thinking": {
+      "type": "enabled",
+      "effort": "low"
+     }
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "glm-5.3-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 34,
+    "reasoning_tokens": 31,
+    "seconds": 1.2
+   },
+   {
+    "model": "glm-5.3-flash",
+    "extra": {
+     "reasoning_effort": "low"
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "glm-5.3-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 4,
+    "reasoning_tokens": 1,
+    "seconds": 0.9
+   },
+   {
+    "model": "glm-5.3-flash",
+    "extra": {
+     "reasoning_effort": "low"
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "glm-5.3-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 4,
+    "reasoning_tokens": 1,
+    "seconds": 1.1
+   },
+   {
+    "model": "glm-5.2",
+    "extra": {
+     "thinking": {
+      "type": "disabled"
+     }
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "glm-5.2",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 21,
+    "tokens_out": 2,
+    "reasoning_tokens": null,
+    "seconds": 0.9
+   },
+   {
+    "model": "glm-5.2",
+    "extra": {
+     "thinking": {
+      "type": "disabled"
+     }
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "glm-5.2",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 21,
+    "tokens_out": 2,
+    "reasoning_tokens": null,
+    "seconds": 1.0
+   },
+   {
+    "model": "glm-5.2",
+    "extra": {
+     "thinking": {
+      "type": "low"
+     }
+    },
+    "temperature": 1.0,
+    "ok": false,
+    "error": "Error code: 400 - Invalid API parameter, please check the documentation."
+   },
+   {
+    "model": "glm-5.2",
+    "extra": {
+     "thinking": {
+      "type": "low"
+     }
+    },
+    "temperature": 0.0,
+    "ok": false,
+    "error": "Error code: 400 - Invalid API parameter, please check the documentation."
+   },
+   {
+    "model": "glm-5.2",
+    "extra": {
+     "thinking": {
+      "type": "enabled",
+      "effort": "low"
+     }
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "glm-5.2",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 76,
+    "reasoning_tokens": 73,
+    "seconds": 1.6
+   },
+   {
+    "model": "glm-5.2",
+    "extra": {
+     "thinking": {
+      "type": "enabled",
+      "effort": "low"
+     }
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "glm-5.2",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 55,
+    "reasoning_tokens": 52,
+    "seconds": 1.3
+   },
+   {
+    "model": "glm-5.2",
+    "extra": {
+     "reasoning_effort": "low"
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "glm-5.2",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 78,
+    "reasoning_tokens": 75,
+    "seconds": 1.4
+   },
+   {
+    "model": "glm-5.2",
+    "extra": {
+     "reasoning_effort": "low"
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "glm-5.2",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 58,
+    "reasoning_tokens": 55,
+    "seconds": 1.3
+   },
+   {
+    "model": "glm-4.7",
+    "extra": {
+     "thinking": {
+      "type": "disabled"
+     }
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "glm-4.7",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 21,
+    "tokens_out": 2,
+    "reasoning_tokens": 0,
+    "seconds": 1.0
+   },
+   {
+    "model": "glm-4.7",
+    "extra": {
+     "thinking": {
+      "type": "disabled"
+     }
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "glm-4.7",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 21,
+    "tokens_out": 2,
+    "reasoning_tokens": 0,
+    "seconds": 0.9
+   },
+   {
+    "model": "glm-4.7",
+    "extra": {
+     "thinking": {
+      "type": "low"
+     }
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "glm-4.7",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 74,
+    "reasoning_tokens": 72,
+    "seconds": 1.4
+   },
+   {
+    "model": "glm-4.7",
+    "extra": {
+     "thinking": {
+      "type": "low"
+     }
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "glm-4.7",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 71,
+    "reasoning_tokens": 69,
+    "seconds": 1.5
+   },
+   {
+    "model": "glm-4.7",
+    "extra": {
+     "thinking": {
+      "type": "enabled",
+      "effort": "low"
+     }
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "glm-4.7",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 76,
+    "reasoning_tokens": 74,
+    "seconds": 1.5
+   },
+   {
+    "model": "glm-4.7",
+    "extra": {
+     "thinking": {
+      "type": "enabled",
+      "effort": "low"
+     }
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "glm-4.7",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 71,
+    "reasoning_tokens": 69,
+    "seconds": 1.6
+   },
+   {
+    "model": "glm-4.7",
+    "extra": {
+     "reasoning_effort": "low"
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "glm-4.7",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 71,
+    "reasoning_tokens": 69,
+    "seconds": 1.3
+   },
+   {
+    "model": "glm-4.7",
+    "extra": {
+     "reasoning_effort": "low"
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "glm-4.7",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 27,
+    "tokens_out": 61,
+    "reasoning_tokens": 59,
+    "seconds": 1.4
+   }
+  ]
+ },
+ "kimi": {
+  "listed": [
+   "kimi-k2.6",
+   "kimi-k2.7-code",
+   "kimi-k2.7-code-highspeed",
+   "kimi-k3",
+   "kimi-k3.1-pro",
+   "kimi-k3.1-pro-highspeed"
+  ],
+  "calls": [
+   {
+    "model": "kimi-k3",
+    "extra": {},
+    "temperature": 1.0,
+    "ok": true,
+    "served": "kimi-k3",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 100,
+    "tokens_out": 81,
+    "reasoning_tokens": 66,
+    "seconds": 3.8
+   },
+   {
+    "model": "kimi-k3",
+    "extra": {
+     "thinking": {
+      "type": "disabled"
+     }
+    },
+    "temperature": 0.6,
+    "ok": true,
+    "served": "kimi-k3",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 33,
+    "tokens_out": 8,
+    "reasoning_tokens": null,
+    "seconds": 19.1
+   },
+   {
+    "model": "kimi-k2.6",
+    "extra": {},
+    "temperature": 1.0,
+    "ok": true,
+    "served": "kimi-k2.6",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 22,
+    "tokens_out": 135,
+    "reasoning_tokens": 131,
+    "seconds": 3.5
+   },
+   {
+    "model": "kimi-k2.6",
+    "extra": {
+     "thinking": {
+      "type": "disabled"
+     }
+    },
+    "temperature": 0.6,
+    "ok": true,
+    "served": "kimi-k2.6",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 22,
+    "tokens_out": 5,
+    "reasoning_tokens": 1,
+    "seconds": 0.6
+   }
+  ]
+ },
  "mistral": {
   "listed": [
    "mistral-large-2512",
@@ -29,70 +599,70 @@
      "text"
     ],
     "tokens_in": 30,
-    "tokens_out": 59,
-    "reasoning_tokens": 54,
-    "seconds": 1.2
-   },
-   {
-    "model": "mistral-large-latest",
-    "extra": {
-     "top_p": 1
-    },
-    "temperature": 0.0,
-    "ok": true,
-    "served": "mistral-large-latest",
-    "reply": "1989",
-    "parts": [
-     "thinking",
-     "text"
-    ],
-    "tokens_in": 30,
-    "tokens_out": 84,
-    "reasoning_tokens": 79,
-    "seconds": 1.3
-   },
-   {
-    "model": "mistral-large-latest",
-    "extra": {
-     "top_p": 1,
-     "reasoning_effort": "none"
-    },
-    "temperature": 1.0,
-    "ok": false,
-    "error": "Error code: 400 - reasoning_effort none is not supported for this model, supported values: [<ReasoningEffort.high: 'high'>, <ReasoningEffort.low: 'low'>, <ReasoningEffort.medium: 'medium'>]"
-   },
-   {
-    "model": "mistral-large-latest",
-    "extra": {
-     "top_p": 1,
-     "reasoning_effort": "none"
-    },
-    "temperature": 0.0,
-    "ok": false,
-    "error": "Error code: 400 - reasoning_effort none is not supported for this model, supported values: [<ReasoningEffort.high: 'high'>, <ReasoningEffort.low: 'low'>, <ReasoningEffort.medium: 'medium'>]"
-   },
-   {
-    "model": "mistral-large-latest",
-    "extra": {
-     "top_p": 1,
-     "prompt_mode": null
-    },
-    "temperature": 1.0,
-    "ok": true,
-    "served": "mistral-large-latest",
-    "reply": "1989",
-    "parts": [
-     "thinking",
-     "text"
-    ],
-    "tokens_in": 30,
-    "tokens_out": 61,
-    "reasoning_tokens": 56,
+    "tokens_out": 89,
+    "reasoning_tokens": 84,
     "seconds": 1.4
    },
    {
     "model": "mistral-large-latest",
     "extra": {
+     "top_p": 1
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "mistral-large-latest",
+    "reply": "1989",
+    "parts": [
+     "thinking",
+     "text"
+    ],
+    "tokens_in": 30,
+    "tokens_out": 79,
+    "reasoning_tokens": 74,
+    "seconds": 1.1
+   },
+   {
+    "model": "mistral-large-latest",
+    "extra": {
+     "top_p": 1,
+     "reasoning_effort": "none"
+    },
+    "temperature": 1.0,
+    "ok": false,
+    "error": "Error code: 400 - reasoning_effort none is not supported for this model, supported values: [<ReasoningEffort.high: 'high'>, <ReasoningEffort.low: 'low'>, <ReasoningEffort.medium: 'medium'>]"
+   },
+   {
+    "model": "mistral-large-latest",
+    "extra": {
+     "top_p": 1,
+     "reasoning_effort": "none"
+    },
+    "temperature": 0.0,
+    "ok": false,
+    "error": "Error code: 400 - reasoning_effort none is not supported for this model, supported values: [<ReasoningEffort.high: 'high'>, <ReasoningEffort.low: 'low'>, <ReasoningEffort.medium: 'medium'>]"
+   },
+   {
+    "model": "mistral-large-latest",
+    "extra": {
+     "top_p": 1,
+     "prompt_mode": null
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "mistral-large-latest",
+    "reply": "1989",
+    "parts": [
+     "thinking",
+     "text"
+    ],
+    "tokens_in": 30,
+    "tokens_out": 73,
+    "reasoning_tokens": 68,
+    "seconds": 1.1
+   },
+   {
+    "model": "mistral-large-latest",
+    "extra": {
      "top_p": 1,
      "prompt_mode": null
     },
@@ -105,9 +675,9 @@
      "text"
     ],
     "tokens_in": 30,
-    "tokens_out": 70,
-    "reasoning_tokens": 65,
-    "seconds": 1.2
+    "tokens_out": 79,
+    "reasoning_tokens": 74,
+    "seconds": 2.3
    },
    {
     "model": "mistral-medium-latest",
@@ -153,7 +723,7 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.4
+    "seconds": 0.3
    },
    {
     "model": "mistral-medium-latest",
@@ -169,7 +739,7 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.5
+    "seconds": 0.6
    },
    {
     "model": "mistral-medium-latest",
@@ -185,7 +755,7 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.5
+    "seconds": 0.4
    },
    {
     "model": "mistral-medium-latest",
@@ -216,7 +786,7 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.5
+    "seconds": 1.8
    },
    {
     "model": "mistral-small-latest",
@@ -224,6 +794,22 @@
      "top_p": 1
     },
     "temperature": 0.0,
+    "ok": true,
+    "served": "mistral-small-latest",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 30,
+    "tokens_out": 5,
+    "reasoning_tokens": 0,
+    "seconds": 0.4
+   },
+   {
+    "model": "mistral-small-latest",
+    "extra": {
+     "top_p": 1,
+     "reasoning_effort": "none"
+    },
+    "temperature": 1.0,
     "ok": true,
     "served": "mistral-small-latest",
     "reply": "1989",
@@ -239,6 +825,22 @@
      "top_p": 1,
      "reasoning_effort": "none"
     },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "mistral-small-latest",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 30,
+    "tokens_out": 5,
+    "reasoning_tokens": 0,
+    "seconds": 1.4
+   },
+   {
+    "model": "mistral-small-latest",
+    "extra": {
+     "top_p": 1,
+     "prompt_mode": null
+    },
     "temperature": 1.0,
     "ok": true,
     "served": "mistral-small-latest",
@@ -247,55 +849,331 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.5
+    "seconds": 0.6
    },
    {
     "model": "mistral-small-latest",
     "extra": {
      "top_p": 1,
+     "prompt_mode": null
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "mistral-small-latest",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 30,
+    "tokens_out": 5,
+    "reasoning_tokens": 0,
+    "seconds": 1.2
+   }
+  ]
+ },
+ "openai": {
+  "listed": [
+   "gpt-5.6-luna",
+   "gpt-5.6-sol",
+   "gpt-5.6-terra",
+   "gpt-6-astra",
+   "gpt-6-astra-healthcare",
+   "gpt-6-luna",
+   "gpt-6-sol",
+   "gpt-6.1-sol",
+   "gpt-6.1-sol-healthcare",
+   "gpt-6.1-terra",
+   "gpt-6.2-astra",
+   "gpt-6.2-astra-healthcare",
+   "gpt-6.2-sol",
+   "gpt-6.2-sol-healthcare"
+  ],
+  "calls": [
+   {
+    "model": "gpt-5.6-luna",
+    "extra": {},
+    "temperature": 1.0,
+    "ok": true,
+    "served": "gpt-5.6-luna",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 21,
+    "tokens_out": 5,
+    "reasoning_tokens": 0,
+    "seconds": 1.9
+   },
+   {
+    "model": "gpt-5.6-luna",
+    "extra": {},
+    "temperature": 0.0,
+    "ok": false,
+    "error": "Error code: 400 - Unsupported value: 'temperature' does not support 0.0 with this model. Only the default (1) value is supported."
+   },
+   {
+    "model": "gpt-5.6-luna",
+    "extra": {
+     "reasoning_effort": "none"
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "gpt-5.6-luna",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 21,
+    "tokens_out": 5,
+    "reasoning_tokens": 0,
+    "seconds": 1.9
+   },
+   {
+    "model": "gpt-5.6-luna",
+    "extra": {
      "reasoning_effort": "none"
     },
     "temperature": 0.0,
     "ok": true,
-    "served": "mistral-small-latest",
+    "served": "gpt-5.6-luna",
     "reply": "1989",
     "parts": null,
-    "tokens_in": 30,
+    "tokens_in": 21,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.4
+    "seconds": 1.5
    },
    {
-    "model": "mistral-small-latest",
+    "model": "gpt-5.6-luna",
     "extra": {
-     "top_p": 1,
-     "prompt_mode": null
+     "reasoning_effort": "minimal"
+    },
+    "temperature": 1.0,
+    "ok": false,
+    "error": "Error code: 400 - Unsupported value: 'reasoning_effort' does not support 'minimal' with this model. Supported values are: 'none', 'low', 'medium', 'high', and 'xhigh'."
+   },
+   {
+    "model": "gpt-5.6-luna",
+    "extra": {
+     "reasoning_effort": "minimal"
+    },
+    "temperature": 0.0,
+    "ok": false,
+    "error": "Error code: 400 - Unsupported value: 'reasoning_effort' does not support 'minimal' with this model. Supported values are: 'none', 'low', 'medium', 'high', and 'xhigh'."
+   },
+   {
+    "model": "gpt-5.6-terra",
+    "extra": {},
+    "temperature": 1.0,
+    "ok": true,
+    "served": "gpt-5.6-terra",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 21,
+    "tokens_out": 5,
+    "reasoning_tokens": 0,
+    "seconds": 1.5
+   },
+   {
+    "model": "gpt-5.6-terra",
+    "extra": {},
+    "temperature": 0.0,
+    "ok": false,
+    "error": "Error code: 400 - Unsupported value: 'temperature' does not support 0.0 with this model. Only the default (1) value is supported."
+   },
+   {
+    "model": "gpt-5.6-terra",
+    "extra": {
+     "reasoning_effort": "none"
     },
     "temperature": 1.0,
     "ok": true,
-    "served": "mistral-small-latest",
+    "served": "gpt-5.6-terra",
     "reply": "1989",
     "parts": null,
-    "tokens_in": 30,
+    "tokens_in": 21,
+    "tokens_out": 5,
+    "reasoning_tokens": 0,
+    "seconds": 1.1
+   },
+   {
+    "model": "gpt-5.6-terra",
+    "extra": {
+     "reasoning_effort": "none"
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "gpt-5.6-terra",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 21,
     "tokens_out": 5,
     "reasoning_tokens": 0,
     "seconds": 0.7
    },
    {
-    "model": "mistral-small-latest",
+    "model": "gpt-5.6-terra",
     "extra": {
-     "top_p": 1,
-     "prompt_mode": null
+     "reasoning_effort": "minimal"
+    },
+    "temperature": 1.0,
+    "ok": false,
+    "error": "Error code: 400 - Unsupported value: 'reasoning_effort' does not support 'minimal' with this model. Supported values are: 'none', 'low', 'medium', 'high', and 'xhigh'."
+   },
+   {
+    "model": "gpt-5.6-terra",
+    "extra": {
+     "reasoning_effort": "minimal"
+    },
+    "temperature": 0.0,
+    "ok": false,
+    "error": "Error code: 400 - Unsupported value: 'reasoning_effort' does not support 'minimal' with this model. Supported values are: 'none', 'low', 'medium', 'high', and 'xhigh'."
+   }
+  ]
+ },
+ "gemini": {
+  "listed": [
+   "models/gemini-2.5-flash",
+   "models/gemini-2.5-flash-image",
+   "models/gemini-2.5-flash-lite",
+   "models/gemini-2.5-flash-native-audio-latest",
+   "models/gemini-2.5-flash-native-audio-preview-09-2025",
+   "models/gemini-2.5-flash-native-audio-preview-12-2025",
+   "models/gemini-2.5-flash-preview-tts",
+   "models/gemini-3-flash-preview",
+   "models/gemini-3.1-flash-image",
+   "models/gemini-3.1-flash-image-preview",
+   "models/gemini-3.1-flash-lite",
+   "models/gemini-3.1-flash-lite-image",
+   "models/gemini-3.1-flash-lite-preview",
+   "models/gemini-3.1-flash-live-preview",
+   "models/gemini-3.1-flash-tts-preview",
+   "models/gemini-3.5-flash",
+   "models/gemini-3.5-flash-lite",
+   "models/gemini-3.6-flash",
+   "models/gemini-3.7-flash",
+   "models/gemini-3.8-flash",
+   "models/gemini-3.8-flash-lite-tts",
+   "models/gemini-3.8-flash-tts",
+   "models/gemini-3.8-live",
+   "models/gemini-3.8-live-extended-thinking",
+   "models/gemini-flash-latest",
+   "models/gemini-flash-lite-latest",
+   "models/gemini-omni-1.1-flash",
+   "models/gemini-omni-1.2-flash",
+   "models/gemini-omni-flash-preview"
+  ],
+  "calls": [
+   {
+    "model": "gemini-3.8-flash",
+    "extra": {},
+    "temperature": 1.0,
+    "ok": true,
+    "served": "gemini-3.8-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 16,
+    "tokens_out": 4,
+    "reasoning_tokens": null,
+    "seconds": 2.9
+   },
+   {
+    "model": "gemini-3.8-flash",
+    "extra": {},
+    "temperature": 0.0,
+    "ok": true,
+    "served": "gemini-3.8-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 16,
+    "tokens_out": 4,
+    "reasoning_tokens": null,
+    "seconds": 2.4
+   },
+   {
+    "model": "gemini-3.8-flash",
+    "extra": {
+     "reasoning_effort": "none"
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "gemini-3.8-flash",
+    "reply": "1989",
+    "parts": null,
+    "tokens_in": 16,
+    "tokens_out": 4,
+    "reasoning_tokens": null,
+    "seconds": 1.5
+   },
+   {
+    "model": "gemini-3.8-flash",
+    "extra": {
+     "reasoning_effort": "none"
     },
     "temperature": 0.0,
     "ok": true,
-    "served": "mistral-small-latest",
+    "served": "gemini-3.8-flash",
     "reply": "1989",
     "parts": null,
-    "tokens_in": 30,
-    "tokens_out": 5,
-    "reasoning_tokens": 0,
-    "seconds": 0.7
+    "tokens_in": 16,
+    "tokens_out": 4,
+    "reasoning_tokens": null,
+    "seconds": 1.6
+   }
+  ]
+ },
+ "anthropic": {
+  "listed": [
+   "claude-haiku-5-5",
+   "claude-sonnet-5",
+   "claude-sonnet-5-5"
+  ],
+  "calls": [
+   {
+    "model": "claude-haiku-5-5",
+    "extra": {
+     "thinking": {
+      "type": "disabled"
+     }
+    },
+    "temperature": "default",
+    "ok": true,
+    "reply": "1989",
+    "tokens_in": 29,
+    "tokens_out": 4,
+    "stop": "end_turn",
+    "seconds": 1.4
+   },
+   {
+    "model": "claude-haiku-5-5",
+    "extra": {
+     "thinking": {
+      "type": "between_tools"
+     }
+    },
+    "temperature": "default",
+    "ok": false,
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': '\"thinking.type.between_tools\" is not supported for this model.'}, 'request_id': 'req_011ChhRUHsGgGj8qmT6KiL2W'}"
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "extra": {
+     "thinking": {
+      "type": "disabled"
+     }
+    },
+    "temperature": "default",
+    "ok": false,
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'To turn thinking off on this model, send \"thinking\": {\"type\": \"between_tools\"} instead of {\"type\": \"disabled\"}. The model does no"
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "extra": {
+     "thinking": {
+      "type": "between_tools"
+     }
+    },
+    "temperature": "default",
+    "ok": true,
+    "reply": "1989",
+    "tokens_in": 29,
+    "tokens_out": 4,
+    "stop": "end_turn",
+    "seconds": 1.1
    }
   ]
  }

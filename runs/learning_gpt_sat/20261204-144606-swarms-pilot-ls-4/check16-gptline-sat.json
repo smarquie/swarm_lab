@@ -1,0 +1,81 @@
+{
+ "registration": "/tmp/sat_reg_cloud.json",
+ "runs": [
+  "runs/learning_gpt_sat/20261204-144606-swarms-pilot-ls-4"
+ ],
+ "cells": {
+  "K16-qwen16": {
+   "n": 20,
+   "real_wrong_majority": 0.1,
+   "real_wrong_unanimity": 0.4,
+   "real_all_correct": 0.9,
+   "sat": {
+    "mean": 0.121,
+    "lo": 0.0,
+    "hi": 0.25
+   },
+   "current": {
+    "mean": 0.7530000000000001,
+    "lo": 0.61125,
+    "hi": 0.9
+   },
+   "rho": {
+    "mean": 0.15100000000000002,
+    "lo": 0.05,
+    "hi": 0.3387499999999999
+   },
+   "R1": true
+  },
+  "K16-mixed": {
+   "n": 20,
+   "real_wrong_majority": 0.25,
+   "real_wrong_unanimity": 0.2,
+   "real_all_correct": 0.7,
+   "sat": {
+    "mean": 0.009000000000000001,
+    "lo": 0.0,
+    "hi": 0.05
+   },
+   "current": {
+    "mean": 0.014000000000000004,
+    "lo": 0.0,
+    "hi": 0.05
+   },
+   "rho": {
+    "mean": 0.01,
+    "lo": 0.0,
+    "hi": 0.05
+   },
+   "R1": false
+  },
+  "D8-mixed": {
+   "n": 20,
+   "real_wrong_majority": 0.15,
+   "real_wrong_unanimity": 0.05,
+   "real_all_correct": 0.75,
+   "sat": {
+    "mean": 0.013000000000000001,
+    "lo": 0.0,
+    "hi": 0.05
+   },
+   "current": {
+    "mean": 0.0030000000000000005,
+    "lo": 0.0,
+    "hi": 0.05
+   },
+   "rho": {
+    "mean": 0.012000000000000002,
+    "lo": 0.0,
+    "hi": 0.08874999999999994
+   },
+   "R1": false
+  }
+ },
+ "brier": {
+  "sat": 0.15629999999999997,
+  "current": 0.30659999999999993,
+  "rho": 0.1589533333333333
+ },
+ "R1": false,
+ "R2": true
+}

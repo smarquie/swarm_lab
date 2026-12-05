@@ -1,0 +1,413 @@
+{
+ "T": 20,
+ "reps": 50,
+ "cells": [
+  "K16-qwen16",
+  "K16-mixed",
+  "D8-mixed"
+ ],
+ "predictions": {
+  "sat": {
+   "K16-qwen16": {
+    "stuck": {
+     "mean": 0.121,
+     "lo": 0.0,
+     "hi": 0.25
+    },
+    "wrong_unanimity": {
+     "mean": 0.28600000000000003,
+     "lo": 0.1,
+     "hi": 0.4887499999999999
+    },
+    "all_correct": {
+     "mean": 0.8759999999999999,
+     "lo": 0.75,
+     "hi": 1.0
+    },
+    "final_acc": {
+     "mean": 0.8778125,
+     "lo": 0.75,
+     "hi": 1.0
+    },
+    "p_stuck_by_job": {
+     "sat16-K16-qwen16-000": 0.24,
+     "sat16-K16-qwen16-001": 0.1,
+     "sat16-K16-qwen16-002": 0.14,
+     "sat16-K16-qwen16-003": 0.2,
+     "sat16-K16-qwen16-004": 0.08,
+     "sat16-K16-qwen16-005": 0.1,
+     "sat16-K16-qwen16-006": 0.14,
+     "sat16-K16-qwen16-007": 0.16,
+     "sat16-K16-qwen16-008": 0.06,
+     "sat16-K16-qwen16-009": 0.08,
+     "sat16-K16-qwen16-010": 0.16,
+     "sat16-K16-qwen16-011": 0.22,
+     "sat16-K16-qwen16-012": 0.04,
+     "sat16-K16-qwen16-013": 0.04,
+     "sat16-K16-qwen16-014": 0.04,
+     "sat16-K16-qwen16-015": 0.16,
+     "sat16-K16-qwen16-016": 0.1,
+     "sat16-K16-qwen16-017": 0.12,
+     "sat16-K16-qwen16-018": 0.1,
+     "sat16-K16-qwen16-019": 0.14
+    }
+   },
+   "K16-mixed": {
+    "stuck": {
+     "mean": 0.009000000000000001,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    "wrong_unanimity": {
+     "mean": 0.028999999999999998,
+     "lo": 0.0,
+     "hi": 0.13874999999999993
+    },
+    "all_correct": {
+     "mean": 0.9870000000000002,
+     "lo": 0.95,
+     "hi": 1.0
+    },
+    "final_acc": {
+     "mean": 0.9898125,
+     "lo": 0.95,
+     "hi": 1.0
+    },
+    "p_stuck_by_job": {
+     "sat16-K16-mixed-000": 0.02,
+     "sat16-K16-mixed-001": 0.0,
+     "sat16-K16-mixed-002": 0.02,
+     "sat16-K16-mixed-003": 0.0,
+     "sat16-K16-mixed-004": 0.0,
+     "sat16-K16-mixed-005": 0.0,
+     "sat16-K16-mixed-006": 0.02,
+     "sat16-K16-mixed-007": 0.0,
+     "sat16-K16-mixed-008": 0.0,
+     "sat16-K16-mixed-009": 0.02,
+     "sat16-K16-mixed-010": 0.0,
+     "sat16-K16-mixed-011": 0.0,
+     "sat16-K16-mixed-012": 0.0,
+     "sat16-K16-mixed-013": 0.02,
+     "sat16-K16-mixed-014": 0.0,
+     "sat16-K16-mixed-015": 0.02,
+     "sat16-K16-mixed-016": 0.02,
+     "sat16-K16-mixed-017": 0.0,
+     "sat16-K16-mixed-018": 0.0,
+     "sat16-K16-mixed-019": 0.04
+    }
+   },
+   "D8-mixed": {
+    "stuck": {
+     "mean": 0.013000000000000001,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    "wrong_unanimity": {
+     "mean": 0.021,
+     "lo": 0.0,
+     "hi": 0.1
+    },
+    "all_correct": {
+     "mean": 0.965,
+     "lo": 0.86125,
+     "hi": 1.0
+    },
+    "final_acc": {
+     "mean": 0.9822500000000001,
+     "lo": 0.929921875,
+     "hi": 1.0
+    },
+    "p_stuck_by_job": {
+     "sat16-D8-mixed-000": 0.08,
+     "sat16-D8-mixed-001": 0.0,
+     "sat16-D8-mixed-002": 0.0,
+     "sat16-D8-mixed-003": 0.0,
+     "sat16-D8-mixed-004": 0.0,
+     "sat16-D8-mixed-005": 0.0,
+     "sat16-D8-mixed-006": 0.02,
+     "sat16-D8-mixed-007": 0.0,
+     "sat16-D8-mixed-008": 0.0,
+     "sat16-D8-mixed-009": 0.0,
+     "sat16-D8-mixed-010": 0.0,
+     "sat16-D8-mixed-011": 0.04,
+     "sat16-D8-mixed-012": 0.0,
+     "sat16-D8-mixed-013": 0.08,
+     "sat16-D8-mixed-014": 0.0,
+     "sat16-D8-mixed-015": 0.0,
+     "sat16-D8-mixed-016": 0.0,
+     "sat16-D8-mixed-017": 0.0,
+     "sat16-D8-mixed-018": 0.0,
+     "sat16-D8-mixed-019": 0.04
+    }
+   }
+  },
+  "current": {
+   "K16-qwen16": {
+    "stuck": {
+     "mean": 0.7530000000000001,
+     "lo": 0.61125,
+     "hi": 0.9
+    },
+    "wrong_unanimity": {
+     "mean": 0.764,
+     "lo": 0.61125,
+     "hi": 0.9
+    },
+    "all_correct": {
+     "mean": 0.24700000000000003,
+     "lo": 0.1,
+     "hi": 0.38874999999999993
+    },
+    "final_acc": {
+     "mean": 0.24706250000000005,
+     "lo": 0.1,
+     "hi": 0.38874999999999993
+    },
+    "p_stuck_by_job": {
+     "sat16-K16-qwen16-000": 0.86,
+     "sat16-K16-qwen16-001": 0.68,
+     "sat16-K16-qwen16-002": 0.82,
+     "sat16-K16-qwen16-003": 0.84,
+     "sat16-K16-qwen16-004": 0.82,
+     "sat16-K16-qwen16-005": 0.74,
+     "sat16-K16-qwen16-006": 0.6,
+     "sat16-K16-qwen16-007": 0.74,
+     "sat16-K16-qwen16-008": 0.84,
+     "sat16-K16-qwen16-009": 0.58,
+     "sat16-K16-qwen16-010": 0.6,
+     "sat16-K16-qwen16-011": 0.84,
+     "sat16-K16-qwen16-012": 0.74,
+     "sat16-K16-qwen16-013": 0.86,
+     "sat16-K16-qwen16-014": 0.6,
+     "sat16-K16-qwen16-015": 0.66,
+     "sat16-K16-qwen16-016": 0.8,
+     "sat16-K16-qwen16-017": 0.84,
+     "sat16-K16-qwen16-018": 0.9,
+     "sat16-K16-qwen16-019": 0.7
+    }
+   },
+   "K16-mixed": {
+    "stuck": {
+     "mean": 0.014000000000000004,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    "wrong_unanimity": {
+     "mean": 0.063,
+     "lo": 0.0,
+     "hi": 0.2
+    },
+    "all_correct": {
+     "mean": 0.9840000000000001,
+     "lo": 0.95,
+     "hi": 1.0
+    },
+    "final_acc": {
+     "mean": 0.986375,
+     "lo": 0.95,
+     "hi": 1.0
+    },
+    "p_stuck_by_job": {
+     "sat16-K16-mixed-000": 0.0,
+     "sat16-K16-mixed-001": 0.0,
+     "sat16-K16-mixed-002": 0.04,
+     "sat16-K16-mixed-003": 0.0,
+     "sat16-K16-mixed-004": 0.0,
+     "sat16-K16-mixed-005": 0.0,
+     "sat16-K16-mixed-006": 0.0,
+     "sat16-K16-mixed-007": 0.0,
+     "sat16-K16-mixed-008": 0.02,
+     "sat16-K16-mixed-009": 0.02,
+     "sat16-K16-mixed-010": 0.0,
+     "sat16-K16-mixed-011": 0.02,
+     "sat16-K16-mixed-012": 0.04,
+     "sat16-K16-mixed-013": 0.0,
+     "sat16-K16-mixed-014": 0.0,
+     "sat16-K16-mixed-015": 0.04,
+     "sat16-K16-mixed-016": 0.04,
+     "sat16-K16-mixed-017": 0.0,
+     "sat16-K16-mixed-018": 0.0,
+     "sat16-K16-mixed-019": 0.06
+    }
+   },
+   "D8-mixed": {
+    "stuck": {
+     "mean": 0.0030000000000000005,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    "wrong_unanimity": {
+     "mean": 0.012000000000000002,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    "all_correct": {
+     "mean": 0.995,
+     "lo": 0.95,
+     "hi": 1.0
+    },
+    "final_acc": {
+     "mean": 0.9966875000000001,
+     "lo": 0.95,
+     "hi": 1.0
+    },
+    "p_stuck_by_job": {
+     "sat16-D8-mixed-000": 0.0,
+     "sat16-D8-mixed-001": 0.0,
+     "sat16-D8-mixed-002": 0.0,
+     "sat16-D8-mixed-003": 0.0,
+     "sat16-D8-mixed-004": 0.02,
+     "sat16-D8-mixed-005": 0.0,
+     "sat16-D8-mixed-006": 0.0,
+     "sat16-D8-mixed-007": 0.0,
+     "sat16-D8-mixed-008": 0.0,
+     "sat16-D8-mixed-009": 0.0,
+     "sat16-D8-mixed-010": 0.0,
+     "sat16-D8-mixed-011": 0.02,
+     "sat16-D8-mixed-012": 0.0,
+     "sat16-D8-mixed-013": 0.0,
+     "sat16-D8-mixed-014": 0.0,
+     "sat16-D8-mixed-015": 0.0,
+     "sat16-D8-mixed-016": 0.0,
+     "sat16-D8-mixed-017": 0.02,
+     "sat16-D8-mixed-018": 0.0,
+     "sat16-D8-mixed-019": 0.0
+    }
+   }
+  },
+  "rho": {
+   "K16-qwen16": {
+    "stuck": {
+     "mean": 0.15100000000000002,
+     "lo": 0.05,
+     "hi": 0.3387499999999999
+    },
+    "wrong_unanimity": {
+     "mean": 0.298,
+     "lo": 0.11125,
+     "hi": 0.5274999999999999
+    },
+    "all_correct": {
+     "mean": 0.848,
+     "lo": 0.66125,
+     "hi": 0.95
+    },
+    "final_acc": {
+     "mean": 0.8495,
+     "lo": 0.66125,
+     "hi": 0.95
+    },
+    "p_stuck_by_job": {
+     "sat16-K16-qwen16-000": 0.14,
+     "sat16-K16-qwen16-001": 0.22,
+     "sat16-K16-qwen16-002": 0.12,
+     "sat16-K16-qwen16-003": 0.24,
+     "sat16-K16-qwen16-004": 0.18,
+     "sat16-K16-qwen16-005": 0.18,
+     "sat16-K16-qwen16-006": 0.2,
+     "sat16-K16-qwen16-007": 0.18,
+     "sat16-K16-qwen16-008": 0.12,
+     "sat16-K16-qwen16-009": 0.12,
+     "sat16-K16-qwen16-010": 0.2,
+     "sat16-K16-qwen16-011": 0.24,
+     "sat16-K16-qwen16-012": 0.06,
+     "sat16-K16-qwen16-013": 0.18,
+     "sat16-K16-qwen16-014": 0.06,
+     "sat16-K16-qwen16-015": 0.18,
+     "sat16-K16-qwen16-016": 0.08,
+     "sat16-K16-qwen16-017": 0.14,
+     "sat16-K16-qwen16-018": 0.06,
+     "sat16-K16-qwen16-019": 0.12
+    }
+   },
+   "K16-mixed": {
+    "stuck": {
+     "mean": 0.01,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    "wrong_unanimity": {
+     "mean": 0.04200000000000001,
+     "lo": 0.0,
+     "hi": 0.1
+    },
+    "all_correct": {
+     "mean": 0.986,
+     "lo": 0.91125,
+     "hi": 1.0
+    },
+    "final_acc": {
+     "mean": 0.9893125,
+     "lo": 0.9403125,
+     "hi": 1.0
+    },
+    "p_stuck_by_job": {
+     "sat16-K16-mixed-000": 0.04,
+     "sat16-K16-mixed-001": 0.0,
+     "sat16-K16-mixed-002": 0.04,
+     "sat16-K16-mixed-003": 0.0,
+     "sat16-K16-mixed-004": 0.0,
+     "sat16-K16-mixed-005": 0.0,
+     "sat16-K16-mixed-006": 0.0,
+     "sat16-K16-mixed-007": 0.02,
+     "sat16-K16-mixed-008": 0.0,
+     "sat16-K16-mixed-009": 0.0,
+     "sat16-K16-mixed-010": 0.0,
+     "sat16-K16-mixed-011": 0.06,
+     "sat16-K16-mixed-012": 0.0,
+     "sat16-K16-mixed-013": 0.04,
+     "sat16-K16-mixed-014": 0.0,
+     "sat16-K16-mixed-015": 0.0,
+     "sat16-K16-mixed-016": 0.0,
+     "sat16-K16-mixed-017": 0.0,
+     "sat16-K16-mixed-018": 0.0,
+     "sat16-K16-mixed-019": 0.0
+    }
+   },
+   "D8-mixed": {
+    "stuck": {
+     "mean": 0.012000000000000002,
+     "lo": 0.0,
+     "hi": 0.08874999999999994
+    },
+    "wrong_unanimity": {
+     "mean": 0.015000000000000003,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    "all_correct": {
+     "mean": 0.9700000000000002,
+     "lo": 0.9,
+     "hi": 1.0
+    },
+    "final_acc": {
+     "mean": 0.985625,
+     "lo": 0.92609375,
+     "hi": 1.0
+    },
+    "p_stuck_by_job": {
+     "sat16-D8-mixed-000": 0.06,
+     "sat16-D8-mixed-001": 0.0,
+     "sat16-D8-mixed-002": 0.04,
+     "sat16-D8-mixed-003": 0.02,
+     "sat16-D8-mixed-004": 0.02,
+     "sat16-D8-mixed-005": 0.0,
+     "sat16-D8-mixed-006": 0.0,
+     "sat16-D8-mixed-007": 0.0,
+     "sat16-D8-mixed-008": 0.0,
+     "sat16-D8-mixed-009": 0.0,
+     "sat16-D8-mixed-010": 0.0,
+     "sat16-D8-mixed-011": 0.02,
+     "sat16-D8-mixed-012": 0.0,
+     "sat16-D8-mixed-013": 0.04,
+     "sat16-D8-mixed-014": 0.0,
+     "sat16-D8-mixed-015": 0.02,
+     "sat16-D8-mixed-016": 0.0,
+     "sat16-D8-mixed-017": 0.0,
+     "sat16-D8-mixed-018": 0.0,
+     "sat16-D8-mixed-019": 0.02
+    }
+   }
+  }
+ }
+}

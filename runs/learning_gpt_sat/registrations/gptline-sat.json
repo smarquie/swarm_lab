@@ -1,0 +1,171 @@
+{
+ "time": "2026-12-04 13:49:03",
+ "files": {
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/__init__.py": "76b31784d7999b922623e315682ff656d933a2653b753ea1b98576f12a42d367",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/benchmark.py": "65a5cca320ffbf3753f61c5031aa6492be92c8305041434e2d13709af9260493",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/fit.py": "2113dd6e495c5513120256cc7733ab22219ecb7625d800d04b4bcef775273a95",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/model.py": "fa559b0d0641d4f556e69839d46c7e695feb03d386910e64ae16a74dfd82f3d3",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/networks.py": "110a8a5c0e602eec5584c1e53bcb01445e91b3efa824f2aaeacad85e584184d2",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/planted.py": "7475cdad31777d25659e0af3a437952d058b2498a97bd5c406a6e11ae58a9a1b",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/problems.py": "5e62d5890ec6ec951c0fc4cb572ce3a52764f2241f7f0e55c029b87db7f25586",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/protocol.py": "f9cf7b8c6f31c8c706903eff7996ffb03f8050c3ab709a3ec186b88c53d2d9e9",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/runner.py": "cffa6ef9646a45d015f5a84205ccd5592fe7bf3cdcbd30515c913b701a67eda3",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/swarm.py": "36c208f5ec6408aaa5a7a7e60292cbc11452fd3776103688241036daad86d82e",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/validate.py": "a08b0fee1a2ad58f368f9cbb9783d6e9bcae8c33c4273a51296745188c6c3a1b",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/learning.py": "5e12a19222523f0f1979f96b6bd9a5a370952549cb2f7fe7c7583e6e114da4de",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/learning_gpt_sat.yaml": "774249d0cf0427f77a7fc57fd47381713e4a69b8f59de9f292b543a9efecb0ca",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning_gpt_sat/sat-fit/params.json": "516383c690df006c4deb68848470241cc294f36ce30efac450192f135c679c0f",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning_gpt_sat/validation3/problems.json": "c4b45178a6f2d124437bc4ad5df18156dd8cc2043aa74789de2df35699b6486f",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning_gpt_sat/validation3/jobs.json": "e09d9c4bccc926ce1a78d153b586ac47fae90b03ac38b3b4f0299745a331ef87",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/topology/variant_forms.py": "e82a903856bf2ca44fa221545cfd90e801b669e561c6cf91f0baabfe557f12da",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/topology/sat_model.py": "e6a149bf68baf869cd316d57dc80518af883fb19843719ed061bca9541619cd1",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning_gpt/lean-r0-fit/params.json": "ea136a12fb518490ef2b564b458339c89a42efb61f6883c4e8feb0b1185dd29f",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning_gpt_rho/rho-fit/params.json": "9ea0dc7789ffc6c22305556b2bb29eac8e4339698cf9aff67611af6773e32151",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/topology/run_composition.py": "d6f0cd4583aa15cb8daaf7c384798be032b2bee9ad892728c30d023cd057deca",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning_gpt_sat/pilot/problems.json": "4b8ee834ddf7afc7f0bdd6fed31f2c02c315dcfb83cb5d2485dc5097f2807fd8",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning_gpt_sat/pilot/jobs.json": "8577fe3b2bada336f345e0d3e5060b78ef92fb66b157fc2525f97bc4f597a795",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning_gpt_sat/predictions16.json": "7acfd63b5e61a23f32a7e2cbf13fb9d9d8831b1279fe85035ebeb1f2fd3b9076"
+ },
+ "name": "gptline-sat",
+ "params": "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning_gpt_sat/sat-fit/params.json",
+ "prompt_version": "ls-4",
+ "sims_per_problem": 200,
+ "bootstrap": 2000,
+ "rule3_interval": 0.95,
+ "cells": [
+  {
+   "name": "v3-ring5",
+   "group": "familiar",
+   "network": "ring5",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-star5",
+   "group": "familiar",
+   "network": "star5",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-mixed6",
+   "group": "familiar",
+   "network": "mixed6",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-ring8",
+   "group": "density",
+   "network": "ring8",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-circ8_4",
+   "group": "density",
+   "network": "circ8_4",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-complete8",
+   "group": "density",
+   "network": "complete8",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-ring10",
+   "group": "new",
+   "network": "ring10",
+   "depth": [
+    2,
+    3
+   ],
+   "arm": "full",
+   "T": 14,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  },
+  {
+   "name": "v3-ring5-deep",
+   "group": "new",
+   "network": "ring5",
+   "depth": 3,
+   "arm": "full",
+   "T": 12,
+   "K": [
+    6,
+    7
+   ],
+   "M": 1
+  }
+ ],
+ "validation_folder": "validation3",
+ "model": "lean 10-parameter model + saturating neighbour influence, one K shared by all types (variant_forms.py sat)",
+ "model_runs_per_real_swarm": 50,
+ "rules": {
+  "validation3": "criteria C1-C5 as for gptline-lean-r0 (scripts/analysis/validation_criteria_*.py); and the mean squared curve error over the 8 cells, with 50 model runs per real swarm, below that of the current model (lean-r0) and of gptline-rho on the same swarms",
+  "R1": "16-agent cells: each real share of swarms with a wrong majority at round 20 lies in the sat model 95% predictive interval (predictions16.json, 50 model runs per swarm)",
+  "R2": "16-agent cells: over the 60 swarms, the Brier score of the per-swarm probability of a wrong majority is lower under sat than under the current model",
+  "note": "K16-mixed and D8-mixed also measure how often the holder of a decisive record never sends it; the model has no term for this and is expected to under-predict wrong majorities there"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "model": "lean 10-parameter model + saturating neighbour influence: testimony terms and disagreement count x 1/(1+(n-1)/K), K shared by all types",
+ "created": "2026-12-04",
+ "K": 5.0,
+ "K_grid": [
+  1.5,
+  2,
+  3,
+  5,
+  8
+ ],
+ "selection": "shared K: highest total log-likelihood among shared values (K=5)",
+ "fitted_on": "single-agent data only: stage1n, stage2r, stage2cr, stage0, stage4m1, stage4m1b, stage2crlong (8-15 neighbours), stage2crmid (5-7)",
+ "degree_form": "disabled",
+ "rule_from": "runs/learning_gpt/lean-plain-fit/fit_report.json",
+ "q0": "from runs/learning_gpt/lean-r0-fit",
+ "fits": {
+  "sat_5-gpt": "cloud:20261204-100200-fit-ls-4",
+  "sat_5-A": "cloud:20261204-100203-fit-ls-4"
+ },
+ "code": "scripts/topology/variant_forms.py (fit: sat:K; simulation/validation: sat)"
+}
