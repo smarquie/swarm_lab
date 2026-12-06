@@ -1,0 +1,425 @@
+{
+ "4 cliques of 4, 1 bridge|random": {
+  "runs": 600,
+  "tau": 23.485,
+  "auc": 0.6183229166666666,
+  "all_correct": 0.9383333333333334,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9825,
+  "rounds_to_consensus": 19.02486678507993
+ },
+ "4 cliques of 4, 1 bridge|near": {
+  "runs": 600,
+  "tau": 23.575,
+  "auc": 0.6371180555555556,
+  "all_correct": 0.9083333333333333,
+  "wrong_majority": 0.015,
+  "final_correct": 0.9716666666666667,
+  "rounds_to_consensus": 19.227522935779817
+ },
+ "4 cliques of 4, 1 bridge|far": {
+  "runs": 600,
+  "tau": 23.463333333333335,
+  "auc": 0.5907222222222224,
+  "all_correct": 0.9333333333333333,
+  "wrong_majority": 0.008333333333333333,
+  "final_correct": 0.9813541666666666,
+  "rounds_to_consensus": 19.560714285714287
+ },
+ "4 cliques of 4, 1 bridge|together": {
+  "runs": 600,
+  "tau": 23.511666666666667,
+  "auc": 0.6447465277777777,
+  "all_correct": 0.915,
+  "wrong_majority": 0.008333333333333333,
+  "final_correct": 0.9807291666666667,
+  "rounds_to_consensus": 18.82695810564663
+ },
+ "4 cliques of 4, 1 bridge|together-interior": {
+  "runs": 600,
+  "tau": 24.188333333333333,
+  "auc": 0.6231770833333333,
+  "all_correct": 0.9183333333333333,
+  "wrong_majority": 0.01,
+  "final_correct": 0.9789583333333334,
+  "rounds_to_consensus": 19.941923774954628
+ },
+ "4 cliques of 4, 1 bridge|spread": {
+  "runs": 600,
+  "tau": 23.255,
+  "auc": 0.6187777777777778,
+  "all_correct": 0.9366666666666666,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9846875,
+  "rounds_to_consensus": 18.97864768683274
+ },
+ "4 cliques of 4, 1 bridge|spread-bridge": {
+  "runs": 600,
+  "tau": 22.378333333333334,
+  "auc": 0.6376597222222222,
+  "all_correct": 0.9433333333333334,
+  "wrong_majority": 0.01,
+  "final_correct": 0.9835416666666666,
+  "rounds_to_consensus": 18.30388692579505
+ },
+ "4 cliques of 4, 1 bridge|spread-interior": {
+  "runs": 600,
+  "tau": 23.68,
+  "auc": 0.6007152777777778,
+  "all_correct": 0.9133333333333333,
+  "wrong_majority": 0.01,
+  "final_correct": 0.9775,
+  "rounds_to_consensus": 19.248175182481752
+ },
+ "4 cliques of 4, 2 bridges|random": {
+  "runs": 600,
+  "tau": 18.186666666666667,
+  "auc": 0.6983194444444445,
+  "all_correct": 0.9783333333333334,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9897916666666666,
+  "rounds_to_consensus": 14.614991482112437
+ },
+ "4 cliques of 4, 2 bridges|near": {
+  "runs": 600,
+  "tau": 17.76,
+  "auc": 0.7133472222222222,
+  "all_correct": 0.975,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9907291666666667,
+  "rounds_to_consensus": 14.31965811965812
+ },
+ "4 cliques of 4, 2 bridges|far": {
+  "runs": 600,
+  "tau": 18.078333333333333,
+  "auc": 0.693923611111111,
+  "all_correct": 0.9733333333333334,
+  "wrong_majority": 0.013333333333333334,
+  "final_correct": 0.9871875,
+  "rounds_to_consensus": 14.429794520547945
+ },
+ "4 cliques of 4, 2 bridges|together": {
+  "runs": 600,
+  "tau": 17.623333333333335,
+  "auc": 0.7216631944444444,
+  "all_correct": 0.975,
+  "wrong_majority": 0.008333333333333333,
+  "final_correct": 0.9892708333333333,
+  "rounds_to_consensus": 14.107692307692307
+ },
+ "4 cliques of 4, 2 bridges|together-interior": {
+  "runs": 600,
+  "tau": 18.148333333333333,
+  "auc": 0.7163923611111112,
+  "all_correct": 0.98,
+  "wrong_majority": 0.005,
+  "final_correct": 0.9934375,
+  "rounds_to_consensus": 14.518707482993197
+ },
+ "4 cliques of 4, 2 bridges|spread": {
+  "runs": 600,
+  "tau": 17.696666666666665,
+  "auc": 0.7095104166666667,
+  "all_correct": 0.9816666666666667,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9951041666666667,
+  "rounds_to_consensus": 14.202037351443124
+ },
+ "4 cliques of 4, 2 bridges|spread-bridge": {
+  "runs": 600,
+  "tau": 17.273333333333333,
+  "auc": 0.7046493055555555,
+  "all_correct": 0.9783333333333334,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9932291666666667,
+  "rounds_to_consensus": 14.325383304940376
+ },
+ "4 cliques of 4, 2 bridges|spread-interior": {
+  "runs": 600,
+  "tau": 18.05666666666667,
+  "auc": 0.6895347222222222,
+  "all_correct": 0.9666666666666667,
+  "wrong_majority": 0.016666666666666666,
+  "final_correct": 0.9830208333333333,
+  "rounds_to_consensus": 14.622413793103448
+ },
+ "2 cliques of 8|random": {
+  "runs": 600,
+  "tau": 15.451666666666666,
+  "auc": 0.7461597222222222,
+  "all_correct": 0.9866666666666667,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9964583333333333,
+  "rounds_to_consensus": 12.43581081081081
+ },
+ "2 cliques of 8|near": {
+  "runs": 600,
+  "tau": 15.003333333333334,
+  "auc": 0.7614652777777777,
+  "all_correct": 0.9916666666666667,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9942708333333333,
+  "rounds_to_consensus": 12.248739495798318
+ },
+ "2 cliques of 8|far": {
+  "runs": 600,
+  "tau": 14.925,
+  "auc": 0.7301458333333334,
+  "all_correct": 0.9883333333333333,
+  "wrong_majority": 0.005,
+  "final_correct": 0.9914583333333333,
+  "rounds_to_consensus": 12.657672849915683
+ },
+ "2 cliques of 8|together": {
+  "runs": 600,
+  "tau": 14.765,
+  "auc": 0.77196875,
+  "all_correct": 0.9933333333333333,
+  "wrong_majority": 0.0016666666666666668,
+  "final_correct": 0.9980208333333334,
+  "rounds_to_consensus": 11.840604026845638
+ },
+ "2 cliques of 8|spread": {
+  "runs": 600,
+  "tau": 14.841666666666667,
+  "auc": 0.7465069444444444,
+  "all_correct": 0.9916666666666667,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9957291666666667,
+  "rounds_to_consensus": 12.3109243697479
+ },
+ "2 cliques of 8|spread-bridge": {
+  "runs": 600,
+  "tau": 14.055,
+  "auc": 0.7652881944444444,
+  "all_correct": 0.9916666666666667,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9969791666666666,
+  "rounds_to_consensus": 11.470588235294118
+ },
+ "2 cliques of 8|spread-interior": {
+  "runs": 600,
+  "tau": 14.855,
+  "auc": 0.7440416666666666,
+  "all_correct": 0.985,
+  "wrong_majority": 0.0016666666666666668,
+  "final_correct": 0.9947916666666666,
+  "rounds_to_consensus": 12.446700507614214
+ },
+ "core 5 + periphery|random": {
+  "runs": 600,
+  "tau": 17.325,
+  "auc": 0.7018020833333333,
+  "all_correct": 0.9716666666666667,
+  "wrong_majority": 0.005,
+  "final_correct": 0.9923958333333334,
+  "rounds_to_consensus": 14.636363636363637
+ },
+ "core 5 + periphery|near": {
+  "runs": 600,
+  "tau": 16.385,
+  "auc": 0.7454548611111111,
+  "all_correct": 0.9866666666666667,
+  "wrong_majority": 0.0016666666666666668,
+  "final_correct": 0.995625,
+  "rounds_to_consensus": 13.469594594594595
+ },
+ "core 5 + periphery|far": {
+  "runs": 600,
+  "tau": 17.436666666666667,
+  "auc": 0.6999097222222223,
+  "all_correct": 0.9666666666666667,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9889583333333334,
+  "rounds_to_consensus": 14.46896551724138
+ },
+ "core 5 + periphery|together": {
+  "runs": 600,
+  "tau": 16.78,
+  "auc": 0.7219861111111111,
+  "all_correct": 0.9716666666666667,
+  "wrong_majority": 0.01,
+  "final_correct": 0.9885416666666667,
+  "rounds_to_consensus": 13.970840480274443
+ },
+ "core 5 + periphery|together-interior": {
+  "runs": 600,
+  "tau": 17.071666666666665,
+  "auc": 0.7143854166666667,
+  "all_correct": 0.9816666666666667,
+  "wrong_majority": 0.0016666666666666668,
+  "final_correct": 0.9948958333333333,
+  "rounds_to_consensus": 14.251273344651953
+ },
+ "core 5 + periphery|spread": {
+  "runs": 600,
+  "tau": 17.168333333333333,
+  "auc": 0.7101736111111111,
+  "all_correct": 0.975,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9915625,
+  "rounds_to_consensus": 14.19145299145299
+ },
+ "core 5 + periphery|spread-bridge": {
+  "runs": 600,
+  "tau": 15.82,
+  "auc": 0.7357777777777778,
+  "all_correct": 0.9883333333333333,
+  "wrong_majority": 0.0,
+  "final_correct": 0.99875,
+  "rounds_to_consensus": 13.556492411467117
+ },
+ "core 5 + periphery|spread-interior": {
+  "runs": 600,
+  "tau": 17.23,
+  "auc": 0.6998645833333333,
+  "all_correct": 0.9783333333333334,
+  "wrong_majority": 0.01,
+  "final_correct": 0.9892708333333333,
+  "rounds_to_consensus": 14.391822827938672
+ },
+ "circulant 4|random": {
+  "runs": 600,
+  "tau": 18.581666666666667,
+  "auc": 0.6887881944444445,
+  "all_correct": 0.9783333333333334,
+  "wrong_majority": 0.0016666666666666668,
+  "final_correct": 0.9941666666666666,
+  "rounds_to_consensus": 15.514480408858603
+ },
+ "circulant 4|near": {
+  "runs": 600,
+  "tau": 18.43,
+  "auc": 0.698673611111111,
+  "all_correct": 0.9733333333333334,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9898958333333333,
+  "rounds_to_consensus": 15.325342465753424
+ },
+ "circulant 4|far": {
+  "runs": 600,
+  "tau": 18.213333333333335,
+  "auc": 0.6966562500000001,
+  "all_correct": 0.9733333333333334,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9930208333333334,
+  "rounds_to_consensus": 14.898972602739725
+ },
+ "circulant 4|together": {
+  "runs": 600,
+  "tau": 18.14666666666667,
+  "auc": 0.7041215277777778,
+  "all_correct": 0.98,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9919791666666666,
+  "rounds_to_consensus": 15.079931972789115
+ },
+ "circulant 4|together-interior": {
+  "runs": 600,
+  "tau": 18.315,
+  "auc": 0.702125,
+  "all_correct": 0.9766666666666667,
+  "wrong_majority": 0.01,
+  "final_correct": 0.9903125,
+  "rounds_to_consensus": 15.293515358361775
+ },
+ "circulant 4|spread": {
+  "runs": 600,
+  "tau": 17.831666666666667,
+  "auc": 0.7024652777777778,
+  "all_correct": 0.98,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9939583333333334,
+  "rounds_to_consensus": 14.717687074829932
+ },
+ "circulant 4|spread-bridge": {
+  "runs": 600,
+  "tau": 18.225,
+  "auc": 0.6831875000000001,
+  "all_correct": 0.975,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9932291666666667,
+  "rounds_to_consensus": 15.316239316239317
+ },
+ "circulant 4|spread-interior": {
+  "runs": 600,
+  "tau": 18.385,
+  "auc": 0.6802465277777778,
+  "all_correct": 0.9733333333333334,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.989375,
+  "rounds_to_consensus": 15.49486301369863
+ },
+ "small-world (4 shortcuts)|random": {
+  "runs": 600,
+  "tau": 16.37,
+  "auc": 0.7116388888888889,
+  "all_correct": 0.98,
+  "wrong_majority": 0.005,
+  "final_correct": 0.9925,
+  "rounds_to_consensus": 13.732993197278912
+ },
+ "small-world (4 shortcuts)|near": {
+  "runs": 600,
+  "tau": 16.406666666666666,
+  "auc": 0.7286874999999999,
+  "all_correct": 0.9883333333333333,
+  "wrong_majority": 0.0016666666666666668,
+  "final_correct": 0.995625,
+  "rounds_to_consensus": 13.743676222596964
+ },
+ "small-world (4 shortcuts)|far": {
+  "runs": 600,
+  "tau": 15.781666666666666,
+  "auc": 0.7268923611111111,
+  "all_correct": 0.9833333333333333,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9959375,
+  "rounds_to_consensus": 13.289830508474576
+ },
+ "small-world (4 shortcuts)|together": {
+  "runs": 600,
+  "tau": 16.491666666666667,
+  "auc": 0.7291180555555555,
+  "all_correct": 0.9883333333333333,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9948958333333333,
+  "rounds_to_consensus": 13.48735244519393
+ },
+ "small-world (4 shortcuts)|together-interior": {
+  "runs": 600,
+  "tau": 15.873333333333333,
+  "auc": 0.7325972222222222,
+  "all_correct": 0.9766666666666667,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9923958333333334,
+  "rounds_to_consensus": 12.96075085324232
+ },
+ "small-world (4 shortcuts)|spread": {
+  "runs": 600,
+  "tau": 15.808333333333334,
+  "auc": 0.71659375,
+  "all_correct": 0.99,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9961458333333333,
+  "rounds_to_consensus": 13.444444444444445
+ },
+ "small-world (4 shortcuts)|spread-bridge": {
+  "runs": 600,
+  "tau": 15.961666666666666,
+  "auc": 0.7291006944444445,
+  "all_correct": 0.9816666666666667,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9917708333333334,
+  "rounds_to_consensus": 13.091680814940577
+ },
+ "small-world (4 shortcuts)|spread-interior": {
+  "runs": 600,
+  "tau": 15.733333333333333,
+  "auc": 0.7194166666666666,
+  "all_correct": 0.9866666666666667,
+  "wrong_majority": 0.0016666666666666668,
+  "final_correct": 0.9957291666666667,
+  "rounds_to_consensus": 13.329391891891891
+ }
+}

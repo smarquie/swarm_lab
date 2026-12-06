@@ -1,0 +1,50 @@
+{
+ "time": "2026-12-05 15:05:31",
+ "files": {
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/__init__.py": "76b31784d7999b922623e315682ff656d933a2653b753ea1b98576f12a42d367",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/benchmark.py": "65a5cca320ffbf3753f61c5031aa6492be92c8305041434e2d13709af9260493",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/fit.py": "2113dd6e495c5513120256cc7733ab22219ecb7625d800d04b4bcef775273a95",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/model.py": "fa559b0d0641d4f556e69839d46c7e695feb03d386910e64ae16a74dfd82f3d3",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/networks.py": "110a8a5c0e602eec5584c1e53bcb01445e91b3efa824f2aaeacad85e584184d2",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/planted.py": "7475cdad31777d25659e0af3a437952d058b2498a97bd5c406a6e11ae58a9a1b",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/problems.py": "5e62d5890ec6ec951c0fc4cb572ce3a52764f2241f7f0e55c029b87db7f25586",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/protocol.py": "f9cf7b8c6f31c8c706903eff7996ffb03f8050c3ab709a3ec186b88c53d2d9e9",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/runner.py": "cffa6ef9646a45d015f5a84205ccd5592fe7bf3cdcbd30515c913b701a67eda3",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/swarm.py": "36c208f5ec6408aaa5a7a7e60292cbc11452fd3776103688241036daad86d82e",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/learning/validate.py": "a08b0fee1a2ad58f368f9cbb9783d6e9bcae8c33c4273a51296745188c6c3a1b",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/topology/__init__.py": "573d0e1e9222255446ab9f43c239b817fef2359dd6873258e7a6f271593d83fa",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/topology/families.py": "bc2da746c62556ac5b3e8c5ed84c2aba93ee45f4617ac28e0a7bd512d8937aa1",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/topology/invariants.py": "65215072e8c3640c1b7e25bb8f5cf590098222e07508bf178eb65d7c1650adda",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/swarm_lab/topology/propagation.py": "272423c3b775d2aebe04daee74bcc5fa02515c47693e9a8d87bd320a3d7a4977",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/learning.py": "5e12a19222523f0f1979f96b6bd9a5a370952549cb2f7fe7c7583e6e114da4de",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/learning_gpt_copies.yaml": "1d1c5864960590e538db7909ef0f1fb96e4d6aa6db94eb830f5c3c1a7fdebb1b",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning_gpt_sat/sat-fit/params.json": "516383c690df006c4deb68848470241cc294f36ce30efac450192f135c679c0f",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning_gpt/lean-r0-fit/params.json": "ea136a12fb518490ef2b564b458339c89a42efb61f6883c4e8feb0b1185dd29f",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/topology/variant_forms.py": "e82a903856bf2ca44fa221545cfd90e801b669e561c6cf91f0baabfe557f12da",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/topology/run_rich.py": "e66841c7ce910f4ce301fbdfef16175a80ff4459fe555b6ade3f0c93e7d9d5e7",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/topology/run_topology_sat.py": "e1fc88ee70f6ef0d0bc9ae2fcf6e27c961c648ab19de030f0ee61a9efbf16ce0",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/scripts/topology/copies_test.py": "4b5f67bcb4b027b602cdfc8ce3c049af44dcac4327f64e466f4dae50ffe8d704",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning_gpt_copies/pilot/problems.json": "a80ff8b124c05c0035377caa92ae2c3d4ac2d572d5e0799c113ace531a071922",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning_gpt_copies/pilot/jobs.json": "677ba2fef6c28cd59049e5780e20dcf2fb56725ca82a72d5e781f18c01b518bf",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/data/learning_gpt_copies/pilot/copies.json": "8f55279925ce856838189ebe052f65422257a97ac9944ff04009874954140a54",
+  "/Users/sergemarquie/PycharmProjects/swarm_lab/runs/learning_gpt_copies/predictions.json": "e08f56850d72c1493cdc71084287fe119a3db2b724b2210a9370bac4e6dd5b5a"
+ },
+ "name": "copies-test",
+ "prompt_version": "ls-1",
+ "cells": [
+  "K16-c1",
+  "K16-c2",
+  "D8-c1",
+  "D8-c2"
+ ],
+ "T": 20,
+ "problems": 30,
+ "model_runs": 50,
+ "hypothesis": "a second copy of every decisive record reduces how often real mixed 16-agent swarms end on a wrong majority",
+ "rules": {
+  "H1": "primary: over both networks (60 problem-network pairs), the share of swarms with a wrong majority at round 20 is lower with two copies than with one; one-sided paired permutation test over problems (10,000 sign flips of the per-problem difference summed over the two networks), p < 0.05",
+  "H1_mechanism": "the share of records that no agent ever sends is lower with two copies than with one, pooled over both networks (one-sided paired permutation test, p < 0.05)",
+  "H2": "secondary, direction only: with one copy, the complete network ends on a wrong majority at least as often as the 8-regular network",
+  "model": "reported, not tested: the real share in each cell compared with the predictions of the final model and of the final model with the GPT seats silent (predictions.json); the real one-copy shares are expected to lie between the two"
+ }
+}

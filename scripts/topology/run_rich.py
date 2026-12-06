@@ -118,6 +118,7 @@ def holders_of(p):
 def move_blocks(p, new_holders):
     """Copy of p whose holder blocks (PG.blocks, sorted by old holder) sit on new_holders, in order."""
     B = PG.blocks(p)
+    assert len(new_holders) == len(B) and len(set(new_holders)) == len(B), (new_holders, len(B))
     q = copy.deepcopy(p)
     E = set(p.elim_ids())
     base = [[c for c in s if c not in E] for s in p.seats]
@@ -167,15 +168,21 @@ def placement(G, p, how, rng):
             c = ci if len(ci) >= d else c
         return [int(x) for x in rng.choice(c, d, replace=False)]
     if how in ('spread', 'spread-bridge', 'spread-interior'):
+        # one holder per community, communities in random order; with fewer communities than holders the order
+        # wraps round, always on distinct nodes
         order = list(rng.permutation(len(comm)))
         out = []
-        for k in order[:d]:
-            c = comm[k]
+        for k in itertools.islice(itertools.cycle(order), 4 * N):
+            if len(out) == d:
+                break
+            c = [v for v in comm[k] if v not in out]
             if how == 'spread-bridge':
                 c = [v for v in c if v in bridge] or c
             elif how == 'spread-interior':
                 c = [v for v in c if v in interior] or c
-            out.append(int(rng.choice(c)))
+            if c:
+                out.append(int(rng.choice(c)))
+        assert len(out) == d
         return out
     if how in ('near', 'far'):
         sets = list(itertools.combinations(nodes, d))
@@ -254,6 +261,14 @@ def check_directed():
 
 # ---------------------------------------------------------------- jobs
 def job(args):
+    try:
+        return _job(args)
+    except Exception:
+        import traceback
+        return [dict(cond=args[0]['id'], error=traceback.format_exc())]
+
+
+def _job(args):
     cond, problems, runs, T = args
     params = setup()
     rng = np.random.default_rng(zlib.crc32(cond['id'].encode()))
@@ -276,6 +291,15 @@ def job(args):
         elif sil == 'one-holder-per-record':
             H = holders_of(p)
             silent = {int(prng.choice(hs)): 'own' for hs in H.values()}
+        elif sil == 'one-copy-per-block':
+            # one seat silent for each block of records: with c copies, c - 1 copies of every block still send
+            E = set(p.elim_ids())
+            groups = {}
+            for i in range(N):
+                key = frozenset(c for c in p.seats[i] if c in E)
+                if key:
+                    groups.setdefault(key, []).append(i)
+            silent = {int(prng.choice(g)): 'own' for g in groups.values()}
         elif sil and sil.startswith('random'):
             k = int(sil.split('-')[1])
             silent = {int(i): 'own' for i in prng.choice(N, k, replace=False)}
@@ -294,8 +318,12 @@ def run_conditions(conds, problems, out, runs, T, workers):
     done = {json.loads(l)['cond'] for l in open(fn)} if fn.exists() else set()
     tasks = [(c, problems, runs, T) for c in conds if c['id'] not in done]
     print(f'{len(conds)} conditions, {len(tasks)} to run, {len(problems)} problems x {runs} runs', flush=True)
-    with mp.Pool(workers) as pool, open(fn, 'a') as f:
+    with mp.Pool(workers) as pool, open(fn, 'a') as f, open(out / 'errors.log', 'a') as ferr:
         for i, res in enumerate(pool.imap_unordered(job, tasks)):
+            if res and 'error' in res[0]:                       # the condition failed: logged, not saved
+                ferr.write(f"=== {res[0]['cond']}\n{res[0]['error']}\n"); ferr.flush()
+                print(f'  {i + 1}/{len(tasks)} {res[0]["cond"]}  FAILED (see errors.log)', flush=True)
+                continue
             for r in res:
                 f.write(json.dumps(r) + '\n')
             f.flush()
@@ -327,7 +355,9 @@ def exp_silent(nets):
     for lab in ('cycle', 'circulant 4', 'circulant 8', 'complete', 'star', 'small-world (4 shortcuts)',
                 '4 cliques of 4, 1 bridge', 'core 5 + periphery'):
         for copies in (1, 2, 3):
-            for sil in ('none', 'gpt', 'one-holder-per-record'):
+            for sil in ('none', 'gpt', 'one-holder-per-record', 'one-copy-per-block'):
+                if sil == 'one-copy-per-block' and copies == 1:
+                    continue                                # identical to 'all holders' with one copy
                 if sil == 'one-holder-per-record' and copies == 1:
                     sil_id = 'all holders'                  # with one copy, one silent holder per record = all of them
                 else:
@@ -345,7 +375,7 @@ def exp_directed():
         c = dict(id=lab, network=lab, adj=adj, edges=[[int(u), int(v)] for u, v in G.edges()], groups=groups,
                  directed=True)
         conds.append(dict(c, id=f'{lab}|holders anywhere'))
-        if len(heard) < N:
+        if 3 <= len(heard) < N:                               # problems have up to 3 holders
             conds.append(dict(c, id=f'{lab}|holders among the heard', holders_in=heard))
     return conds
 
@@ -366,6 +396,14 @@ def score_graph(args):
 
 
 def anneal(args):
+    try:
+        return _anneal(args)
+    except Exception:
+        import traceback
+        return dict(m=args[0], chain=args[6], error=traceback.format_exc())
+
+
+def _anneal(args):
     """One search chain: edge moves (remove one link, add one non-link, stay connected), accepted if the score on
     the chain's fixed problems and seeds rises, or with probability exp(gain / temp)."""
     m, start, problems, seeds, T, steps, chain, temp0 = args
@@ -422,12 +460,19 @@ def exp_optimise(problems, out, a):
             if (m, ch) not in done:
                 tasks.append((m, 'random' if ch % 2 == 0 else 'lattice', train, seeds, a.T, a.steps, ch, a.temp))
     print(f'{len(tasks)} chains to run ({a.steps} steps, {len(train)} problems each)', flush=True)
-    with mp.Pool(a.workers) as pool, open(fn, 'a') as f:
+    with mp.Pool(a.workers) as pool, open(fn, 'a') as f, open(out / 'errors.log', 'a') as ferr:
         for res in pool.imap_unordered(anneal, tasks):
+            if 'error' in res:
+                ferr.write(f"=== chain m={res['m']} #{res['chain']}\n{res['error']}\n"); ferr.flush()
+                print(f"  m={res['m']} chain {res['chain']} FAILED (see errors.log)", flush=True)
+                continue
             f.write(json.dumps(res) + '\n'); f.flush()
             print(f"  m={res['m']} chain {res['chain']} ({res['start']}): best {res['best']:.4f} from {res['trace'][0]:.4f}", flush=True)
     # final evaluation: the best network of each budget against benchmarks with the same number of links
     chains = [json.loads(l) for l in open(fn)]
+    if len(chains) < len(budgets) * a.chains:
+        print(f'only {len(chains)} of {len(budgets) * a.chains} chains finished: see errors.log; not evaluating', flush=True)
+        return
     conds = []
     for m in budgets:
         cs = sorted([c for c in chains if c['m'] == m], key=lambda c: -c['best'])

@@ -1,0 +1,180 @@
+{
+ "tree, two-way|holders anywhere": {
+  "runs": 600,
+  "tau": 25.19,
+  "auc": 0.5312361111111111,
+  "all_correct": 0.765,
+  "wrong_majority": 0.028333333333333332,
+  "final_correct": 0.9394791666666666,
+  "rounds_to_consensus": 21.982570806100217,
+  "decider_final": 0.9683333333333334
+ },
+ "tree, reports up only|holders anywhere": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.14295833333333335,
+  "all_correct": 0.0,
+  "wrong_majority": 0.12333333333333334,
+  "final_correct": 0.16958333333333334,
+  "rounds_to_consensus": null,
+  "decider_final": 0.9133333333333333
+ },
+ "tree, reports up only|holders among the heard": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.1434652777777778,
+  "all_correct": 0.0,
+  "wrong_majority": 0.11,
+  "final_correct": 0.16916666666666666,
+  "rounds_to_consensus": null,
+  "decider_final": 0.9133333333333333
+ },
+ "tree, up + decider broadcasts to all|holders anywhere": {
+  "runs": 600,
+  "tau": 21.365,
+  "auc": 0.5733923611111111,
+  "all_correct": 0.8716666666666667,
+  "wrong_majority": 0.025,
+  "final_correct": 0.9554166666666667,
+  "rounds_to_consensus": 18.950286806883366,
+  "decider_final": 0.9833333333333333
+ },
+ "tree, down only|holders anywhere": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.10608333333333335,
+  "all_correct": 0.0,
+  "wrong_majority": 0.23,
+  "final_correct": 0.11020833333333334,
+  "rounds_to_consensus": null,
+  "decider_final": 0.08833333333333333
+ },
+ "tree, down only|holders among the heard": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.20493750000000002,
+  "all_correct": 0.0033333333333333335,
+  "wrong_majority": 0.14333333333333334,
+  "final_correct": 0.251875,
+  "rounds_to_consensus": 23.0,
+  "decider_final": 0.16166666666666665
+ },
+ "star, two-way|holders anywhere": {
+  "runs": 600,
+  "tau": 17.898333333333333,
+  "auc": 0.6525625,
+  "all_correct": 0.9216666666666666,
+  "wrong_majority": 0.016666666666666666,
+  "final_correct": 0.9728125,
+  "rounds_to_consensus": 16.2875226039783,
+  "hub_final": 0.985
+ },
+ "star, hub listens only|holders anywhere": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.13324999999999998,
+  "all_correct": 0.0,
+  "wrong_majority": 0.13166666666666665,
+  "final_correct": 0.15052083333333333,
+  "rounds_to_consensus": null,
+  "hub_final": 0.96
+ },
+ "star, hub listens only|holders among the heard": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.13146527777777778,
+  "all_correct": 0.0,
+  "wrong_majority": 0.10333333333333333,
+  "final_correct": 0.14895833333333333,
+  "rounds_to_consensus": null,
+  "hub_final": 0.9533333333333334
+ },
+ "star, hub broadcasts only|holders anywhere": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.10107986111111111,
+  "all_correct": 0.0,
+  "wrong_majority": 0.31166666666666665,
+  "final_correct": 0.10104166666666667,
+  "rounds_to_consensus": null,
+  "hub_final": 0.09333333333333334
+ },
+ "cycle, two-way|holders anywhere": {
+  "runs": 600,
+  "tau": 30.388333333333332,
+  "auc": 0.4165416666666667,
+  "all_correct": 0.345,
+  "wrong_majority": 0.023333333333333334,
+  "final_correct": 0.8327083333333334,
+  "rounds_to_consensus": 26.057971014492754
+ },
+ "cycle, one-way|holders anywhere": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.1863263888888889,
+  "all_correct": 0.0,
+  "wrong_majority": 0.09166666666666666,
+  "final_correct": 0.3229166666666667,
+  "rounds_to_consensus": null
+ },
+ "circulant 4, two-way|holders anywhere": {
+  "runs": 600,
+  "tau": 18.538333333333334,
+  "auc": 0.6881145833333333,
+  "all_correct": 0.9666666666666667,
+  "wrong_majority": 0.01,
+  "final_correct": 0.9865625,
+  "rounds_to_consensus": 15.391379310344828
+ },
+ "circulant 4, one-way (hears 4 ahead)|holders anywhere": {
+  "runs": 600,
+  "tau": 16.985,
+  "auc": 0.6911631944444445,
+  "all_correct": 0.985,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9940625,
+  "rounds_to_consensus": 15.109983079526227
+ },
+ "12 on circulant 4 + 4 listen-only observers|holders anywhere": {
+  "runs": 600,
+  "tau": 25.143333333333334,
+  "auc": 0.3945833333333334,
+  "all_correct": 0.42,
+  "wrong_majority": 0.3616666666666667,
+  "final_correct": 0.5091666666666667,
+  "rounds_to_consensus": 13.718253968253968,
+  "observers_final": 0.58375,
+  "participants_final": 0.48430555555555554
+ },
+ "12 on circulant 4 + 4 listen-only observers|holders among the heard": {
+  "runs": 600,
+  "tau": 16.055,
+  "auc": 0.7318541666666667,
+  "all_correct": 0.9833333333333333,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9926041666666666,
+  "rounds_to_consensus": 13.510169491525424,
+  "observers_final": 0.9925,
+  "participants_final": 0.9926388888888887
+ },
+ "teams, leaders two-way|holders anywhere": {
+  "runs": 600,
+  "tau": 23.99,
+  "auc": 0.6226631944444444,
+  "all_correct": 0.9016666666666666,
+  "wrong_majority": 0.018333333333333333,
+  "final_correct": 0.9748958333333333,
+  "rounds_to_consensus": 18.682070240295747,
+  "leaders_final": 0.9933333333333333
+ },
+ "teams, leaders listen only to their team|holders anywhere": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.2469652777777778,
+  "all_correct": 0.0,
+  "wrong_majority": 0.12,
+  "final_correct": 0.3355208333333333,
+  "rounds_to_consensus": null,
+  "leaders_final": 0.9779166666666667
+ }
+}

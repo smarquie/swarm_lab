@@ -1,0 +1,794 @@
+{
+ "cycle|copies 1|silent none": {
+  "runs": 600,
+  "tau": 30.386666666666667,
+  "auc": 0.41595486111111113,
+  "all_correct": 0.36833333333333335,
+  "wrong_majority": 0.023333333333333334,
+  "final_correct": 0.8328125,
+  "rounds_to_consensus": 25.850678733031675
+ },
+ "cycle|copies 1|silent gpt": {
+  "runs": 600,
+  "tau": 30.85,
+  "auc": 0.24513888888888885,
+  "all_correct": 0.09666666666666666,
+  "wrong_majority": 0.355,
+  "final_correct": 0.40375,
+  "rounds_to_consensus": 25.79310344827586
+ },
+ "cycle|copies 1|silent all holders": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.08434722222222223,
+  "all_correct": 0.0,
+  "wrong_majority": 0.3516666666666667,
+  "final_correct": 0.08260416666666667,
+  "rounds_to_consensus": null
+ },
+ "cycle|copies 2|silent none": {
+  "runs": 600,
+  "tau": 27.866666666666667,
+  "auc": 0.5837083333333334,
+  "all_correct": 0.7633333333333333,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9603125,
+  "rounds_to_consensus": 22.770742358078603
+ },
+ "cycle|copies 2|silent gpt": {
+  "runs": 600,
+  "tau": 30.458333333333332,
+  "auc": 0.4312847222222222,
+  "all_correct": 0.245,
+  "wrong_majority": 0.08166666666666667,
+  "final_correct": 0.7177083333333333,
+  "rounds_to_consensus": 24.231292517006803
+ },
+ "cycle|copies 2|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 30.986666666666668,
+  "auc": 0.20802430555555554,
+  "all_correct": 0.018333333333333333,
+  "wrong_majority": 0.27,
+  "final_correct": 0.2996875,
+  "rounds_to_consensus": 26.727272727272727
+ },
+ "cycle|copies 2|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 30.97,
+  "auc": 0.3748333333333334,
+  "all_correct": 0.09666666666666666,
+  "wrong_majority": 0.011666666666666667,
+  "final_correct": 0.6821875,
+  "rounds_to_consensus": 25.379310344827587
+ },
+ "cycle|copies 3|silent none": {
+  "runs": 600,
+  "tau": 26.038333333333334,
+  "auc": 0.6820694444444445,
+  "all_correct": 0.8633333333333333,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9809375,
+  "rounds_to_consensus": 20.214285714285715
+ },
+ "cycle|copies 3|silent gpt": {
+  "runs": 600,
+  "tau": 30.178333333333335,
+  "auc": 0.5236180555555556,
+  "all_correct": 0.32166666666666666,
+  "wrong_majority": 0.041666666666666664,
+  "final_correct": 0.7829166666666667,
+  "rounds_to_consensus": 22.922279792746114
+ },
+ "cycle|copies 3|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 30.921666666666667,
+  "auc": 0.36074652777777777,
+  "all_correct": 0.06333333333333334,
+  "wrong_majority": 0.10166666666666667,
+  "final_correct": 0.5342708333333334,
+  "rounds_to_consensus": 23.157894736842106
+ },
+ "cycle|copies 3|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 30.611666666666668,
+  "auc": 0.5291145833333334,
+  "all_correct": 0.3333333333333333,
+  "wrong_majority": 0.013333333333333334,
+  "final_correct": 0.8413541666666666,
+  "rounds_to_consensus": 24.46
+ },
+ "circulant 4|copies 1|silent none": {
+  "runs": 600,
+  "tau": 18.553333333333335,
+  "auc": 0.6947673611111111,
+  "all_correct": 0.9683333333333334,
+  "wrong_majority": 0.005,
+  "final_correct": 0.9894791666666667,
+  "rounds_to_consensus": 15.12736660929432
+ },
+ "circulant 4|copies 1|silent gpt": {
+  "runs": 600,
+  "tau": 26.546666666666667,
+  "auc": 0.35586805555555556,
+  "all_correct": 0.34,
+  "wrong_majority": 0.4533333333333333,
+  "final_correct": 0.453125,
+  "rounds_to_consensus": 14.019607843137255
+ },
+ "circulant 4|copies 1|silent all holders": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.07835416666666666,
+  "all_correct": 0.0,
+  "wrong_majority": 0.465,
+  "final_correct": 0.07625,
+  "rounds_to_consensus": null
+ },
+ "circulant 4|copies 2|silent none": {
+  "runs": 600,
+  "tau": 13.423333333333334,
+  "auc": 0.8167118055555556,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 11.041666666666666
+ },
+ "circulant 4|copies 2|silent gpt": {
+  "runs": 600,
+  "tau": 18.428333333333335,
+  "auc": 0.7169548611111111,
+  "all_correct": 0.8966666666666666,
+  "wrong_majority": 0.055,
+  "final_correct": 0.9265625,
+  "rounds_to_consensus": 13.092936802973977
+ },
+ "circulant 4|copies 2|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 29.388333333333332,
+  "auc": 0.25925694444444447,
+  "all_correct": 0.13166666666666665,
+  "wrong_majority": 0.42,
+  "final_correct": 0.3148958333333333,
+  "rounds_to_consensus": 15.50632911392405
+ },
+ "circulant 4|copies 2|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 19.295,
+  "auc": 0.7114444444444444,
+  "all_correct": 0.9783333333333334,
+  "wrong_majority": 0.006666666666666667,
+  "final_correct": 0.9921875,
+  "rounds_to_consensus": 15.373083475298126
+ },
+ "circulant 4|copies 3|silent none": {
+  "runs": 600,
+  "tau": 11.89,
+  "auc": 0.8609513888888887,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 9.35
+ },
+ "circulant 4|copies 3|silent gpt": {
+  "runs": 600,
+  "tau": 15.988333333333333,
+  "auc": 0.8026666666666668,
+  "all_correct": 0.9633333333333334,
+  "wrong_majority": 0.02,
+  "final_correct": 0.9797916666666666,
+  "rounds_to_consensus": 11.7560553633218
+ },
+ "circulant 4|copies 3|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 23.651666666666667,
+  "auc": 0.6078680555555556,
+  "all_correct": 0.6766666666666666,
+  "wrong_majority": 0.11833333333333333,
+  "final_correct": 0.7895833333333333,
+  "rounds_to_consensus": 15.029556650246306
+ },
+ "circulant 4|copies 3|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 14.975,
+  "auc": 0.8158993055555556,
+  "all_correct": 0.9983333333333333,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9998958333333333,
+  "rounds_to_consensus": 11.707846410684475
+ },
+ "circulant 8|copies 1|silent none": {
+  "runs": 600,
+  "tau": 13.125,
+  "auc": 0.7597395833333334,
+  "all_correct": 0.9966666666666667,
+  "wrong_majority": 0.0033333333333333335,
+  "final_correct": 0.9972916666666667,
+  "rounds_to_consensus": 11.446488294314381
+ },
+ "circulant 8|copies 1|silent gpt": {
+  "runs": 600,
+  "tau": 24.911666666666665,
+  "auc": 0.37711458333333336,
+  "all_correct": 0.355,
+  "wrong_majority": 0.4666666666666667,
+  "final_correct": 0.45385416666666667,
+  "rounds_to_consensus": 10.52112676056338
+ },
+ "circulant 8|copies 1|silent all holders": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.0916388888888889,
+  "all_correct": 0.006666666666666667,
+  "wrong_majority": 0.5233333333333333,
+  "final_correct": 0.09385416666666667,
+  "rounds_to_consensus": 19.0
+ },
+ "circulant 8|copies 2|silent none": {
+  "runs": 600,
+  "tau": 7.851666666666667,
+  "auc": 0.8811666666666668,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 7.083333333333333
+ },
+ "circulant 8|copies 2|silent gpt": {
+  "runs": 600,
+  "tau": 12.505,
+  "auc": 0.7848229166666667,
+  "all_correct": 0.9016666666666666,
+  "wrong_majority": 0.07,
+  "final_correct": 0.9246875,
+  "rounds_to_consensus": 8.637707948243992
+ },
+ "circulant 8|copies 2|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 28.428333333333335,
+  "auc": 0.2662986111111111,
+  "all_correct": 0.15333333333333332,
+  "wrong_majority": 0.47,
+  "final_correct": 0.2998958333333333,
+  "rounds_to_consensus": 10.152173913043478
+ },
+ "circulant 8|copies 2|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 13.21,
+  "auc": 0.7914409722222223,
+  "all_correct": 0.995,
+  "wrong_majority": 0.005,
+  "final_correct": 0.9957291666666667,
+  "rounds_to_consensus": 10.763819095477388
+ },
+ "circulant 8|copies 3|silent none": {
+  "runs": 600,
+  "tau": 6.235,
+  "auc": 0.9211006944444443,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 5.428333333333334
+ },
+ "circulant 8|copies 3|silent gpt": {
+  "runs": 600,
+  "tau": 9.335,
+  "auc": 0.8677673611111112,
+  "all_correct": 0.9666666666666667,
+  "wrong_majority": 0.025,
+  "final_correct": 0.9761458333333334,
+  "rounds_to_consensus": 7.11896551724138
+ },
+ "circulant 8|copies 3|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 18.151666666666667,
+  "auc": 0.6789652777777778,
+  "all_correct": 0.6933333333333334,
+  "wrong_majority": 0.14166666666666666,
+  "final_correct": 0.8034375,
+  "rounds_to_consensus": 9.579326923076923
+ },
+ "circulant 8|copies 3|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 8.205,
+  "auc": 0.8883958333333334,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 6.931666666666667
+ },
+ "complete|copies 1|silent none": {
+  "runs": 600,
+  "tau": 11.825,
+  "auc": 0.7955625,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 9.673333333333334
+ },
+ "complete|copies 1|silent gpt": {
+  "runs": 600,
+  "tau": 24.735,
+  "auc": 0.3824513888888889,
+  "all_correct": 0.36666666666666664,
+  "wrong_majority": 0.5266666666666666,
+  "final_correct": 0.44197916666666665,
+  "rounds_to_consensus": 9.086363636363636
+ },
+ "complete|copies 1|silent all holders": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.06919444444444445,
+  "all_correct": 0.005,
+  "wrong_majority": 0.665,
+  "final_correct": 0.06354166666666666,
+  "rounds_to_consensus": 16.666666666666668
+ },
+ "complete|copies 2|silent none": {
+  "runs": 600,
+  "tau": 6.19,
+  "auc": 0.9091145833333333,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 5.455
+ },
+ "complete|copies 2|silent gpt": {
+  "runs": 600,
+  "tau": 11.121666666666666,
+  "auc": 0.815892361111111,
+  "all_correct": 0.905,
+  "wrong_majority": 0.07333333333333333,
+  "final_correct": 0.9248958333333334,
+  "rounds_to_consensus": 6.732965009208103
+ },
+ "complete|copies 2|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 28.206666666666667,
+  "auc": 0.2845069444444444,
+  "all_correct": 0.16166666666666665,
+  "wrong_majority": 0.5233333333333333,
+  "final_correct": 0.3228125,
+  "rounds_to_consensus": 9.8659793814433
+ },
+ "complete|copies 2|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 11.55,
+  "auc": 0.8166666666666667,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 9.19
+ },
+ "complete|copies 3|silent none": {
+  "runs": 600,
+  "tau": 4.471666666666667,
+  "auc": 0.9393645833333335,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 4.215
+ },
+ "complete|copies 3|silent gpt": {
+  "runs": 600,
+  "tau": 7.613333333333333,
+  "auc": 0.8932569444444444,
+  "all_correct": 0.97,
+  "wrong_majority": 0.021666666666666667,
+  "final_correct": 0.9782291666666667,
+  "rounds_to_consensus": 5.512027491408935
+ },
+ "complete|copies 3|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 16.64666666666667,
+  "auc": 0.7031736111111112,
+  "all_correct": 0.7116666666666667,
+  "wrong_majority": 0.155,
+  "final_correct": 0.8064583333333334,
+  "rounds_to_consensus": 7.885245901639344
+ },
+ "complete|copies 3|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 6.465,
+  "auc": 0.9125451388888888,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 5.445
+ },
+ "star|copies 1|silent none": {
+  "runs": 600,
+  "tau": 17.44333333333333,
+  "auc": 0.6659236111111111,
+  "all_correct": 0.9416666666666667,
+  "wrong_majority": 0.005,
+  "final_correct": 0.9860416666666667,
+  "rounds_to_consensus": 16.088495575221238
+ },
+ "star|copies 1|silent gpt": {
+  "runs": 600,
+  "tau": 26.608333333333334,
+  "auc": 0.33950347222222227,
+  "all_correct": 0.30333333333333334,
+  "wrong_majority": 0.4066666666666667,
+  "final_correct": 0.4515625,
+  "rounds_to_consensus": 15.401098901098901
+ },
+ "star|copies 1|silent all holders": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.08252430555555555,
+  "all_correct": 0.0,
+  "wrong_majority": 0.36,
+  "final_correct": 0.083125,
+  "rounds_to_consensus": null
+ },
+ "star|copies 2|silent none": {
+  "runs": 600,
+  "tau": 14.553333333333333,
+  "auc": 0.7751145833333334,
+  "all_correct": 0.9766666666666667,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9958333333333333,
+  "rounds_to_consensus": 13.66382252559727
+ },
+ "star|copies 2|silent gpt": {
+  "runs": 600,
+  "tau": 18.928333333333335,
+  "auc": 0.6572812499999999,
+  "all_correct": 0.7883333333333333,
+  "wrong_majority": 0.06166666666666667,
+  "final_correct": 0.8770833333333333,
+  "rounds_to_consensus": 14.786469344608879
+ },
+ "star|copies 2|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 29.1,
+  "auc": 0.26017708333333334,
+  "all_correct": 0.13,
+  "wrong_majority": 0.33,
+  "final_correct": 0.3201041666666667,
+  "rounds_to_consensus": 15.5
+ },
+ "star|copies 2|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 20.628333333333334,
+  "auc": 0.6190659722222223,
+  "all_correct": 0.7533333333333333,
+  "wrong_majority": 0.041666666666666664,
+  "final_correct": 0.894375,
+  "rounds_to_consensus": 16.34070796460177
+ },
+ "star|copies 3|silent none": {
+  "runs": 600,
+  "tau": 14.371666666666666,
+  "auc": 0.8008506944444443,
+  "all_correct": 0.9833333333333333,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9979166666666667,
+  "rounds_to_consensus": 13.498305084745763
+ },
+ "star|copies 3|silent gpt": {
+  "runs": 600,
+  "tau": 17.763333333333332,
+  "auc": 0.7231284722222222,
+  "all_correct": 0.8016666666666666,
+  "wrong_majority": 0.03833333333333333,
+  "final_correct": 0.9083333333333333,
+  "rounds_to_consensus": 13.846153846153847
+ },
+ "star|copies 3|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 23.533333333333335,
+  "auc": 0.5374965277777778,
+  "all_correct": 0.49166666666666664,
+  "wrong_majority": 0.12833333333333333,
+  "final_correct": 0.6948958333333334,
+  "rounds_to_consensus": 14.684745762711865
+ },
+ "star|copies 3|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 17.69333333333333,
+  "auc": 0.7291840277777778,
+  "all_correct": 0.8183333333333334,
+  "wrong_majority": 0.018333333333333333,
+  "final_correct": 0.9185416666666667,
+  "rounds_to_consensus": 13.718940936863543
+ },
+ "small-world (4 shortcuts)|copies 1|silent none": {
+  "runs": 600,
+  "tau": 16.59,
+  "auc": 0.7102881944444445,
+  "all_correct": 0.9866666666666667,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9957291666666667,
+  "rounds_to_consensus": 13.974662162162161
+ },
+ "small-world (4 shortcuts)|copies 1|silent gpt": {
+  "runs": 600,
+  "tau": 26.038333333333334,
+  "auc": 0.3746631944444444,
+  "all_correct": 0.35333333333333333,
+  "wrong_majority": 0.43166666666666664,
+  "final_correct": 0.473125,
+  "rounds_to_consensus": 13.400943396226415
+ },
+ "small-world (4 shortcuts)|copies 1|silent all holders": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.08975694444444446,
+  "all_correct": 0.0016666666666666668,
+  "wrong_majority": 0.41333333333333333,
+  "final_correct": 0.08989583333333333,
+  "rounds_to_consensus": 5.0
+ },
+ "small-world (4 shortcuts)|copies 2|silent none": {
+  "runs": 600,
+  "tau": 11.388333333333334,
+  "auc": 0.8447986111111111,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 9.13
+ },
+ "small-world (4 shortcuts)|copies 2|silent gpt": {
+  "runs": 600,
+  "tau": 15.59,
+  "auc": 0.7478750000000001,
+  "all_correct": 0.8933333333333333,
+  "wrong_majority": 0.04833333333333333,
+  "final_correct": 0.9289583333333333,
+  "rounds_to_consensus": 11.026119402985074
+ },
+ "small-world (4 shortcuts)|copies 2|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 29.265,
+  "auc": 0.27278125000000003,
+  "all_correct": 0.12833333333333333,
+  "wrong_majority": 0.37666666666666665,
+  "final_correct": 0.325625,
+  "rounds_to_consensus": 13.38961038961039
+ },
+ "small-world (4 shortcuts)|copies 2|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 16.893333333333334,
+  "auc": 0.7428402777777777,
+  "all_correct": 0.9883333333333333,
+  "wrong_majority": 0.005,
+  "final_correct": 0.9947916666666666,
+  "rounds_to_consensus": 13.450252951096122
+ },
+ "small-world (4 shortcuts)|copies 3|silent none": {
+  "runs": 600,
+  "tau": 10.058333333333334,
+  "auc": 0.8843888888888891,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 7.663333333333333
+ },
+ "small-world (4 shortcuts)|copies 3|silent gpt": {
+  "runs": 600,
+  "tau": 13.661666666666667,
+  "auc": 0.8344201388888889,
+  "all_correct": 0.97,
+  "wrong_majority": 0.013333333333333334,
+  "final_correct": 0.9825,
+  "rounds_to_consensus": 9.695876288659793
+ },
+ "small-world (4 shortcuts)|copies 3|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 20.823333333333334,
+  "auc": 0.6414270833333334,
+  "all_correct": 0.6783333333333333,
+  "wrong_majority": 0.10333333333333333,
+  "final_correct": 0.7942708333333334,
+  "rounds_to_consensus": 12.113022113022113
+ },
+ "small-world (4 shortcuts)|copies 3|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 12.17,
+  "auc": 0.8503611111111111,
+  "all_correct": 1.0,
+  "wrong_majority": 0.0,
+  "final_correct": 1.0,
+  "rounds_to_consensus": 9.095
+ },
+ "4 cliques of 4, 1 bridge|copies 1|silent none": {
+  "runs": 600,
+  "tau": 23.501666666666665,
+  "auc": 0.6026041666666667,
+  "all_correct": 0.915,
+  "wrong_majority": 0.011666666666666667,
+  "final_correct": 0.9745833333333334,
+  "rounds_to_consensus": 19.304189435336976
+ },
+ "4 cliques of 4, 1 bridge|copies 1|silent gpt": {
+  "runs": 600,
+  "tau": 28.713333333333335,
+  "auc": 0.32147222222222227,
+  "all_correct": 0.31833333333333336,
+  "wrong_majority": 0.455,
+  "final_correct": 0.45385416666666667,
+  "rounds_to_consensus": 19.089005235602095
+ },
+ "4 cliques of 4, 1 bridge|copies 1|silent all holders": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.07751736111111111,
+  "all_correct": 0.0,
+  "wrong_majority": 0.465,
+  "final_correct": 0.07739583333333333,
+  "rounds_to_consensus": null
+ },
+ "4 cliques of 4, 1 bridge|copies 2|silent none": {
+  "runs": 600,
+  "tau": 18.965,
+  "auc": 0.7528888888888889,
+  "all_correct": 0.9966666666666667,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9992708333333333,
+  "rounds_to_consensus": 15.172240802675585
+ },
+ "4 cliques of 4, 1 bridge|copies 2|silent gpt": {
+  "runs": 600,
+  "tau": 23.891666666666666,
+  "auc": 0.63196875,
+  "all_correct": 0.8066666666666666,
+  "wrong_majority": 0.06833333333333333,
+  "final_correct": 0.9063541666666667,
+  "rounds_to_consensus": 17.855371900826448
+ },
+ "4 cliques of 4, 1 bridge|copies 2|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 29.941666666666666,
+  "auc": 0.2370659722222222,
+  "all_correct": 0.125,
+  "wrong_majority": 0.4083333333333333,
+  "final_correct": 0.3072916666666667,
+  "rounds_to_consensus": 18.893333333333334
+ },
+ "4 cliques of 4, 1 bridge|copies 2|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 26.05,
+  "auc": 0.6175625,
+  "all_correct": 0.8233333333333334,
+  "wrong_majority": 0.02,
+  "final_correct": 0.9534375,
+  "rounds_to_consensus": 19.91497975708502
+ },
+ "4 cliques of 4, 1 bridge|copies 3|silent none": {
+  "runs": 600,
+  "tau": 17.125,
+  "auc": 0.8129375,
+  "all_correct": 0.99,
+  "wrong_majority": 0.0,
+  "final_correct": 0.99875,
+  "rounds_to_consensus": 12.83838383838384
+ },
+ "4 cliques of 4, 1 bridge|copies 3|silent gpt": {
+  "runs": 600,
+  "tau": 22.541666666666668,
+  "auc": 0.717375,
+  "all_correct": 0.785,
+  "wrong_majority": 0.018333333333333333,
+  "final_correct": 0.9283333333333333,
+  "rounds_to_consensus": 15.229299363057326
+ },
+ "4 cliques of 4, 1 bridge|copies 3|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 28.026666666666667,
+  "auc": 0.5196909722222222,
+  "all_correct": 0.41833333333333333,
+  "wrong_majority": 0.115,
+  "final_correct": 0.7263541666666666,
+  "rounds_to_consensus": 19.223107569721115
+ },
+ "4 cliques of 4, 1 bridge|copies 3|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 22.548333333333332,
+  "auc": 0.732638888888889,
+  "all_correct": 0.93,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9858333333333333,
+  "rounds_to_consensus": 16.811827956989248
+ },
+ "core 5 + periphery|copies 1|silent none": {
+  "runs": 600,
+  "tau": 17.476666666666667,
+  "auc": 0.7063472222222223,
+  "all_correct": 0.9783333333333334,
+  "wrong_majority": 0.005,
+  "final_correct": 0.9927083333333333,
+  "rounds_to_consensus": 14.432708688245315
+ },
+ "core 5 + periphery|copies 1|silent gpt": {
+  "runs": 600,
+  "tau": 26.49,
+  "auc": 0.37505555555555553,
+  "all_correct": 0.3333333333333333,
+  "wrong_majority": 0.4083333333333333,
+  "final_correct": 0.47854166666666664,
+  "rounds_to_consensus": 13.885
+ },
+ "core 5 + periphery|copies 1|silent all holders": {
+  "runs": 600,
+  "tau": 31.0,
+  "auc": 0.08954513888888888,
+  "all_correct": 0.0016666666666666668,
+  "wrong_majority": 0.46,
+  "final_correct": 0.08854166666666667,
+  "rounds_to_consensus": 16.0
+ },
+ "core 5 + periphery|copies 2|silent none": {
+  "runs": 600,
+  "tau": 13.591666666666667,
+  "auc": 0.83778125,
+  "all_correct": 0.9966666666666667,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9997916666666666,
+  "rounds_to_consensus": 10.408026755852843
+ },
+ "core 5 + periphery|copies 2|silent gpt": {
+  "runs": 600,
+  "tau": 17.878333333333334,
+  "auc": 0.7354131944444445,
+  "all_correct": 0.8816666666666667,
+  "wrong_majority": 0.04833333333333333,
+  "final_correct": 0.928125,
+  "rounds_to_consensus": 12.686200378071833
+ },
+ "core 5 + periphery|copies 2|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 29.998333333333335,
+  "auc": 0.2321076388888889,
+  "all_correct": 0.07,
+  "wrong_majority": 0.4116666666666667,
+  "final_correct": 0.26875,
+  "rounds_to_consensus": 13.714285714285714
+ },
+ "core 5 + periphery|copies 2|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 18.708333333333332,
+  "auc": 0.7190902777777778,
+  "all_correct": 0.9533333333333334,
+  "wrong_majority": 0.011666666666666667,
+  "final_correct": 0.9852083333333334,
+  "rounds_to_consensus": 15.138111888111888
+ },
+ "core 5 + periphery|copies 3|silent none": {
+  "runs": 600,
+  "tau": 13.726666666666667,
+  "auc": 0.8764548611111111,
+  "all_correct": 0.9966666666666667,
+  "wrong_majority": 0.0,
+  "final_correct": 0.9997916666666666,
+  "rounds_to_consensus": 9.558528428093645
+ },
+ "core 5 + periphery|copies 3|silent gpt": {
+  "runs": 600,
+  "tau": 16.56833333333333,
+  "auc": 0.8206805555555555,
+  "all_correct": 0.9516666666666667,
+  "wrong_majority": 0.015,
+  "final_correct": 0.978125,
+  "rounds_to_consensus": 11.453590192644484
+ },
+ "core 5 + periphery|copies 3|silent one-holder-per-record": {
+  "runs": 600,
+  "tau": 22.555,
+  "auc": 0.6296006944444444,
+  "all_correct": 0.6516666666666666,
+  "wrong_majority": 0.11,
+  "final_correct": 0.7891666666666667,
+  "rounds_to_consensus": 13.856777493606138
+ },
+ "core 5 + periphery|copies 3|silent one-copy-per-block": {
+  "runs": 600,
+  "tau": 16.47,
+  "auc": 0.8407708333333332,
+  "all_correct": 0.99,
+  "wrong_majority": 0.0,
+  "final_correct": 0.99875,
+  "rounds_to_consensus": 11.47979797979798
+ }
+}

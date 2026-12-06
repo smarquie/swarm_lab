@@ -986,3 +986,52 @@ Optional: paraphrase robustness check of Refute on the pilot.
   caaff959-df06-4328-b4a3-5a7a88cbfea5, https://claude.ai/artifact/S2fZWYymjS199HzFZeBtRi); old spec doc c6558319 is
   the archive. Topology paper NEW doc 9e21eb6f (sections 1-4, 6 written; 5 and 7 wait for the sat topology rerun,
   cloud runs/topology/sat, resumable).
+
+## Status 12:10 (5 Dec 2026): richer topology experiments and main study under the final model — topology paper sections 5, 7, annex written
+* **Runs (SM's Mac, no API):** `runs/topology/sat` (77 conditions x 600, summary.json), `runs/topology/rich/{directed,
+  evidence,silent,optimise}` (18, 47, 72, 20 conditions; optimise/chains.jsonl 16 chains). No errors (errors.log empty).
+* **Main study under sat:** tau = 3.09 IR - 1.46 (R2 0.91); Spearman 0.99 with the additive model; star 18.1 vs cycle
+  30.4; density flat from d=8 (12.2) to d=12, complete 10.9; wrong unanimity 8% complete, wrong majority <=1%;
+  central holders save 1.1-3.8 rounds.
+* **Rich:** placement within a network moves tau <=1.5 rounds (bridges/core best); searched networks overfit the 20
+  training problems and do not beat random regular graphs on held-out problems; directed: listening-only decider right
+  91-96% but others wrong, up + broadcast best tree (0.87 all correct), down-only/broadcast-only fail (wrong majority
+  up to 0.31), one-way circulant = two-way, unheard holders lose evidence; silent GPT seats with 1 copy: all-correct
+  0.30-0.37 everywhere, wrong majority worst in dense networks (complete 0.53); 2 copies 0.79-0.91, 3 copies 0.95-0.97.
+* **Flaw found:** silent mode 'one-holder-per-record' draws per record, so with copies it often silences every copy of a
+  block; not reported. New mode 'one-copy-per-block' added to run_rich.py (16 new conditions, resumable).
+* **Still to run:** one-type swarms under sat (`run_topology_sat.py runs/topology/sat --runs 3 --T 30 --homogeneous
+  --only centralization|density`) and the new silent conditions.
+
+## Status 13:30 (5 Dec 2026): BUG — the "sat" topology study ran the additive model; real-swarm test of redundancy prepared
+* **Bug:** `run_topology_sat.py` relied on TOPO_PARAMS; unset, run_topology.py loaded lean-r0 params (no K), so the
+  saturation factor was 1. runs/topology/sat (main + one-type) duplicated the additive model. Moved to
+  `runs/topology/sat_INVALID_lean_params/` (INVALID.md). Runner now defaults to sat params and stops if K is missing.
+  Check under the real sat model: Qwen-only complete graph, 30 problems: wrong majority 0.20 (additive 0.78).
+  `run_rich.py` (directed, evidence, silent, optimise) loads the sat parameters itself: those results stand.
+  Topology paper: correction note at the top of section 5; 5.1-5.4, first paragraph of 5.5, 5.9 to be replaced.
+* **Copies test (paid, ~$55):** `scripts/topology/copies_test.py` + `learning_gpt_copies.yaml`. 30 problems x 4 cells
+  (complete / 8-regular x one / two copies of each record), mixed line-up, T = 20, paired by problem. Primary rule H1:
+  fewer wrong majorities with two copies (paired permutation test, p < 0.05). Predictions: sat model and sat with GPT
+  seats silent.
+
+## Status 18:30 (5 Dec 2026): COPIES TEST PASSES; second topology-runner bug (macOS workers)
+* **Copies test** (registered 15:05:31, run 15:07:06, $60.27, all four LLMs answered): `runs/learning_gpt_copies/
+  20261205-150706-swarms-pilot-ls-4/evaluation-copies-test.json`. Wrong majority: complete 0.17 -> 0.07, 8-regular
+  0.10 -> 0.00; H1 p = 0.031 PASS, mechanism (never-sent records 7.5% -> 3%) p = 0.004 PASS, H2 PASS. Every failing
+  swarm had a never-sent record held only by GPT agents; swarms with a GPT-only record fail 10/42, others 0/78; the two
+  two-copy failures had both copies on GPT agents. Evaluated in the device VM with paths mapped (/tmp/copies_reg_vm.json).
+* **Bug 2:** run_topology_sat.py applied the sat form only under __main__; macOS spawn workers never got it and ran the
+  additive model with sat-fit parameters (GLM-only complete wrong majority 0.60, mixed complete 0.41). Set aside as
+  `runs/topology/sat_INVALID_unscaled_sat_params/`. Fixed: change applied at import, asserted in every worker; checked
+  with the spawn start method (complete graph, mixed: wrong majority 0, tau 9.9). run_rich.py and copies_test.py apply
+  the change inside each worker and were correct. The 'rho' topology runs were made in the cloud (fork) and stand.
+* **Papers:** topology paper 6.4 (copies test) added, correction note in section 5 updated; model paper section 10
+  updated with the test.
+
+## Status 20:00 (5 Dec 2026): main topology study under the final model — VALID rerun; topology paper section 5 corrected
+* `runs/topology/sat/` (77 x 600 + one-type 48 x 180), summary.json. tau = 2.98 IR - 0.33 (R2 0.91); Spearman 0.99
+  with the additive model for mixed swarms (sat slower by 0.5 round). Density: 18.7, 14.3, 13.1, 13.1, 12.9, 11.7
+  (d = 4..15). Mixed wrong unanimity <= 2%. One-type, complete graph, wrong majority: Qwen 0.12 (additive 0.79), GPT
+  0.01 (0.36), DeepSeek 0, GLM 0; real all-Qwen complete 3/60. Central holders save 0.9-3.1 rounds.
+* Topology paper: 5.1-5.5, 5.9, abstract replaced; correction note removed.
