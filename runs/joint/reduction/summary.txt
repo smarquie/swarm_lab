@@ -1,0 +1,8 @@
+Reduction check, 7 Dec 2026 (scripts/joint/reduction_check.py, swarm_lab/joint/modelx.py)
+Extended model (generic combination code, psi/phi/nu at neutral values) vs registered gptline-sat
+(variant_forms.apply('sat')), fitted parameters runs/learning_gpt_sat/sat-fit/params.json, prompt ls-4.
+  learning.yaml: stage2r + stage2cr          4800 decisions   max |belief diff| 0   max |choice-prob diff| 0
+  learning.yaml: stage1n + stage4m1          2385 decisions   0   0
+  learning.yaml: stage4m1b                   2970 decisions   0   0
+  learning_gpt.yaml: stage1n, 2r, 2cr, 4m1, 4m1b  7840 decisions   0   0
+Total 17,995 decisions (all four LLMs, planted trials and real-swarm replays): PASSED (identical to machine precision).

@@ -1,0 +1,68 @@
+{
+ "oneway-far": {
+  "n": 2,
+  "alone": 0.125,
+  "final": 0.3125,
+  "majority": 0.5,
+  "all_correct": 0.0,
+  "someone_could_all": 0.0,
+  "synthesis": 8.5,
+  "invalid": 175.0,
+  "filled": 0.0,
+  "curve": [
+   0.125,
+   0.375,
+   0.375,
+   0.3125,
+   0.3125,
+   0.3125,
+   0.3125,
+   0.1875,
+   0.3125
+  ]
+ },
+ "complete": {
+  "n": 2,
+  "alone": 0.3125,
+  "final": 0.5,
+  "majority": 0.5,
+  "all_correct": 0.5,
+  "someone_could_all": 0.5,
+  "synthesis": 308.5,
+  "invalid": 64.5,
+  "filled": 0.0,
+  "curve": [
+   0.3125,
+   0.375,
+   0.5,
+   0.5,
+   0.5625,
+   0.5,
+   0.5625,
+   0.5,
+   0.5
+  ]
+ },
+ "ring-far": {
+  "n": 2,
+  "alone": 0.125,
+  "final": 0.5,
+  "majority": 0.5,
+  "all_correct": 0.5,
+  "someone_could_all": 0.0,
+  "synthesis": 61.5,
+  "invalid": 122.5,
+  "filled": 0.0,
+  "curve": [
+   0.125,
+   0.125,
+   0.375,
+   0.375,
+   0.5,
+   0.5625,
+   0.5,
+   0.5,
+   0.5
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "complete": {
+  "n": 20,
+  "alone": 0.1,
+  "final": 0.9,
+  "majority": 0.9,
+  "all_correct": 0.9,
+  "someone_could_all": 0.6,
+  "synthesis": 320.4,
+  "invalid": 68.3,
+  "filled": 0.0,
+  "curve": [
+   0.1,
+   0.35,
+   0.525,
+   0.775,
+   0.9,
+   0.8875,
+   0.9,
+   0.9,
+   0.9
+  ]
+ },
+ "circ4-far": {
+  "n": 20,
+  "alone": 0.075,
+  "final": 0.95625,
+  "majority": 0.95,
+  "all_correct": 0.95,
+  "someone_could_all": 0.3,
+  "synthesis": 232.65,
+  "invalid": 73.1,
+  "filled": 0.0,
+  "curve": [
+   0.075,
+   0.1625,
+   0.39375,
+   0.56875,
+   0.725,
+   0.80625,
+   0.85,
+   0.9125,
+   0.95625
+  ]
+ },
+ "ring-near": {
+  "n": 20,
+  "alone": 0.0875,
+  "final": 0.6375,
+  "majority": 0.65,
+  "all_correct": 0.25,
+  "someone_could_all": 0.0,
+  "synthesis": 167.6,
+  "invalid": 65.5,
+  "filled": 0.0,
+  "curve": [
+   0.0875,
+   0.09375,
+   0.15,
+   0.2125,
+   0.35,
+   0.43125,
+   0.5125,
+   0.575,
+   0.6375
+  ]
+ },
+ "ring-far": {
+  "n": 20,
+  "alone": 0.0875,
+  "final": 0.61875,
+  "majority": 0.65,
+  "all_correct": 0.15,
+  "someone_could_all": 0.05,
+  "synthesis": 70.2,
+  "invalid": 120.95,
+  "filled": 0.05,
+  "curve": [
+   0.0875,
+   0.09375,
+   0.1125,
+   0.19375,
+   0.25,
+   0.3625,
+   0.4625,
+   0.53125,
+   0.61875
+  ]
+ },
+ "oneway-far": {
+  "n": 20,
+  "alone": 0.13125,
+  "final": 0.1625,
+  "majority": 0.0,
+  "all_correct": 0.0,
+  "someone_could_all": 0.0,
+  "synthesis": 6.55,
+  "invalid": 157.6,
+  "filled": 0.0,
+  "curve": [
+   0.13125,
+   0.13125,
+   0.15625,
+   0.18125,
+   0.175,
+   0.14375,
+   0.15,
+   0.15,
+   0.1625
+  ]
+ }
+}

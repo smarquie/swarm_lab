@@ -1,0 +1,8880 @@
+{
+ "summary": {
+  "complete": {
+   "gain": {
+    "mean": 0.6,
+    "p_sign": 0.0308837890625,
+    "majority_right": 0.7
+   },
+   "survivors": {
+    "x_only": 4,
+    "wrong": 6,
+    "wrong_on_survivor": 4,
+    "right_without_proof": 10,
+    "mean_survivors": 2.25
+   },
+   "beyond": {
+    "right": 112,
+    "without_full_record": 71,
+    "could_final": 0.861111111111111
+   },
+   "stranded": {
+    "per_swarm": 1.1,
+    "kinds": {
+     "fact": 19,
+     "key": 2,
+     "rule": 1
+    },
+    "swarms_with": 16
+   }
+  },
+  "circ4-far": {
+   "gain": {
+    "mean": 0.275,
+    "p_sign": 0.0224609375,
+    "majority_right": 0.4
+   },
+   "survivors": {
+    "x_only": 8,
+    "wrong": 12,
+    "wrong_on_survivor": 7,
+    "right_without_proof": 3,
+    "mean_survivors": 2.35
+   },
+   "beyond": {
+    "right": 57,
+    "without_full_record": 46,
+    "could_final": 0.7187499999999999
+   },
+   "stranded": {
+    "per_swarm": 1.1,
+    "kinds": {
+     "fact": 19,
+     "key": 2,
+     "rule": 1
+    },
+    "swarms_with": 12
+   }
+  },
+  "ring-far": {
+   "gain": {
+    "mean": 0.075,
+    "p_sign": 0.5810546875,
+    "majority_right": 0.25
+   },
+   "survivors": {
+    "x_only": 8,
+    "wrong": 15,
+    "wrong_on_survivor": 6,
+    "right_without_proof": 3,
+    "mean_survivors": 2.25
+   },
+   "beyond": {
+    "right": 23,
+    "without_full_record": 23,
+    "could_final": 0.3055555555555555
+   },
+   "stranded": {
+    "per_swarm": 0.9,
+    "kinds": {
+     "fact": 14,
+     "key": 4
+    },
+    "swarms_with": 12
+   }
+  },
+  "isolated": {
+   "gain": {
+    "mean": 0.0125,
+    "p_sign": 0.625,
+    "majority_right": 0.0
+   },
+   "survivors": {
+    "x_only": 3,
+    "wrong": 20,
+    "wrong_on_survivor": 8,
+    "right_without_proof": 0,
+    "mean_survivors": 3.6
+   },
+   "beyond": {
+    "right": 14,
+    "without_full_record": 14,
+    "could_final": 0.0
+   },
+   "stranded": {
+    "per_swarm": 1.3,
+    "kinds": {
+     "fact": 12,
+     "key": 13,
+     "rule": 1
+    },
+    "swarms_with": 17
+   }
+  },
+  "isolated-orig": {
+   "gain": {
+    "mean": -0.0125,
+    "p_sign": 0.625,
+    "majority_right": 0.0
+   },
+   "survivors": {
+    "x_only": 5,
+    "wrong": 20,
+    "wrong_on_survivor": 5,
+    "right_without_proof": 0,
+    "mean_survivors": 3.3
+   },
+   "beyond": {
+    "right": 12,
+    "without_full_record": 12,
+    "could_final": 0.0
+   },
+   "stranded": {
+    "per_swarm": 1.0,
+    "kinds": {
+     "fact": 6,
+     "key": 13,
+     "rule": 1
+    },
+    "swarms_with": 15
+   }
+  },
+  "pairs": {
+   "circ4-far|ring-far": 0.0197,
+   "complete|circ4-far": 0.0179,
+   "complete|isolated": 0.00015,
+   "circ4-far|isolated": 0.00865,
+   "ring-far|isolated": 0.33225,
+   "complete|ring-far": 0.00015
+  },
+  "stranding_by_kind": {
+   "key": [
+    34,
+    300
+   ],
+   "rule": [
+    4,
+    300
+   ],
+   "fact": [
+    70,
+    900
+   ]
+  },
+  "by_llm": {
+   "deepseek": {
+    "right": 52,
+    "n": 200,
+    "own_needed": 368,
+    "own_needed_sent": 344,
+    "sends": 5400,
+    "repeats": 3453
+   },
+   "glm": {
+    "right": 61,
+    "n": 200,
+    "own_needed": 394,
+    "own_needed_sent": 391,
+    "sends": 5399,
+    "repeats": 3500
+   },
+   "gpt": {
+    "right": 49,
+    "n": 200,
+    "own_needed": 392,
+    "own_needed_sent": 321,
+    "sends": 5157,
+    "repeats": 3615
+   },
+   "qwen": {
+    "right": 56,
+    "n": 200,
+    "own_needed": 346,
+    "own_needed_sent": 336,
+    "sends": 5392,
+    "repeats": 3668
+   }
+  }
+ },
+ "swarms": [
+  {
+   "key": "complete:sw-H3-K10-bal-003",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-003",
+   "acc0": 0.125,
+   "accT": 1.0,
+   "curve": [
+    0.125,
+    0.125,
+    0.0,
+    0.875,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 2,
+   "survivors": [
+    2
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 8,
+   "could_final": 1.0,
+   "by": {
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 32
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 29
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 28
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 29
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-002",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-002",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    1,
+    2,
+    3,
+    5,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "OT5F",
+     "fact"
+    ],
+    [
+     "WMXV",
+     "key"
+    ],
+    [
+     "YIXH",
+     "rule"
+    ]
+   ],
+   "first_sent": [
+    0,
+    1,
+    0,
+    null,
+    0,
+    0,
+    0,
+    null,
+    0,
+    null,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.5694444444444444,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 27
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 7,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 35
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 39
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 32
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-005",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-005",
+   "acc0": 0.125,
+   "accT": 1.0,
+   "curve": [
+    0.125,
+    0.0,
+    0.75,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 8,
+   "survivors": [
+    1,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "T7AP",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 7,
+   "right": 8,
+   "could_final": 0.9027777777777777,
+   "by": {
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 36
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 32
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 26
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 33
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-001",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-001",
+   "acc0": 0.125,
+   "accT": 1.0,
+   "curve": [
+    0.125,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 9,
+   "survivors": [
+    0,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "C1XY",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0,
+    1,
+    0,
+    0,
+    1,
+    3,
+    0,
+    1,
+    0
+   ],
+   "beyond": 7,
+   "right": 8,
+   "could_final": 0.9027777777777777,
+   "by": {
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 32
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 32
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 35
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-004",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-004",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 9,
+   "survivors": [
+    4,
+    6
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "8HSX",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    5,
+    4,
+    8,
+    1,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.6944444444444444,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 33
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 48,
+     "repeats": 29
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 29
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 22
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-000",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-000",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.25,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 0,
+   "survivors": [
+    0,
+    1,
+    3
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "KE8A",
+     "fact"
+    ],
+    [
+     "T5FS",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    null,
+    1,
+    null,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.8055555555555556,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 36
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 7,
+     "own_needed_sent": 7,
+     "sends": 54,
+     "repeats": 31
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 29
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 26
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-006",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-006",
+   "acc0": 0.25,
+   "accT": 1.0,
+   "curve": [
+    0.25,
+    0.125,
+    0.25,
+    0.625,
+    1.0,
+    0.875,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 2,
+   "survivors": [
+    2,
+    5
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "NI8R",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "beyond": 7,
+   "right": 8,
+   "could_final": 0.9027777777777777,
+   "by": {
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 35
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 24
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 34
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-009",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-009",
+   "acc0": 0.0,
+   "accT": 1.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.125,
+    0.875,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 0,
+   "survivors": [
+    0
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 8,
+   "could_final": 1.0,
+   "by": {
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 23
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 35
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 32
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 26
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-008",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-008",
+   "acc0": 0.25,
+   "accT": 1.0,
+   "curve": [
+    0.25,
+    0.625,
+    0.875,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 7,
+   "survivors": [
+    2,
+    5,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "99O2",
+     "fact"
+    ],
+    [
+     "CDAO",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0
+   ],
+   "beyond": 8,
+   "right": 8,
+   "could_final": 0.8055555555555556,
+   "by": {
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 33
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 33
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 26
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 26
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-011",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-011",
+   "acc0": 0.0,
+   "accT": 1.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.25,
+    0.625,
+    0.875,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 7,
+   "survivors": [
+    4,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "R9PG",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    4,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    null,
+    0,
+    0,
+    1
+   ],
+   "beyond": 7,
+   "right": 8,
+   "could_final": 0.9027777777777777,
+   "by": {
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 25
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 35
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 31
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 32
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-007",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-007",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 2,
+   "survivors": [
+    2,
+    4,
+    5,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "RTEC",
+     "fact"
+    ],
+    [
+     "XI34",
+     "fact"
+    ],
+    [
+     "7I7H",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    null,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    0,
+    1,
+    0,
+    null,
+    0,
+    null,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.7083333333333333,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 35
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 29
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 27
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 7,
+     "own_needed_sent": 5,
+     "sends": 49,
+     "repeats": 30
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-010",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-010",
+   "acc0": 0.0,
+   "accT": 1.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.125,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 0,
+   "survivors": [
+    0,
+    5
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "M2L3",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    null,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    5
+   ],
+   "beyond": 7,
+   "right": 8,
+   "could_final": 0.9027777777777777,
+   "by": {
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 33
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 27
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 25
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-012",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-012",
+   "acc0": 0.125,
+   "accT": 1.0,
+   "curve": [
+    0.125,
+    0.25,
+    0.375,
+    0.625,
+    1.0,
+    1.0,
+    1.0,
+    0.875,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 8,
+   "survivors": [
+    8
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    6,
+    2,
+    0,
+    1,
+    0
+   ],
+   "beyond": 0,
+   "right": 8,
+   "could_final": 1.0,
+   "by": {
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 28
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 30
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 52,
+     "repeats": 28
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 26
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-014",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-014",
+   "acc0": 0.125,
+   "accT": 1.0,
+   "curve": [
+    0.125,
+    0.125,
+    0.0,
+    0.75,
+    0.875,
+    1.0,
+    0.875,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 2,
+   "survivors": [
+    2,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "O4X8",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    null,
+    0,
+    1,
+    2,
+    0
+   ],
+   "beyond": 7,
+   "right": 8,
+   "could_final": 0.9027777777777777,
+   "by": {
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 31
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 27
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 28
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 35
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-015",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-015",
+   "acc0": 0.125,
+   "accT": 1.0,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.75,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 3,
+   "survivors": [
+    3
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    2,
+    2,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 8,
+   "could_final": 1.0,
+   "by": {
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 25
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 31
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 7,
+     "own_needed_sent": 7,
+     "sends": 54,
+     "repeats": 29
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 28
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-013",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-013",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.0,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    3,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "XWLE",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    3,
+    0,
+    null,
+    8,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.8055555555555556,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 31
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 36
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 26
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 26
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-016",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-016",
+   "acc0": 0.125,
+   "accT": 1.0,
+   "curve": [
+    0.125,
+    0.375,
+    0.875,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 5,
+   "survivors": [
+    5,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "FS6X",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    null,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 7,
+   "right": 8,
+   "could_final": 0.9027777777777777,
+   "by": {
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 28
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 5,
+     "sends": 51,
+     "repeats": 34
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 30
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 35
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-017",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-017",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.125,
+    0.375,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 7,
+   "survivors": [
+    5,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "8JFW",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    null,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.9027777777777777,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 31
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 52,
+     "repeats": 36
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 32
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 28
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-018",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-018",
+   "acc0": 0.125,
+   "accT": 1.0,
+   "curve": [
+    0.125,
+    0.125,
+    0.5,
+    0.875,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 1,
+   "survivors": [
+    1,
+    5,
+    8,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "P9E3",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    null,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    2
+   ],
+   "beyond": 7,
+   "right": 8,
+   "could_final": 0.7083333333333333,
+   "by": {
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 35
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 33
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 33
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 7,
+     "own_needed_sent": 7,
+     "sends": 54,
+     "repeats": 27
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-000",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-000",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.125,
+    0.125,
+    0.25,
+    0.0,
+    0.25,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    0,
+    3,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "DOO2",
+     "fact"
+    ],
+    [
+     "KE8A",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    null,
+    0,
+    null,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.6527777777777777,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 30
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 26
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 21
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 1,
+     "sends": 52,
+     "repeats": 34
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-001",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-001",
+   "acc0": 0.125,
+   "accT": 0.5,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.375,
+    0.5
+   ],
+   "maj_right": true,
+   "maj": 9,
+   "survivors": [
+    9
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    0,
+    6,
+    1,
+    0,
+    0,
+    4,
+    6,
+    2,
+    3,
+    0,
+    0,
+    6,
+    0,
+    5,
+    0
+   ],
+   "beyond": 3,
+   "right": 4,
+   "could_final": 0.8055555555555556,
+   "by": {
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 28
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 51,
+     "repeats": 30
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 26
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 24
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-002",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-002",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 0,
+   "survivors": [
+    2
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    0,
+    1,
+    1,
+    8,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.5833333333333333,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 24
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 7,
+     "own_needed_sent": 7,
+     "sends": 53,
+     "repeats": 28
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 36
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 34
+    }
+   }
+  },
+  {
+   "key": "complete:sw-H3-K10-bal-019",
+   "cell": "complete",
+   "pid": "sw-H3-K10-bal-019",
+   "acc0": 0.0,
+   "accT": 1.0,
+   "curve": [
+    0.0,
+    0.125,
+    0.125,
+    0.125,
+    0.375,
+    0.5,
+    0.5,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 9,
+   "survivors": [
+    8,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "P2IG",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    null,
+    0,
+    0,
+    3,
+    0,
+    0,
+    1,
+    0,
+    1,
+    6,
+    0,
+    0,
+    0,
+    1
+   ],
+   "beyond": 7,
+   "right": 8,
+   "could_final": 0.9027777777777777,
+   "by": {
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 28
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 24
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 29
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 33
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-003",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-003",
+   "acc0": 0.125,
+   "accT": 0.625,
+   "curve": [
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.5,
+    0.625
+   ],
+   "maj_right": true,
+   "maj": 2,
+   "survivors": [
+    2
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    4,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "beyond": 2,
+   "right": 5,
+   "could_final": 0.8333333333333333,
+   "by": {
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 35
+    },
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 24
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 29
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 35
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-004",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-004",
+   "acc0": 0.0,
+   "accT": 0.5,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.25,
+    0.5
+   ],
+   "maj_right": true,
+   "maj": 6,
+   "survivors": [
+    6
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    6,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 2,
+   "right": 4,
+   "could_final": 0.9027777777777777,
+   "by": {
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 29
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 26
+    },
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 31
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 23
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-005",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-005",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 1,
+   "survivors": [
+    0,
+    1,
+    2,
+    3,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "S9FH",
+     "key"
+    ],
+    [
+     "6E98",
+     "fact"
+    ],
+    [
+     "T7AP",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    1,
+    null,
+    1,
+    0,
+    0,
+    null,
+    null,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.5555555555555556,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 0,
+     "own_needed_sent": 0,
+     "sends": 54,
+     "repeats": 31
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 31
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 31
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 26
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-006",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-006",
+   "acc0": 0.0,
+   "accT": 1.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.125,
+    0.5,
+    0.625,
+    0.75,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 2,
+   "survivors": [
+    2
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    0,
+    2,
+    1,
+    5,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "beyond": 8,
+   "right": 8,
+   "could_final": 0.7916666666666666,
+   "by": {
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 29
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 29
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 53,
+     "repeats": 25
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 29
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-009",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-009",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 6,
+   "survivors": [
+    0,
+    6
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "HEWM",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    2,
+    0,
+    0,
+    1,
+    5,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 1,
+   "could_final": 0.7777777777777777,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 30
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 28
+    },
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 25
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 32
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-007",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-007",
+   "acc0": 0.0,
+   "accT": 0.375,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.25,
+    0.125,
+    0.375
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    4
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    7,
+    0,
+    0,
+    0,
+    4,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "beyond": 3,
+   "right": 3,
+   "could_final": 0.7777777777777777,
+   "by": {
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 26
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 30
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 52,
+     "repeats": 33
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 23
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-008",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-008",
+   "acc0": 0.0,
+   "accT": 0.125,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 5,
+   "survivors": [
+    5,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "99O2",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "beyond": 0,
+   "right": 1,
+   "could_final": 0.7638888888888888,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 24
+    },
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 32
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 32
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 30
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-010",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-010",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 2,
+   "survivors": [
+    0,
+    2,
+    6
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "4TR8",
+     "fact"
+    ],
+    [
+     "D1VE",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    null,
+    0,
+    null,
+    0,
+    0,
+    0,
+    4,
+    0,
+    1,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.75,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 29
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 32
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 30
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 21
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-011",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-011",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 0,
+   "survivors": [
+    0,
+    1,
+    2,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "TM5T",
+     "fact"
+    ],
+    [
+     "MIVG",
+     "fact"
+    ],
+    [
+     "38U7",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    1,
+    null,
+    null
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.7083333333333333,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 27
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 29
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 31
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 27
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-012",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-012",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 1,
+   "survivors": [
+    1,
+    7,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "UX7K",
+     "fact"
+    ],
+    [
+     "NFNV",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    null,
+    null,
+    0,
+    1,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.6944444444444444,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 28
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 26
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 26
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 52,
+     "repeats": 34
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-013",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-013",
+   "acc0": 0.0,
+   "accT": 0.125,
+   "curve": [
+    0.0,
+    0.0,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 6,
+   "survivors": [
+    7,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "7MRB",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    7,
+    8,
+    1,
+    0,
+    null,
+    0,
+    0,
+    8,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.6111111111111112,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 29
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 29
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 28
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 51,
+     "repeats": 26
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-014",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-014",
+   "acc0": 0.25,
+   "accT": 0.875,
+   "curve": [
+    0.25,
+    0.25,
+    0.25,
+    0.5,
+    0.625,
+    0.75,
+    1.0,
+    1.0,
+    0.875
+   ],
+   "maj_right": true,
+   "maj": 2,
+   "survivors": [
+    2
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "beyond": 4,
+   "right": 7,
+   "could_final": 0.8611111111111112,
+   "by": {
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 28
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 21
+    },
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 35
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 25
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-016",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-016",
+   "acc0": 0.25,
+   "accT": 0.25,
+   "curve": [
+    0.25,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.25
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    5
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    3,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    8,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "beyond": 2,
+   "right": 2,
+   "could_final": 0.8472222222222221,
+   "by": {
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 33
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 22
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 25
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 26
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-015",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-015",
+   "acc0": 0.125,
+   "accT": 1.0,
+   "curve": [
+    0.125,
+    0.25,
+    0.5,
+    0.625,
+    0.875,
+    0.875,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "maj_right": true,
+   "maj": 3,
+   "survivors": [
+    2,
+    3,
+    4,
+    7,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "4UF8",
+     "key"
+    ],
+    [
+     "G9J8",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    null,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 8,
+   "right": 8,
+   "could_final": 0.4444444444444444,
+   "by": {
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 34
+    },
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 0,
+     "sends": 54,
+     "repeats": 24
+    },
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 29
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-018",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-018",
+   "acc0": 0.125,
+   "accT": 0.875,
+   "curve": [
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    1.0,
+    1.0,
+    0.875
+   ],
+   "maj_right": true,
+   "maj": 1,
+   "survivors": [
+    1,
+    3,
+    6,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "FWG7",
+     "rule"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    null,
+    1,
+    1,
+    0,
+    4,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    8
+   ],
+   "beyond": 7,
+   "right": 7,
+   "could_final": 0.6666666666666666,
+   "by": {
+    "gpt": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 32
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 23
+    },
+    "qwen": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 28
+    },
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 22
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-017",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-017",
+   "acc0": 0.25,
+   "accT": 0.75,
+   "curve": [
+    0.25,
+    0.25,
+    0.375,
+    0.375,
+    0.5,
+    0.125,
+    0.0,
+    0.375,
+    0.75
+   ],
+   "maj_right": true,
+   "maj": 5,
+   "survivors": [
+    3,
+    5,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "IGTT",
+     "fact"
+    ],
+    [
+     "J462",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    null,
+    0,
+    5,
+    6,
+    0,
+    0,
+    0,
+    null
+   ],
+   "beyond": 6,
+   "right": 6,
+   "could_final": 0.6805555555555556,
+   "by": {
+    "deepseek": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 26
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 26
+    },
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 28
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 27
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-000",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-000",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 7,
+   "survivors": [
+    3
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    2,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.375,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 24
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 20
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 32
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 28
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-002",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-002",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 6,
+   "survivors": [
+    2
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    1,
+    2,
+    0,
+    0,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.3611111111111111,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 32
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 35
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 26
+    }
+   }
+  },
+  {
+   "key": "circ4-far:sw-H3-K10-bal-019",
+   "cell": "circ4-far",
+   "pid": "sw-H3-K10-bal-019",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    6,
+    8,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "P2IG",
+     "fact"
+    ],
+    [
+     "3T6I",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    1,
+    null,
+    0,
+    1,
+    7,
+    0,
+    0,
+    4,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.6666666666666667,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 21
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 27
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 40
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-001",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-001",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.25,
+    0.0,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 0,
+   "survivors": [
+    0,
+    4,
+    5,
+    8,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "B2S5",
+     "fact"
+    ],
+    [
+     "M3Y6",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    null,
+    0,
+    1,
+    1,
+    0,
+    null,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.2916666666666667,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 29
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 32
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 36
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-004",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-004",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.25,
+    0.125,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 5,
+   "survivors": [
+    4,
+    5,
+    6,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "J31E",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    null,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.20833333333333331,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 32
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 37
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 34
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-005",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-005",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    8
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.4305555555555555,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 28
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 32
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 30
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 32
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-003",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-003",
+   "acc0": 0.0,
+   "accT": 0.125,
+   "curve": [
+    0.0,
+    0.0,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "G747",
+     "key"
+    ],
+    [
+     "7T0X",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    4,
+    1,
+    null,
+    0,
+    1,
+    1,
+    null,
+    2,
+    1
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.2222222222222222,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 4,
+     "sends": 49,
+     "repeats": 35
+    },
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 30
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 31
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 32
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-009",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-009",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 9,
+   "survivors": [
+    0
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.4027777777777778,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 25
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 31
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 35
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 25
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-006",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-006",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.25,
+    0.125,
+    0.25,
+    0.25,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    2,
+    4,
+    5
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "7VLA",
+     "fact"
+    ],
+    [
+     "NI8R",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    null,
+    1,
+    2,
+    1,
+    3,
+    1,
+    1,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.3472222222222222,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 50,
+     "repeats": 32
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 30
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 34
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 34
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-011",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-011",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.25,
+    0.25,
+    0.125,
+    0.125,
+    0.25,
+    0.125,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    3,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "X4GH",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    null,
+    0,
+    0,
+    1,
+    5,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.1388888888888889,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 53,
+     "repeats": 31
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 50,
+     "repeats": 26
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 33
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 33
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-007",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-007",
+   "acc0": 0.125,
+   "accT": 0.375,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.25,
+    0.25,
+    0.375,
+    0.375
+   ],
+   "maj_right": false,
+   "maj": 0,
+   "survivors": [
+    2,
+    4
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "7I7H",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0
+   ],
+   "beyond": 3,
+   "right": 3,
+   "could_final": 0.16666666666666666,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 26
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 5,
+     "sends": 48,
+     "repeats": 27
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 33
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 32
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-010",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-010",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.0,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.125,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 1,
+   "survivors": [
+    0
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.2638888888888889,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 31
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 30
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 33
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-008",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-008",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    7
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.25,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 32
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 32
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 33
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 34
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-012",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-012",
+   "acc0": 0.0,
+   "accT": 0.125,
+   "curve": [
+    0.0,
+    0.125,
+    0.25,
+    0.125,
+    0.0,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 7,
+   "survivors": [
+    1,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "UX7K",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    1,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.375,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 53,
+     "repeats": 35
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 30
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 30
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 46,
+     "repeats": 24
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-015",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-015",
+   "acc0": 0.125,
+   "accT": 0.25,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.25,
+    0.25
+   ],
+   "maj_right": true,
+   "maj": 3,
+   "survivors": [
+    0,
+    3,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "FTJX",
+     "fact"
+    ],
+    [
+     "WK2H",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    null,
+    2,
+    0,
+    null,
+    2,
+    1,
+    1,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 2,
+   "right": 2,
+   "could_final": 0.41666666666666663,
+   "by": {
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 29
+    },
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 2,
+     "sends": 49,
+     "repeats": 30
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 30
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-014",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-014",
+   "acc0": 0.0,
+   "accT": 0.375,
+   "curve": [
+    0.0,
+    0.125,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.375,
+    0.375,
+    0.375
+   ],
+   "maj_right": true,
+   "maj": 2,
+   "survivors": [
+    2
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    1,
+    0,
+    6,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "beyond": 3,
+   "right": 3,
+   "could_final": 0.2916666666666667,
+   "by": {
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 27
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 33
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 30
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 29
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-013",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-013",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 2,
+   "survivors": [
+    0,
+    2,
+    4,
+    7,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "V0DZ",
+     "fact"
+    ],
+    [
+     "U98S",
+     "key"
+    ],
+    [
+     "0V27",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    1,
+    null,
+    null,
+    0,
+    1,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.2638888888888889,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 35
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 27
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 32
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 29
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-016",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-016",
+   "acc0": 0.125,
+   "accT": 0.375,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.25,
+    0.375,
+    0.375,
+    0.375,
+    0.375
+   ],
+   "maj_right": true,
+   "maj": 5,
+   "survivors": [
+    5
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": true,
+   "stranded": [],
+   "first_sent": [
+    3,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 3,
+   "right": 3,
+   "could_final": 0.2361111111111111,
+   "by": {
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 51,
+     "repeats": 30
+    },
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 31
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 33
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 36
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-001",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-001",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    0,
+    3,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "WCNR",
+     "fact"
+    ],
+    [
+     "C1XY",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    null,
+    0,
+    0,
+    0,
+    null,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 53,
+     "repeats": 44
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 46,
+     "repeats": 39
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 46
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-000",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-000",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 1,
+   "survivors": [
+    0,
+    3,
+    4,
+    6
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "KE8A",
+     "fact"
+    ],
+    [
+     "EZNC",
+     "key"
+    ],
+    [
+     "2XUT",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    0,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    null,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 48,
+     "repeats": 42
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 53,
+     "repeats": 44
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 47
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-002",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-002",
+   "acc0": 0.0,
+   "accT": 0.125,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 7,
+   "survivors": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "WMXV",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    2,
+    null,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 7,
+     "own_needed_sent": 7,
+     "sends": 54,
+     "repeats": 44
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 46
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 44
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 52,
+     "repeats": 46
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-017",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-017",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 1,
+   "survivors": [
+    1,
+    5
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "GOBZ",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    3,
+    1,
+    0,
+    1,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.29166666666666663,
+   "by": {
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 28
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 28
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 31
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 31
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-003",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-003",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    2,
+    6,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "GNQZ",
+     "fact"
+    ],
+    [
+     "7T0X",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    null,
+    1,
+    0,
+    1,
+    1,
+    null,
+    1,
+    2
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 44
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 2,
+     "sends": 20,
+     "repeats": 16
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 45
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-004",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-004",
+   "acc0": 0.125,
+   "accT": 0.25,
+   "curve": [
+    0.125,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "maj_right": false,
+   "maj": 5,
+   "survivors": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "G6PE",
+     "key"
+    ],
+    [
+     "J31E",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    5,
+    null,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "beyond": 2,
+   "right": 2,
+   "could_final": 0.0,
+   "by": {
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 47
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 47
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 46
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-005",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-005",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 1,
+   "survivors": [
+    8
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 0,
+     "own_needed_sent": 0,
+     "sends": 54,
+     "repeats": 44
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 46
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 51,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-018",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-018",
+   "acc0": 0.0,
+   "accT": 0.625,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.375,
+    0.5,
+    0.5,
+    0.625,
+    0.625
+   ],
+   "maj_right": true,
+   "maj": 1,
+   "survivors": [
+    1,
+    4
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "BHAP",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    8,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2,
+    0,
+    0,
+    null,
+    0,
+    1
+   ],
+   "beyond": 5,
+   "right": 5,
+   "could_final": 0.4166666666666667,
+   "by": {
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 32
+    },
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 22
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 53,
+     "repeats": 30
+    },
+    "glm": {
+     "right": 2,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 25
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-006",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-006",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    2,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "HNAK",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    null,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 46
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 44
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 47
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-007",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-007",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 9,
+   "survivors": [
+    4
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    0,
+    1,
+    0,
+    6,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    6,
+    0,
+    1
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 46
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-008",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-008",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    6,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "P9E9",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    null,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 44
+    },
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 46
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 1,
+     "sends": 52,
+     "repeats": 46
+    }
+   }
+  },
+  {
+   "key": "ring-far:sw-H3-K10-bal-019",
+   "cell": "ring-far",
+   "pid": "sw-H3-K10-bal-019",
+   "acc0": 0.25,
+   "accT": 0.5,
+   "curve": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.125,
+    0.25,
+    0.25,
+    0.5
+   ],
+   "maj_right": true,
+   "maj": 9,
+   "survivors": [
+    3,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "DMLQ",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    1,
+    1,
+    0,
+    0,
+    null,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    4,
+    0
+   ],
+   "beyond": 4,
+   "right": 4,
+   "could_final": 0.36111111111111116,
+   "by": {
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 34
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 33
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 26
+    },
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 27
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-009",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-009",
+   "acc0": 0.25,
+   "accT": 0.25,
+   "curve": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.125,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "maj_right": false,
+   "maj": 9,
+   "survivors": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "H30K",
+     "key"
+    ],
+    [
+     "KNWQ",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    null,
+    0,
+    0,
+    1,
+    3,
+    0,
+    null,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "beyond": 2,
+   "right": 2,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 2,
+     "sends": 48,
+     "repeats": 42
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-010",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-010",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 7,
+   "survivors": [
+    0,
+    1,
+    7,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "LUZY",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    null,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 44
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 46
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 47,
+     "repeats": 38
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-011",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-011",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 4,
+   "survivors": [
+    7,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "PG65",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    null,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 48
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 44
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-012",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-012",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 5,
+   "survivors": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "T4IV",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    3,
+    0,
+    0,
+    2,
+    0,
+    0,
+    3,
+    1,
+    null,
+    0,
+    0,
+    4,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 47
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 46
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-013",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-013",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 4,
+   "survivors": [
+    1,
+    6,
+    7,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "RLKC",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    6,
+    0,
+    4,
+    4,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 44,
+     "repeats": 34
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 47
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-015",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-015",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 7,
+   "survivors": [
+    2,
+    3,
+    4,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "4UF8",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 45
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 47
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-014",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-014",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 1,
+   "survivors": [
+    1,
+    2,
+    3,
+    6,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "CI6T",
+     "fact"
+    ],
+    [
+     "Y81N",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    null,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    null,
+    0,
+    0,
+    0,
+    1,
+    2
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 5,
+     "sends": 53,
+     "repeats": 45
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 46
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 44
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 1,
+     "sends": 45,
+     "repeats": 39
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-017",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-017",
+   "acc0": 0.0,
+   "accT": 0.125,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 1,
+   "survivors": [
+    5
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    1,
+    0,
+    0,
+    2,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 53,
+     "repeats": 46
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 44
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-016",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-016",
+   "acc0": 0.25,
+   "accT": 0.25,
+   "curve": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "maj_right": false,
+   "maj": 1,
+   "survivors": [
+    0,
+    3,
+    5
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "KSIJ",
+     "fact"
+    ],
+    [
+     "KK1R",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    1,
+    2,
+    null,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 2,
+   "right": 2,
+   "could_final": 0.0,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 45
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    },
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 46
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 47
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-018",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-018",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "FWG7",
+     "rule"
+    ],
+    [
+     "P9E3",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    null,
+    4,
+    0,
+    0,
+    null,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 46
+    },
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 46
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 45
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated:sw-H3-K10-bal-019",
+   "cell": "isolated",
+   "pid": "sw-H3-K10-bal-019",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    0,
+    7,
+    8,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "9F4V",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 47
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 46
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-000",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-000",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 7,
+   "survivors": [
+    3,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "3MA5",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    7,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0,
+    1,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 41,
+     "repeats": 32
+    },
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 47
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 46
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-001",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-001",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 0,
+   "survivors": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "MNWO",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 48,
+     "repeats": 39
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 46
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-003",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-003",
+   "acc0": 0.25,
+   "accT": 0.25,
+   "curve": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    1,
+    6
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "H3OB",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 2,
+   "right": 2,
+   "could_final": 0.0,
+   "by": {
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 47
+    },
+    "gpt": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 51,
+     "repeats": 43
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 46
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 46
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-002",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-002",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 0,
+   "survivors": [
+    0,
+    1,
+    4,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "NFS8",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    null,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 46
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 46,
+     "repeats": 40
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-005",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-005",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 6,
+   "survivors": [
+    3
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 46
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 46
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 52,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-004",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-004",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 9,
+   "survivors": [
+    1,
+    2,
+    5,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "W2II",
+     "fact"
+    ],
+    [
+     "AQPX",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    null,
+    null,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 48
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 48
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-006",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-006",
+   "acc0": 0.0,
+   "accT": 0.125,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 7,
+   "survivors": [
+    3,
+    4,
+    5,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "I9XP",
+     "rule"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    null,
+    1,
+    4,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 44
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 47
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 46
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-007",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-007",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 9,
+   "survivors": [
+    0,
+    1,
+    6,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "O22C",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    null,
+    0,
+    0,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 44
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 47
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 46
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-008",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-008",
+   "acc0": 0.25,
+   "accT": 0.125,
+   "curve": [
+    0.25,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 9,
+   "survivors": [
+    1,
+    6,
+    8,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "E28L",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    3,
+    5,
+    0,
+    0,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 35,
+     "repeats": 29
+    },
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 46
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-009",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-009",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "J9TZ",
+     "fact"
+    ],
+    [
+     "F2L2",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0,
+    1,
+    0,
+    null,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 48,
+     "repeats": 39
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 47
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-011",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-011",
+   "acc0": 0.125,
+   "accT": 0.0,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    6
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 51,
+     "repeats": 43
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 48
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-010",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-010",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 2,
+   "survivors": [
+    5,
+    7,
+    8,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "UYCL",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    null,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 46
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 48,
+     "repeats": 41
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-012",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-012",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    6
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    2
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 1,
+     "own_needed_sent": 1,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 46
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 46
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-013",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-013",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "ZSU4",
+     "key"
+    ],
+    [
+     "DA1Y",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    null,
+    null
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "deepseek": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 47
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 44
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 48
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-015",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-015",
+   "acc0": 0.25,
+   "accT": 0.125,
+   "curve": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.125,
+    0.25,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 6,
+   "survivors": [
+    1
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    0,
+    0,
+    3,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 44
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 46
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 6,
+     "own_needed_sent": 6,
+     "sends": 54,
+     "repeats": 45
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-016",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-016",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.25,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    0,
+    5,
+    7,
+    8
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "XFF2",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    1,
+    0,
+    3,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 47
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 46
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 46
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-014",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-014",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 3,
+   "survivors": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": true,
+   "stranded": [
+    [
+     "RDHR",
+     "key"
+    ],
+    [
+     "L67I",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    0,
+    1,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 47
+    },
+    "glm": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 1,
+     "sends": 52,
+     "repeats": 46
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 48
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-017",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-017",
+   "acc0": 0.125,
+   "accT": 0.125,
+   "curve": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+   ],
+   "maj_right": false,
+   "maj": 8,
+   "survivors": [
+    2,
+    5,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "F2YH",
+     "fact"
+    ],
+    [
+     "33WK",
+     "fact"
+    ]
+   ],
+   "first_sent": [
+    0,
+    1,
+    0,
+    null,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beyond": 1,
+   "right": 1,
+   "could_final": 0.0,
+   "by": {
+    "qwen": {
+     "right": 1,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 47
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 2,
+     "sends": 47,
+     "repeats": 41
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-018",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-018",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 1,
+   "survivors": [
+    0,
+    2,
+    7,
+    9
+   ],
+   "x_only_survivor": false,
+   "maj_is_survivor": false,
+   "stranded": [
+    [
+     "3F7P",
+     "key"
+    ]
+   ],
+   "first_sent": [
+    1,
+    5,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 3,
+     "own_needed_sent": 3,
+     "sends": 54,
+     "repeats": 45
+    },
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 3,
+     "sends": 40,
+     "repeats": 33
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 44
+    }
+   }
+  },
+  {
+   "key": "isolated-orig:sw-H3-K10-019",
+   "cell": "isolated-orig",
+   "pid": "sw-H3-K10-019",
+   "acc0": 0.0,
+   "accT": 0.0,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maj_right": false,
+   "maj": 2,
+   "survivors": [
+    5
+   ],
+   "x_only_survivor": true,
+   "maj_is_survivor": false,
+   "stranded": [],
+   "first_sent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0
+   ],
+   "beyond": 0,
+   "right": 0,
+   "could_final": 0.0,
+   "by": {
+    "gpt": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 52,
+     "repeats": 44
+    },
+    "qwen": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 2,
+     "own_needed_sent": 2,
+     "sends": 54,
+     "repeats": 44
+    },
+    "glm": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 4,
+     "own_needed_sent": 4,
+     "sends": 54,
+     "repeats": 45
+    },
+    "deepseek": {
+     "right": 0,
+     "n": 2,
+     "own_needed": 5,
+     "own_needed_sent": 5,
+     "sends": 54,
+     "repeats": 48
+    }
+   }
+  }
+ ]
+}

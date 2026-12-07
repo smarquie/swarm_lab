@@ -1,0 +1,112 @@
+{
+ "complete": {
+  "n": 20,
+  "alone": 0.1,
+  "final": 0.7,
+  "majority": 0.7,
+  "all_correct": 0.7,
+  "someone_could_all": 0.75,
+  "synthesis": 345.25,
+  "invalid": 70.1,
+  "filled": 0.0,
+  "curve": [
+   0.1,
+   0.1375,
+   0.2625,
+   0.43125,
+   0.525,
+   0.60625,
+   0.65,
+   0.68125,
+   0.7
+  ]
+ },
+ "circ4-far": {
+  "n": 20,
+  "alone": 0.08125,
+  "final": 0.35625,
+  "majority": 0.3,
+  "all_correct": 0.1,
+  "someone_could_all": 0.35,
+  "synthesis": 223.25,
+  "invalid": 70.4,
+  "filled": 0.0,
+  "curve": [
+   0.08125,
+   0.09375,
+   0.11875,
+   0.15625,
+   0.16875,
+   0.19375,
+   0.2125,
+   0.275,
+   0.35625
+  ]
+ },
+ "ring-far": {
+  "n": 20,
+  "alone": 0.06875,
+  "final": 0.14375,
+  "majority": 0.05,
+  "all_correct": 0.0,
+  "someone_could_all": 0.0,
+  "synthesis": 59.7,
+  "invalid": 119.25,
+  "filled": 0.0,
+  "curve": [
+   0.06875,
+   0.08125,
+   0.1,
+   0.09375,
+   0.11875,
+   0.11875,
+   0.11875,
+   0.1375,
+   0.14375
+  ]
+ },
+ "isolated": {
+  "n": 20,
+  "alone": 0.075,
+  "final": 0.0875,
+  "majority": 0.0,
+  "all_correct": 0.0,
+  "someone_could_all": 0.0,
+  "synthesis": 0.0,
+  "invalid": 143.85,
+  "filled": 0.0,
+  "curve": [
+   0.075,
+   0.075,
+   0.075,
+   0.075,
+   0.08125,
+   0.075,
+   0.08125,
+   0.08125,
+   0.0875
+  ]
+ },
+ "isolated-orig": {
+  "n": 20,
+  "alone": 0.0875,
+  "final": 0.075,
+  "majority": 0.0,
+  "all_correct": 0.0,
+  "someone_could_all": 0.0,
+  "synthesis": 0.0,
+  "invalid": 149.0,
+  "filled": 0.0,
+  "curve": [
+   0.0875,
+   0.09375,
+   0.09375,
+   0.0875,
+   0.075,
+   0.075,
+   0.06875,
+   0.06875,
+   0.075
+  ]
+ }
+}

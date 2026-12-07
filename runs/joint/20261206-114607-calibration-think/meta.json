@@ -1,0 +1,1 @@
+{"types": ["deepseek", "qwen", "glm", "gpt"], "temperature": 0.7, "max_tokens": 4000, "design": "/Users/sergemarquie/PycharmProjects/swarm_lab/data/joint/calibration", "dry": false, "think": true}

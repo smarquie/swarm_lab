@@ -1035,3 +1035,35 @@ Optional: paraphrase robustness check of Refute on the pilot.
   (d = 4..15). Mixed wrong unanimity <= 2%. One-type, complete graph, wrong majority: Qwen 0.12 (additive 0.79), GPT
   0.01 (0.36), DeepSeek 0, GLM 0; real all-Qwen complete 3/60. Central holders save 0.9-3.1 rounds.
 * Topology paper: 5.1-5.5, 5.9, abstract replaced; correction note removed.
+
+## Status 10:00 (6 Dec 2026): JOINT-REASONING TASK — generator and calibration (stage B)
+* Design doc: Claude Docs f22b2e70 (https://claude.ai/artifact/WuS8Hex1V9Q45Ln3QsSodk); PDF paper/joint_reasoning_design_20261206.pdf.
+* Generator `swarm_lab/joint/problems.py` (rules, keys, facts; exact deduction `eliminated`, `matched`; checks J1-J7;
+  6 levels L2/L3 x 0/4/8 distractors), tests `tests/test_joint_problems.py`, examples `paper/joint_reasoning_examples.md`.
+* Calibration `scripts/joint/calibrate.py` (design/run/report; `--think` = scratchpad arm). Run
+  `runs/joint/20261206-091343-calibration` (1,920 calls, 3 unreadable). All-clue accuracy: DeepSeek 0.26-0.68, GLM
+  0.40-0.70, GPT 0.15-0.50, Qwen 0.68-0.97 (L2-d0 -> L3-d8). Failures: mostly ruling x* out wrongly (time direction and
+  categorical errors; GPT also "eliminates" with witness or irrelevant facts). Replies are JSON-only (260-320 chars)
+  except Qwen (1,000 chars, reasons first) -> scratchpad confound; `--think` arm prepared.
+* Generator fix: a rule and a fact showing x* matches it are no longer dealt to the same seat (J3 now also forbids a
+  seat pointing positively at x*); affected 8 of 960 seat trials in the run above.
+
+## Status 12:30 (7 Dec 2026): JOINT-REASONING SWARMS, VERIFIED RESULTS
+
+Authoritative record: design doc https://claude.ai/artifact/WuS8Hex1V9Q45Ln3QsSodk, section 0.
+
+- Single agents: one seat's records 3-15% (chance 10%); lone agent with own records, swarm prompt, 9 rounds,
+  hearing no one: 7-9%, never rules out a rival; all records with a scratchpad 88-100% (DeepSeek, Qwen 100% even on
+  H4-K12). Records forward intact, so "beyond an agent given everything" cannot be tested on this task.
+- MAIN RESULT (balanced level H3-K10-bal, runs/joint/20261207-075243-swarms-bal, $20.44): swarm vs lone agents,
+  share right at the end: complete 0.70 vs 0.09 (14/20 right majorities, p < 0.001); circulant-4 far 0.36 (8/20,
+  p = 0.009); ring far 0.14 (5/20, p = 0.33). Majority right once the records are effectively gathered (best agent
+  rules out 98% of rivals in complete). Swarms solve what no member can, by combining records across agents.
+- CORRECTION: the first run (runs/joint/20261206-202429-swarms, H3-K10) had a generator cue (x* had 2.2 records
+  showing it fits a rule, rivals 0.5). Its results (0.90 / 0.96 / 0.62, majority right before any proof) are
+  inflated by the cue; "right ahead of the evidence" is withdrawn. Kept only as a measure of the cue.
+- Running: --design long (circ4-far and ring-far, rounds 0-14), to tell slow from failing.
+- Next: extend Model A as a strict generalisation of gptline-sat (Paper 1 and registered code untouched until the
+  extension passes its own registered test); Paper 3 after that.
+- Scripts: scripts/joint/{swarm_test, swarm_analysis, swarm_dynamics}.py; generator swarm_lab/joint/problems.py
+  (levels H3-K10-bal, fit_balance); engine swarm_lab/joint/swarm.py.
