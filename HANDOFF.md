@@ -1067,3 +1067,10 @@ Authoritative record: design doc https://claude.ai/artifact/WuS8Hex1V9Q45Ln3QsSo
   extension passes its own registered test); Paper 3 after that.
 - Scripts: scripts/joint/{swarm_test, swarm_analysis, swarm_dynamics}.py; generator swarm_lab/joint/problems.py
   (levels H3-K10-bal, fit_balance); engine swarm_lab/joint/swarm.py.
+
+## Status 14:50 (7 Dec 2026): 15-ROUND SPARSE RUN, EXTENDED MODEL
+- runs/joint/20261207-122720-swarms-long ($17.47), balanced problems, rounds 0-14: circulant-4 far 0.81 right,
+  17/20 right majorities (p < 0.001 vs lone agents), majority right at round 8.6 on average: slow, not failing.
+  Ring far 0.19, 2/20 (p = 0.14): after 14 rounds the typical agent rules out only 49% of rivals.
+- Extended Model A: swarm_lab/joint/modelx.py (psi, phi, nu). Reduction check passed: identical to gptline-sat on
+  17,995 hidden-profile decisions (runs/joint/reduction/summary.txt). Next: planted single-agent trials for psi, phi, nu.
