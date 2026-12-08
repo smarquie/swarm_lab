@@ -43,6 +43,8 @@ from swarm_lab.learning import protocol as pr, runner as R
 DATA = ROOT / 'data/joint/swarms'
 DATA_BAL = ROOT / 'data/joint/swarms-bal'
 DATA_LONG = ROOT / 'data/joint/swarms-long'
+DATA_TGT = ROOT / 'data/joint/swarms-targeted'
+PILOT_TGT = [('complete', 2), ('ring-far', 1)]
 T_LONG = 14
 CELLS_BAL = {'complete': ('complete', 'random'), 'circ4-far': ('circulant4', 'far'), 'ring-far': ('ring', 'far'),
              'isolated': ('isolated', 'random')}
@@ -57,7 +59,7 @@ TYPES = ['deepseek', 'qwen', 'glm', 'gpt']
 
 
 def data_dir(a):
-    return {'bal': DATA_BAL, 'long': DATA_LONG}.get(a.design, DATA)
+    return {'bal': DATA_BAL, 'long': DATA_LONG, 'targeted': DATA_TGT}.get(a.design, DATA)
 
 
 def cmd_design(a):
@@ -65,6 +67,8 @@ def cmd_design(a):
         return design_bal()
     if a.design == 'long':
         return design_long()
+    if a.design == 'targeted':
+        return design_targeted()
     if (DATA / 'jobs.json').exists():
         sys.exit(f'{DATA} exists: a design is never regenerated')
     rng = np.random.default_rng(SEED)
@@ -139,6 +143,24 @@ def design_long():
     print(f'{len(jobs)} swarms, rounds 0-{T_LONG} -> {D}')
 
 
+def design_targeted():
+    """The balanced run's complete, circ4-far and ring-far swarms again (same problems, placements, line-ups, seeds,
+    rounds 0-8) under the targeted protocol: each agent sends each neighbour at most one record chosen for it, and
+    states its confidence as defined in the prompt (100% only with every rival ruled out)."""
+    D = DATA_TGT
+    if (D / 'jobs.json').exists():
+        sys.exit(f'{D} exists: a design is never regenerated')
+    bal = json.loads((DATA_BAL / 'jobs.json').read_text())
+    jobs = [dict(j, key='tgt-' + j['key'], cell=j['cell'] + '-tgt', protocol='targeted') for j in bal
+            if j['cell'] in ('complete', 'circ4-far', 'ring-far')]
+    probs = J.load_problems(DATA_BAL / 'problems.json')
+    keep = sorted({j['pid'] for j in jobs})
+    D.mkdir(parents=True, exist_ok=True)
+    J.save_problems(D / 'problems.json', [probs[q] for q in keep])
+    (D / 'jobs.json').write_text(json.dumps(jobs))
+    print(f'{len(jobs)} swarms, targeted protocol, rounds 0-{T} -> {D}')
+
+
 class DryClient:
     """Random but well-formed replies: names a candidate, sends random records it holds."""
     def __init__(self, seed=0):
@@ -151,13 +173,19 @@ class DryClient:
         class Rep: pass
         rep = Rep()
         send = list(self.rng.choice(ids, min(3, len(ids)), replace=False)) if ids else []
+        if 'Your neighbours this round:' in u:                 # targeted protocol: one record per neighbour
+            labs = [x.strip().rstrip('.') for x in u.split('Your neighbours this round:')[1].split('\n')[0].split(',')]
+            send = {lab: (str(self.rng.choice(ids)) if ids and self.rng.random() < 0.8 else 'none') for lab in labs}
+        else:
+            send = [str(x) for x in send]
         rep.text = ('Reasoning...\n' + json.dumps({'probabilities': {n: 1 / len(names) for n in names},
-                    'answer': str(self.rng.choice(names)), 'send': [str(x) for x in send], 'ruled_out': {}}))
+                    'answer': str(self.rng.choice(names)), 'send': send, 'ruled_out': {}}))
         return rep
 
 
 def run_one(job, p, clients, temperature, inner=8):
-    sw = S.JSwarm(p, np.array(job['adj']), node_of_seat=job['node_of_seat'], rng=np.random.default_rng(job['seed']))
+    Eng = S.JSwarmT if job.get('protocol') == 'targeted' else S.JSwarm
+    sw = Eng(p, np.array(job['adj']), node_of_seat=job['node_of_seat'], rng=np.random.default_rng(job['seed']))
     rng = np.random.default_rng(job['seed'] + 1)
     for t in range(job['T'] + 1):
         def turn(i):
@@ -174,7 +202,7 @@ def run_one(job, p, clients, temperature, inner=8):
                 prev = sw.msgs[-1][i] if sw.msgs else None
                 rep = np.array(prev['report']) if prev else np.full(p.K, 1 / p.K)
                 a_ = prev['a'] if prev else int(rng.integers(p.K))
-                o = dict(o, report=rep, a=a_, send=[], filled=True)
+                o = dict(o, report=rep, a=a_, send=[], send_to={}, filled=True)
             ds.append(o)
         sw.commit(ds)
     return dict(key=job['key'], cell=job['cell'], pid=p.pid, types=job['types'], node_of_seat=job['node_of_seat'],
@@ -189,8 +217,8 @@ def cmd_run(a):
     jobs = json.loads((D / 'jobs.json').read_text())
     if a.pilot:
         pick = []
-        for cell, n in (PILOT_BAL if a.design == 'bal' else PILOT):
-            pick += [j for j in jobs if j['cell'] == cell][:n]
+        for cell, n in {'bal': PILOT_BAL, 'targeted': PILOT_TGT}.get(a.design, PILOT):
+            pick += [j for j in jobs if j['cell'] in (cell, cell + '-tgt')][:n]
         jobs = pick
     if a.resume:
         rdir = Path(a.resume)
@@ -202,7 +230,7 @@ def cmd_run(a):
     if a.dry:
         clients = {g: DryClient(i) for i, g in enumerate(TYPES)}
     else:
-        agents, ledger = R.make_agents(dict(cfg, agents=TYPES, budget_usd=12.0 if a.pilot else (60.0 if a.design in ('bal', 'long') else BUDGET)), False, rdir)
+        agents, ledger = R.make_agents(dict(cfg, agents=TYPES, budget_usd=12.0 if a.pilot else (60.0 if a.design in ('bal', 'long', 'targeted') else BUDGET)), False, rdir)
         clients = {g: agents[g].client for g in TYPES}
     fn = rdir / 'swarms.jsonl'
     done = {json.loads(l)['key'] for l in open(fn)} if fn.exists() else set()
@@ -262,7 +290,7 @@ def main():
     ap.add_argument('cmd', choices=['design', 'run', 'report'])
     ap.add_argument('--dry', action='store_true'); ap.add_argument('--pilot', action='store_true')
     ap.add_argument('--resume'); ap.add_argument('--run'); ap.add_argument('--parallel', type=int, default=6)
-    ap.add_argument('--design', choices=['main', 'bal', 'long'], default='main')
+    ap.add_argument('--design', choices=['main', 'bal', 'long', 'targeted'], default='main')
     a = ap.parse_args()
     {'design': cmd_design, 'run': cmd_run, 'report': cmd_report}[a.cmd](a)
 

@@ -1,0 +1,1 @@
+{"design": "/Users/sergemarquie/PycharmProjects/swarm_lab/data/joint/model_trials", "types": ["deepseek", "qwen", "glm", "gpt"], "dry": false, "temperature": 0.7, "max_tokens": 6000}

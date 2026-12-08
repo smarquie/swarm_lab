@@ -62,7 +62,12 @@ def rebuild(r):
             for j in np.flatnonzero(adj[i]):
                 if j == i:
                     continue
-                for c in row[j]['send']:
+                sent = row[j]['send']
+                if 'send_to' in row[j]:                         # targeted protocol: only what j sent to i
+                    st = row[j]['send_to']
+                    c1 = st.get(str(i), st.get(i))
+                    sent = [c1] if c1 else []
+                for c in sent:
                     tot += 1
                     if c not in rec[i]:
                         nov += 1

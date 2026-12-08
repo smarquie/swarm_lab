@@ -1074,3 +1074,14 @@ Authoritative record: design doc https://claude.ai/artifact/WuS8Hex1V9Q45Ln3QsSo
   Ring far 0.19, 2/20 (p = 0.14): after 14 rounds the typical agent rules out only 49% of rivals.
 - Extended Model A: swarm_lab/joint/modelx.py (psi, phi, nu). Reduction check passed: identical to gptline-sat on
   17,995 hidden-profile decisions (runs/joint/reduction/summary.txt). Next: planted single-agent trials for psi, phi, nu.
+
+## Status 13:00 (8 Dec 2026): EXTENDED MODEL REPRODUCES THE DEVELOPMENT SWARMS
+Full record: "Extended Agent Model for Joint-Reasoning Swarms: Specification and Development Record",
+https://claude.ai/artifact/Q26cspbsjP2surMU4Zbp9G (protocols, equations, usefulness table, common audience,
+every parameter and its origin, estimation, development path with ablations, results, files).
+- Targeted protocol run: runs/joint/20261207-185703-swarms-targeted ($19.54): complete 0.39, circulant 0.20, ring 0.12
+  (broadcast 0.70 / 0.36 / 0.14).
+- Model after 5 steps (report-likelihood fix; witnesses discounted and q0 recalibrated; usefulness table; common
+  audience): broadcast 0.75 / 0.36 / 0.16 / lone 0.09; targeted 0.37 / 0.16 / 0.11; 15 rounds 0.73 / 0.27
+  (real 0.81 / 0.19). Development result: next is a registered test on fresh problems (140 swarms, ~$45).
+- Parameters: runs/joint/fit-sending-ca/extra.json. Reduction check still passes.

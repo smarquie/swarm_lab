@@ -105,6 +105,19 @@ class JSwarm:
         sysm = SYSTEM.format(N=self.N, M=self.M)
         return [{'role': 'system', 'content': sysm}, {'role': 'user', 'content': '\n'.join(lines)}]
 
+    def model_view(self, i):
+        """The agent's situation in the format of the agent model (swarm_lab/learning: view dict): neighbours in the
+        order shown to the agent, their answers, confidences and sent records ('cites'), its own messages, and its
+        record with origins ('own', 'shared', or ['relayed', round, neighbour label])."""
+        t = self.t
+        nbrs = [[{'a': self.msgs[s][j]['a'], 'kappa': self.msgs[s][j]['kappa'], 'cites': list(self.msgs[s][j]['send'])}
+                 for s in range(t)] for j in self.order[i]]
+        me = [{'a': self.msgs[s][i]['a'], 'kappa': self.msgs[s][i]['kappa'], 'cites': list(self.msgs[s][i]['send'])}
+              for s in range(t)]
+        return {'pid': self.p.pid, 't': t, 'arm': 'full', 'K': self.p.K,
+                'own': list(self.p.seats[self.seat_of_node[i]]),
+                'record': {c: list(o) for c, o in self.record[i].items()}, 'nbrs': nbrs, 'me': me}
+
     def commit(self, decisions):
         """decisions[i] = dict(report, a, send, ruled_out, raw, status)."""
         t = self.t
@@ -158,14 +171,15 @@ def parse(p, text):
 def call_agent(client, sw, i, tag, temperature):
     """One agent's turn: one call, one retry if the JSON cannot be read."""
     msgs = sw.messages(i)
+    parser = parse_t if getattr(sw, 'targeted', False) else parse
     rep = client.generate(msgs, temperature=temperature, max_tokens=MAX_TOKENS, tag=tag)
-    out = parse(sw.p, rep.text)
+    out = parser(sw.p, rep.text)
     if out['report'] is None or out['a'] is None:
         msgs2 = msgs + [{'role': 'assistant', 'content': rep.text or ''},
                         {'role': 'user', 'content': 'Your reply could not be read. Reply with the JSON object only, '
                                                     'in the form given above.'}]
         rep = client.generate(msgs2, temperature=temperature, max_tokens=1500, tag=tag + ':retry')
-        out = parse(sw.p, rep.text)
+        out = parser(sw.p, rep.text)
         out['retried'] = True
     out['raw'] = rep.text or ''
     return out
@@ -271,3 +285,144 @@ def place(p: J.JProblem, adj, how, rng, tries=3000):
         if (how == 'near' and sc < bs) or (how == 'far' and sc > bs):
             best, bs = perm, sc
     return best, bs
+
+
+# ---------------------------------------------------------------- targeted protocol (7 Dec 2026)
+SYSTEM_T = """You are one of {N} agents investigating a case together. Exactly one of the candidates listed is responsible, and the group's goal is for every agent to identify who.
+
+How the evidence works:
+- Witness statements report what a witness said and how often that witness is right. A witness can be mistaken. Every agent sees the same witness statements.
+- Verified records are always true. Each agent starts with a different handful of verified records; no agent starts with all of them, and the records needed to settle the case are spread across different agents.
+- There are several kinds of verified record: statements about the person responsible (for example, what they wore or when they left); statements about a reference point that such a statement may mention (for example, when an event happened, or what a group was issued); statements linking two reference points (for example, that one event happened so many minutes after another, or that two groups were issued the same colour); and statements about one candidate. Some statements are in the negative. Some records are irrelevant to the case.
+- A verified record never rules a candidate out on its own. A candidate is ruled out only when records are combined: a statement about the person responsible, the records that give the value of any reference point it mentions, and a statement about that candidate that contradicts it. The records you need may be held by other agents.
+
+How the group communicates:
+- You can hear some of the other agents (your neighbours), and they hear you. You cannot see anyone else's records unless they are sent to you.
+- At every round, every agent states its probability for each candidate and its answer, and sends to EACH neighbour at most ONE verified record, chosen for that neighbour. Each neighbour receives only the record you chose for it, and sees your answer and your confidence.
+- Choose, for each neighbour, the single record that best helps that neighbour see that your answer is right, given what that neighbour has answered and the records it has sent you or received from you: typically a record that, together with records it already holds, lets it rule out its current answer. Different neighbours may need different records. You may send nothing to a neighbour.
+- Your confidence is the probability you give your answer, and your neighbours see it. Give 100% to your answer only if your records rule out every other candidate; give 0% to every candidate your records rule out; otherwise state how sure you really are.
+- Records you receive are added to your record, and you may send them on.
+- Your written reasoning is private: no one else sees it. Only your JSON reply is used.
+
+First reason step by step in plain text: what can be ruled out with the records you have, which records are missing, and, neighbour by neighbour, which single record would best help it. Then end your reply with this JSON object, on its own, as the last thing you write:
+{{"probabilities": {{"<candidate>": <probability>, ...}}, "answer": "<candidate>", "send": {{"Neighbour 1": "<record id or none>", ...}}, "ruled_out": {{"<candidate>": ["<record id>", ...], ...}}}}
+"probabilities" gives a probability for every candidate (summing to 1); "answer" is the candidate you believe is responsible; "send" gives, for each neighbour, the one record identifier you send it, or "none"; "ruled_out" lists each candidate you can rule out with the identifiers of the records that together rule it out."""
+
+
+class JSwarmT(JSwarm):
+    """Targeted protocol: each agent sends each neighbour at most one record of its choice. Undirected networks only
+    (every agent's listeners are the agents it hears). Messages keep 'send' (distinct records sent, for the analyses)
+    and 'send_to' {neighbour node: record}."""
+    targeted = True
+
+    def __init__(self, p, adj, node_of_seat=None, rng=None):
+        super().__init__(p, adj, node_of_seat=node_of_seat, rng=rng, M=1)
+        assert (self.adj == self.adj.T).all(), 'the targeted protocol needs an undirected network'
+        self.label = [{j: k for k, j in enumerate(self.order[i], start=1)} for i in range(self.N)]
+
+    def messages(self, i):
+        p, t = self.p, self.t
+        cands = [p.candidates[k] for k in self.cand_order[i]]
+        rec = self.record[i]
+        lab = self.label[i]
+        lines = [p.scenario, '', 'Candidates: ' + ', '.join(cands) + '.', '', 'Witness statements (seen by every agent):']
+        lines += [f'  [{c}] {p.clues[c].text}' for c in p.shared]
+        own = [c for c, o in rec.items() if o[0] == 'own']
+        got = sorted([(o[1], o[2], c) for c, o in rec.items() if o[0] == 'relayed'])
+        lines += ['', 'Your verified records:']
+        lines += ['  You started with:'] + ([f'    [{c}] {p.clues[c].text}' for c in own] or ['    (none)'])
+        lines += ['  Received from neighbours:' if got else '  Received from neighbours: none yet.']
+        lines += [f'    [{c}] (from Neighbour {k}, round {s}) {p.clues[c].text}' for s, k, c in got]
+        if t >= 1:
+            first = max(0, t - HISTORY)
+            lines += ['', f"Messages from your neighbours (last {min(t, HISTORY)} round{'s' if min(t, HISTORY) > 1 else ''}):"]
+            for j in self.order[i]:
+                for s in range(first, t):
+                    m = self.msgs[s][j]
+                    c = m['send_to'].get(i)
+                    lines.append(f"  Neighbour {lab[j]}, round {s}: answer {p.candidates[m['a']]}, confidence "
+                                 f"{int(round(100 * m['kappa']))}%, sent you {'[' + c + ']' if c else 'no record'}.")
+            lines += ['', 'Your own messages:']
+            for s in range(first, t):
+                m = self.msgs[s][i]
+                sent = ', '.join(f"Neighbour {lab[j]} {'[' + m['send_to'][j] + ']' if m['send_to'].get(j) else 'nothing'}"
+                                 for j in self.order[i])
+                lines.append(f"  Round {s}: answer {p.candidates[m['a']]}, confidence {int(round(100 * m['kappa']))}%; "
+                             f"you sent {sent}.")
+        lines += ['', 'Your neighbours this round: ' + ', '.join(f'Neighbour {lab[j]}' for j in self.order[i]) + '.'
+                  if self.order[i] else 'You have no neighbours.']
+        lines += [f'This is round {t}.' + (' No messages have been sent yet.' if t == 0 else '')]
+        sysm = SYSTEM_T.format(N=self.N)
+        return [{'role': 'system', 'content': sysm}, {'role': 'user', 'content': '\n'.join(lines)}]
+
+    def commit(self, decisions):
+        t = self.t
+        row = []
+        for i, d in enumerate(decisions):
+            send_to, bad = {}, 0
+            lab_inv = {k: j for j, k in self.label[i].items()}
+            raw = d.get('send_to')
+            if raw is None:                                   # model decisions give {neighbour node: record}
+                raw = {}
+            for key, c in raw.items():
+                j = key if isinstance(key, (int, np.integer)) else lab_inv.get(_label_num(key))
+                c = None if c is None else str(c).strip().strip('[]').upper()
+                if j is None or j not in self.label[i] or not c or c == 'NONE':
+                    continue
+                if c in self.record[i] and c in self.p.clues and self.p.clues[c].kind != 'graded':
+                    send_to[int(j)] = c
+                else:
+                    bad += 1
+            rep = np.asarray(d['report'], float)
+            row.append(dict(a=int(d['a']), kappa=float(rep[int(d['a'])]), send=sorted(set(send_to.values())),
+                            send_to=send_to, dropped=bad, report=[float(x) for x in rep],
+                            ruled_out=d.get('ruled_out') or {}, could=self.can_rule_out(i), status=d.get('status'),
+                            raw=d.get('raw', ''), filled=bool(d.get('filled'))))
+        self.msgs.append(row)
+        for i in range(self.N):
+            for j in self.order[i]:
+                c = row[j]['send_to'].get(i)
+                if c and c not in self.record[i]:
+                    self.record[i][c] = ['relayed', t, self.label[i][j]]
+        return row
+
+    def model_view(self, i):
+        """As JSwarm.model_view; a neighbour's 'cites' are the record it sent to i; 'me' also carries 'sent_to'
+        {index of the neighbour in view['nbrs']: record}."""
+        t = self.t
+        idx = {j: n for n, j in enumerate(self.order[i])}
+        nbrs = [[{'a': self.msgs[s][j]['a'], 'kappa': self.msgs[s][j]['kappa'],
+                  'cites': [self.msgs[s][j]['send_to'][i]] if self.msgs[s][j]['send_to'].get(i) else []}
+                 for s in range(t)] for j in self.order[i]]
+        me = [{'a': self.msgs[s][i]['a'], 'kappa': self.msgs[s][i]['kappa'],
+               'cites': list(self.msgs[s][i]['send']),
+               'sent_to': {idx[j]: c for j, c in self.msgs[s][i]['send_to'].items()}} for s in range(t)]
+        return {'pid': self.p.pid, 't': t, 'arm': 'targeted', 'K': self.p.K,
+                'own': list(self.p.seats[self.seat_of_node[i]]),
+                'record': {c: list(o) for c, o in self.record[i].items()}, 'nbrs': nbrs, 'me': me,
+                'recipients': list(range(len(self.order[i])))}
+
+
+def _label_num(key):
+    m = re.search(r'(\d+)', str(key))
+    return int(m.group(1)) if m else None
+
+
+def parse_t(p, text):
+    """Targeted replies: 'send' is {"Neighbour k": "<id or none>"}."""
+    body = last_json(text)
+    out = pr.parse(p, body)
+    send_to, ruled = {}, {}
+    m = re.search(r'\{.*\}', body, re.S)
+    try:
+        obj = json.loads(m.group(0)) if m else {}
+        s = obj.get('send') or {}
+        if isinstance(s, dict):
+            send_to = {str(k): (None if v is None else str(v)) for k, v in s.items()}
+        for name, ids in (obj.get('ruled_out') or {}).items():
+            k = pr._match_name(name, p.candidates)
+            if k is not None:
+                ruled[int(k)] = [str(x).strip('[] ').upper() for x in (ids if isinstance(ids, list) else [ids])]
+    except Exception:
+        pass
+    return dict(report=out['report'], a=out['a'], send_to=send_to, ruled_out=ruled, status=out['status'])
