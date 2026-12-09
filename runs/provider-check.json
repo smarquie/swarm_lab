@@ -16,7 +16,7 @@
     "tokens_in": 19,
     "tokens_out": 2,
     "reasoning_tokens": null,
-    "seconds": 0.5
+    "seconds": 0.8
    },
    {
     "model": "deepseek-chat",
@@ -29,7 +29,7 @@
     "tokens_in": 19,
     "tokens_out": 2,
     "reasoning_tokens": null,
-    "seconds": 0.5
+    "seconds": 0.4
    },
    {
     "model": "deepseek-flash",
@@ -40,8 +40,8 @@
     "reply": "1989",
     "parts": null,
     "tokens_in": 45,
-    "tokens_out": 19,
-    "reasoning_tokens": 16,
+    "tokens_out": 20,
+    "reasoning_tokens": 17,
     "seconds": 0.5
    },
    {
@@ -53,8 +53,8 @@
     "reply": "1989",
     "parts": null,
     "tokens_in": 45,
-    "tokens_out": 19,
-    "reasoning_tokens": 16,
+    "tokens_out": 21,
+    "reasoning_tokens": 18,
     "seconds": 0.5
    }
   ]
@@ -93,7 +93,7 @@
     "tokens_in": 27,
     "tokens_out": 4,
     "reasoning_tokens": null,
-    "seconds": 1.4
+    "seconds": 1.1
    },
    {
     "model": "qwen3.7-plus",
@@ -108,7 +108,7 @@
     "tokens_in": 27,
     "tokens_out": 4,
     "reasoning_tokens": null,
-    "seconds": 1.1
+    "seconds": 1.2
    }
   ]
  },
@@ -187,9 +187,9 @@
     "reply": "1989",
     "parts": null,
     "tokens_in": 27,
-    "tokens_out": 31,
-    "reasoning_tokens": 28,
-    "seconds": 1.5
+    "tokens_out": 23,
+    "reasoning_tokens": 20,
+    "seconds": 1.1
    },
    {
     "model": "glm-5.3-flash",
@@ -205,9 +205,9 @@
     "reply": "1989",
     "parts": null,
     "tokens_in": 27,
-    "tokens_out": 30,
-    "reasoning_tokens": 27,
-    "seconds": 1.2
+    "tokens_out": 47,
+    "reasoning_tokens": 44,
+    "seconds": 1.4
    },
    {
     "model": "glm-5.3-flash",
@@ -237,7 +237,7 @@
     "tokens_in": 27,
     "tokens_out": 4,
     "reasoning_tokens": 1,
-    "seconds": 0.9
+    "seconds": 1.5
    },
    {
     "model": "glm-5.2",
@@ -271,7 +271,7 @@
     "tokens_in": 21,
     "tokens_out": 2,
     "reasoning_tokens": null,
-    "seconds": 1.0
+    "seconds": 1.1
    },
    {
     "model": "glm-5.2",
@@ -309,9 +309,9 @@
     "reply": "1989",
     "parts": null,
     "tokens_in": 27,
-    "tokens_out": 72,
-    "reasoning_tokens": 69,
-    "seconds": 1.4
+    "tokens_out": 94,
+    "reasoning_tokens": 91,
+    "seconds": 1.8
    },
    {
     "model": "glm-5.2",
@@ -329,7 +329,7 @@
     "tokens_in": 27,
     "tokens_out": 55,
     "reasoning_tokens": 52,
-    "seconds": 1.5
+    "seconds": 1.4
    },
    {
     "model": "glm-5.2",
@@ -342,9 +342,9 @@
     "reply": "1989",
     "parts": null,
     "tokens_in": 27,
-    "tokens_out": 56,
-    "reasoning_tokens": 53,
-    "seconds": 1.8
+    "tokens_out": 68,
+    "reasoning_tokens": 65,
+    "seconds": 1.6
    },
    {
     "model": "glm-5.2",
@@ -359,7 +359,7 @@
     "tokens_in": 27,
     "tokens_out": 58,
     "reasoning_tokens": 55,
-    "seconds": 1.5
+    "seconds": 1.4
    },
    {
     "model": "glm-4.7",
@@ -376,7 +376,7 @@
     "tokens_in": 21,
     "tokens_out": 2,
     "reasoning_tokens": 0,
-    "seconds": 0.9
+    "seconds": 2.5
    },
    {
     "model": "glm-4.7",
@@ -393,7 +393,7 @@
     "tokens_in": 21,
     "tokens_out": 2,
     "reasoning_tokens": 0,
-    "seconds": 0.9
+    "seconds": 1.3
    },
    {
     "model": "glm-4.7",
@@ -408,9 +408,9 @@
     "reply": "1989",
     "parts": null,
     "tokens_in": 27,
-    "tokens_out": 72,
-    "reasoning_tokens": 70,
-    "seconds": 1.4
+    "tokens_out": 85,
+    "reasoning_tokens": 83,
+    "seconds": 3.2
    },
    {
     "model": "glm-4.7",
@@ -427,7 +427,7 @@
     "tokens_in": 27,
     "tokens_out": 71,
     "reasoning_tokens": 69,
-    "seconds": 1.5
+    "seconds": 2.1
    },
    {
     "model": "glm-4.7",
@@ -443,9 +443,9 @@
     "reply": "1989",
     "parts": null,
     "tokens_in": 27,
-    "tokens_out": 72,
-    "reasoning_tokens": 70,
-    "seconds": 1.4
+    "tokens_out": 73,
+    "reasoning_tokens": 71,
+    "seconds": 2.2
    },
    {
     "model": "glm-4.7",
@@ -463,7 +463,7 @@
     "tokens_in": 27,
     "tokens_out": 71,
     "reasoning_tokens": 69,
-    "seconds": 1.5
+    "seconds": 2.1
    },
    {
     "model": "glm-4.7",
@@ -478,7 +478,7 @@
     "tokens_in": 27,
     "tokens_out": 60,
     "reasoning_tokens": 58,
-    "seconds": 1.4
+    "seconds": 2.2
    },
    {
     "model": "glm-4.7",
@@ -493,7 +493,7 @@
     "tokens_in": 27,
     "tokens_out": 61,
     "reasoning_tokens": 59,
-    "seconds": 1.3
+    "seconds": 2.1
    }
   ]
  },
@@ -516,9 +516,9 @@
     "reply": "1989",
     "parts": null,
     "tokens_in": 100,
-    "tokens_out": 61,
-    "reasoning_tokens": 47,
-    "seconds": 10.1
+    "tokens_out": 34,
+    "reasoning_tokens": 20,
+    "seconds": 1.7
    },
    {
     "model": "kimi-k3",
@@ -535,7 +535,7 @@
     "tokens_in": 33,
     "tokens_out": 8,
     "reasoning_tokens": null,
-    "seconds": 1.6
+    "seconds": 1.0
    },
    {
     "model": "kimi-k2.6",
@@ -546,9 +546,9 @@
     "reply": "1989",
     "parts": null,
     "tokens_in": 22,
-    "tokens_out": 46,
-    "reasoning_tokens": 42,
-    "seconds": 1.9
+    "tokens_out": 118,
+    "reasoning_tokens": 114,
+    "seconds": 3.6
    },
    {
     "model": "kimi-k2.6",
@@ -565,7 +565,7 @@
     "tokens_in": 22,
     "tokens_out": 5,
     "reasoning_tokens": 1,
-    "seconds": 0.7
+    "seconds": 0.6
    }
   ]
  },
@@ -599,85 +599,85 @@
      "text"
     ],
     "tokens_in": 30,
+    "tokens_out": 132,
+    "reasoning_tokens": 127,
+    "seconds": 3.2
+   },
+   {
+    "model": "mistral-large-latest",
+    "extra": {
+     "top_p": 1
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "mistral-large-latest",
+    "reply": "1989",
+    "parts": [
+     "thinking",
+     "text"
+    ],
+    "tokens_in": 30,
+    "tokens_out": 79,
+    "reasoning_tokens": 74,
+    "seconds": 3.1
+   },
+   {
+    "model": "mistral-large-latest",
+    "extra": {
+     "top_p": 1,
+     "reasoning_effort": "none"
+    },
+    "temperature": 1.0,
+    "ok": false,
+    "error": "Error code: 400 - reasoning_effort none is not supported for this model, supported values: [<ReasoningEffort.high: 'high'>, <ReasoningEffort.low: 'low'>, <ReasoningEffort.medium: 'medium'>]"
+   },
+   {
+    "model": "mistral-large-latest",
+    "extra": {
+     "top_p": 1,
+     "reasoning_effort": "none"
+    },
+    "temperature": 0.0,
+    "ok": false,
+    "error": "Error code: 400 - reasoning_effort none is not supported for this model, supported values: [<ReasoningEffort.high: 'high'>, <ReasoningEffort.low: 'low'>, <ReasoningEffort.medium: 'medium'>]"
+   },
+   {
+    "model": "mistral-large-latest",
+    "extra": {
+     "top_p": 1,
+     "prompt_mode": null
+    },
+    "temperature": 1.0,
+    "ok": true,
+    "served": "mistral-large-latest",
+    "reply": "1989",
+    "parts": [
+     "thinking",
+     "text"
+    ],
+    "tokens_in": 30,
+    "tokens_out": 83,
+    "reasoning_tokens": 78,
+    "seconds": 2.9
+   },
+   {
+    "model": "mistral-large-latest",
+    "extra": {
+     "top_p": 1,
+     "prompt_mode": null
+    },
+    "temperature": 0.0,
+    "ok": true,
+    "served": "mistral-large-latest",
+    "reply": "1989",
+    "parts": [
+     "thinking",
+     "text"
+    ],
+    "tokens_in": 30,
     "tokens_out": 57,
     "reasoning_tokens": 52,
-    "seconds": 1.1
-   },
-   {
-    "model": "mistral-large-latest",
-    "extra": {
-     "top_p": 1
-    },
-    "temperature": 0.0,
-    "ok": true,
-    "served": "mistral-large-latest",
-    "reply": "1989",
-    "parts": [
-     "thinking",
-     "text"
-    ],
-    "tokens_in": 30,
-    "tokens_out": 119,
-    "reasoning_tokens": 114,
-    "seconds": 1.2
-   },
-   {
-    "model": "mistral-large-latest",
-    "extra": {
-     "top_p": 1,
-     "reasoning_effort": "none"
-    },
-    "temperature": 1.0,
-    "ok": false,
-    "error": "Error code: 400 - reasoning_effort none is not supported for this model, supported values: [<ReasoningEffort.high: 'high'>, <ReasoningEffort.low: 'low'>, <ReasoningEffort.medium: 'medium'>]"
-   },
-   {
-    "model": "mistral-large-latest",
-    "extra": {
-     "top_p": 1,
-     "reasoning_effort": "none"
-    },
-    "temperature": 0.0,
-    "ok": false,
-    "error": "Error code: 400 - reasoning_effort none is not supported for this model, supported values: [<ReasoningEffort.high: 'high'>, <ReasoningEffort.low: 'low'>, <ReasoningEffort.medium: 'medium'>]"
-   },
-   {
-    "model": "mistral-large-latest",
-    "extra": {
-     "top_p": 1,
-     "prompt_mode": null
-    },
-    "temperature": 1.0,
-    "ok": true,
-    "served": "mistral-large-latest",
-    "reply": "1989",
-    "parts": [
-     "thinking",
-     "text"
-    ],
-    "tokens_in": 30,
-    "tokens_out": 75,
-    "reasoning_tokens": 70,
-    "seconds": 9.5
-   },
-   {
-    "model": "mistral-large-latest",
-    "extra": {
-     "top_p": 1,
-     "prompt_mode": null
-    },
-    "temperature": 0.0,
-    "ok": true,
-    "served": "mistral-large-latest",
-    "reply": "1989",
-    "parts": [
-     "thinking",
-     "text"
-    ],
-    "tokens_in": 30,
-    "tokens_out": 70,
-    "reasoning_tokens": 65,
-    "seconds": 0.9
+    "seconds": 2.7
    },
    {
     "model": "mistral-medium-latest",
@@ -692,7 +692,7 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.3
+    "seconds": 0.4
    },
    {
     "model": "mistral-medium-latest",
@@ -707,7 +707,7 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.8
+    "seconds": 0.4
    },
    {
     "model": "mistral-medium-latest",
@@ -723,7 +723,7 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 1.1
+    "seconds": 0.4
    },
    {
     "model": "mistral-medium-latest",
@@ -786,7 +786,7 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.4
+    "seconds": 0.5
    },
    {
     "model": "mistral-small-latest",
@@ -801,7 +801,7 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.4
+    "seconds": 0.5
    },
    {
     "model": "mistral-small-latest",
@@ -865,7 +865,7 @@
     "tokens_in": 30,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.4
+    "seconds": 1.5
    }
   ]
  },
@@ -898,7 +898,7 @@
     "tokens_in": 21,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 1.7
+    "seconds": 2.4
    },
    {
     "model": "gpt-5.6-luna",
@@ -920,7 +920,7 @@
     "tokens_in": 21,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 1.0
+    "seconds": 1.1
    },
    {
     "model": "gpt-5.6-luna",
@@ -935,7 +935,7 @@
     "tokens_in": 21,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 1.7
+    "seconds": 1.6
    },
    {
     "model": "gpt-5.6-luna",
@@ -966,7 +966,7 @@
     "tokens_in": 21,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 0.6
+    "seconds": 0.7
    },
    {
     "model": "gpt-5.6-terra",
@@ -988,7 +988,7 @@
     "tokens_in": 21,
     "tokens_out": 5,
     "reasoning_tokens": 0,
-    "seconds": 1.9
+    "seconds": 0.9
    },
    {
     "model": "gpt-5.6-terra",
@@ -1069,7 +1069,7 @@
     "tokens_in": 16,
     "tokens_out": 4,
     "reasoning_tokens": null,
-    "seconds": 1.6
+    "seconds": 2.1
    },
    {
     "model": "gemini-3.8-flash",
@@ -1082,7 +1082,7 @@
     "tokens_in": 16,
     "tokens_out": 4,
     "reasoning_tokens": null,
-    "seconds": 2.1
+    "seconds": 2.0
    },
    {
     "model": "gemini-3.8-flash",
@@ -1112,7 +1112,7 @@
     "tokens_in": 16,
     "tokens_out": 4,
     "reasoning_tokens": null,
-    "seconds": 1.3
+    "seconds": 1.6
    }
   ]
  },
@@ -1136,7 +1136,7 @@
     "tokens_in": 29,
     "tokens_out": 4,
     "stop": "end_turn",
-    "seconds": 1.0
+    "seconds": 0.9
    },
    {
     "model": "claude-haiku-5-5",
@@ -1147,7 +1147,7 @@
     },
     "temperature": "default",
     "ok": false,
-    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': '\"thinking.type.between_tools\" is not supported for this model.'}, 'request_id': 'req_011ChjRENJXvSbvLjCt5QXj5'}"
+    "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': '\"thinking.type.between_tools\" is not supported for this model.'}, 'request_id': 'req_011ChoTmEEDro8N2VMZy2eVH'}"
    },
    {
     "model": "claude-sonnet-5-5",
@@ -1173,7 +1173,7 @@
     "tokens_in": 29,
     "tokens_out": 4,
     "stop": "end_turn",
-    "seconds": 1.1
+    "seconds": 0.9
    }
   ]
  }

@@ -1085,3 +1085,41 @@ every parameter and its origin, estimation, development path with ablations, res
   audience): broadcast 0.75 / 0.36 / 0.16 / lone 0.09; targeted 0.37 / 0.16 / 0.11; 15 rounds 0.73 / 0.27
   (real 0.81 / 0.19). Development result: next is a registered test on fresh problems (140 swarms, ~$45).
 - Parameters: runs/joint/fit-sending-ca/extra.json. Reduction check still passes.
+
+## Status 21:00 (8 Dec 2026) - registered test 1 prepared, not yet registered
+
+Files added/changed (cloud -> Mac): swarm_lab/joint/swarm.py (CONF_LINE, `{conf}` placeholder; broadcast prompt
+byte-identical when conf is off), scripts/joint/swarm_test.py (`--design test`, budget 70, `conf_instr` per job),
+scripts/joint/register_test.py (design / register / evaluate), data/joint/swarms-test/{problems,jobs}.json
+(20 new H3-K10-bal problems, seed 6061; 160 swarms in 8 cells; see the docstring of register_test.py).
+Checks on the Mac: joint tests 10 passed; reduction check vs gptline-sat PASSED (600 decisions, diff 0).
+The cloud dry run (random replies) was deleted and never copied.
+
+Order (SM runs):
+  1. python scripts/joint/register_test.py register      (no API; writes data/joint/swarms-test/registration.json once)
+  2. report the registration sha256, commit it to git BEFORE step 4
+  3. python scripts/provider_check.py
+  4. python scripts/joint/swarm_test.py run --design test   (PAID, about $50, budget 70)
+  5. python scripts/joint/register_test.py evaluate --run <run dir>
+Version under test: jx-5. Pass = C1-C5; C6 (confidence-instruction control) reported only.
+Do not edit any hashed file (modelx, swarm, versions, problems, register_test, variant_forms, learning/model.py)
+until step 5 is done.
+Paper 1 v7 draft created as a new doc (v6 untouched): https://claude.ai/artifact/EGiBmLrLnHJtMTr9tYMyc2
+(Part A general model, Part B hidden profiles as in v6, Part C joint reasoning with C.7 result PENDING, Annex = named
+versions and corrections). Spec doc section 11 updated with the test as prepared.
+
+## Status 14:00 (9 Dec 2026) - registered test 1 evaluated: FAILED (C1, one cell)
+Run runs/joint/20261209-071039-swarms-test (160 swarms, $43.13; same served models as development). Registration
+b4be5b6f...b09bd (commit a399750), hashed files unchanged. evaluation.json in the run dir.
+C1 fail: bc-complete mean gap 0.104 > 0.10 (real turns right early: 0.45 vs 0.24 at round 3; end 0.74 vs 0.71).
+C2 3/3, C3 7/7, C4 0.12 no majority, C5 0.31 in [0.24,0.50] all pass. C6 control -0.03 inside; control fitted within 0.015.
+jx-5 stands as failed; no edits to registered files. Next model = jx-6 with a new registered test.
+Recorded in Paper 1 v7 C.7 + abstract and spec doc section 11. Run dir and evaluation not yet committed.
+
+## Paper series (9 Dec 2026, agreed with SM)
+Paper 1 = v6 model paper (hidden profiles), unchanged: doc caaff959 / paper/learning_swarms_model_v6_20261206.pdf.
+Paper 2 = topology on hidden profiles (doc 9e21eb6f), title now ends ": Hidden-Profile Puzzles"; repo PDF is older
+  (lacks the 8 Dec companion paragraph).
+Paper 3 (draft) = joint reasoning: the former "Paper 1 v7" doc, restructured (https://claude.ai/artifact/EGiBmLrLnHJtMTr9tYMyc2):
+  Part A extended model, Part B short summary of what it takes from Paper 1, Part C task/real swarms/estimation/test.
+Paper 4 (later) = extended model over topologies and evidence distributions; waits for a model version that passes.

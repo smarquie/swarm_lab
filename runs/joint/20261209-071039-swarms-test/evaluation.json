@@ -1,0 +1,260 @@
+{
+ "registration_sha256": "b4be5b6fcd34c5d0fd82c709efc2100bb32709bfb04196cf49a21bbfe76b09bd",
+ "real": {
+  "bc-complete": {
+   "n": 20,
+   "curve": [
+    0.13125,
+    0.175,
+    0.275,
+    0.45,
+    0.50625,
+    0.5875,
+    0.64375,
+    0.7,
+    0.7375
+   ],
+   "end": 0.7375,
+   "majorities": 14
+  },
+  "bc-circ4-far": {
+   "n": 20,
+   "curve": [
+    0.1,
+    0.1,
+    0.10625,
+    0.125,
+    0.2125,
+    0.23125,
+    0.26875,
+    0.3375,
+    0.35625
+   ],
+   "end": 0.35625,
+   "majorities": 6
+  },
+  "bc-ring-far": {
+   "n": 20,
+   "curve": [
+    0.10625,
+    0.10625,
+    0.08125,
+    0.075,
+    0.075,
+    0.05,
+    0.05625,
+    0.0625,
+    0.0875
+   ],
+   "end": 0.0875,
+   "majorities": 0
+  },
+  "tg-complete": {
+   "n": 20,
+   "curve": [
+    0.11875,
+    0.10625,
+    0.0875,
+    0.13125,
+    0.19375,
+    0.25625,
+    0.3375,
+    0.3875,
+    0.425
+   ],
+   "end": 0.425,
+   "majorities": 7
+  },
+  "tg-circ4-far": {
+   "n": 20,
+   "curve": [
+    0.125,
+    0.1125,
+    0.11875,
+    0.13125,
+    0.10625,
+    0.11875,
+    0.1125,
+    0.1125,
+    0.14375
+   ],
+   "end": 0.14375,
+   "majorities": 2
+  },
+  "tg-ring-far": {
+   "n": 20,
+   "curve": [
+    0.0875,
+    0.09375,
+    0.08125,
+    0.075,
+    0.09375,
+    0.1,
+    0.10625,
+    0.09375,
+    0.1
+   ],
+   "end": 0.1,
+   "majorities": 1
+  },
+  "lone": {
+   "n": 20,
+   "curve": [
+    0.125,
+    0.11875,
+    0.13125,
+    0.1125,
+    0.13125,
+    0.11875,
+    0.11875,
+    0.1125,
+    0.11875
+   ],
+   "end": 0.11875,
+   "majorities": 0
+  },
+  "bc-complete-conf": {
+   "n": 20,
+   "curve": [
+    0.08125,
+    0.09375,
+    0.16875,
+    0.2375,
+    0.26875,
+    0.41875,
+    0.5375,
+    0.61875,
+    0.70625
+   ],
+   "end": 0.70625,
+   "majorities": 14
+  }
+ },
+ "criteria": {
+  "C1": {
+   "gaps": {
+    "bc-complete": 0.10429166666666667,
+    "bc-circ4-far": 0.017472222222222215,
+    "bc-ring-far": 0.036444444444444446,
+    "tg-complete": 0.05484722222222222,
+    "tg-circ4-far": 0.017125,
+    "tg-ring-far": 0.007111111111111113,
+    "lone": 0.02663888888888889,
+    "bc-complete-conf": 0.015430555555555552
+   },
+   "passed": false
+  },
+  "C2": {
+   "pairs": [
+    {
+     "pair": "bc-complete > bc-circ4-far",
+     "real": [
+      0.7375,
+      0.35625
+     ],
+     "passed": true
+    },
+    {
+     "pair": "bc-circ4-far > bc-ring-far",
+     "real": [
+      0.35625,
+      0.0875
+     ],
+     "passed": true
+    },
+    {
+     "pair": "tg-complete > tg-circ4-far",
+     "real": [
+      0.425,
+      0.14375
+     ],
+     "passed": true
+    }
+   ],
+   "passed": true
+  },
+  "C3": {
+   "cells": {
+    "bc-complete": {
+     "real": 14,
+     "interval": [
+      11.0,
+      18.549999999999997
+     ],
+     "passed": true
+    },
+    "bc-circ4-far": {
+     "real": 6,
+     "interval": [
+      1.225,
+      9.774999999999999
+     ],
+     "passed": true
+    },
+    "bc-ring-far": {
+     "real": 0,
+     "interval": [
+      0.0,
+      2.0
+     ],
+     "passed": true
+    },
+    "tg-complete": {
+     "real": 7,
+     "interval": [
+      2.0,
+      7.774999999999999
+     ],
+     "passed": true
+    },
+    "tg-circ4-far": {
+     "real": 2,
+     "interval": [
+      0.0,
+      2.7749999999999986
+     ],
+     "passed": true
+    },
+    "tg-ring-far": {
+     "real": 1,
+     "interval": [
+      0.0,
+      1.0
+     ],
+     "passed": true
+    },
+    "lone": {
+     "real": 0,
+     "interval": [
+      0.0,
+      0.7749999999999986
+     ],
+     "passed": true
+    }
+   },
+   "passed": true
+  },
+  "C4": {
+   "end": 0.11875,
+   "majorities": 0,
+   "passed": true
+  },
+  "C5": {
+   "real": 0.31250000000000006,
+   "interval": [
+    0.2375,
+    0.50203125
+   ],
+   "passed": true
+  },
+  "C6 (control, not counted)": {
+   "real": -0.03125,
+   "interval": [
+    -0.16937500000000003,
+    0.10968750000000001
+   ],
+   "inside": true
+  }
+ },
+ "passed": false
+}
