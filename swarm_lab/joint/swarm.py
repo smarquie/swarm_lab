@@ -38,11 +38,17 @@ How the evidence works:
 How the group communicates:
 - You can hear some of the other agents (your neighbours), and some agents can hear you. You cannot see anyone else's records unless they are sent to you.
 - At every round, every agent states its probabilities for each candidate and an answer, and sends up to {M} verified records from its record (its own, or records it has received). Agents who hear you receive the full text of the records you send, and see your answer and your confidence. Records you receive are added to your record, and you may send them on.
-- Your written reasoning is private: no one else sees it. Only your JSON reply is used.
+{conf}- Your written reasoning is private: no one else sees it. Only your JSON reply is used.
 
 First reason step by step in plain text: what can be ruled out with the records you have, which records are missing, and which records your neighbours are most likely to need. Then end your reply with this JSON object, on its own, as the last thing you write:
 {{"probabilities": {{"<candidate>": <probability>, ...}}, "answer": "<candidate>", "send": ["<record id>", ...], "ruled_out": {{"<candidate>": ["<record id>", ...], ...}}}}
 "probabilities" gives a probability for every candidate (summing to 1); "answer" is the candidate you believe is responsible; "send" lists up to {M} identifiers of verified records from your record that you send this round; "ruled_out" lists each candidate you can rule out with the identifiers of the records that together rule it out."""
+
+
+# the confidence instruction of the targeted protocol, available to the broadcast protocol (control cell, 8 Dec 2026)
+CONF_LINE = ('- Your confidence is the probability you give your answer, and your neighbours see it. Give 100% to your '
+             'answer only if your records rule out every other candidate; give 0% to every candidate your records rule '
+             'out; otherwise state how sure you really are.\n')
 
 
 class JSwarm:
@@ -102,7 +108,7 @@ class JSwarm:
             if not self.order[i]:
                 lines.append('  (You hear no one.)')
         lines += ['', f'This is round {t}.' + (' No messages have been sent yet.' if t == 0 else '')]
-        sysm = SYSTEM.format(N=self.N, M=self.M)
+        sysm = SYSTEM.format(N=self.N, M=self.M, conf=CONF_LINE if getattr(self, 'conf', False) else '')
         return [{'role': 'system', 'content': sysm}, {'role': 'user', 'content': '\n'.join(lines)}]
 
     def model_view(self, i):

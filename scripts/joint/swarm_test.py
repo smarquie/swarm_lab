@@ -44,6 +44,7 @@ DATA = ROOT / 'data/joint/swarms'
 DATA_BAL = ROOT / 'data/joint/swarms-bal'
 DATA_LONG = ROOT / 'data/joint/swarms-long'
 DATA_TGT = ROOT / 'data/joint/swarms-targeted'
+DATA_TEST = ROOT / 'data/joint/swarms-test'      # registered test: scripts/joint/register_test.py
 PILOT_TGT = [('complete', 2), ('ring-far', 1)]
 T_LONG = 14
 CELLS_BAL = {'complete': ('complete', 'random'), 'circ4-far': ('circulant4', 'far'), 'ring-far': ('ring', 'far'),
@@ -59,7 +60,7 @@ TYPES = ['deepseek', 'qwen', 'glm', 'gpt']
 
 
 def data_dir(a):
-    return {'bal': DATA_BAL, 'long': DATA_LONG, 'targeted': DATA_TGT}.get(a.design, DATA)
+    return {'bal': DATA_BAL, 'long': DATA_LONG, 'targeted': DATA_TGT, 'test': DATA_TEST}.get(a.design, DATA)
 
 
 def cmd_design(a):
@@ -69,6 +70,8 @@ def cmd_design(a):
         return design_long()
     if a.design == 'targeted':
         return design_targeted()
+    if a.design == 'test':
+        sys.exit('the test design is made by scripts/joint/register_test.py design')
     if (DATA / 'jobs.json').exists():
         sys.exit(f'{DATA} exists: a design is never regenerated')
     rng = np.random.default_rng(SEED)
@@ -186,6 +189,7 @@ class DryClient:
 def run_one(job, p, clients, temperature, inner=8):
     Eng = S.JSwarmT if job.get('protocol') == 'targeted' else S.JSwarm
     sw = Eng(p, np.array(job['adj']), node_of_seat=job['node_of_seat'], rng=np.random.default_rng(job['seed']))
+    sw.conf = bool(job.get('conf_instr'))
     rng = np.random.default_rng(job['seed'] + 1)
     for t in range(job['T'] + 1):
         def turn(i):
@@ -230,7 +234,7 @@ def cmd_run(a):
     if a.dry:
         clients = {g: DryClient(i) for i, g in enumerate(TYPES)}
     else:
-        agents, ledger = R.make_agents(dict(cfg, agents=TYPES, budget_usd=12.0 if a.pilot else (60.0 if a.design in ('bal', 'long', 'targeted') else BUDGET)), False, rdir)
+        agents, ledger = R.make_agents(dict(cfg, agents=TYPES, budget_usd=12.0 if a.pilot else (70.0 if a.design == 'test' else 60.0 if a.design in ('bal', 'long', 'targeted') else BUDGET)), False, rdir)
         clients = {g: agents[g].client for g in TYPES}
     fn = rdir / 'swarms.jsonl'
     done = {json.loads(l)['key'] for l in open(fn)} if fn.exists() else set()
@@ -290,7 +294,7 @@ def main():
     ap.add_argument('cmd', choices=['design', 'run', 'report'])
     ap.add_argument('--dry', action='store_true'); ap.add_argument('--pilot', action='store_true')
     ap.add_argument('--resume'); ap.add_argument('--run'); ap.add_argument('--parallel', type=int, default=6)
-    ap.add_argument('--design', choices=['main', 'bal', 'long', 'targeted'], default='main')
+    ap.add_argument('--design', choices=['main', 'bal', 'long', 'targeted', 'test'], default='main')
     a = ap.parse_args()
     {'design': cmd_design, 'run': cmd_run, 'report': cmd_report}[a.cmd](a)
 
