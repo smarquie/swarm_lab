@@ -1,0 +1,316 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{booktabs,longtable,array,calc}
+\usepackage{xcolor}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage[hidelinks]{hyperref}
+\usepackage{parskip}
+\usepackage{float}
+\definecolor{bcblue}{HTML}{2A78D6}
+\definecolor{tggrey}{HTML}{C3C2B8}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+\DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+\setcounter{secnumdepth}{0}
+\title{When Can a Swarm of LLMs Know What None of Its Agents Knows?\\[4pt]
+\large Building game-theoretic twins of LLM agents, and checking that the swarms they form behave like real ones}
+\author{Serge Marquie}
+\date{December 2026}
+\begin{document}
+\maketitle
+\textbf{TL;DR.} I set up groups of LLM agents (``swarms''), each agent an instance of a commercial model such as GPT or DeepSeek, connected in a fixed network and exchanging messages over several rounds. I gave them detective puzzles with ten suspects, built so that no single agent can solve them: every innocent suspect can be cleared only by combining three facts, each held by a different agent. Working alone, agents end on the right suspect 9\% of the time, no better than the 10\% a blind guess would get. Connected so that everyone hears everyone, groups of eight end with 70\% of their agents on the right suspect. With four neighbours each the figure is 36\%, and on a ring, where each agent talks to only two others, it is 14\%.
+
+To understand why, I built a \emph{game-theoretic twin} of each LLM. Each twin is a mathematical agent with explicit beliefs and selfish goals, whose parameters I measured on that LLM's individual decisions. Networks of these twins form a twin of the real swarm. I never fitted it to how real swarms behave; I only asked it to predict that, and checked the predictions against new real swarms, with the predictions fixed in writing before the swarms ran. The twin reproduces which networks solve the puzzles and explains why. It also revealed two things about LLM agents I did not expect. An agent judges a piece of evidence by whether it can change the specific answer a neighbour has given. And an agent that sends the same message to all its neighbours assumes they have all seen everything it has seen. Run on 31 different networks, the twin says that what decides whether a group can know what none of its members knows is the number of independent routes through the network, not hubs and not short paths.
+
+\textbf{Epistemic status.} Four connected studies, using more than 1,300 real swarms and some 18,700 simulated ones. The real-swarm results are solid. The twin was tested twice against new real swarms, under pass/fail rules written down before the swarms ran.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{First test (300 swarms):} it passed every rule for groups of 5 to 10 agents and failed one I had flagged in advance as at risk.
+\item
+  \textbf{Second test (160 swarms):} it passed four of five rules and narrowly missed the fifth. That rule allowed an average gap of at most 10 percentage points between predicted and real share of agents right; in one of eight conditions the gap was 10.4.
+\end{itemize}
+
+Everything about networks larger than eight agents comes from the twin, not from real swarms. Limits: one kind of puzzle, four LLMs, one sampling temperature.
+
+\hypertarget{the-question-and-three-ways-to-answer-it-wrongly}{%
+\section{The question, and three ways to answer it wrongly}\label{the-question-and-three-ways-to-answer-it-wrongly}}
+
+Systems in which several LLM agents work together are now common, and they are usually justified by an intuition: several agents talking should do better than one. Often they do, but for mundane reasons. They split the work, they average away each other's random mistakes, or one of them happens to know the answer and the others defer to it. The interesting question is different. \textbf{Can a group of agents, by exchanging evidence and reasoning, reach an answer that none of its members could reach alone?} And if so, what about the group decides it: how the agents are connected, how they talk to each other, and who holds which piece of information?
+
+It is surprisingly easy to build a model, or an experiment, that answers this question yes or no by construction, without learning anything.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Reward the agents for being right.} If the model's agents are paid for the correct answer, the model drifts towards the correct answer whatever the network does. It has been built to find the truth, rather than finding it.
+\item
+  \textbf{Fix what each agent knows.} If each agent's knowledge is a fixed setting, nothing it hears can change it, and talking can only pick among answers some agent already holds.
+\item
+  \textbf{Use a task with nothing to combine.} If any single agent could solve the problem once handed the right single fact, a group can only pass that fact along. It can be faster than one agent, never smarter.
+\end{enumerate}
+
+I fell into all three before getting it right. The fixes became rules for everything that follows. In the model, the true answer appears in no agent's goals or beliefs; it is used only afterwards, to score who got it right. Each agent's beliefs change only through what it actually receives, by the ordinary rules of probability. And the task is built so that combining evidence held by different agents is necessary, which a computer checks before any agent sees the puzzle.
+
+\hypertarget{the-approach-a-game-theoretic-twin-of-a-real-swarm}{%
+\section{The approach: a game-theoretic twin of a real swarm}\label{the-approach-a-game-theoretic-twin-of-a-real-swarm}}
+
+\textbf{How a real swarm works here.} A swarm is a set of LLM agents placed on the nodes of a fixed network; two agents can talk only if they are linked. The game is played in rounds. At the start each agent receives a few private \emph{records}, short verified facts such as ``the shift change was at 10:35''. In every round each agent, prompted with everything it holds and everything its neighbours said last round, writes three things: a probability for each candidate answer, the answer it states, and which of its records to send. Neighbours see the stated answer, the confidence the agent puts on it, and the records it sent. The agents are four commercial LLMs: DeepSeek, Qwen, GLM and GPT, all at sampling temperature 0.7, mixed in equal numbers and seated at random.
+
+\textbf{The central idea: a twin of the swarm.} I keep two swarms side by side and make one the twin of the other.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{The real swarm} is LLM agents on a network as above: expensive to run, noisy, and opaque about why it does what it does.
+\item
+  \textbf{The twin swarm} is mathematical agents on the same network. Each is a model of one LLM, an agent with explicit beliefs and an explicit goal in the sense of game theory, whose parameters are measured on that LLM's own individual decisions.
+\end{itemize}
+
+If each twin behaves like its LLM one decision at a time, the twin swarm should behave like the real swarm. That is checked, not assumed. The twin is never shown how a real swarm turned out while its parameters are being estimated; how swarms behave is only something it must predict. Once it predicts well, it can be run where real swarms would cost too much, and it explains what it predicts in terms of what agents believe, what they want, and how information flows.
+
+The work proceeds in four steps.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Measure single agents.} Put one LLM in controlled situations: invented neighbours and records chosen by the experimenter, and exact replays of what real agents saw at each round of real swarms. Record its probabilities, its answer and the records it sends.
+\item
+  \textbf{Fit a twin to each LLM.} Choose the twin's parameters so that its decisions match those recorded as closely as possible (maximum likelihood, the standard statistical method). The parameters say, for example, how much the agent trusts a neighbour, how much it dislikes disagreeing without a reason, and what sending a record is worth to it.
+\item
+  \textbf{Predict.} Put the fitted twins on a network, let them play, and write down the predicted outcomes with uncertainty ranges, and the pass/fail rules, before any new real swarm is run. The written predictions are fingerprinted (hashed) and committed, so they cannot be changed afterwards.
+\item
+  \textbf{Compare, then explore.} Run new real swarms on new puzzles and apply the rules as written. Where the twin fails, look for the missing mechanism, but keep a new mechanism only if it also improves the match to individual decisions. Where the twin holds, use it to map networks and conditions no budget could test.
+\end{enumerate}
+
+\textbf{Why game theory, and not simulating LLMs directly or fitting curves to swarm outcomes?} Simulating swarms of LLMs is exactly the expense we want to avoid, and it explains nothing. A curve fitted to swarm outcomes would learn the swarms it was fitted on and nothing about others. A game-theoretic agent sits in between. Each parameter means something that can be measured, the model makes predictions that can be proved mathematically and shown wrong experimentally, and a swarm of a thousand such agents runs in seconds. It also imposes the right discipline. Every action must be the best choice of a self-interested agent given what it believes, so any success of the group has to come out of individual incentives rather than being written in.
+
+\textbf{What each twin is.} Its \emph{belief}, a probability for each candidate, combines five ingredients:
+
+\begin{itemize}
+\tightlist
+\item
+  the candidates its records rule out, with a discount for conclusions it must assemble from several records;
+\item
+  weak shared hints that all agents receive;
+\item
+  the answers its neighbours stated, weighted by how confident they said they were, with a total pull that stops growing as more neighbours agree;
+\item
+  its own previous answer;
+\item
+  a persistent personal slant in how it reads the evidence.
+\end{itemize}
+
+It then chooses its answer, and which records to send, by weighing three things: the chance its answer is right according to its own belief; a cost for each neighbour who states a different answer that it has done nothing to refute, weighted by that neighbour's confidence; and the value of each record sent. It picks the best option most of the time, with some randomness whose amount is also measured (a \emph{logit} choice rule). Each round it optimises only that round. Nothing in its goals rewards helping the group. Agents share evidence for a self-interested reason: an unrefuted disagreement costs them something. Each LLM family gets its own parameters.
+
+\textbf{Telling persuasion from pressure.} Because agents write a probability for every candidate as well as their answer, two kinds of influence can be measured separately. One is a neighbour changing what an agent \emph{believes}. The other is a neighbour changing only what it \emph{says}, given what it believes. Without the probabilities the two would be confused.
+
+\hypertarget{result-1-a-model-that-predicts-swarms-and-fails-where-it-said-it-might}{%
+\section{Result 1: a model that predicts swarms, and fails where it said it might}\label{result-1-a-model-that-predicts-swarms-and-fails-where-it-said-it-might}}
+
+The first task is a classic of research on group decisions, the \emph{hidden profile}. There are six or seven candidates. The private records are dealt so that each agent, looking only at its own records, is drawn to a wrong candidate, while all the records pooled together point clearly to the right one. Each record rules out one candidate on its own.
+
+I measured ten parameters per LLM on about 4,000 decisions of single agents each. I then fixed the twin's predictions in writing and ran 300 new real swarms of 5 to 16 agents on new puzzles, across eight network conditions (rings, stars, fully connected groups and others). The twin's forecasts were better than those of simpler benchmark models in all eight conditions, it ranked the networks in the right order, and it passed every rule for groups of 5 to 10 agents. It failed on mixed groups of 16 agents, as I had flagged in advance.
+
+Three findings from this stage stand on their own.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{LLMs reverse a well-known human bias.} Human groups tend to over-weight information everyone shares and under-weight facts only one member holds. These LLM agents do the opposite: they discount the hints everyone receives and weigh their own verified records heavily. They also give their own previous answer three to eight times the weight of a neighbour's.
+\item
+  \textbf{Peer pressure saturates.} Measured on single agents, fifteen neighbours all stating the same answer pull an agent only 1.9 to 2.8 times as hard as one neighbour does, not fifteen times. A model in which pressure simply adds up predicts that sixteen confident agents would lock onto a wrong answer about three times in four. Real swarms did so once in forty, and the saturating twin gets this right.
+\item
+  \textbf{One model family withholds its evidence.} Every mixed 16-agent swarm that ended with a majority on a wrong answer contained a decisive record held by a single agent that never sent it. In seven of eight cases that agent was GPT. GPT agents send their own refuting record about 16\% of the time, against 61 to 90\% for the other LLMs. A second pre-registered test confirmed the diagnosis: giving every record a second holder cut wrong majorities from 8 swarms out of 60 to 2 out of 60.
+\end{itemize}
+
+But this task cannot answer the real question. Here a group can only pass records along: any agent handed the right records could finish the job alone.
+
+\hypertarget{result-2-swarms-that-solve-what-no-member-can}{%
+\section{Result 2: swarms that solve what no member can}\label{result-2-swarms-that-solve-what-no-member-can}}
+
+So I built a task where passing facts along is not enough and combining them is necessary. Each puzzle is a case with ten suspects, one of them guilty. Each of the nine innocent suspects can be cleared only by a chain of three records:
+
+\begin{itemize}
+\tightlist
+\item
+  a rule about the culprit (``the culprit signed out after the shift change'');
+\item
+  the reference value the rule needs (``the shift change was at 10:35'');
+\item
+  a fact about the suspect (``Corran signed out at 10:20'').
+\end{itemize}
+
+The three records of every chain are dealt to three different agents. A computer checks, for every agent, that its own records clear no one. Every suspect also fits exactly two rules, so ``fits a rule'' gives nothing away. (An earlier version of the puzzles did give a hint this way, and I withdrew the results based on it.)
+
+Eight agents, two of each LLM, play for eight rounds. I compared two ways of sending records:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{broadcast:} each agent sends up to three records, the same ones to every neighbour;
+\item
+  \textbf{targeted:} each agent sends each neighbour at most one record, chosen for that neighbour.
+\end{itemize}
+
+The measure in the chart is the share of agents stating the right suspect at the end. With ten suspects, a blind guess scores 10\%.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar=3pt, bar width=24pt, width=0.92\linewidth, height=6.2cm,
+  ymin=0, ymax=80, enlarge x limits=0.22,
+  symbolic x coords={Everyone hears everyone, Four neighbours each, Ring},
+  xtick=data, xticklabel style={font=\small},
+  ytick={0,20,40,60,80}, yticklabel style={font=\small},
+  yticklabel={\pgfmathprintnumber{\tick}\%},
+  ylabel={Share of agents right}, ylabel style={font=\small},
+  nodes near coords={\pgfmathprintnumber[fixed,precision=0]{\pgfplotspointmeta}\%},
+  nodes near coords style={font=\footnotesize},
+  legend style={at={(0.98,0.97)}, anchor=north east, font=\small, draw=none},
+  legend cell align=left, legend image code/.code={\fill[#1] (0cm,-0.1cm) rectangle (0.3cm,0.15cm);}, axis lines*=left, ymajorgrids=false,
+]
+\addplot[fill=bcblue, draw=none] coordinates {(Everyone hears everyone,70) (Four neighbours each,36) (Ring,14)};
+\addplot[fill=tggrey, draw=none] coordinates {(Everyone hears everyone,39) (Four neighbours each,20) (Ring,12)};
+\legend{Broadcast, Targeted}
+\draw[dashed, gray] ({rel axis cs:0,0}|-{axis cs:Ring,9}) -- ({rel axis cs:1,0}|-{axis cs:Ring,9}) node[pos=0.325, above, font=\footnotesize, text=gray] {Lone agents: 9\%};
+\end{axis}
+\end{tikzpicture}
+\caption{Lone agents stay at chance; fully connected swarms of eight solve 70\%. Share of agents on the right answer after 8 rounds, real swarms of 8 agents (2 each of DeepSeek, Qwen, GLM, GPT), 20 balanced joint-reasoning puzzles per cell; chance is 10\%.}
+\label{fig:real}
+\end{figure}
+
+Three things stand out.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Groups do find what no member can.} When everyone hears everyone and records are broadcast, more than half the agents end on the right suspect in 14 of 20 puzzles that none of them could solve alone. These majorities follow the evidence: when a majority first turns to the right suspect, the best-informed agent can by then clear 98\% of the innocent suspects from its own records.
+\item
+  \textbf{The network matters as much as the agents.} On a ring, where each agent has two neighbours, the same agents barely do better than guessing. A chain whose three records start far apart must travel through several agents before anyone holds all three. Given 15 rounds instead of 8, groups with four neighbours each reach 81\%; a ring still only 19\%.
+\item
+  \textbf{Sending more beats sending better-aimed.} With one record chosen for each neighbour, messages are more relevant, yet the group is slower: 39\% instead of 70\% when everyone hears everyone. In that condition, 85\% of switches to the right answer follow a neighbour naming it, before anyone holds a full proof. In this task the amount of evidence moving matters more than how well each piece is aimed.
+\end{itemize}
+
+\hypertarget{result-3-what-the-model-had-to-learn-and-the-test-it-nearly-passed}{%
+\section{Result 3: what the model had to learn, and the test it nearly passed}\label{result-3-what-the-model-had-to-learn-and-the-test-it-nearly-passed}}
+
+The twin of the first task needed two extensions for this one: a suspect may be cleared only by a combination of records, and an agent may either broadcast or send each neighbour its own record. With the new parts switched off, the extended twin makes exactly the same decisions as the original on all 17,995 decisions recorded in the first task, so nothing earlier was lost.
+
+Fitted the same way, the first versions were far off. In the condition where everyone hears everyone and records are broadcast, simulated groups ended with about 27\% of agents right against 70\% in the real swarms. Two principles closed the gap. I found each by looking at where simulated swarms departed from real ones. I kept each only if it also predicted individual decisions better on puzzles that had been set aside and never used to estimate anything.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{A record is judged by what it can do against a specific answer.} A sender values a record by whether, as far as its own records show, the record belongs to a chain that would clear the suspect this particular neighbour has named. Judging records with knowledge of the true answer predicts real decisions \emph{worse}: agents choose by what they can see, not by what is truly useful.
+\item
+  \textbf{A broadcaster assumes everyone heard.} An agent that broadcasts assumes its neighbours have seen everything broadcast to it. Without this assumption, a simulated agent in a fully connected group keeps resending what everyone already has. After the first round, real agents receive on average 4.4 records they did not already hold; the twin without the assumption delivers 0.5. With it, the simulated groups reach 75\% against the real 70\%.
+\end{enumerate}
+
+Then came the real test. I fixed the twin, wrote down its predictions with uncertainty ranges and five pass/fail rules, and ran 160 new real swarms on 20 new puzzles. They covered eight conditions: three networks under each of the two ways of sending, lone agents, and one control. The twin passed four rules. It correctly predicted, in every condition, the final share of agents right and how many groups ended with a right majority. It ranked the networks correctly, and it predicted the gap between broadcast and targeted sending (real 31 points, predicted 35). The fifth rule required that, in every condition, the predicted and real share of agents right differ by no more than 10 percentage points on average over the nine rounds. In one condition, everyone hearing everyone under broadcast, they differed by 10.4 points: real groups turned to the right answer sooner (45\% of agents right at round 3, against 24\% predicted) before ending where the twin said they would. That counts as a failure, because the rule said so.
+
+The failure is informative. Comparing what agents \emph{know} at each round, not just what they say, places the miss in the flow of evidence. In the first exchange, real agents mostly send their own records not yet shared and pieces of the chains that are actually needed. The twin's agents mostly forward what they have just received, which in a fully connected group everyone already has. I tried a principled fix: a record gets no value for being new news if every neighbour is assumed to hold it already. It improved the twin's predictions of individual decisions for all four LLMs, yet it made the simulated swarms \emph{worse}, so I did not adopt it. Better individual decisions do not automatically make a better model of the group.
+
+\hypertarget{result-4-a-map-of-which-networks-think}{%
+\section{Result 4: a map of which networks think}\label{result-4-a-map-of-which-networks-think}}
+
+With a twin that reproduces the real groups of eight (rerun on new puzzles, it lands within 1 to 5 percentage points of every real condition), I ran it where real swarms would cost too much. That meant 31 networks of 8, 16 and 32 agents, drawn from the standard families of network science: more or fewer links per agent, rings with random shortcuts, hubs, clusters joined by bridges, random networks, one-way chains and trees. I also varied how the records are dealt and how they are sent. Puzzles grow with the group (20 suspects for 16 agents, 40 for 32), so that every agent still starts with 4 to 5 records; a blind guess is then right 5\% or 2.5\% of the time. Everything in this section comes from the twin, not from real swarms. I leave out the one condition where the twin is known to be wrong, everyone hearing everyone under broadcast at 16 agents. Unless stated otherwise, the numbers below are for 16 agents under broadcast: the share of agents on the right suspect.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Independent routes decide.} The network property that best predicts success is \emph{algebraic connectivity}, a standard measure of how many independent routes join the different parts of a network (technically, the second-smallest eigenvalue of its Laplacian matrix). Ranking the networks by it and by success gives a correlation of +0.77 to +0.92, depending on the conditions; +1 would mean identical rankings. The number of links per agent and short distances predict less well, and how centralised the network is predicts nothing. The reason is bandwidth. Each agent passes at most three records a round, and a chain needs three records to meet in one agent, so what matters is how many records can move at the same time.
+\item
+  \textbf{Hubs hurt.} In a star, every agent is linked to one central hub. In principle the hub could gather every record in a single round, yet only 34\% of agents end right. With the same number of links, a ring with one hub ends at 28\% and a random network at 65\%. Hubs also produce the most wrong majorities: in 16\% of ring-with-hub groups more than half the agents settle on the same innocent suspect, against at most 6\% elsewhere.
+\item
+  \textbf{Sparse networks succeed if given time; rings do not.} Networks with four links per agent end with 13 to 22\% of agents right after 15 rounds, but 47 to 77\% after 30, with a right majority in half to nine tenths of groups. A ring reaches only 11\% after 30 rounds, and even its best-informed agent still cannot clear a quarter of the innocent suspects. Networks where information flows one way fail outright.
+\item
+  \textbf{Redundancy is the strongest lever.} Giving every needed record to a second agent raises clusters joined by a single bridge from 17\% to 46\%, and a network with four neighbours each from about 50\% to about 80\%. It does not rescue a ring.
+\item
+  \textbf{Broadcast beats targeting everywhere except in the fully connected network}, by 20 to 40 percentage points after 30 rounds, in the same direction as in the real swarms.
+\item
+  \textbf{Bigger problems are disproportionately harder.} With 32 agents and 40 suspects, almost every network is still near chance after 30 rounds. With each agent's capacity fixed at three records a round, doubling the problem more than doubles the time it takes.
+\end{itemize}
+
+One pattern holds everywhere: \textbf{groups turn to the right answer before most of their members can prove it.} Only 5 to 30\% of switches to the right suspect are made by an agent that can itself clear every other suspect. The rest follow the few who can.
+
+\hypertarget{what-is-new-what-i-am-unsure-of-and-why-it-might-matter}{%
+\section{What is new, what I am unsure of, and why it might matter}\label{what-is-new-what-i-am-unsure-of-and-why-it-might-matter}}
+
+\textbf{What I think is original in the method.}
+
+\begin{itemize}
+\tightlist
+\item
+  The game-theoretic twin itself: each LLM agent replaced by a self-interested mathematical agent fitted only on that LLM's individual decisions, and a network of such agents required to predict how the real swarm behaves, without ever being fitted to it. The true answer appears in no agent's goals or beliefs, so any success is earned.
+\item
+  Asking agents for a probability on every candidate, and treating it as a window on their beliefs, so that being persuaded and being pressured can be measured separately.
+\item
+  Puzzles in which the need to combine evidence held by different agents is checked by computer for every agent, rather than assumed.
+\item
+  Predictions and pass/fail rules fixed in writing and fingerprinted before each real test, with failures reported as failures.
+\item
+  Using the gaps between simulated and real swarms only to decide which mechanism to examine; a mechanism is kept only if it also improves the prediction of individual decisions.
+\end{itemize}
+
+\textbf{What I think is original in the results.}
+
+\begin{itemize}
+\tightlist
+\item
+  Real groups of LLM agents solve puzzles that none of their members can solve alone, and how well they do depends strongly on the network.
+\item
+  LLM agents reverse the human tendency to over-weight shared information.
+\item
+  Peer pressure on LLM agents stops growing as more neighbours agree, which protects large groups from locking onto a wrong answer.
+\item
+  One model family's habit of withholding decisive evidence can sink a mixed group, and giving each record a second holder repairs it.
+\item
+  Agents judge evidence by what it can do against the specific answer a neighbour holds, and an agent sending the same message to everyone assumes all its neighbours have seen what it has seen.
+\item
+  The number of independent routes through a network, not hubs or short paths, decides whether a group can assemble knowledge spread across its members.
+\end{itemize}
+
+\textbf{What I am unsure of.}
+
+\begin{itemize}
+\tightlist
+\item
+  The map of networks is the twin's prediction, checked against real swarms only for groups of eight.
+\item
+  On the joint puzzles the twin narrowly failed one of its five pre-registered rules, and it is known to be too slow in the first rounds when everyone hears everyone.
+\item
+  One kind of puzzle, four LLMs, one sampling temperature, an invented world.
+\item
+  The agents think one round at a time and never plan ahead.
+\item
+  Simulations before the last stage cannot be repeated bit for bit, because a hidden setting of the programming language varied between processes. They are valid random draws, though, and an independent rerun matched them to within 2 percentage points.
+\end{itemize}
+
+Three real-swarm experiments would test the map most directly, at a few dollars per group:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  a network built around a hub against a random network with the same number of links (the twin says the hub fails);
+\item
+  a second copy of each record on a sparsely connected group of eight (the twin says it helps a lot, except on a ring);
+\item
+  sixteen agents with four links each, given 30 rounds (the twin says most groups get there).
+\end{enumerate}
+
+\textbf{Why it might matter.} Discussions of multi-agent AI tend to treat collective capability either as the sum of individual capabilities or as something mysterious. These results suggest a third view: it is an engineering property of how evidence can move through a network. For anyone deploying groups of agents, that means wiring for many independent routes, duplicating critical information, and giving the group time; and avoiding hubs, which are fragile and spread errors. For anyone concerned about capabilities that no single model has, it is a reminder that such capabilities can come from the network rather than from the agents, and that they can be measured, predicted and, to a degree, designed.
+
+\end{document}
