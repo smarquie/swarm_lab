@@ -1123,3 +1123,43 @@ Paper 2 = topology on hidden profiles (doc 9e21eb6f), title now ends ": Hidden-P
 Paper 3 (draft) = joint reasoning: the former "Paper 1 v7" doc, restructured (https://claude.ai/artifact/EGiBmLrLnHJtMTr9tYMyc2):
   Part A extended model, Part B short summary of what it takes from Paper 1, Part C task/real swarms/estimation/test.
 Paper 4 (later) = extended model over topologies and evidence distributions; waits for a model version that passes.
+
+## Paper 4 design (9 Dec 2026): https://claude.ai/artifact/WVjCSAYLAkwwN9pWPP7K9r
+Model-only topology/evidence-distribution study with jx-5 (exploratory), speed-miss diagnosis on decisions, then registered test 2. Awaiting SM decisions A-D (section 10). Nothing run yet.
+Status 15:30 (9 Dec): SM decisions A grow puzzles (K=20 at 16, 40 at 32), B 10 sims, C one-LLM later, D 32 on sparse nets.
+New: swarm_lab/joint/topo.py (stage-1 networks, distributions, grown puzzles, ideal assembly, knowledge measures),
+scripts/joint/topo_knowledge_check.py (+ result runs/joint/20261209-071039-swarms-test/knowledge_check_jx-5.json),
+scripts/joint/topo_round1_sends.py. FINDING: bc-complete speed miss is a flow miss - round 1 real agents send own/needed
+records (new to others 4.2/agent), model forwards just-received records (1.2/agent): k^N not gated by common audience.
+Paper 3 C.7 corrected (earlier "not more evidence" claim was wrong). Next: judge "news value only for records the
+sender cannot assume its neighbours hold" on individual decisions -> candidate jx-6; then stage-1 sweep script.
+
+## Status 19:30 (9 Dec 2026) - news gate tested: better decisions, worse swarm -> NOT adopted (jx-5g)
+modelx: new switch kNg (apply_news_gate); kNg=0 identical to before (0 diff on decisions; reduction check PASSED on Mac).
+fit_sending.py: --gate, --test-runs (all decisions of those runs held out, scored separately); copies gate fields.
+Fit runs/joint/fit-sending-jx6/{extra.json, fit_comparison.json}: gate improves held-out LL for all 4 LLMs
+(dev +8/+67/+85/+31; test-1 decisions +67/+473/+717/+352 for DeepSeek/GLM/GPT/Qwen).
+Swarm sim (knowledge_check_jx-5g.json): bc-complete end 0.62 vs real 0.74 (jx-5 0.74); other cells ~unchanged.
+Version 'jx-5g' = candidate, not adopted. jx-5 remains the working version. Design doc section 8 updated.
+
+## Status 20:15 (9 Dec 2026) - stage-1 topology sweep ready (jx-5, no API)
+scripts/joint/topo_sweep.py + data/joint/topo-stage1/{design,jobs,problems}.json (seed 9091; 25 networks x 3 distributions x 2 protocols x 10 puzzles x 10 sims = 15,000 swarms, rounds 0-15). Timing: 16-agent complete broadcast ~67 s/swarm, 8 neighbours ~39 s, sparse 2-12 s, targeted <1 s: ~18 core-hours. SM runs: python scripts/joint/topo_sweep.py run (resumable with --resume RUN_DIR).
+
+## Status 16:45 (10 Dec 2026) - topology stage 1 complete and analysed
+Run runs/joint/20261210-070103-topo-stage1 (jx-5): 1,410 job files (jobs/*.json), 90 targeted-on-one-way jobs not
+applicable (not_applicable.json). Earlier run 20261209-201014 lost its results (single file emptied) -> _to_delete.
+Analysis: scripts/joint/topo_analyse.py; write-up in Paper 4 design doc section 11. Key: anchors reproduce real 8-agent
+swarms; algebraic connectivity best predictor (+0.77..+0.92), centralization none; hubs fail; second copy strongest
+lever; one-way nets fail; sparse 16-agent nets unfinished at round 15; complete-broadcast-16 stall = known round-1 flaw.
+_transfer/topo_jobs_20261210*.tgz are scratch copies (gitignored), can go.
+
+## Status 17:30 (10 Dec 2026) - stage 2 ready; reproducibility finding
+Stage-1 analysis saved: runs/joint/topo-stage1-analysis/{rows.json, table.txt}.
+FINDING: simulations depend on Python's string-hash seed (sets of record ids), so stage 1 (and earlier simulation
+runs, incl. the registered predictions) are valid random draws but not repeatable bit for bit. Stage 2 fixes
+PYTHONHASHSEED=0 in every worker (verified: identical results whatever the parent's hash seed).
+Stage 2: scripts/joint/topo_sweep_stage2.py, data/joint/topo-stage2 (815 jobs, 4,645 swarms, rounds 0-30):
+ A 16 agents, 17 unfinished two-way nets, random + second copy, both protocols, 5 sims;
+ B 32 agents (40 candidates; problems.EXTRA_NAMES used only for K > 24, stage-1 puzzles regenerate identically),
+   targeted 6 nets x 2 dists x 10 puzzles x 10 sims; broadcast 3 nets, random, 5 puzzles x 3 sims.
+topo_analyse.py: --data option, r@T and best@T columns.

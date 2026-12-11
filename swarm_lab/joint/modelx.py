@@ -184,6 +184,19 @@ def xfeatures(problem, view, th):
     f.general = {c for c in view['record'] if joint and problem.clues[c].kind in ('rule', 'key', 'link')}
     f.problem = problem if joint else None
     f.ca = xp(th, 'ca', 1.0) > 0
+    # news gate (kNg, candidate for version jx-6, 9 Dec 2026): a record that has just arrived keeps its news value
+    # kN only for neighbours the sender cannot assume already hold it. kNg = 0 (every earlier version): no gate.
+    return apply_news_gate(f, th)
+
+
+def apply_news_gate(f, th):
+    """Set the news gate (kNg) on computed features: f.held_by_all[k] is True when every visible neighbour is assumed
+    to hold sendable record k (then it carries no news value). Separate so that a fit can switch it on features
+    computed once."""
+    f.news_gate = bool(getattr(f, 'joint', False)) and xp(th, 'kNg', 0.0) > 0
+    known = getattr(f, 'known', None) or []
+    ids = list(getattr(f, 'cite_ids', []) or [])
+    f.held_by_all = [bool(known) and all(c in k for k in known) for c in ids] if f.news_gate else None
     return f
 
 
@@ -314,7 +327,8 @@ def _xoptions_slow(f, M=None):
         nrl = sum(1 for c in C if not f.cite_own[c] and not shared[c])
         nh = sum(1 for c in C if f.cite_ids[c] in f.prev_cites) if own else 0
         nd = sum(1 for c in C if declined[c])
-        nn = sum(1 for c in C if own and f.cite_new and f.cite_new[c])
+        nn = sum(1 for c in C if own and f.cite_new and f.cite_new[c]
+                 and not (getattr(f, 'news_gate', False) and f.held_by_all[c]))
         ncmp = sum(1 for c in C if f.cite_ids[c] in in_combo)
         diff = C_ids != f.prev_cites
         for a in range(K):
@@ -356,6 +370,7 @@ def xoptions(f, M=None):
     shared = np.array(f.cite_shared or [False] * m, bool)
     cown = np.array(f.cite_own, bool) if m else np.zeros(0, bool)
     cnew = np.array(f.cite_new or [False] * m, bool) if m else np.zeros(0, bool)
+    cnew_nn = cnew & ~np.array(f.held_by_all, bool) if (m and getattr(f, 'news_gate', False)) else cnew
     prev = np.array([c in f.prev_cites for c in f.cite_ids], bool) if m else np.zeros(0, bool)
     declined = np.array([own and f.t >= 2 and f.prev_a is not None and not prev[k] and not cnew[k]
                          for k in range(m)], bool) if m else np.zeros(0, bool)
@@ -417,7 +432,7 @@ def xoptions(f, M=None):
         f_nrl = (member & ~cown & ~shared).sum(1).astype(float)
         f_nh = (member & prev).sum(1).astype(float) if own else np.zeros(n_s)
         f_nd = (member & declined).sum(1).astype(float)
-        f_nn = (member & cnew).sum(1).astype(float) if own else np.zeros(n_s)
+        f_nn = (member & cnew_nn).sum(1).astype(float) if own else np.zeros(n_s)
         f_cmp = (member & comp).sum(1).astype(float)
         f_gen = (member & gen).sum(1).astype(float)
         f_cpl = np.zeros(n_s)
@@ -573,6 +588,8 @@ def targeted_probs(f, view, th, base):
                     for x in o:
                         expl[k, x] = True
         w = w0 + nuC * cpl + (th.h * np.array([cid == P_['prev'] for cid in f.cite_ids], float) if m else 0.0)
+        if m and getattr(f, 'news_gate', False):            # no news value towards a neighbour known to hold it
+            w = w - th.kN * (new & np.array([cid in kn for cid in f.cite_ids], bool))
         # options: index 0 = none, 1..m = records; utility per answer a
         U = np.zeros((K, m + 1))
         if P_['b'] is not None:

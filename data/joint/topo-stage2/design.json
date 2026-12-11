@@ -1,0 +1,12 @@
+{
+ "version": "jx-5",
+ "seed": 9092,
+ "n_jobs": 815,
+ "counts": {
+  "A|16|broadcast": 340,
+  "A|16|targeted": 340,
+  "B|32|broadcast": 15,
+  "B|32|targeted": 120
+ },
+ "swarms": 4645
+}

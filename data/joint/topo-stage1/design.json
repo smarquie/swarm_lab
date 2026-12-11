@@ -1,0 +1,219 @@
+{
+ "version": "jx-5",
+ "seed": 9091,
+ "puzzles": 10,
+ "sims": 10,
+ "T": 15,
+ "networks": [
+  {
+   "N": 16,
+   "family": "density",
+   "network": "circulant d=2",
+   "position": 2,
+   "edges": 32,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "density",
+   "network": "circulant d=4",
+   "position": 4,
+   "edges": 64,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "density",
+   "network": "circulant d=8",
+   "position": 8,
+   "edges": 128,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "density",
+   "network": "circulant d=15",
+   "position": 15,
+   "edges": 240,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "distance",
+   "network": "shortcuts r=0",
+   "position": 0,
+   "edges": 64,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "distance",
+   "network": "shortcuts r=4",
+   "position": 4,
+   "edges": 64,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "distance",
+   "network": "shortcuts r=12",
+   "position": 12,
+   "edges": 64,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "centralization",
+   "network": "hub-ring k=1",
+   "position": 1,
+   "edges": 30,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "centralization",
+   "network": "hub-ring k=4",
+   "position": 4,
+   "edges": 32,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "centralization",
+   "network": "hub-ring k=16",
+   "position": 16,
+   "edges": 32,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "absorption",
+   "network": "star-to-cycle j=0",
+   "position": 0,
+   "edges": 30,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "absorption",
+   "network": "star-to-cycle j=9",
+   "position": 9,
+   "edges": 32,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "absorption",
+   "network": "star-to-cycle j=15",
+   "position": 15,
+   "edges": 32,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "modularity",
+   "network": "4 cliques of 4, 1 bridge(s) per pair",
+   "position": 1,
+   "edges": 56,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "modularity",
+   "network": "4 cliques of 4, 4 bridge(s) per pair",
+   "position": 4,
+   "edges": 80,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "heterogeneity",
+   "network": "random 4-regular",
+   "position": 0,
+   "edges": 64,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "heterogeneity",
+   "network": "random G(16,32)",
+   "position": 1,
+   "edges": 64,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "heterogeneity",
+   "network": "preferential attachment",
+   "position": 2,
+   "edges": 56,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "heterogeneity",
+   "network": "core 5 + periphery x2",
+   "position": 3,
+   "edges": 64,
+   "directed": false
+  },
+  {
+   "N": 16,
+   "family": "direction",
+   "network": "one-way ring",
+   "position": 0,
+   "edges": 16,
+   "directed": true
+  },
+  {
+   "N": 16,
+   "family": "direction",
+   "network": "tree, reports up",
+   "position": 1,
+   "edges": 15,
+   "directed": true
+  },
+  {
+   "N": 16,
+   "family": "direction",
+   "network": "tree, orders down",
+   "position": 2,
+   "edges": 15,
+   "directed": true
+  },
+  {
+   "N": 8,
+   "family": "anchor",
+   "network": "complete",
+   "position": 7,
+   "edges": 56,
+   "directed": false
+  },
+  {
+   "N": 8,
+   "family": "anchor",
+   "network": "circulant d=4",
+   "position": 4,
+   "edges": 32,
+   "directed": false
+  },
+  {
+   "N": 8,
+   "family": "anchor",
+   "network": "ring",
+   "position": 2,
+   "edges": 16,
+   "directed": false
+  }
+ ],
+ "distributions": [
+  "random",
+  "far",
+  "second copy"
+ ],
+ "protocols": [
+  "broadcast",
+  "targeted"
+ ],
+ "n_jobs": 1500
+}

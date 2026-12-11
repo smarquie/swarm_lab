@@ -28,8 +28,9 @@ FORMS = {'struct': ['nu', 'nuG', 'nuC'], 'table': ['uA', 'uS'], 'both': ['nu', '
          'oracle': ['uO']}
 
 
-def th_for(TH, belief, g):
+def th_for(TH, belief, g, gate=False):
     th = dataclasses.replace(TH[g]); th.K = TH[g].K
+    th.kNg = 1.0 if gate else 0.0                 # news gate (candidate jx-6); 0 = every earlier version
     for k, v in belief.get(g, {}).items():
         setattr(th, k, v)
     if 'betaR' in belief.get(g, {}):
@@ -47,11 +48,11 @@ def unit(th, k):
     return t2
 
 
-def prepare_light(runs, TH, frac):
+def prepare_light(runs, TH, frac, test_runs=()):
     """As model_fit_swarm.prepare, but keeps a deterministic sample of decisions (frac per protocol) and does not
     build broadcast option sets (built later, per decision)."""
     out = []
-    for run in runs:
+    for run in list(runs) + list(test_runs):
         for p, r, t, i, view, m, tgt, sw in M.replay(run):
             key = f"{r['key']}:{t}:{i}"
             if (zlib.crc32(key.encode()) % 1000) >= 1000 * frac[tgt]:
@@ -62,7 +63,7 @@ def prepare_light(runs, TH, frac):
             for S_, o, Lc, _ in f.combos:
                 for x in o:
                     EL.setdefault(Lc, np.zeros(p.K))[x] += 1
-            d = dict(type=g, pid=r['pid'], f=f, view=view, EL=EL, report=np.asarray(m['report'], float),
+            d = dict(type=g, pid=r['pid'], test=run in test_runs, f=f, view=view, EL=EL, report=np.asarray(m['report'], float),
                      a=int(m['a']), tgt=tgt, K=p.K, truth=p.truth, t=t, send=list(m['send']))
             if tgt:
                 idx = {c: k for k, c in enumerate(f.cite_ids)}
@@ -85,8 +86,10 @@ def features(d, th, cols):
     for Lc, v in d['EL'].items():
         nP += th.psi ** (Lc - 1) * v
     f2 = dataclasses.replace(f, nP=nP, nR=np.zeros(d['K']))
-    for k in ('combos', 'F', 'known', 'joint', 'general', 'problem'):
-        setattr(f2, k, getattr(f, k))
+    for k in ('combos', 'F', 'known', 'joint', 'general', 'problem', 'ca', 'news_gate', 'held_by_all'):
+        if hasattr(f, k):
+            setattr(f2, k, getattr(f, k))
+    X.apply_news_gate(f2, th)
     p = X.xbelief(f2, th)
     base = mA.floor_norm(d['report']) if th.Rprime else p
     if d['tgt']:
@@ -127,25 +130,30 @@ def main():
     ap.add_argument('--max-tg', type=int, default=600)
     ap.add_argument('--frac-bc', type=float, default=0.35); ap.add_argument('--frac-tg', type=float, default=0.7)
     ap.add_argument('--types'); ap.add_argument('--out', default=str(ROOT / 'runs/joint/fit-sending'))
+    ap.add_argument('--gate', action='store_true', help='news gate kNg = 1 (candidate jx-6)')
+    ap.add_argument('--test-runs', nargs='*', default=[],
+                    help='runs whose decisions are ALL held out (fresh puzzles), scored separately')
     a = ap.parse_args()
     pr.set_version('ls-4')
     TH = MF.load_params(a.params)
     belief = json.loads(Path(a.belief).read_text())
     names = FORMS[a.form]; idx = [NAMES.index(k) for k in names]
-    data = prepare_light(a.runs, TH, {False: a.frac_bc, True: a.frac_tg})
+    data = prepare_light(a.runs, TH, {False: a.frac_bc, True: a.frac_tg}, tuple(a.test_runs))
     hold = lambda d: (zlib.crc32(d['pid'].encode()) % 100) < 20
     out_dir = Path(a.out) / a.form; out_dir.mkdir(parents=True, exist_ok=True)
     res = {}
     for g in (a.types.split(',') if a.types else sorted({d['type'] for d in data})):
-        th = th_for(TH, belief, g)
+        th = th_for(TH, belief, g, a.gate)
         rng = np.random.default_rng(zlib.crc32(g.encode()))
         ds = [d for d in data if d['type'] == g]
+        test = [d for d in ds if d['test']]; ds = [d for d in ds if not d['test']]
         bc = [d for d in ds if not d['tgt']]; tg = [d for d in ds if d['tgt']]
         bc = [bc[k] for k in sorted(rng.choice(len(bc), min(a.max_bc, len(bc)), replace=False))] if bc else []
         tg = [tg[k] for k in sorted(rng.choice(len(tg), min(a.max_tg, len(tg)), replace=False))] if tg else []
         t0 = time.time()
         X_ = [(x, hold(d)) for d in bc + tg if (x := features(d, th, idx)) is not None]
         tr = [x for x, h in X_ if not h]; ho = [x for x, h in X_ if h]
+        XT = [(x, d['tgt']) for d in test if (x := features(d, th, idx)) is not None]
 
         def nll(z, xs):
             s = 0.0
@@ -157,16 +165,21 @@ def main():
                      options=dict(maxiter=300 * len(names), xatol=1e-4, fatol=1e-2))
         res[g] = dict(zip(names, map(float, r.x)), nll_fit=float(r.fun), n_fit=len(tr), n_hold=len(ho),
                       heldout_ll=float(-nll(r.x, ho)), heldout_ll_zero=float(-nll(z0, ho)),
-                      n_broadcast=len(bc), n_targeted=len(tg), seconds=time.time() - t0)
+                      n_broadcast=len(bc), n_targeted=len(tg), seconds=time.time() - t0,
+                      gate=bool(a.gate), n_test=len(XT),
+                      test_ll=float(-nll(r.x, [x for x, _ in XT])) if XT else None,
+                      test_ll_bc=float(-nll(r.x, [x for x, t_ in XT if not t_])) if XT else None,
+                      test_ll_tg=float(-nll(r.x, [x for x, t_ in XT if t_])) if XT else None)
         print(f"{g} [{a.form}]: " + '  '.join(f'{k} {v:+.4f}' for k, v in zip(names, r.x)) +
               f"   held-out log-lik {res[g]['heldout_ll']:.1f} (all values 0: {res[g]['heldout_ll_zero']:.1f}); "
-              f"{len(tr)} fit / {len(ho)} held out; {res[g]['seconds']:.0f}s", flush=True)
+              f"{len(tr)} fit / {len(ho)} held out; test {res[g]['test_ll']} ({len(XT)}); {res[g]['seconds']:.0f}s", flush=True)
     (out_dir / 'fit.json').write_text(json.dumps(res, indent=1))
     extra = {}
     for g in res:
         e = dict(belief.get(g, {}))
         e.update({k: 0.0 for k in NAMES})
         e.update({k: res[g][k] for k in names})
+        e['kNg'] = 1.0 if a.gate else 0.0
         extra[g] = e
     (out_dir / 'extra.json').write_text(json.dumps(extra, indent=1))
     print(f'wrote {out_dir}')

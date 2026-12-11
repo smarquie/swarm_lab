@@ -23,7 +23,7 @@ from swarm_lab.learning import model as mA
 
 ROOT = Path(__file__).resolve().parents[2]
 VALIDATED = 'runs/learning_gpt_sat/sat-fit/params.json'
-NEUTRAL = dict(psi=1.0, phi=0.0, nu=0.0, nuG=0.0, nuC=0.0, uA=0.0, uS=0.0, uO=0.0, ca=0.0)
+NEUTRAL = dict(psi=1.0, phi=0.0, nu=0.0, nuG=0.0, nuC=0.0, uA=0.0, uS=0.0, uO=0.0, ca=0.0, kNg=0.0)
 
 VERSIONS = {
     'gptline-sat': dict(extra=None, set={}, date='2026-12-04',
@@ -43,7 +43,12 @@ VERSIONS = {
     'jx-5a': dict(extra='runs/joint/fit-sending-ca-struct/extra.json', set={'ca': 1.0}, date='2026-12-08',
                   what='ABLATION: common audience without the usefulness table'),
     'jx-5': dict(extra='runs/joint/fit-sending-ca/extra.json', set={'ca': 1.0}, date='2026-12-08',
-                 what='+ common audience (current development version)'),
+                 what='+ common audience (registered test 1, 9 Dec 2026: C2-C5 pass, C1 0.104 in bc-complete)'),
+    'jx-5g': dict(extra='runs/joint/fit-sending-jx6/extra.json', set={'ca': 1.0, 'kNg': 1.0}, date='2026-12-09',
+                  what='CANDIDATE, NOT ADOPTED: + news gate (a just-arrived record has news value only for neighbours '
+                       'not assumed to hold it), sending values refitted. Better on individual decisions (held out and '
+                       'test-1 decisions, all four LLMs) but simulated bc-complete swarms move further from real ones '
+                       '(end share 0.62 vs real 0.74; jx-5 0.74)'),
 }
 
 

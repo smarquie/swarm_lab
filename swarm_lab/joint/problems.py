@@ -30,6 +30,9 @@ import numpy as np
 
 from swarm_lab.learning.problems import NAMES, TOWNS, ATTRIBUTES, RELIABILITIES
 
+EXTRA_NAMES = ['Ashby', 'Brennan', 'Calloway', 'Darrow', 'Esker', 'Farrant', 'Gilmour', 'Hartley', 'Ingram', 'Jarrold',
+               'Kinross', 'Lindell', 'Mercer', 'Norland', 'Oakes', 'Prentice', 'Radley', 'Severn', 'Tolland', 'Upton']
+
 # categorical attributes: name, values, rule text (direct), fact text, reference wording for chains of length 3
 CATEGORICAL = [
     dict(name='badge', values=['red', 'blue', 'green', 'yellow', 'white'],
@@ -320,7 +323,9 @@ def _draw(rng, K, N, chain, n_attr, n_distract, use_time, pid, neg=0.0, near=Fal
                   then "fits a rule" carries no information about who is responsible (otherwise x* gets a fitting
                   record on 70% of attributes and rivals only through n_consistent). Replaces n_consistent."""
     used = set()
-    names = list(rng.choice(NAMES, K, replace=False))
+    # more than 24 candidates (topology stage 2, 32 agents): extra names, used only then, so every puzzle with K <= 24
+    # is drawn exactly as before
+    names = list(rng.choice(NAMES if K <= len(NAMES) else list(NAMES) + EXTRA_NAMES, K, replace=False))
     truth = int(rng.integers(K))
     rivals = [y for y in range(K) if y != truth]
     clues = {}
