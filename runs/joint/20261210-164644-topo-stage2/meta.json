@@ -1,0 +1,20 @@
+{
+ "version": "jx-5",
+ "design": "/Users/sergemarquie/PycharmProjects/swarm_lab/data/joint/topo-stage2",
+ "started": "2026-12-10 16:46:44",
+ "pythonhashseed": "0",
+ "code_sha256": {
+  "swarm_lab/joint/modelx.py": "c40b3514a429a7be2e69f3e76060e16e1e6c55595d49a17a224045396e15df12",
+  "swarm_lab/joint/swarm.py": "bfac6f6eab6169385a149c5fd4f189efbe65d56eb3d3db3fd2703fb2e98e3b10",
+  "swarm_lab/joint/topo.py": "bcd680c89915d94a8ed4ce65add70783e0445c7c7401f81c91681c10e78ce790",
+  "swarm_lab/joint/versions.py": "9494e8ef7fdeca3311ede4e07daf03b817df414daf44678a95e3cc7f8767c910",
+  "swarm_lab/joint/problems.py": "1c6943331f852dfddb4d9bdf59ebdebbad152031a32854ba4afd998d59f96ae2",
+  "scripts/joint/topo_sweep_stage2.py": "53faf516013e0f1d1fc6f2744b58bfac3c0ea7b50afcfa25f3a6b3a79697df03"
+ },
+ "params_sha256": "54084c6ec42ba229752c93a07f0c2118f53a25b3e1d729eb125e3d8103a9b586",
+ "validated_params_sha256": "516383c690df006c4deb68848470241cc294f36ce30efac450192f135c679c0f",
+ "design_sha256": {
+  "problems.json": "8699d889b041c9f73830c32fc8bfebe7619f5846977c2955d509fba65cbdca6d",
+  "jobs.json": "6774f8af6a51b3468b9aae318e9f295dc6cb8b5e4e767ced4092b8ed49a025ac"
+ }
+}

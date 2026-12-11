@@ -1,0 +1,92 @@
+ N network                              dist   prot   r@4   r@8  r@15   maj  wmaj proof  @rnd ideal best8  fullT  evid   r@T bestT
+16 star-to-cycle j=0                    random broa  0.05  0.06  0.11  0.22  0.04  0.62  20.7   1.0  0.71   0.04  0.02  0.34  0.96
+16 star-to-cycle j=0                    random targ  0.04  0.05  0.06  0.02  0.04  0.02  30.0   1.0  0.27   0.00  0.00  0.10  0.69
+16 star-to-cycle j=0                    second broa  0.07  0.12  0.22  0.38  0.02  0.94  12.0   1.0  0.92   0.11  0.04  0.43  1.00
+16 star-to-cycle j=0                    second targ  0.04  0.05  0.11  0.04  0.00  0.36  21.5   1.0  0.55   0.02  0.01  0.23  0.93
+16 star-to-cycle j=9                    random broa  0.03  0.05  0.07  0.02  0.00  0.10  28.0   4.4  0.35   0.01  0.00  0.14  0.87
+16 star-to-cycle j=9                    random targ  0.03  0.04  0.04  0.00  0.02  0.00   nan   4.4  0.11   0.00  0.00  0.05  0.49
+16 star-to-cycle j=9                    second broa  0.06  0.06  0.10  0.20  0.04  0.58  21.8   3.0  0.70   0.06  0.03  0.29  0.98
+16 star-to-cycle j=9                    second targ  0.07  0.07  0.10  0.06  0.02  0.02  30.0   3.0  0.36   0.00  0.00  0.16  0.77
+16 star-to-cycle j=15                   random broa  0.04  0.06  0.07  0.02  0.00  0.00   nan   7.3  0.23   0.00  0.00  0.09  0.73
+16 star-to-cycle j=15                   random targ  0.03  0.03  0.03  0.00  0.00  0.00   nan   7.3  0.07   0.00  0.00  0.04  0.34
+16 star-to-cycle j=15                   second broa  0.05  0.06  0.06  0.06  0.00  0.08  28.5   5.5  0.42   0.01  0.01  0.15  0.89
+16 star-to-cycle j=15                   second targ  0.05  0.04  0.05  0.00  0.02  0.00   nan   5.5  0.17   0.00  0.00  0.06  0.53
+16 hub-ring k=1                         random broa  0.05  0.07  0.12  0.18  0.16  0.56  23.9   1.0  0.75   0.04  0.01  0.28  0.96
+16 hub-ring k=1                         random targ  0.06  0.05  0.07  0.02  0.02  0.00   nan   1.0  0.27   0.00  0.00  0.09  0.69
+16 hub-ring k=1                         second broa  0.11  0.13  0.21  0.34  0.02  0.90  12.8   1.0  0.91   0.14  0.04  0.43  0.99
+16 hub-ring k=1                         second targ  0.06  0.07  0.10  0.06  0.00  0.40  24.4   1.0  0.55   0.03  0.01  0.25  0.94
+16 hub-ring k=4                         random broa  0.06  0.06  0.07  0.06  0.02  0.14  28.3   3.0  0.46   0.01  0.00  0.21  0.90
+16 hub-ring k=4                         random targ  0.07  0.06  0.07  0.00  0.00  0.00   nan   3.0  0.17   0.00  0.00  0.13  0.60
+16 hub-ring k=4                         second broa  0.05  0.06  0.13  0.24  0.02  0.88  20.4   2.0  0.69   0.16  0.06  0.40  0.99
+16 hub-ring k=4                         second targ  0.04  0.05  0.06  0.00  0.02  0.04  28.5   2.0  0.29   0.00  0.00  0.10  0.83
+16 hub-ring k=16                        random broa  0.04  0.03  0.04  0.00  0.00  0.00   nan   7.3  0.24   0.00  0.00  0.07  0.74
+16 hub-ring k=16                        random targ  0.05  0.05  0.05  0.00  0.00  0.00   nan   7.3  0.07   0.00  0.00  0.06  0.31
+16 hub-ring k=16                        second broa  0.06  0.07  0.08  0.02  0.04  0.04  29.0   5.2  0.43   0.00  0.00  0.17  0.90
+16 hub-ring k=16                        second targ  0.06  0.06  0.05  0.00  0.04  0.00   nan   5.2  0.17   0.00  0.00  0.07  0.53
+16 circulant d=2                        random broa  0.06  0.07  0.08  0.00  0.00  0.00   nan   7.3  0.23   0.00  0.00  0.11  0.75
+16 circulant d=2                        random targ  0.05  0.05  0.05  0.00  0.00  0.00   nan   7.3  0.09   0.00  0.00  0.05  0.33
+16 circulant d=2                        second broa  0.06  0.06  0.10  0.04  0.00  0.04  27.5   5.2  0.44   0.00  0.00  0.17  0.89
+16 circulant d=2                        second targ  0.06  0.07  0.07  0.00  0.00  0.00   nan   5.2  0.19   0.00  0.00  0.09  0.57
+16 circulant d=4                        random broa  0.07  0.09  0.16  0.50  0.04  0.56  25.2   3.9  0.55   0.20  0.09  0.54  0.97
+16 circulant d=4                        random targ  0.05  0.06  0.08  0.06  0.00  0.00   nan   3.9  0.28   0.00  0.00  0.23  0.85
+16 circulant d=4                        second broa  0.05  0.10  0.30  0.92  0.00  1.00  18.2   3.0  0.78   0.72  0.23  0.80  1.00
+16 circulant d=4                        second targ  0.04  0.07  0.11  0.34  0.00  0.38  27.7   3.0  0.43   0.04  0.02  0.44  0.95
+16 shortcuts r=0                        random broa  0.04  0.06  0.13  0.46  0.04  0.38  25.5   4.0  0.51   0.15  0.07  0.47  0.95
+16 shortcuts r=0                        random targ  0.06  0.05  0.07  0.12  0.02  0.02  30.0   4.0  0.27   0.00  0.00  0.24  0.84
+16 shortcuts r=0                        second broa  0.08  0.13  0.38  0.98  0.00  1.00  17.5   3.0  0.77   0.68  0.17  0.82  1.00
+16 shortcuts r=0                        second targ  0.05  0.09  0.14  0.50  0.00  0.42  27.4   3.0  0.45   0.05  0.02  0.49  0.96
+16 shortcuts r=4                        random broa  0.06  0.09  0.20  0.78  0.04  0.88  21.1   2.9  0.64   0.54  0.18  0.71  0.99
+16 shortcuts r=4                        random targ  0.03  0.05  0.07  0.34  0.08  0.16  28.8   2.9  0.31   0.01  0.00  0.36  0.90
+16 shortcuts r=4                        second broa  0.07  0.18  0.48  1.00  0.00  1.00  14.3   2.0  0.85   0.88  0.28  0.83  1.00
+16 shortcuts r=4                        second targ  0.06  0.07  0.14  0.78  0.02  0.80  24.9   2.0  0.50   0.15  0.05  0.67  0.99
+16 shortcuts r=12                       random broa  0.06  0.10  0.20  0.74  0.06  0.62  22.2   2.9  0.61   0.28  0.09  0.62  0.97
+16 shortcuts r=12                       random targ  0.06  0.07  0.11  0.18  0.06  0.10  28.8   2.9  0.32   0.01  0.00  0.35  0.91
+16 shortcuts r=12                       second broa  0.05  0.12  0.44  0.96  0.00  0.98  15.7   2.0  0.83   0.79  0.28  0.83  1.00
+16 shortcuts r=12                       second targ  0.05  0.07  0.14  0.66  0.00  0.76  25.9   2.0  0.46   0.14  0.06  0.62  0.99
+16 random 4-regular                     random broa  0.05  0.09  0.22  0.74  0.04  0.74  23.1   2.8  0.61   0.40  0.14  0.65  0.96
+16 random 4-regular                     random targ  0.04  0.07  0.09  0.20  0.06  0.12  28.5   2.8  0.33   0.01  0.00  0.33  0.90
+16 random 4-regular                     second broa  0.11  0.25  0.64  0.96  0.00  0.98  13.9   2.0  0.87   0.79  0.22  0.86  1.00
+16 random 4-regular                     second targ  0.04  0.07  0.16  0.80  0.00  0.76  24.5   2.0  0.50   0.18  0.07  0.69  0.98
+16 random G(16,32)                      random broa  0.06  0.11  0.23  0.64  0.04  0.46  22.8   2.9  0.61   0.21  0.06  0.59  0.95
+16 random G(16,32)                      random targ  0.04  0.05  0.09  0.16  0.12  0.06  28.0   2.9  0.34   0.01  0.00  0.28  0.89
+16 random G(16,32)                      second broa  0.05  0.12  0.41  0.98  0.00  1.00  14.8   2.0  0.84   0.69  0.25  0.79  1.00
+16 random G(16,32)                      second targ  0.04  0.05  0.13  0.68  0.02  0.76  22.9   2.0  0.53   0.17  0.05  0.60  0.98
+16 preferential attachment              random broa  0.06  0.07  0.12  0.40  0.06  0.52  24.4   2.0  0.61   0.18  0.08  0.47  0.96
+16 preferential attachment              random targ  0.04  0.05  0.07  0.08  0.02  0.04  26.5   2.0  0.34   0.00  0.00  0.22  0.83
+16 preferential attachment              second broa  0.05  0.10  0.35  0.90  0.00  1.00  17.2   1.9  0.85   0.60  0.18  0.74  1.00
+16 preferential attachment              second targ  0.07  0.09  0.17  0.50  0.00  0.74  23.6   1.9  0.58   0.10  0.03  0.54  0.98
+16 core 5 + periphery x2                random broa  0.04  0.07  0.15  0.56  0.06  0.54  23.0   2.0  0.62   0.20  0.07  0.51  0.95
+16 core 5 + periphery x2                random targ  0.05  0.07  0.11  0.22  0.10  0.30  25.7   2.0  0.43   0.03  0.01  0.33  0.90
+16 core 5 + periphery x2                second broa  0.09  0.17  0.47  1.00  0.00  1.00  15.0   1.8  0.87   0.65  0.21  0.82  1.00
+16 core 5 + periphery x2                second targ  0.06  0.10  0.21  0.64  0.00  0.94  19.7   1.8  0.67   0.21  0.05  0.62  1.00
+16 4 cliques of 4, 1 bridge(s) per pair random broa  0.06  0.06  0.07  0.08  0.04  0.04  26.5   4.0  0.37   0.00  0.00  0.17  0.87
+16 4 cliques of 4, 1 bridge(s) per pair random targ  0.06  0.06  0.06  0.04  0.00  0.00   nan   4.0  0.18   0.00  0.00  0.11  0.62
+16 4 cliques of 4, 1 bridge(s) per pair second broa  0.05  0.08  0.16  0.44  0.00  0.82  23.2   2.9  0.63   0.20  0.09  0.46  0.99
+16 4 cliques of 4, 1 bridge(s) per pair second targ  0.04  0.04  0.07  0.06  0.00  0.04  24.5   2.9  0.36   0.01  0.00  0.21  0.86
+16 4 cliques of 4, 4 bridge(s) per pair random broa  0.06  0.10  0.33  0.88  0.02  0.70  19.7   3.0  0.69   0.41  0.12  0.77  0.97
+16 4 cliques of 4, 4 bridge(s) per pair random targ  0.06  0.06  0.13  0.78  0.00  0.74  26.1   3.0  0.41   0.16  0.05  0.69  0.98
+16 4 cliques of 4, 4 bridge(s) per pair second broa  0.10  0.27  0.74  1.00  0.00  0.98  12.8   2.0  0.89   0.92  0.28  0.89  1.00
+16 4 cliques of 4, 4 bridge(s) per pair second targ  0.06  0.09  0.26  1.00  0.00  0.98  20.6   2.0  0.63   0.41  0.09  0.85  1.00
+32 circulant d=2                        random broa  0.02  0.02  0.02  0.00  0.00  0.00   nan  15.0  0.04   0.00  0.00  0.02  0.22
+32 circulant d=2                        random targ  0.02  0.03  0.03  0.00  0.00  0.00   nan  14.9  0.02   0.00  0.00  0.03  0.09
+32 circulant d=2                        second targ  0.02  0.02  0.02  0.00  0.00  0.00   nan  11.4  0.06   0.00  0.00  0.02  0.20
+32 circulant d=4                        random broa  0.02  0.02  0.02  0.00  0.00  0.00   nan   7.8  0.17   0.00  0.00  0.04  0.62
+32 circulant d=4                        random targ  0.03  0.03  0.03  0.00  0.00  0.00   nan   7.9  0.08   0.00  0.00  0.03  0.38
+32 circulant d=4                        second targ  0.02  0.02  0.02  0.00  0.00  0.00   nan   5.9  0.16   0.00  0.00  0.03  0.54
+32 circulant d=8                        random targ  0.02  0.02  0.05  0.05  0.00  0.01  28.0   4.0  0.31   0.00  0.00  0.17  0.89
+32 circulant d=8                        second targ  0.03  0.04  0.07  0.26  0.00  0.32  28.8   3.0  0.45   0.02  0.01  0.38  0.97
+32 shortcuts r=8                        random targ  0.02  0.02  0.02  0.00  0.00  0.00   nan   4.0  0.12   0.00  0.00  0.03  0.53
+32 shortcuts r=8                        second targ  0.03  0.04  0.04  0.00  0.00  0.00   nan   3.0  0.22   0.00  0.00  0.08  0.71
+32 random 4-regular                     random broa  0.03  0.01  0.02  0.00  0.00  0.00   nan   3.8  0.36   0.00  0.00  0.08  0.84
+32 random 4-regular                     random targ  0.03  0.03  0.03  0.00  0.00  0.00   nan   3.8  0.14   0.00  0.00  0.05  0.57
+32 random 4-regular                     second targ  0.03  0.02  0.03  0.00  0.00  0.00   nan   3.0  0.22   0.00  0.00  0.08  0.72
+32 4 cliques of 8, 4 bridges between ad random targ  0.03  0.03  0.05  0.00  0.01  0.00   nan   3.0  0.29   0.00  0.00  0.12  0.86
+32 4 cliques of 8, 4 bridges between ad second targ  0.03  0.03  0.06  0.11  0.00  0.16  28.4   2.3  0.45   0.01  0.00  0.28  0.96
+
+Spearman correlations across the 16-agent two-way networks (one value per network, distribution and protocol pooled within each cell):
+  broadcast random      n=17 acc15 vs density=+0.80 mean_degree=+0.80 mean_distance=-0.70 diameter=-0.60 algebraic_connectivity=+0.77 clustering=+0.48 degree_cv=-0.05 max_degree_share=-0.06 ideal=-0.49
+  broadcast far         n= 0 acc15 vs density=+nan mean_degree=+nan mean_distance=+nan diameter=+nan algebraic_connectivity=+nan clustering=+nan degree_cv=+nan max_degree_share=+nan ideal=+nan
+  broadcast second copy n=17 acc15 vs density=+0.81 mean_degree=+0.81 mean_distance=-0.78 diameter=-0.66 algebraic_connectivity=+0.90 clustering=+0.55 degree_cv=+0.09 max_degree_share=+0.09 ideal=-0.48
+  targeted  random      n=17 acc15 vs density=+0.85 mean_degree=+0.85 mean_distance=-0.63 diameter=-0.52 algebraic_connectivity=+0.74 clustering=+0.66 degree_cv=+0.05 max_degree_share=+0.03 ideal=-0.47
+  targeted  far         n= 0 acc15 vs density=+nan mean_degree=+nan mean_distance=+nan diameter=+nan algebraic_connectivity=+nan clustering=+nan degree_cv=+nan max_degree_share=+nan ideal=+nan
+  targeted  second copy n=17 acc15 vs density=+0.75 mean_degree=+0.75 mean_distance=-0.75 diameter=-0.60 algebraic_connectivity=+0.88 clustering=+0.54 degree_cv=+0.13 max_degree_share=+0.16 ideal=-0.50

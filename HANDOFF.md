@@ -1163,3 +1163,27 @@ Stage 2: scripts/joint/topo_sweep_stage2.py, data/joint/topo-stage2 (815 jobs, 4
  B 32 agents (40 candidates; problems.EXTRA_NAMES used only for K > 24, stage-1 puzzles regenerate identically),
    targeted 6 nets x 2 dists x 10 puzzles x 10 sims; broadcast 3 nets, random, 5 puzzles x 3 sims.
 topo_analyse.py: --data option, r@T and best@T columns.
+
+## Status 07:45 (11 Dec 2026) - topology stage 2 complete and analysed
+Run runs/joint/20261210-164644-topo-stage2: all 815 jobs; analysis runs/joint/topo-stage2-analysis/{rows.json,table.txt};
+write-up Paper 4 design doc section 12. Stage 1 replicates (rounds 0-15: mean |diff| 0.017, corr 0.987). Given 30
+rounds, 4-link-per-agent networks succeed (0.47-0.77, right majorities 46-88%); ring fails (0.11); hub halves outcome
+at equal links; broadcast > targeted in every non-complete 16-agent network; redundancy strongest lever; 32 agents
+with 40 candidates mostly at chance by round 30 (still rising). Candidate real checks in section 12.5.
+
+## PAUSE POINT (11 Dec 2026) - where everything stands
+Papers (Claude Docs; PDFs in paper/ dated 20261211 unless noted):
+ - Paper 1 v6, model + hidden-profile validation: unchanged (paper/learning_swarms_model_v6_20261206.pdf).
+ - Paper 2 v3, topology on hidden profiles (paper/paper2_topology_hidden_profiles_v3_20261209.pdf).
+ - Paper 3 draft, joint reasoning (doc https://claude.ai/artifact/EGiBmLrLnHJtMTr9tYMyc2; doc name still says
+   "Paper 1 v7" but the content is Paper 3): real swarms, extended model jx-5, registered test 1 (C2-C5 pass,
+   C1 0.104 in bc-complete; post-test knowledge check in C.7).
+ - Paper 4 draft, topology on joint reasoning (doc https://claude.ai/artifact/KWMoitDMqs7CbKLw4b9YfS): stages 1+2.
+ - Records: joint spec (section 13 = after test 1), Paper 4 design + results record (sections 11-12), joint design.
+Code: model jx-5 (working); jx-5g (news gate) recorded, not adopted. Joint tests pass; reduction check passes;
+ pytest.ini (collect tests/ only) and tests/conftest.py (restore prompt version per test) fix the full-suite run.
+Open items when resuming:
+ 1. Choose and register real checks from Paper 4 section 6.3 (hub vs random, second copy on sparse 8-agent,
+    16-agent random 4-regular for 30 rounds).
+ 2. The model's round-1 flaw in fully connected broadcast (agents forward received records instead of own pieces).
+ 3. Optional: rename the Paper 3 doc (still titled "Paper 1 v7 (draft)..." in the doc list).
